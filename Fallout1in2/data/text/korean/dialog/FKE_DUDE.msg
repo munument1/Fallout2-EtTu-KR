@@ -22,7 +22,7 @@
 
 {113}{}{오염되었습니다}
 {114}{}{.}  # Used after line X if player isn't also poisoned...
-{115}{}{ and }  # ...but if also poisoned, this is used.
+{115}{}{그리고 }  # ...but if also poisoned, this is used.
 
 {116}{}{방사능 오염 수치:}
 {117}{}{라드.}

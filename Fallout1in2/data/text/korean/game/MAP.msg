@@ -94,100 +94,100 @@
 #    descriptions are just the map name itself (this also helps
 #    pinpoint unfinished ones when you go through here).
 #
-{100}{}{Desert}                        # DESERT1.MAP
-{101}{}{Desert}                        # DESERT2.MAP
-{102}{}{Desert}                        # DESERT3.MAP
-{103}{}{Necropolis}                    # HALLDED.MAP
-{104}{}{Necropolis}                    # HOTEL.MAP
-{105}{}{Necropolis}                    # WATRSHD.MAP
-{106}{}{Vault 13}                      # VAULT13.MAP
-{107}{}{Vault 15}                      # VAULTENT.MAP
-{108}{}{Vault 15}                      # VAULTBUR.MAP
-{109}{}{Necropolis}                    # VAULTNEC.MAP
-{110}{}{Junktown}                      # JUNKENT.MAP
-{111}{}{Junktown}                      # JUNKCSNO.MAP
-{112}{}{Junktown}                      # JUNKKILL.MAP
-{113}{}{Brotherhood of Steel}          # BROHDENT.MAP
-{114}{}{Brotherhood of Steel}          # BROHD12.MAP
-{115}{}{Brotherhood of Steel}          # BROHD34.MAP
-{116}{}{Shady Sands}                   # CAVES.MAP
-{117}{}{Children of the Cathedral}     # CHILDRN1.MAP
-{118}{}{Children of the Cathedral}     # CHILDRN2.MAP
-{119}{}{City Ruins}                    # CITY1.MAP
-{120}{}{Coast}                         # COAST1.MAP
-{121}{}{Coast}                         # COAST2.MAP
-{122}{}{Desert}                        # COLATRUK.MAP
-{123}{}{Desert}                        # FSAUSER.MAP
-{124}{}{Raiders}                       # RAIDERS.MAP
-{125}{}{Shady Sands}                   # SHADYE.MAP
-{126}{}{Shady Sands}                   # SHADYW.MAP
-{127}{}{Glow}                          # GLOWENT.MAP
-{128}{}{Boneyard}                      # LAADYTUM.MAP
-{129}{}{Boneyard}                      # LAFOLLWR.MAP
-{130}{}{Military Base}                 # MBENT.MAP
-{131}{}{Military Base}                 # MBSTRG12.MAP
-{132}{}{Military Base}                 # MBVATS12.MAP
-{133}{}{Military Base}                 # MSTRLR12.MAP
-{134}{}{Military Base}                 # MSTRLR34.MAP
-{135}{}{Vault 13}                      # V13ENT.MAP
-{136}{}{Hub}                           # HUBENT.MAP
-{137}{}{Hub}                           # DETHCLAW.MAP
-{138}{}{Hub}                           # HUBDWNTN.MAP
-{139}{}{Hub}                           # HUBHEIGT.MAP
-{140}{}{Hub}                           # HUBOLDTN.MAP
-{141}{}{Hub}                           # HUBWATER.MAP
-{142}{}{Glow}                          # GLOW1.MAP
-{143}{}{Glow}                          # GLOW2.MAP
-{144}{}{Boneyard}                      # LABLADES.MAP
-{145}{}{Boneyard}                      # LARIPPER.MAP
-{146}{}{Boneyard}                      # LAGUNRUN.MAP
-{147}{}{Children of the Cathedral}     # CHILDEAD.MAP
-{148}{}{Military Base}                 # MBDEAD.MAP
-{149}{}{Mountains}                     # MOUNTN1.MAP
-{150}{}{Mountains}                     # MOUNTN2.MAP
-{151}{}{Desert}                        # FOOT.MAP
-{152}{}{Desert}                        # TARDIS.MAP
-{153}{}{Desert}                        # TALKCOW.MAP
-{154}{}{Desert}                        # USEDCAR.MAP
-{155}{}{Brotherhood of Steel}          # BRODEAD.MAP
-{156}{}{Desert}                        # DESCRVN1.MAP
-{157}{}{Desert}                        # DESCRVN2.MAP
-{158}{}{Mountains}                     # MNTCRVN1.MAP
-{159}{}{Mountains}                     # MNTCRVN2.MAP
-{160}{}{Desert}                        # DESCRVN3.MAP
-{161}{}{Mountains}                     # MNTCRVN3.MAP
-{162}{}{Desert}                        # DESCRVN4.MAP
-{163}{}{Mountains}                     # MNTCRVN4.MAP
-{164}{}{Desert}                        # DESERT1.MAP
+{100}{}{사막}                        # DESERT1.MAP
+{101}{}{사막}                        # DESERT2.MAP
+{102}{}{사막}                        # DESERT3.MAP
+{103}{}{네크로폴리스}                    # HALLDED.MAP
+{104}{}{네크로폴리스}                    # HOTEL.MAP
+{105}{}{네크로폴리스}                    # WATRSHD.MAP
+{106}{}{볼트 13}                      # VAULT13.MAP
+{107}{}{볼트 15}                      # VAULTENT.MAP
+{108}{}{볼트 15}                      # VAULTBUR.MAP
+{109}{}{네크로폴리스}                    # VAULTNEC.MAP
+{110}{}{정크타운}                      # JUNKENT.MAP
+{111}{}{정크타운}                      # JUNKCSNO.MAP
+{112}{}{정크타운}                      # JUNKKILL.MAP
+{113}{}{브라더후드}          # BROHDENT.MAP
+{114}{}{브라더후드}          # BROHD12.MAP
+{115}{}{브라더후드}          # BROHD34.MAP
+{116}{}{셰이디 샌즈}                   # CAVES.MAP
+{117}{}{대성당의 아이들}     # CHILDRN1.MAP
+{118}{}{대성당의 아이들}     # CHILDRN2.MAP
+{119}{}{도시 폐허}                    # CITY1.MAP
+{120}{}{해안}                         # COAST1.MAP
+{121}{}{해안}                         # COAST2.MAP
+{122}{}{사막}                        # COLATRUK.MAP
+{123}{}{사막}                        # FSAUSER.MAP
+{124}{}{레이더}                       # RAIDERS.MAP
+{125}{}{셰이디 샌즈}                   # SHADYE.MAP
+{126}{}{셰이디 샌즈}                   # SHADYW.MAP
+{127}{}{글로우}                          # GLOWENT.MAP
+{128}{}{본야드}                      # LAADYTUM.MAP
+{129}{}{본야드}                      # LAFOLLWR.MAP
+{130}{}{군사 기지}                 # MBENT.MAP
+{131}{}{군사 기지}                 # MBSTRG12.MAP
+{132}{}{군사 기지}                 # MBVATS12.MAP
+{133}{}{군사 기지}                 # MSTRLR12.MAP
+{134}{}{군사 기지}                 # MSTRLR34.MAP
+{135}{}{볼트 13}                      # V13ENT.MAP
+{136}{}{허브}                           # HUBENT.MAP
+{137}{}{허브}                           # DETHCLAW.MAP
+{138}{}{허브}                           # HUBDWNTN.MAP
+{139}{}{허브}                           # HUBHEIGT.MAP
+{140}{}{허브}                           # HUBOLDTN.MAP
+{141}{}{허브}                           # HUBWATER.MAP
+{142}{}{글로우}                          # GLOW1.MAP
+{143}{}{글로우}                          # GLOW2.MAP
+{144}{}{본야드}                      # LABLADES.MAP
+{145}{}{본야드}                      # LARIPPER.MAP
+{146}{}{본야드}                      # LAGUNRUN.MAP
+{147}{}{대성당의 아이들}     # CHILDEAD.MAP
+{148}{}{군사 기지}                 # MBDEAD.MAP
+{149}{}{산맥}                     # MOUNTN1.MAP
+{150}{}{산맥}                     # MOUNTN2.MAP
+{151}{}{사막}                        # FOOT.MAP
+{152}{}{사막}                        # TARDIS.MAP
+{153}{}{사막}                        # TALKCOW.MAP
+{154}{}{사막}                        # USEDCAR.MAP
+{155}{}{브라더후드}          # BRODEAD.MAP
+{156}{}{사막}                        # DESCRVN1.MAP
+{157}{}{사막}                        # DESCRVN2.MAP
+{158}{}{산맥}                     # MNTCRVN1.MAP
+{159}{}{산맥}                     # MNTCRVN2.MAP
+{160}{}{사막}                        # DESCRVN3.MAP
+{161}{}{산맥}                     # MNTCRVN3.MAP
+{162}{}{사막}                        # DESCRVN4.MAP
+{163}{}{산맥}                     # MNTCRVN4.MAP
+{164}{}{사막}                        # DESERT1.MAP
 
-{165}{}{Desert}                        # FOOT.MAP
-{166}{}{Desert}                        # TARDIS.MAP
-{167}{}{Desert}                        # USEDCAR.MAP
-{168}{}{Desert}                        # COLATRUK.MAP
-{169}{}{Desert}                        # FSAUSER.MAP
-{170}{}{Desert}                        # TALKCOW.MAP
-{171}{}{Temple}                        # ARTEMPLE.MAP
-{172}{}{Temple}                        # ARTEMPLE.MAP
-{173}{}{Desert}                        # rndforvr.MAP
-{174}{}{Scrapheap}                     # JUNKDEMO.MAP
+{165}{}{사막}                        # FOOT.MAP
+{166}{}{사막}                        # TARDIS.MAP
+{167}{}{사막}                        # USEDCAR.MAP
+{168}{}{사막}                        # COLATRUK.MAP
+{169}{}{사막}                        # FSAUSER.MAP
+{170}{}{사막}                        # TALKCOW.MAP
+{171}{}{신전}                        # ARTEMPLE.MAP
+{172}{}{신전}                        # ARTEMPLE.MAP
+{173}{}{사막}                        # rndforvr.MAP
+{174}{}{스크랩힙}                     # JUNKDEMO.MAP
 
-{175}{}{Shady Sands}                   # CAVES.MAP
-{176}{}{Hub}                           # HUBMIS0.MAP
-{177}{}{Hub}                           # DETHCLAW.MAP
-{178}{}{City Ruins}                    # CITY2.MAP
-{179}{}{City Ruins}                    # CITY3.MAP
-{180}{}{Mountains}                     # CAVE0.MAP
-{181}{}{Mountains}                     # CAVE1.MAP
-{182}{}{Mountains}                     # CAVE2.MAP
-{183}{}{Mountains}                     # CAVE3.MAP
-{184}{}{Mountains}                     # CAVE4.MAP
-{185}{}{Mountains}                     # CAVE5.MAP
-{186}{}{Mountains}                     # MINE1.MAP
-{187}{}{Mountains}                     # MINE2.MAP
-{188}{}{Mountains}                     # MINE3.MAP
-{189}{}{Vipers}                        # VIPERS.MAP
-{190}{}{City Ruins}                    # CITY4.MAP
-{191}{}{City Ruins}                    # CITY5.MAP
+{175}{}{셰이디 샌즈}                   # CAVES.MAP
+{176}{}{허브}                           # HUBMIS0.MAP
+{177}{}{허브}                           # DETHCLAW.MAP
+{178}{}{도시 폐허}                    # CITY2.MAP
+{179}{}{도시 폐허}                    # CITY3.MAP
+{180}{}{산맥}                     # CAVE0.MAP
+{181}{}{산맥}                     # CAVE1.MAP
+{182}{}{산맥}                     # CAVE2.MAP
+{183}{}{산맥}                     # CAVE3.MAP
+{184}{}{산맥}                     # CAVE4.MAP
+{185}{}{산맥}                     # CAVE5.MAP
+{186}{}{산맥}                     # MINE1.MAP
+{187}{}{산맥}                     # MINE2.MAP
+{188}{}{산맥}                     # MINE3.MAP
+{189}{}{바이퍼}                        # VIPERS.MAP
+{190}{}{도시 폐허}                    # CITY4.MAP
+{191}{}{도시 폐허}                    # CITY5.MAP
 
 #
 # City elevation names
@@ -626,7 +626,7 @@
 {1541}{}{사용되지 않음}
 {1542}{}{사용되지 않음}
 {1543}{}{사용되지 않음}
-{1544}{}{Caravan}             # Holds all caravan encounter maps
+{1544}{}{카라반}             # Holds all caravan encounter maps
 {1545}{}{사용되지 않음}
 {1546}{}{사용되지 않음}
 {1547}{}{ }                   # Holds all encounter maps but unused in Fo1in2
@@ -635,14 +635,14 @@
 {1550}{}{ }                   # Mountain - triggered by player - DEPRECATED
 {1551}{}{ }                   # City - triggered by player - DEPRECATED
 {1552}{}{ }                   # Coast - triggered by player - DEPRECATED
-{1553}{}{Giant Footprint}     # FOOT
-{1554}{}{Unusual Call Box}    # TARDIS
-{1555}{}{Bob's Car Mart}      # USEDCAR
-{1556}{}{Nuka-Cola Truck}     # COLATRUK
-{1557}{}{Crashed Saucer}      # FSAUSER
-{1558}{}{Brahmin Herd}        # TALKCOW
-{1559}{}{Guardian of Forever} # Guardian of Forever
-{1560}{}{Scrapheap}           # Fo1 Demo
+{1553}{}{거대한 발자국}     # FOOT
+{1554}{}{이상한 호출 부스}    # TARDIS
+{1555}{}{밥의 중고차 매장}      # USEDCAR
+{1556}{}{누카콜라 트럭}     # COLATRUK
+{1557}{}{추락한 비행접시}      # FSAUSER
+{1558}{}{브라민 떼}        # TALKCOW
+{1559}{}{영원의 수호자} # Guardian of Forever
+{1560}{}{스크랩힙}           # Fo1 Demo
 {1561}{}{동굴}
 {1562}{}{어윈의 농장}
 {1563}{}{데스클로 둥지}

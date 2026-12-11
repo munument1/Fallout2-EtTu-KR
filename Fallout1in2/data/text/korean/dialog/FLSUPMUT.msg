@@ -17,4 +17,4 @@
 {116}{}{근처에 인간놈들 없다. 좋다. 인간 못생겼다.}
 {117}{}{나 너보다 낫다! 너보다 낫다!}
 {118}{}{너, 때린다!}
-{119}{}{Me squish you now!}## don't think it's needed but leaving here --Sduibek
+{119}{}{나 이제 너 뭉갠다!}## don't think it's needed but leaving here --Sduibek

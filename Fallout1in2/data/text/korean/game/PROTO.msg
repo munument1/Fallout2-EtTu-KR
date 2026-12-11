@@ -132,7 +132,7 @@
 #
 {485}{}{당신은 %s를 뒤졌습니다.}
 {486}{}{당신은 %s를 닫아 두었습니다.}
-{487}{}{It is locked.} # new
+{487}{}{잠겨 있습니다.} # new
 
 #
 # Look text
@@ -168,7 +168,7 @@
 {525}{}{%s 는 %d/%d의 체력을 가지고 있습니다.}
 # (note: this is for guns that have ammo)
 {526}{}{%3$s 탄약이 %1$d/%2$d발 들어 있다.}
-{530}{}{and has crippled limbs.}  # These append to lines 500-504
+{530}{}{게다가 팔다리가 불구가 된 상태다.}  # These append to lines 500-504
 {531}{}{하지만 신체가 불구가 된 상태다.}
 {532}{}{그리고 신체가 불구가 된 상태다.}
 {533}{}{하지만 신체가 불구가 된 상태다.}
@@ -199,7 +199,7 @@
 {582}{}{아무일 도 일어나지 않습니다.}
 {583}{}{놀랍게도, 당신은 그 것이 벌써 죽어있다는 것을 알아 차렸습니다.}
 {584}{}{당신은 그 것이 죽었다는 것을 알아 차렸습니다.}
-{585}{}{Alas, you are too late.} # This is relating to a critter being dead.
+{585}{}{아아, 너무 늦었습니다.} # This is relating to a critter being dead.
 {586}{}{그 것은 죽은 것에게 아무런 효과도 나타나게 하지 않을겁니다.}
 {587}{}{당신은 플레어를 사용합니다.}
 {588}{}{당신의 플레어는 벌써 켜져있습니다.}
@@ -214,7 +214,7 @@
 #
 {620}{}{당신은 %s를 죽이고 %d의 경험치를 얻었습니다.}
 {621}{}{%s %d의 경험치를 얻었습니다.}
-{622}{}{For defeating your enemies, }  # 622-626 prepend to line 621
+{622}{}{적을 물리친 대가로 }  # 622-626 prepend to line 621
 {623}{}{당신은 적을 죽이고, }
 {624}{}{당신은 전투에서 승리하고, }
 {625}{}{당신은 적들을 쳐부수고, }
@@ -227,20 +227,20 @@
 {651}{}{[더]}
 {652}{}{더}
 {653}{}{[뒤로]}
-{654}{}{Back}     # changed number from 653
-{655}{}{Go on}    # new
-{656}{}{Err...}   # new
+{654}{}{뒤로}     # changed number from 653
+{655}{}{계속해}    # new
+{656}{}{어...}   # new
 {660}{}{당신은 그 곳을 볼 수 없습니다.}
 {661}{}{너무 멉니다.}
-{670}{}{Okay.}    # F2: Used in PM: CombatAI settings
-{671}{}{Sure.}    # F2: Used in PM: CombatAI settings
-{672}{}{As you wish.}       # F2: Used in PM: CombatAI settings
-{673}{}{Whatever you say.}  # F2: Used in PM: CombatAI settings
-{674}{}{I'll try.}          # F2: Used in PM: CombatAI settings
-{675}{}{I can't do that.}   # F2: Used in PM: CombatAI settings
-{676}{}{I don't think I can do that.}   # F2: Used in PM: CombatAI settings
-{677}{}{Arf!}   # F2: Used in PM: CombatAI settings -- RoboDog
-{678}{}{Woof!}  # F2: Used in PM: CombatAI settings -- RoboDog
+{670}{}{알았어.}    # F2: Used in PM: CombatAI settings
+{671}{}{그래.}    # F2: Used in PM: CombatAI settings
+{672}{}{원하는 대로 하지.}       # F2: Used in PM: CombatAI settings
+{673}{}{뭐든 시키는 대로.}  # F2: Used in PM: CombatAI settings
+{674}{}{해 볼게.}          # F2: Used in PM: CombatAI settings
+{675}{}{그건 못 해.}   # F2: Used in PM: CombatAI settings
+{676}{}{그건 못 할 것 같아.}   # F2: Used in PM: CombatAI settings
+{677}{}{멍!}   # F2: Used in PM: CombatAI settings -- RoboDog
+{678}{}{멍!}  # F2: Used in PM: CombatAI settings -- RoboDog
 
 #
 # Not Enough AP message

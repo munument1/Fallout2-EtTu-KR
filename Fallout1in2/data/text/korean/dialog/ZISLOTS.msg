@@ -23,8 +23,7 @@
 {180}{}{엄청난 잭팟 금액이 매우 매력적으로 보입니다.}
 
 # slot machine first play message
-{200}{}{(Your hand quivers as you reach for your coins. The machine continues to whisper at you.) *Come on, sugar...that's
- it...come on now...don't tease...*}
+{200}{}{(동전을 집으려는 손이 떨립니다. 기계는 계속 속삭입니다.) *어서, 자기야... 그래, 그렇지... 어서... 애태우지 말고...*}
 {201}{}{슬롯머신이 보입니다. 반짝이는 틀과 금빛 손잡이가 조명 아래서 유혹하듯 빛납니다. 동전 투입구가 손짓하고, 기대감에 얼굴이 달아오르는 것이 느껴집니다.}
 {202}{}{(동전을 집으려는 손이 떨립니다. 기계는 계속 속삭입니다.) *어서, 자기야... 그래, 그렇지... 손잡이를 잡아... 꽉 쥐어... 자, 어서...*}
 
@@ -100,8 +99,7 @@
 {2186}{}{떠난다.}
 
 # 4. RETARD (WTG)
-{2100}{}{You see a strange golden metal box with three eyes and one arm. It is one of the
- prettiest things you have ever seen.}
+{2100}{}{눈이 셋, 팔이 하나 달린 이상한 금빛 금속 상자가 보입니다. 지금까지 본 것 중 가장 예쁜 물건 중 하나입니다.}
 {2101}{}{나}
 {2102}{}{누구 야?}
 {2103}{}{나 엄마 보고 시퍼.}
@@ -125,8 +123,7 @@
 {2138}{}{(떠난다.)}
 
 # 6.  RETARD PULLS HANDLE (4, 5)
-{2151}{}{You grab its arm and shake it warmly. As you do, there is a *bzzzzzzz,* and the box
- speaks! "Please... insert... money."}
+{2151}{}{팔을 붙잡고 다정하게 흔듭니다. 그러자 *지이이잉* 소리가 나더니 상자가 말합니다! "제발... 돈을... 넣어... 주세요."}
 {2152}{}{아아아악! 로봇이다! 로봇! 도망쳐어어어}
 {2153}{}{(떠난다.)}
 

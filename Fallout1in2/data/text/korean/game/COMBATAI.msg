@@ -5439,12 +5439,12 @@
 # 56. Gizmo
 #
 #  running away
-#{6500}{}{Gotta get outta here!}
-#{6501}{}{I'll be back...}
-#{6502}{}{Help!}
-#{6503}{}{Run away!}
-#{6504}{}{You ain't heard the last of me!}
-#{6505}{}{You're getting payback, I promise!}
+#{6500}{}{여기서 뜨자!}
+#{6501}{}{다시 돌아오겠다...}
+#{6502}{}{도와줘!}
+#{6503}{}{도망쳐!}
+#{6504}{}{이게 끝이 아니야!}
+#{6505}{}{반드시 갚아 주마!}
 #
 # moving in to attack
 #

@@ -25,7 +25,7 @@
 {119}{robots}{*통행증을 제시하라*}
 
 #Replicas during an attack on GG
-{120}{people}{You were warned!}
+{120}{people}{경고했을 텐데!}
 {121}{robots}{침입자 감지!}
 
 {122}{}{주인은 네가 물건 건드리는 걸 달가워하지 않아.}

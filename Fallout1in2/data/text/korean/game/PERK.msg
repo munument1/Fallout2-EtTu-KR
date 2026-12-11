@@ -103,13 +103,13 @@
 {197}{}{가벼운 발걸음}
 {198}{}{생체 해부학}
 {199}{}{자석 같은 성격}
-{200}{}{Speaker} # was -- Negotiator
+{200}{}{연설가} # was -- Negotiator
 {201}{}{봇짐꾼}
 {202}{}{방화광}
 {203}{}{빠른 회복}
 {204}{}{ERROR -- DISABLED} # was -- Salesman
 {205}{}{부동의 자세}
-{206}{}{Master Thief} # was -- Thief
+{206}{}{대도} # was -- Thief
 {207}{}{무기 숙련}
 {208}{}{볼트 시티 훈련}
 {209}{}{알코올 체력 증가}
@@ -201,49 +201,49 @@
 {1172}{}{트래직 카드를 한 팩 더 뜯고 싶은 타는 듯한 갈망을 느낍니다.}
 {1173}{}{아머 카리스마}
 {1174}{}{게코의 가죽을 얻기 위해 가죽을 제대로 벗기는 지식을 습득했습니다.}
-{1175}{}{You have inherent protection against physical attacks.}     # Dermal Impact Armor
-{1176}{}{You have extra inherent protection against physical attacks.}  # Dermal Impact Assault Enhancement
-{1177}{}{You have inherent protection against energy attacks.}     # Phoenix Armor Implants
-{1178}{}{You have extra inherent protection against energy attacks.}  # Phoenix Assault Enhancement
-{1179}{}{You have gained +10% resistance to both poison and radiation.}  # Vault City Inoculations
-{1180}{}{With this Perk, you gain +1 to your Strength when you drop below 1/2 of your max hit points.}  # Adrenaline Rush
-{1181}{}{You are more alert outdoors and enemies are less likely to sneak up on you.  With this Perk you get a +3 to your perception in random encounters when determining placement.}  # Cautious Nature
-{1182}{}{You pay much closer attention to the smaller details when reading.  You gain 50% more skill points when reading books.}  # Comprehension
-{1183}{}{You are an expert when it comes to the fine art of handling explosives. They always go off when they're supposed to, as well as causing extra damage.}  # Demolition Expert
-{1184}{}{You can roll with the best of them.  You gain +20% to your gambling skill.}  # Gambler
-{1185}{}{With this Perk you gain +1 to your Strength.}     # Gain Strength
-{1186}{}{With this Perk you gain +1 to your Perception.}   # Gain Perception
-{1187}{}{With this Perk you gain +1 to your Endurance.}    # Gain Endurance
-{1188}{}{With this Perk you gain +1 to your Charisma.}     # Gain Charisma
-{1189}{}{With this Perk you gain +1 to your Intelligence.} # Gain Intelligence
-{1190}{}{With this Perk you gain +1 to your Agility.}      # Gain Agility
-{1191}{}{With this Perk you gain +1 to your Luck.}         # Gain Luck
-{1192}{}{Your innocent demeanor makes stealing from people a little easier. You gain 20% to your Steal skill.}  # Harmless
-{1193}{}{With this Perk you immediately gain one experience level.}  # Here and Now
-{1194}{}{If both item slots are empty, each unused action point gives you a +2 instead of +1 towards your armor class at the end of your turn, plus 1/12 of your unarmed skill.}  # HtH Evade
-{1195}{}{When it comes to pleasing sexually, you wrote the book.}  # Kama Sutra Master
-{1196}{}{Your Karma shines twice as bright. Whether good or bad, your Karma is doubled for any kind of reaction or modifiers.}  # Karma Beacon
-{1197}{}{You are agile, lucky, and always careful. This perk halves your chances of setting off a trap.}  # Light Step
-{1198}{}{You have a better understanding of living creatures and their strengths and weaknesses.  You get a one-time bonus of +10% to Doctor, and you do +5 damage per attack to living creatures.}  # Living Anatomy
-{1199}{}{You get 1 extra slot in your companion limit, but don't forget that more than 5 is always a crowd.}  # Magnetic Personality
+{1175}{}{물리 공격에 대한 타고난 방어력을 지녔습니다.}     # Dermal Impact Armor
+{1176}{}{물리 공격에 대한 타고난 방어력이 더욱 강해졌습니다.}  # Dermal Impact Assault Enhancement
+{1177}{}{에너지 공격에 대한 타고난 방어력을 지녔습니다.}     # Phoenix Armor Implants
+{1178}{}{에너지 공격에 대한 타고난 방어력이 더욱 강해졌습니다.}  # Phoenix Assault Enhancement
+{1179}{}{독과 방사능에 대한 저항력이 +10% 증가했습니다.}  # Vault City Inoculations
+{1180}{}{이 퍽을 얻으면 체력이 최대 체력의 절반 아래로 떨어질 때 힘이 +1 됩니다.}  # Adrenaline Rush
+{1181}{}{야외에서 더 경계심이 강해져 적이 몰래 다가오기 어렵습니다. 이 퍽을 얻으면 무작위 조우에서 배치를 결정할 때 지각력이 +3 됩니다.}  # Cautious Nature
+{1182}{}{읽을 때 세세한 부분까지 훨씬 주의 깊게 봅니다. 책을 읽을 때 얻는 기술 포인트가 50% 늘어납니다.}  # Comprehension
+{1183}{}{폭발물을 다루는 기술의 달인입니다. 폭발물은 늘 제때 터지고 피해도 더 크게 줍니다.}  # Demolition Expert
+{1184}{}{도박판에서 누구에게도 밀리지 않습니다. 도박 기술이 +20% 오릅니다.}  # Gambler
+{1185}{}{이 퍽을 얻으면 힘이 +1 됩니다.}     # Gain Strength
+{1186}{}{이 퍽을 얻으면 지각력이 +1 됩니다.}   # Gain Perception
+{1187}{}{이 퍽을 얻으면 지구력이 +1 됩니다.}    # Gain Endurance
+{1188}{}{이 퍽을 얻으면 매력이 +1 됩니다.}     # Gain Charisma
+{1189}{}{이 퍽을 얻으면 지능이 +1 됩니다.} # Gain Intelligence
+{1190}{}{이 퍽을 얻으면 민첩성이 +1 됩니다.}      # Gain Agility
+{1191}{}{이 퍽을 얻으면 행운이 +1 됩니다.}         # Gain Luck
+{1192}{}{순진해 보이는 태도 덕에 남의 물건을 훔치기가 조금 쉬워집니다. 훔치기 기술이 20% 오릅니다.}  # Harmless
+{1193}{}{이 퍽을 얻으면 즉시 경험 레벨이 하나 오릅니다.}  # Here and Now
+{1194}{}{아이템 칸이 둘 다 비어 있으면, 턴이 끝날 때 남은 행동 포인트 하나당 방어도가 +1이 아니라 +2 오르고, 맨손 기술의 1/12이 더해집니다.}  # HtH Evade
+{1195}{}{성적으로 만족시키는 일이라면 당신이 곧 교과서입니다.}  # Kama Sutra Master
+{1196}{}{카르마가 두 배로 빛납니다. 좋든 나쁘든 모든 반응과 보정에서 카르마가 두 배로 적용됩니다.}  # Karma Beacon
+{1197}{}{민첩하고 운이 좋으며 늘 신중합니다. 함정을 건드릴 확률이 절반으로 줄어듭니다.}  # Light Step
+{1198}{}{살아 있는 생물과 그 강점·약점을 더 잘 이해합니다. 의술이 일회성으로 +10% 오르고, 공격할 때마다 살아 있는 생물에게 +5의 피해를 더 줍니다.}  # Living Anatomy
+{1199}{}{동료 한도가 1칸 늘어납니다. 하지만 5명이 넘으면 늘 북적인다는 걸 잊지 마세요.}  # Magnetic Personality
 {1200}{}{웅변가는 화술과 거래 기술에 +20% 보너스를 일회성으로 부여받습니다. 어린아이의 입에서 나오는 말 같은 그런 거죠.}
-{1201}{}{You are efficient at arranging your inventory in general.  This makes it much easier to carry that little extra you've always needed.}  # Pack Rat
-{1202}{}{You do extra damage with fire-based weapons, and enemies always seem to die in the most painful fiery fashion.}  # Pyromaniac
-{1203}{}{You are quick at recovering from being knocked down.}  # Quick Recovery
+{1201}{}{소지품을 전반적으로 효율적으로 정리합니다. 늘 아쉬웠던 여분의 짐을 훨씬 쉽게 들고 다닐 수 있습니다.}  # Pack Rat
+{1202}{}{화염 무기로 더 큰 피해를 주며, 적은 늘 가장 고통스럽게 불타며 죽는 것 같습니다.}  # Pyromaniac
+{1203}{}{쓰러진 뒤 빠르게 일어섭니다.}  # Quick Recovery
 {1204}{}{죄송합니다, 기술적인 이유로 이 퍽은 현재 비활성화되었습니다.}
-{1205}{}{You are much less likely to be knocked down in combat.}  # Stonewall
+{1205}{}{전투 중 쓰러질 확률이 훨씬 낮습니다.}  # Stonewall
 {1206}{}{대도는 은신, 자물쇠 따기, 소매치기, 함정 기술에 +10% 보너스를 일회성으로 부여받습니다. 부자의 것을 훔쳐서 당신에게 주십시오.}
-{1207}{}{You can wield weapons much larger than normally allowed. You gain a +3 to your strength for the purposes of Strength checks when trying to wield weaponry.}  # Weapon Handling
-{1208}{}{You have received the Vault City medical training.}  # Vault City Training
-{1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}  # Alcohol Enhanced hit points
-{1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}  # Alcohol Enhanced hit points II
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points
-{1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points II
+{1207}{}{보통 허용되는 것보다 훨씬 큰 무기를 다룰 수 있습니다. 무기를 들 때의 힘 판정에서 힘이 +3으로 계산됩니다.}  # Weapon Handling
+{1208}{}{볼트 시티의 의료 훈련을 받았습니다.}  # Vault City Training
+{1209}{}{거듭된 취기로 체력이 조금 늘었습니다.}  # Alcohol Enhanced hit points
+{1210}{}{거듭된 취기로 체력이 조금 더 늘었습니다.}  # Alcohol Enhanced hit points II
+{1211}{}{거듭된 취기로 체력이 약간 줄었습니다.}  # Alcohol Lowered hit points
+{1212}{}{거듭된 취기로 체력이 약간 줄었습니다.}  # Alcohol Lowered hit points II
 
-{1213}{}{Your hit points have been enhanced a little by repeated use of the autodoc.}  # Autodoc Enhanced hit points
-{1214}{}{Your hit points have been enhanced a little more by repeated use of the autodoc.}  # Autodoc Enhanced hit points II
-{1215}{}{Your hit points have been lowered slightly by repeated use of the autodoc.}  # Autodoc Lowered hit points
-{1216}{}{Your hit points have been lowered slightly by repeated use of the autodoc.}  # Autodoc Lowered hit points II
+{1213}{}{오토닥을 거듭 사용해 체력이 조금 늘었습니다.}  # Autodoc Enhanced hit points
+{1214}{}{오토닥을 거듭 사용해 체력이 조금 더 늘었습니다.}  # Autodoc Enhanced hit points II
+{1215}{}{오토닥을 거듭 사용해 체력이 약간 줄었습니다.}  # Autodoc Lowered hit points
+{1216}{}{오토닥을 거듭 사용해 체력이 약간 줄었습니다.}  # Autodoc Lowered hit points II
 
 {1217}{}{당신은 최고들과 어깨를 나란히 하며 허풍을 떨 수 있습니다.}
 {1218}{}{무기 강화 기절}

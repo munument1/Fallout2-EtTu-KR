@@ -9,7 +9,7 @@
 | --- | --- |
 | 폴아웃 1, 폴아웃 2 | 두 게임의 정식 파일이 모두 필요합니다. |
 | EtTu 2.0.3911 | [원본 모드](https://github.com/rotators/Fo1in2/releases/tag/v2.0.3911)를 먼저 설치합니다. 폴더 이름은 `Fallout1in2` 입니다. |
-| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta3-data.zip` 을 받습니다. |
+| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta4-data.zip` 을 받습니다. |
 | 한국어 출력 엔진 | [Fallout2 Korean Text Engine](https://github.com/munument1/Fallout2-Korean-Text-Engine/releases/latest)의 `Fallout2-Korean-Native-Setup.exe` |
 
 ## 설치
@@ -39,12 +39,13 @@
 | `Couldn't find/load text fonts` 오류 | `fallout2.cfg`의 `master_dat`, `critter_dat` 경로가 실제 DAT 위치와 맞는지 |
 | 글자가 깨지거나 물음표로 나옴 | 설치기를 번역 ZIP을 푼 뒤에 실행했는지, 같은 폴더를 지정했는지 |
 | 폴아웃 1 자료가 없다는 오류 | 에투 원본 설치 후 공식 UNDAT 도구로 폴아웃 1 원본 자료를 가져왔는지 |
-| 일부 대사가 영어로 나옴 | 이슈로 알려 주세요. 맵 파일명, DOS 터미널 화면, 라틴어 기도문은 일부러 번역하지 않았습니다. |
+| 일부 문구가 영어로 나옴 | 이슈로 알려 주세요. 맵 파일명, DOS 터미널 화면, 라틴어 기도문, 탄약 단위(mm), 개발용 항목은 일부러 번역하지 않았습니다. |
 
 CE(Fission) 실행 파일은 이 안내의 범위가 아닙니다. [별도 저장소](https://github.com/munument1/Fallout2-Fission-CE-KR)를 참고하세요.
 
-## 이번 버전에서 바뀐 것 (native-beta.3)
+## 이번 버전에서 바뀐 것 (native-beta.4)
 
+- **게임 화면 문구를 번역**했습니다: NPC·사물 이름(약 900곳), 지역 이름, 퀘스트 이름, 퍽 설명, 캐릭터 생성 경고, 저장/불러오기 오류, 핍보이 기념일 인사 등 약 1,300줄. 영어 원문 기준으로 번역했습니다.
 - 에투가 다시 번역한 NPC 대사 약 870줄의 **말투를 폴아웃 1 한글판 기준으로 통일**했습니다. 한 NPC가 반말·해요체·합쇼체를 오가던 문제를 정리했고, 영어 원문을 보며 번역투 문장을 입말로 다듬었습니다.
 - 케니는 합쇼체, 탄디는 반말, 쏜다이크는 하오체로 파일 전체를 맞췄습니다.
 - **영어로 남아 있던 대사 약 434줄을 번역**했습니다. 타이초, 잭스, 그리피스, 스크랩힙 계열 NPC와 플레이어 선택지, 문·슬롯머신 설명문이 해당합니다.
