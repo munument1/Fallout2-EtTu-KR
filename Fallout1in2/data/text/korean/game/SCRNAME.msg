@@ -248,7 +248,7 @@
 {348}{}{동굴}                                          #  VaultEnt
 {349}{}{마일즈}                                          #  Miles
 {350}{}{스미티}                                         #  Smitty
-{351}{}{아디툼 주민}                                      #  Adytownr
+{351}{}{애디툼 주민}                                      #  Adytownr
 {352}{}{레귤레이터}                                      #  Regulatr
 {353}{}{마스터의 애완동물}                                   #  ECHCENTR.int    ; Centaur from Centaur Handler encounter
 {354}{}{사마엘}                                        #  Sammael
@@ -558,7 +558,7 @@
 {658}{}{표지판}                                           #  bobsign.int
 {659}{}{로렌조의 경호원}                                #  cally.int
 {660}{}{클레오}                                           #  cleo.int
-{661}{}{카라반 마부}                                 #  crvndrvr.int
+{661}{}{캐러밴 마부}                                 #  crvndrvr.int
 {662}{}{댄}                                            #  dan.int
 {663}{}{댄의 아내}                                     #  danwife.int
 {664}{}{허브 주민}                                        #  deadguy.int
@@ -583,7 +583,7 @@
 {683}{}{하이타워의 경호원}                              #  htwrgrd.int
 {684}{}{하이타워의 아내}                               #  htwrwife.int
 {685}{}{허브 사람}                                         #  hubber.int
-{686}{}{카라반 상인}                               #  hubcarvn.int
+{686}{}{캐러밴 상인}                               #  hubcarvn.int
 {687}{}{허브 경찰관}                         #  hubcop.int
 {688}{}{꽃의 아이}                                   #  hubflrcd.int
 {689}{}{제이크}                                           #  hubjake.int
@@ -606,7 +606,7 @@
 {706}{}{물 상인 경비}                           #  wtrMGrd.int
 {707}{}{컴퓨터}                                       #  RadioCom.int
 {708}{}{슈퍼 뮤턴트 보초}                            #  Comptrol.int
-{709}{}{카라반 상인}                               #  HGenCvan.int
+{709}{}{캐러밴 상인}                               #  HGenCvan.int
 {710}{}{경고}                                        #  VatWarn.int
 {711}{}{경보}                                          #  VatAlert.int
 {712}{}{바닥}                                          #  VPlasma.int
@@ -758,11 +758,11 @@
 {858}{}{브라더후드 팔라딘}                            #  GenPalA.int
 {859}{}{브라더후드 팔라딘}                            #  GenPalB.int
 {860}{}{브라더후드 팔라딘}                            #  GenPalC.int
-{861}{}{카라반 일꾼}                                      #  CrvnTeam.int
+{861}{}{캐러밴 일꾼}                                      #  CrvnTeam.int
 {862}{}{}                                               #  CrvnMstr.int
 {863}{}{레이더}                                         #  CrvnEnmy.int
 {864}{}{판매 상품}                                 #  KillStor.int
-{865}{}{이동 중인 카라반}                             #  CarEnctr.int
+{865}{}{이동 중인 캐러밴}                             #  CarEnctr.int
 {866}{}{Commonly Said Things}                           #  GenChat.int
 {867}{}{Temporary Place}                                #  TEMP
 {868}{}{Temporary Place}                                #  TEMP
@@ -774,8 +774,8 @@
 {874}{}{예레미야}                                       #  Jerem2.int
 {875}{}{문}                                           #  WoodDoor.int
 {876}{}{튼튼한 문}                                    #  MetlDoor.int
-{877}{}{이동 중인 카라반}                             #  HubEnctr.int
-{878}{}{카라반 상인}                               #  HGenVan2.int
+{877}{}{이동 중인 캐러밴}                             #  HubEnctr.int
+{878}{}{캐러밴 상인}                               #  HGenVan2.int
 {879}{}{파 고 트레이더스 상인}                        #  FGTRtnVn.int
 {880}{}{크림슨 캐러밴 상인}                      #  CCRtnVn.int
 {881}{}{물 상인 거래원}                         #  WMRtnVn.int
@@ -793,10 +793,10 @@
 {893}{}{컴퓨터}                                       #  ValtComp.int
 {894}{}{농부}                                         #  RedFarm.int
 {895}{}{농부}                                         #  GrnFarm.int
-{896}{}{카라반 상인}                               #  HCaravn1.int
-{897}{}{카라반 상인}                               #  HCaravn2.int
-{898}{}{카라반 상인}                               #  HCaravn3.int
-{899}{}{카라반 상인}                               #  HCaravn4.int
+{896}{}{캐러밴 상인}                               #  HCaravn1.int
+{897}{}{캐러밴 상인}                               #  HCaravn2.int
+{898}{}{캐러밴 상인}                               #  HCaravn3.int
+{899}{}{캐러밴 상인}                               #  HCaravn4.int
 {900}{}{문}                                           #  CRedDoor.int
 {901}{}{문}                                           #  CBlkDoor.int
 {902}{}{매트}                                            #  Mat.int
@@ -814,7 +814,7 @@
 {914}{}{컴퓨터}                                       #  MstrComp.int
 {915}{}{문}                                           #  Childoor.int
 {916}{}{훌리오}                                          #  HWMHost.int
-{917}{}{카라반 마부}                               #  CarvLead.int
+{917}{}{캐러밴 마부}                               #  CarvLead.int
 {918}{}{책장}                                       #  GenBCase.int
 {919}{}{정예 돌격 팔라딘}                          #  BroInvad.int
 {920}{}{추종자 정찰병}                                 #  FolInvad.int
@@ -846,7 +846,7 @@
 {946}{}{레미}                                          #  Lemmy.int
 {947}{}{경비}                                          #  Bethgrd.int
 {948}{}{슈퍼 뮤턴트 정찰병}                             #  DCMutant.int
-{949}{}{파 고 트레이더스 카라반 일꾼}                       #  FGTCarvn.int
+{949}{}{파 고 트레이더스 캐러밴 일꾼}                       #  FGTCarvn.int
 {950}{}{슈퍼 뮤턴트 순찰병}                         #  MutAmbsh.int
 {951}{}{금고}                                        #  DocLokr.int
 {952}{}{냉장고}                                  #  CrashBox.int
@@ -959,7 +959,7 @@
 {1059}{}{손상된 역장 방출기}                   #  GenEmit.int
 {1060}{}{Test}                                          #
 {1061}{}{개}                                           #  Peasdog.int    ; Dog victim for random encounters.
-{1062}{}{카라반 손님}                              #  carcust.int
+{1062}{}{캐러밴 손님}                              #  carcust.int
 {1063}{}{권투 선수}                                         #  jboxer.int
 {1064}{}{}                                              #  stapbox.int
 {1065}{}{}                                              #  invaded.int    ; msg file for random encounter                                               # local_vars=15

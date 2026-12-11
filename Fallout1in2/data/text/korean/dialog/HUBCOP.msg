@@ -34,7 +34,7 @@
 {115}{}{난 그 빌어먹을 지하조직이 이 근처 어딘가에 있다는 걸 알아.}
 # the Thieve's Circle is similar to a Thieve's Guild. underground organization for thieves.
 
-{116}{}{불쌍한 헤롤드, 그 녀석 인생이 참 파란만장 했었지.}
+{116}{}{불쌍한 해롤드, 그 녀석 인생이 참 파란만장 했었지.}
 # Harold is Male
 
 {117}{}{문제 일으키지 말게나.}

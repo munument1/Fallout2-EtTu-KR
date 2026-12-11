@@ -626,7 +626,7 @@
 {1541}{}{사용되지 않음}
 {1542}{}{사용되지 않음}
 {1543}{}{사용되지 않음}
-{1544}{}{카라반}             # Holds all caravan encounter maps
+{1544}{}{캐러밴}             # Holds all caravan encounter maps
 {1545}{}{사용되지 않음}
 {1546}{}{사용되지 않음}
 {1547}{}{ }                   # Holds all encounter maps but unused in Fo1in2
