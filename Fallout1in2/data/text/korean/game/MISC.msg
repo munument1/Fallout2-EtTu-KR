@@ -79,7 +79,7 @@
 #
 # from anim.c -- Fallout 2
 #
-{8000}{}{You are overloaded.}  # Carrying too much weight
+{8000}{}{짐이 너무 무겁습니다.}  # Carrying too much weight
 {8001}{}{%s의 무게가 한계치를 초과했다.}
 
 #
@@ -90,30 +90,30 @@
 #
 # from party.c -- Fallout 2
 #
-{9000}{}{%s has gained in some abilities.} # Party Member has gained experience/level
+{9000}{}{%s의 일부 능력이 상승했습니다.} # Party Member has gained experience/level
 # Individuals
 
-{9010}{}{It's all comin' back to me now...} # pMIan_PID
+{9010}{}{이제 다 기억나는군...} # pMIan_PID
 {9011}{}{거 봐, 나도 한두 가지는 배우고 있다고.}
 {9012}{}{점점 익숙해지는데.}
 {9013}{}{보라고. 좋은 건 시간이 지날수록 더 좋아지는 법이야.}
 
-{9020}{}{Woof!} # pMDog_PID
+{9020}{}{멍!} # pMDog_PID
 {9021}{}{멍!}
 {9022}{}{멍!}
 {9023}{}{멍! 멍!}
 
-{9030}{}{I'm sure this is a good sign.} # pMTycho_PID
+{9030}{}{좋은 징조일 거야.} # pMTycho_PID
 {9031}{}{허. 늙은 개도 새로운 기술을 배울 수 있나 보군.}
 {9032}{}{계속 여행한 보람이 있네.}
 {9033}{}{새로운 기술을 좀 익혔지.}
 
-{9040}{}{Oh man...I've actually learned something from this.} # pMKatja_PID
+{9040}{}{세상에... 이걸로 정말 뭔가 배웠어요.} # pMKatja_PID
 {9041}{}{아직 배울 게 아주 많아요.}
 {9042}{}{드디어 요령이 생기는 것 같아요.}
 {9043}{}{지금까지 살아남았다는 게 믿기지 않네요.}
 
-{9050}{}{DATA ANALYSIS COMPLETE. UPGRADING ALL SYSTEMS.} # pMMrHandyC_PID
+{9050}{}{데이터 분석 완료. 전 시스템 업그레이드 중.} # pMMrHandyC_PID
 {9051}{}{신규 데이터 수집됨. 조준 시스템 강화 중.}
 {9052}{}{시스템 개조 완료.}
 {9053}{}{최적의 성능 도달.}

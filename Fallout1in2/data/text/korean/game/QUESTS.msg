@@ -8,11 +8,11 @@
 #
 # Vault 13 Quests
 #
-{100}{}{Find the Water Chip.} 				#fo1 vanilla
-{101}{}{Calm the rebel faction.}			#fo1 vanilla
-{102}{}{Find the Water Thief.}				#fo1 vanilla
-{103}{}{Destroy the Mutant leader.}			#fo1 vanilla
-{104}{}{Destroy the source of the Mutants.}	#fo1 vanilla
+{100}{}{워터 칩을 찾으십시오.} 				#fo1 vanilla
+{101}{}{반란 세력을 진정시키십시오.}			#fo1 vanilla
+{102}{}{물 도둑을 찾으십시오.}				#fo1 vanilla
+{103}{}{뮤턴트 지도자를 처치하십시오.}			#fo1 vanilla
+{104}{}{뮤턴트의 근원을 파괴하십시오.}	#fo1 vanilla
 {105}{}{의사가 해독제를 합성하는 것을 돕으십시오.}
 {106}{}{도서관에서 외부 세계에 대해 알아보십시오.}
 {107}{}{무기고 출입 권한을 얻으십시오.}
@@ -33,22 +33,22 @@
 #
 {300}{}{카트리나와 대화하십시오.}
 {301}{}{이안을 고용하십시오.}
-{302}{}{Stop the radscorpions.}							#fo1 vanilla
-{303}{}{Help Razlo find a cure for radscorpion venom.}	#fo1 vanilla
-{304}{}{Cure Jarvis of radscorpion poison.}				#fo1 vanilla
-{305}{}{Rescue Tandi from the Khans.}					#fo1 vanilla
+{302}{}{라드스콜피온을 막으십시오.}							#fo1 vanilla
+{303}{}{라즐로가 라드스콜피온 독의 치료제를 찾도록 도우십시오.}	#fo1 vanilla
+{304}{}{자비스의 라드스콜피온 독을 치료하십시오.}				#fo1 vanilla
+{305}{}{칸에게서 탄디를 구출하십시오.}					#fo1 vanilla
 {306}{}{셰이디 샌즈의 농작물 수확량 개선을 도우십시오.}
 {307}{}{세스와 경비대원들을 이끌고 칸 조직을 소탕하십시오.}
 
 #
 # Junktown Quests
 #
-{400}{}{Help Saul.}										#fo1 vanilla
-{401}{}{Kill Killian.}									#fo1 vanilla
-{402}{}{Rescue Sinthia.}								#fo1 vanilla
-{403}{}{Save Trish.}									#fo1 vanilla
-{404}{}{Stop Gizmo.}									#fo1 vanilla
-{405}{}{Bust the Skulz gang.}							#fo1 vanilla
+{400}{}{사울을 도우십시오.}										#fo1 vanilla
+{401}{}{킬리언을 죽이십시오.}									#fo1 vanilla
+{402}{}{신시아를 구출하십시오.}								#fo1 vanilla
+{403}{}{트리시를 구하십시오.}									#fo1 vanilla
+{404}{}{기즈모를 막으십시오.}									#fo1 vanilla
+{405}{}{스컬즈 갱단을 소탕하십시오.}							#fo1 vanilla
 {406}{}{스컬즈에 가입하십시오.}
 {407}{}{스컴 피트에서 닐의 유골함을 훔치십시오.}
 {408}{}{예약됨}
@@ -83,11 +83,11 @@
 #
 # The Hub Quests
 #
-{700}{}{Find and destroy the Deathclaw.}			#fo1 vanilla
-{701}{}{Dispose of Jain.}							#fo1 vanilla
-{702}{}{Dispose of merchant.}						#fo1 vanilla
-{703}{}{Find the missing caravans.}					#fo1 vanilla
-{704}{}{Steal necklace from the Merchants.}			#fo1 vanilla
+{700}{}{데스클로를 찾아 처치하십시오.}			#fo1 vanilla
+{701}{}{제인을 처리하십시오.}							#fo1 vanilla
+{702}{}{상인을 처리하십시오.}						#fo1 vanilla
+{703}{}{실종된 카라반을 찾으십시오.}					#fo1 vanilla
+{704}{}{상인들에게서 목걸이를 훔치십시오.}			#fo1 vanilla
 {705}{}{도둑 길드에 가입하십시오.}
 {706}{}{데커를 처단하십시오.}
 {707}{}{볼트 13에 물을 보내십시오.}
@@ -99,8 +99,8 @@
 #
 # Brotherhood of Steel Quests
 #
-{800}{}{Become an Initiate.}						#fo1 vanilla
-{801}{}{Rescue Initiate from the Hub.}				#fo1 vanilla
+{800}{}{입교자가 되십시오.}						#fo1 vanilla
+{801}{}{허브에서 입교자를 구출하십시오.}				#fo1 vanilla
 {802}{}{기사가 되십시오.}
 {803}{}{도서관 컴퓨터로부터 배우십시오.}
 {804}{}{로리에게 수술을 받으십시오.}
@@ -133,19 +133,19 @@
 # The Glow Quests
 #
 {1000}{}{글로우 진입 권한을 얻으십시오.}
-{1001}{}{Disarm traps for the facility.}		#fo1 vanilla
-{1002}{}{Turn on power for the Glow.}			#fo1 vanilla
+{1001}{}{시설의 함정을 해제하십시오.}		#fo1 vanilla
+{1002}{}{글로우의 전원을 켜십시오.}			#fo1 vanilla
 
 #
 # L.A. Boneyard / Adytum Quests
 #
-{1100}{}{Become a Blade.}						#fo1 vanilla
-{1101}{}{Deliver Locket for Romero.}			#fo1 vanilla
-{1102}{}{Deliver package from the Gun Runners.}	#fo1 vanilla
-{1103}{}{Find Children spy in the Followers.}	#fo1 vanilla
-{1104}{}{Fix hydroponic farms in Adytum.}		#fo1 vanilla
-{1105}{}{Rescue Jason Zimmerman.}				#fo1 vanilla
-{1106}{}{Stop the Gangs from attacking Adytum.}	#fo1 vanilla
+{1100}{}{블레이드가 되십시오.}						#fo1 vanilla
+{1101}{}{로메로에게 로켓을 전달하십시오.}			#fo1 vanilla
+{1102}{}{건 러너스의 소포를 전달하십시오.}	#fo1 vanilla
+{1103}{}{추종자 속의 아이들 첩자를 찾으십시오.}	#fo1 vanilla
+{1104}{}{아디툼의 수경 농장을 고치십시오.}		#fo1 vanilla
+{1105}{}{제이슨 짐머만을 구출하십시오.}				#fo1 vanilla
+{1106}{}{갱단이 아디툼을 공격하지 못하게 막으십시오.}	#fo1 vanilla
 {1107}{}{마더 데스클로를 죽이십시오.}
 {1108}{}{건 러너가 블레이즈에 보급을 하도록 설득하십시오.}
 {1109}{}{네크로폴리스에 있는 뮤턴트 군대 지휘관을 죽이십시오.}

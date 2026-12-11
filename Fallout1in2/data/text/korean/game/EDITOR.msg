@@ -21,8 +21,8 @@
 {115}{}{다음 레벨까지:}
 {116}{}{캐릭터 포인트}
 {117}{}{기술}
-{118}{}{You must use all character points} # 1
-{119}{}{before starting the game!}         # 2
+{118}{}{캐릭터 포인트를 모두 사용해야 합니다} # 1
+{119}{}{게임을 시작하기 전에!}         # 2
 #
 {120}{}{캐릭터 포인트}
 {121}{}{기본 스탯을 향상 시키는데에 사용할 수 있는 포인트 입니다.}
@@ -37,24 +37,24 @@
 {130}{}{스킬 포인트}
 {131}{}{당신의 스킬을 향상시키기 위해 스킬 포인트를 사용하십시오.}
 #
-{132}{}{At maximum level.}        # 1
-{133}{}{Unable to increment it.}  # 2
-{134}{}{At minimum level.}        # 1
-{135}{}{Unable to decrement it.}  # 2
+{132}{}{최대 레벨입니다.}        # 1
+{133}{}{더 이상 향상시킬 수 없습니다.}  # 2
+{134}{}{최소 레벨입니다.}        # 1
+{135}{}{더 이상 낮출 수 없습니다.}  # 2
 {136}{}{더 사용가능한 스킬포인트가 없습니다.}
 {137}{}{베이스:}
 {138}{}{지정 기술}
 {139}{}{부가 특성들}
-{140}{}{You already have the maximum of} # 1
-{141}{}{three tag skills!}               # 2
-{142}{}{You must select all tag skills}  # 1
-{143}{}{before starting the game!}       # 2
+{140}{}{이미 최대 개수를 갖고 있습니다:} # 1
+{141}{}{지정 기술 세 개!}               # 2
+{142}{}{지정 기술을 모두 골라야 합니다}  # 1
+{143}{}{게임을 시작하기 전에!}       # 2
 {144}{}{지정 기술}
 {145}{}{지정 기술들은 당신의 캐릭터가 잘하는 것입니다.  각 지정 기술은 20% 보너스를 얻고, 두 배로 더 빨리 배워집니다.  당신은 세가지의 기술을 택 해야합니다.}
 {146}{}{부가 특성}
 {147}{}{부가 특성은 당신의 캐릭터를 더 자세히 설명해 줄겁니다.  모든 특성은 장점과 단점이 있습니다. 두 가지의 특성을 고르십시오.}
-{148}{}{You already have the maximum of} # 1
-{149}{}{two traits!}                     # 2
+{148}{}{이미 최대 개수를 갖고 있습니다:} # 1
+{149}{}{부가 특성 두 개!}                     # 2
 {150}{}{기술}
 {151}{}{기술은 당신이 배운 지식입니다.  기술들은 경험에 의해 향상되거나, 게임 내 특수한 사건들을 통해 향상됩니다. 기술이 레벨이 높을수록, 당신은 그 기술을 더 잘 사용합니다.}
 #
@@ -64,28 +64,28 @@
 {155}{}{새로운 기술을 택하십시오}
 {156}{}{특성}
 #
-{157}{}{All stats must be between 1 and 10} # 1
-{158}{}{before starting the game!}          # 2
+{157}{}{모든 능력치는 1에서 10 사이여야 합니다} # 1
+{158}{}{게임을 시작하기 전에!}          # 2
 # Fallout 2:
-{160}{}{Warning: You haven't changed your player} # 1
-{161}{}{name.  Use this character anyway?}        # 2
+{160}{}{경고: 플레이어 이름을 바꾸지 않았습니다.} # 1
+{161}{}{그래도 이 캐릭터를 사용하시겠습니까?}        # 2
 
-{175}{}{Next Lvl:}  # Short for Level:
+{175}{}{다음 레벨:}  # Short for Level:
 
 
 #
 # Abbreviated basic stat levels
 #
-{200}{}{V.Bad}  # Terrible
-{201}{}{Bad}    # Bad
-{202}{}{Poor}   # Poor
-{203}{}{Fair}   # Fair
-{204}{}{Avrg}   # Average
-{205}{}{Good}   # Good
-{206}{}{V.Good} # Very Good
-{207}{}{Great}  # Great
-{208}{}{Exclnt} # Excellent
-{209}{}{Heroic} # Heroic
+{200}{}{최악}  # Terrible
+{201}{}{나쁨}    # Bad
+{202}{}{부족}   # Poor
+{203}{}{나쁘지 않음}   # Fair
+{204}{}{평균}   # Average
+{205}{}{좋음}   # Good
+{206}{}{매우 좋음} # Very Good
+{207}{}{훌륭함}  # Great
+{208}{}{탁월} # Excellent
+{209}{}{영웅적} # Heroic
 
 #
 # Abbreviated Derived/Non Derived stat names
@@ -150,8 +150,8 @@
 {602}{}{인쇄}
 {603}{}{삭제}
 {604}{}{완료}
-{605}{}{Are you sure you want to erase}      # line 1
-{606}{}{the current character?}                 # line 2
+{605}{}{정말로 이 캐릭터를}      # line 1
+{606}{}{삭제하시겠습니까?}                 # line 2
 {607}{}{ (은)는 성공적으로 저장되었습니다.}
 {608}{}{ (을)를 성공적으로 불러왔습니다.}
 {609}{}{벌써 존재합니다.}
@@ -168,9 +168,9 @@
 #
 # ASCII text file printing text
 #
-{620}{}{FALLOUT}                   # Title line 1
-{621}{}{VAULT-13 PERSONNEL RECORD} # Title line 2
-{622}{}{hours} # Title line 3
+{620}{}{폴아웃}                   # Title line 1
+{621}{}{볼트 13 인사 기록} # Title line 2
+{622}{}{시간} # Title line 3
 # -
 # -
 #      Strength: 00        Hit Points: 000/000          Sequence: 00
@@ -340,11 +340,11 @@
 #
 # Special Demo version only text
 #
-{5000}{}{Sorry, you can only print your}   # 1
-{5001}{}{character in the full version.}   # 2
-{5002}{}{Sorry, you can only save your}    # 1
-{5003}{}{character in the full version.}   # 2
-{5004}{}{Sorry, you can only load a saved} # 1
-{5005}{}{character in the full version.}   # 2
+{5000}{}{죄송합니다, 캐릭터 인쇄는}   # 1
+{5001}{}{정식 버전에서만 할 수 있습니다.}   # 2
+{5002}{}{죄송합니다, 캐릭터 저장은}    # 1
+{5003}{}{정식 버전에서만 할 수 있습니다.}   # 2
+{5004}{}{죄송합니다, 캐릭터 불러오기는} # 1
+{5005}{}{정식 버전에서만 할 수 있습니다.}   # 2
 {5006}{}{치트 모드}
 {5007}{}{데모에서 사용 불가능.}

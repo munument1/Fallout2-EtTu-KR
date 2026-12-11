@@ -32,9 +32,7 @@
 # description_proc
 
 # Perception Check Critical Success
-{1020}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a highly explosive trap in the doorframe, which
- you may be able to pry open.}
+{1020}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
 {1030}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
 {1040}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
 {1050}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
@@ -56,8 +54,7 @@
 
 # Perception Check Success
 
-{1180}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a highly explosive trap in the doorframe.}
+{1180}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {1190}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {1200}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {121}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
@@ -79,8 +76,7 @@
 
 # Perception Check Critical Failure
 
-{134}{}{You see a damaged door with a lock (which can be picked with
- lockpicks) and a highly explosive trap in the doorframe.}
+{134}{}{망가진 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {135}{}{망가진 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {136}{}{망가진 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {137}{}{망가진 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
@@ -102,8 +98,7 @@
 
 # Perception Check Failure
 
-{150}{}{You see an old door with a lock (which can be picked with
- lockpicks) and a highly explosive trap in the doorframe.}
+{150}{}{낡은 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {151}{}{낡은 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {152}{}{낡은 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 {153}{}{낡은 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
@@ -197,8 +192,7 @@
 # You strain your back while trying to bust the lock and
 # take [x] points of damage.
 
-{178}{}{You strain your back while trying to bust the lock and
- take }
+{178}{}{자물쇠를 부수려다 허리를 삐끗해 1포인트의 피해를 입었습니다.}
 {179}{}{포인트의 피해.}
 {180}{}{당신은 잠금장치를 부수기에 너무 약합니다.}
 
@@ -254,12 +248,10 @@
 #############################################################
 
 # Player tries to set a trap on an open door
-{206}{}{You are unable to place a trap on this door, because
- the door is open.}
+{206}{}{문이 열려 있어서 이 문에는 함정을 설치할 수 없습니다.}
 
 # NPC tries to set a trap on an open door
-{207}{}{ is unable to place a trap on this door, because the
- door is open.}
+{207}{}{ 문이 열려 있어서 이 문에는 함정을 설치할 수 없습니다.}
 
 # Player tries to set a trap on a closed door
 {208}{}{당신은 능숙하게 문틀에 함정을 설치했습니다.}

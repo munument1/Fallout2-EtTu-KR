@@ -126,10 +126,10 @@
 {412}{}{[그녀가 미소 지으며 자기 방으로 안내합니다]}
 
 {400}{TAND_3}{물론이죠. 여길 벗어나 본 적이 없어서 무슨 도움이 될지는 모르겠지만요. 그래서, 뭐가 필요한데요?}
-# no {401}{TAND_29}{[Over her shoulder so that Aradesh can hear] Uh, listen. I have to go take care of the brahmin. It was, uh, nice talking to ya. [Turns back to you and motions for you to follow her...]}
+# no {401}{TAND_29}{[아라데쉬가 들을 수 있게 어깨 너머로] 저기, 나 브라민 돌보러 가야 해. 어, 얘기해서 즐거웠어. [당신 쪽으로 돌아서 따라오라고 손짓한다...]}
 
 {402}{TAND_28}{음, "대화" 즐거웠어요. [그녀가 윙크하며 미소 짓습니다] 여긴 낯선 사람이 별로 없어서 새로운 사람과 "대화"하는 건 언제나 좋죠. 그럼 나중에 봐요!}
-# probably not {403}{TAND_35}{Uh... hey, thanks. Later. [she looks exhausted]}
+# probably not {403}{TAND_35}{어... 고마워. 나중에 봐. [그녀는 지쳐 보인다]}
 
 {404}{}{다른 사람들한테 광고하고 싶지 않은 게 있는데. 단둘이 있을 만한 곳으로 가요, 거기서 말해줄 테니까...}
 {405}{}{당신 꽤... 경험이 없어 보이네요. 내가 아는 걸 최대한 가르쳐주고 싶어요. 시작하죠, 할 얘기가 아주 많거든요. [윙크]}

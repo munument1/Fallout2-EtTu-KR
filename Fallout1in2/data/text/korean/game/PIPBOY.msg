@@ -8,14 +8,14 @@
 #
 # Special holiday dates
 #
-{100}{}{Happy New Year's Day!}      # New years
-{101}{}{Happy Valentine's Day!}     # April fools
-{102}{}{Happy All Fool's Day!}      # April fools
-{103}{}{Happy Ship Day!}            # Shipping day!
-{104}{}{Happy Independence Day!}    # Independence day
-{105}{}{Happy Halloween!}           # Halloween
-{106}{}{Happy Thanksgiving Day!}    # Thanksgiving
-{107}{}{Merry Christmas!}           # X-mas
+{100}{}{새해 복 많이 받으세요!}      # New years
+{101}{}{즐거운 발렌타인데이!}     # April fools
+{102}{}{즐거운 만우절!}      # April fools
+{103}{}{즐거운 배송일!}            # Shipping day!
+{104}{}{즐거운 독립기념일!}    # Independence day
+{105}{}{즐거운 핼러윈!}           # Halloween
+{106}{}{즐거운 추수감사절!}    # Thanksgiving
+{107}{}{메리 크리스마스!}           # X-mas
 
 #
 # System messages
@@ -24,7 +24,7 @@
 {201}{}{뒤로}
 {202}{}{현황}
 {203}{}{특별히 없음.}
-{204}{}{CLUES}  # clues gone
+{204}{}{단서}  # clues gone
 {205}{}{오토맵}
 {206}{}{비디오 저장소}
 {207}{}{데이터}
@@ -102,8 +102,8 @@
 # Movie archive titles
 # Order must match the list (see gmovie.h)
 #
-{500}{}{InterPlay Logo}               	# Not show in Pip-Boy 2000
-{501}{}{MacPlay Logo}                 	# MacPlay version ,Not show in Pip-Boy 2000
+{500}{}{인터플레이 로고}               	# Not show in Pip-Boy 2000
+{501}{}{맥플레이 로고}                 	# MacPlay version ,Not show in Pip-Boy 2000
 {502}{}{오버시어 브리핑}
 {503}{}{탱크 파괴}
 {504}{}{대성당 파괴}
@@ -112,8 +112,8 @@
 {507}{}{ }
 {508}{}{ }
 {509}{}{ }
-{510}{}{Leaving Vault} 					# Male
-{511}{}{Leaving Vault} 					# Female
+{510}{}{볼트 떠나는 중} 					# Male
+{511}{}{볼트 떠나는 중} 					# Female
 {512}{}{볼트 13 물}
 {513}{}{볼트 13 물 부족}
 {514}{}{볼트 13 물 부족}
@@ -125,7 +125,7 @@
 #
 #
 {600}{}{지위}
-{601}{}{Clues}  # Clues gone
+{601}{}{단서}  # Clues gone
 {602}{}{자동 지도}
 {603}{}{기록보관소}
 {604}{}{자명종}

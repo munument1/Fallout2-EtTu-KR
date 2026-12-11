@@ -115,7 +115,7 @@
 {304}{}{적당함}
 {305}{}{평균치}
 {306}{}{좋음}
-{307}{}{V. Good}         # Abbreviated for character editor
+{307}{}{매우 좋음}         # Abbreviated for character editor
 {308}{}{끝내줌}
 {309}{}{환상적임}
 {310}{}{영웅급}

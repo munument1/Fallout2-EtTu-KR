@@ -71,5 +71,5 @@
 #
 # Demo versions only
 #
-{1000}{}{Sorry, the preferences menu is not}  # 1
-{1001}{}{available in the demo version.}      # 2
+{1000}{}{죄송합니다, 환경 설정 메뉴는}  # 1
+{1001}{}{체험판에서는 사용할 수 없습니다.}      # 2
