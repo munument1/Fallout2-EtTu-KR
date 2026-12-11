@@ -35,7 +35,7 @@
 # spy is considered female
 
 {117}{}{짜증나게 해서 미안해 행운을 빌어!}
-{118}{}{허풍선이 닐이 그렇게 말했나 보군. 나중에 따져봐야겠어.}
+{118}{}{떠벌이 닐이 그런 소릴 했겠지. 나중에 한마디 해 줘야겠어.}
 # Neil is male
 
 {119}{}{네일이 스파이라고 생각해?}
@@ -49,15 +49,15 @@
 {123}{}{증거는 내가 찾아오지}
 {124}{}{그는 괜찮은 사람 같은데. 확신은 못한다만}
 {125}{}{왜 그라고 생각하는거지?}
-{126}{}{고마워. 이게 나한테 얼마나 큰 의미인지 모를 거야. 증거를 잡으면, 죽여버려.}
-{127}{}{모를 게 뭐 있어? 그는 아이들한테 접근할 수 있어. 대부분 잠든 밤에 일하고. 그게 틀림없어.}
+{126}{}{고마워. 이게 나한테 얼마나 큰 의미인지 모를 거야. 증거를 잡으면 그를 죽여.}
+{127}{}{뭘 모른다는 거야? 그 사람은 아이들과 접촉할 수 있어. 다들 자는 밤에 일하고. 그 사람이 틀림없어.}
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
 # consider Male.
 
 {128}{}{알았어. 알아보지}
 {129}{}{나의 주의를 돌리려고 하는건가? 소용없어!}
-{130}{}{그렇게 생각한다니 정말 유감이군. 내가 스파이라고 생각하는 사람을 곁에 둘 순 없어. 해고하겠네.}
+{130}{}{그렇게 생각한다니 정말 유감이군. 내가 스파이라고 의심받는 건 참을 수 없어. 널 해임하겠어.}
 # Spy is female. "I will remove you from service" == "i am going to have to kill you now"
 
 {131}{}{그는 밤중에 아이들에게 접근할 수 있습니다. 보초 서는 걸 본 사람도 없고요. 그게 틀림없습니다.}
@@ -67,7 +67,7 @@
 
 {132}{}{알았어. 알아보지}
 {133}{}{나의 주의를 돌리려고 하는건가? 소용없어!}
-{134}{}{정확히 누군지는 모르겠어. 경비병이나 학자 중 하나일 것 같아. 밤마다 아이들의 대성당에 몰래 잠입하더군.}
+{134}{}{누군지는 확실히 몰라. 경비병이든 학자든 둘 중 하나 같아. 밤마다 아이들의 대성당에 계속 숨어들더라고.}
 # Guard is considered male. Scholar is considered female.
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -87,7 +87,7 @@
 # is is refering to a male spy. Scholar and guard are male.
 
 {139}{}{알았어. 도와줘서 고마워}
-{140}{}{맞아. 우리 정찰대원들이 아이들을 많이 습격했는데, 최근 손실이 너무 컸어. 이 스파이 때문에 피해가 막심해.}
+{140}{}{맞아. 우리 정찰대가 아이들을 여러 번 습격했는데 요즘 피해가 너무 커. 이 스파이 때문에 손해가 막심해.}
 # scouts is male. spy is male.
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -107,7 +107,7 @@
 {145}{}{정찰대가 전멸하면 습격도 없어질테니깐}
 {146}{}{모르겠어. 왜 그런거지?}
 {147}{}{아니야. 그냥 이상해서.}
-{148}{}{좋은 생각이야. 피터가 습격 중에 공격을 거의 안 받는다는 걸 눈치챘거든. 그가 범인일지도 모르겠어.}
+{148}{}{좋은 생각이야. 피터가 습격 때 공격을 거의 안 받는다는 걸 눈치챘거든. 그 사람일 수도 있겠어.}
 # Peter is male. She thinks that Peter may be the male spy.
 
 {149}{}{알았어. 알아보지.}
