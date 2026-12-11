@@ -9,7 +9,7 @@
 {102}{}{방사능에 오염되었지만, 그 정도는 확실하지 않습니다.}
 {103}{}{독에 중독되었지만, 그 정도는 확실하지 않습니다.}
 
-{104}{}{You are }  # 104 will be completed with lines below.
+{104}{}{당신은}  # 104 will be completed with lines below.
 
 {105}{}{미미하게}
 {106}{}{약간}

@@ -135,13 +135,13 @@
 #Fo1in2
 {300}{}{반갑소, 자매여. 오늘 무엇을 도와드릴까?}
 {301}{}{반갑소, 형제여. 오늘 무엇을 도와드릴까?}
-	{302}{}{What are you doing here?}
-	{303}{}{How is it that you came into the realm of the Followers?}
+	{302}{}{여기서 뭐 하는 거야?}
+	{303}{}{어떻게 추종자들의 세계에 들어오게 된 거야?}
 
 {304}{}{반갑소, 자매여. 네크로폴리스의 뮤턴트 리더는 처리했소?}
 {305}{}{반갑소, 형제여. 네크로폴리스의 뮤턴트 리더는 처리했소?}
-	{306}{}{Still working on it. I'll report back later.}
-	{307}{}{The mutant leader is gone.}
+	{306}{}{아직 하는 중이야. 나중에 보고할게.}
+	{307}{}{뮤턴트 지도자는 사라졌어.}
 
 # float after Harry is killed
 {350}{}{네크로폴리스의 뮤턴트들을 제거해 줘서 정말 고맙소.}

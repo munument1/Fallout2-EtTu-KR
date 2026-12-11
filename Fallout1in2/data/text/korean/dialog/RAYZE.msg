@@ -12,16 +12,13 @@
 {111}{}{그럴지도. 재능이 좀 있어 보이는데. 자네가 크립트가 될 수 있을 것 같나?}
 {112}{}{예.}
 {113}{}{아니오.}
-{114}{}{Well, then.  Let's try you out.  We're gonna send you on a little mission.  Go scout out the Fools
- to the north, and report back to me.}
+{114}{}{좋아. 그럼 한번 시험해 보지. 작은 임무를 하나 주겠다. 북쪽 풀 놈들을 정찰하고 와서 나한테 보고해.}
 {115}{}{알겠다.}
 {116}{}{그렇게 생각 안 해.}
 {117}{}{그럼 꼬마 녀석은 엉덩이 터지기 전에 나가야겠군.}
-{118}{}{We don't like strangers in our town.  If you want to stay, you join us.  If you don't, you might
- regret staying in Scrapheap.}
+{118}{}{우린 우리 마을에 낯선 놈을 안 좋아해. 남고 싶으면 우리 편이 돼. 안 그러면 스크랩힙에 남은 걸 후회할지도 몰라.}
 {119}{}{어떻게 가입하지?}
-{120}{}{I ask and you say yes.  You swear an oath when you sign on.  If you break that oath, I send some
- of my boys to break you.}
+{120}{}{내가 묻고 넌 '예'라고 해. 들어올 때 서약을 하게 돼. 그 서약을 깨면 내 애들을 보내서 널 부숴 버릴 거다.}
 {121}{}{좋아, 가입하지.}
 {122}{}{같이 놀고 싶지 않은데.}
 {123}{}{넌 환영받지 못한다. 땅에 묻히기 전에 떠나.}
@@ -36,8 +33,7 @@
 {132}{}{록이 보냈소.}
 {133}{}{별거 아냐, 그냥 지나가는 길이다.}
 {134}{}{발전기에 대해 말해봐.}
-{135}{}{You should not ask questions about things you don't know about.  The generator is ours, and
- it will remain ours.  As long as we have it, we are in control.  You ask too many questions.}
+{135}{}{네가 모르는 일은 묻지 마. 발전기는 우리 거고, 계속 우리 거다. 우리가 그걸 쥐고 있는 한 우리가 지배한다. 넌 질문이 너무 많아.}
 {136}{}{[완료]}
 {137}{}{[더 보기]}
 {138}{}{하하! 죽여야 할 바보들이 더 늘었군!!}

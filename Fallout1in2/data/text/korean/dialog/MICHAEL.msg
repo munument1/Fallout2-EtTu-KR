@@ -1,10 +1,8 @@
 {100}{}{마이클이 보입니다.}
 {101}{}{뭐가 문젠지 보이는걸. 의사에게 한번 가봐, 그녀는 레벨 2에 있어.}
 {102}{}{괜찮이 보이네.}
-{103}{}{The supply room is off limits my son. Only myself and two others have access to that room. If you need 
-something, you need to talk to me about it.}
-{104}{}{The supply room is off limits ma'am. Only myself and two others have access to that room. If you need 
-something, you need to talk to me about it.}
+{103}{}{보급실은 출입 금지다, 젊은이. 나와 다른 둘만 들어갈 수 있어. 필요한 게 있으면 나한테 말해야 해.}
+{104}{}{보급실은 출입 금지입니다, 아가씨. 나와 다른 둘만 들어갈 수 있어. 필요한 게 있으면 나한테 말해야 해.}
 {105}{}{내 말을 못 들은 건가? 이곳은 출입 금지래두.}
 {106}{}{도와줄 일이라도?}
 {107}{}{기분 나쁠지도 모르겠지만, 넌 브라더후드에서 어떤 일을하지?}
@@ -20,52 +18,35 @@ something, you need to talk to me about it.}
 {117}{}{난. . . 어. . . 밥이 보내서 왔어. 그는. . . 새로운 하이테크 무기를 원하는데, 그가 말하길 그걸 당장 가져 오라고 하더군.}
 {118}{}{받고 싶은게 있는데, 절차가 궁금해.}
 {119}{}{그거 멋지군. 그럼 안녕.}
-{120}{}{Bob? Bob who? What are you talking about? What new high tech weapon-thingy? I need 
-more specifics than that, and you must have the who ever it is get me the proper authorization. 
-I cannot give anything without authorization.}
-{121}{}{Oh, you mean the laser pistol? Okay, hold on a second please. I don't have any 
-authorization from a Bob to give anyone a laser. Oh, wait a second. I get it. Those girls downstairs 
-think they are really funny don't they. I wish they would stop bothering me.}
-{122}{}{Well, you know. They told me not to tell you, but it's just because they like you so much. I think one of them 
-has a crush on you.}
+{120}{}{밥? 무슨 밥? 무슨 소리야? 무슨 신형 첨단 무기 말이야? 그 정도로는 부족해, 누가 됐든 정식 허가를 받아 와. 허가 없이는 아무것도 줄 수 없어.}
+{121}{}{아, 레이저 권총 말이야? 알았어, 잠깐만 기다려. 밥이라는 사람이 누구한테 레이저를 내주라고 허가한 기록은 없어. 아, 잠깐. 알겠다. 아래층 그 애들이 또 장난치는 거지, 안 그래? 제발 좀 그만 괴롭혔으면.}
+{122}{}{글쎄요, 그 애들이 말하지 말라고 했는데, 당신을 너무 좋아해서 그러는 거예요. 그중 하나가 당신한테 반한 것 같아요.}
 {123}{}{미안하군, 그들이 무슨 생각을 하는지 몰랐어. 그냥 시켜서 했을 뿐이야.}
 {124}{}{미안, 재미없었지? 그냥 농담한번 해본 것 뿐이야.}
-{125}{}{You're doing it again! Stop tormenting me! They are so cruel! I can't believe you would stoop to their 
-level. Us guys are supposed to stick together.}
+{125}{}{또 이러네! 그만 괴롭혀! 걔들은 너무 잔인해! 네가 걔들 수준까지 떨어질 줄은 몰랐어. 우리 남자들끼리는 뭉쳐야지.}
 {126}{}{거짓말 하고 있군. 녀석들이랑 한패인건가. 왜 그리 날 못 살게 구는거야?}
-{127}{}{Really? You wouldn't be pulling my leg again would you? No, you seem like a good lad. They 
-probably forced you to do this. You know, I've caught Lara looking at me during Training. I bet it was her, right?}
+{127}{}{정말? 또 날 놀리는 건 아니겠지? 아니, 넌 괜찮은 녀석 같아. 아마 걔들이 억지로 시켰겠지. 그런데 있잖아, 훈련 중에 라라가 날 쳐다보는 걸 본 적이 있어. 걔가 시킨 거지, 맞지?}
 {128}{}{제대로 맞췄군. 맞아, 그녀야. 내가 말했다곤 말하지 말아줘. 알게되면 날 죽일걸.}
 {129}{}{아냐, 미안하군. 사실 널 놀렸을 뿐이야. 아무도 날 보낸게 아니야.}
 {130}{}{젠장, 또냐! 날 좀 그만 괴롭혀! 끔찍하다구!}
-{131}{}{Really? You wouldn't be pulling my leg again would you? No, you seem like a good lass. They 
-probably forced you to do this. You know, I've caught Lara looking at me during Training. I bet it was her, right?}
+{131}{}{정말? 또 날 놀리는 건 아니겠지? 아니, 넌 괜찮은 아가씨 같아. 아마 걔들이 억지로 시켰겠지. 그런데 있잖아, 훈련 중에 라라가 날 쳐다보는 걸 본 적이 있어. 걔가 시킨 거지, 맞지?}
 {132}{}{제대로 맞췄군. 맞아, 그녀야. 내가 말했다곤 말하지 말아줘. 알게되면 날 죽일걸.}
 {133}{}{아냐, 미안하군. 사실 널 놀렸을 뿐이야. 아무도 날 보낸게 아니야.}
-{134}{}{Well, I don't know what to say. I've always sorta had a crush on her, but I didn't want to act, 
-because I didn't know if she felt the same way or not. Next time I see her, I think I'll ask her out. 
-Maybe I'll try and get on the same patrol as her and surprise her with a nice romantic dinner. Thanks 
-a lot. You have really made my day. Here, take these. You should be able to find some use for them. They're electromagnetic
-pulse grenades. Very useful against robots. Hopefully, you'll never have to use them. Bye.}
+{134}{}{글쎄, 뭐라고 해야 할지 모르겠네. 난 늘 걔한테 마음이 있었는데, 걔도 같은 마음인지 몰라서 나서질 못했어. 다음에 걔를 보면 데이트를 신청해 봐야겠어. 같은 순찰조에 들어가서 근사한 저녁으로 깜짝 놀래켜 줄지도 모르지. 정말 고마워. 덕분에 하루가 즐거워졌어. 자, 이걸 받아. 쓸 데가 있을 거야. 전자기 펄스 수류탄이야. 로봇한테 아주 유용해. 쓸 일이 없길 바라지만. 잘 가.}
 {135}{}{불쾌하군. 왜 사실도 아닌데 말한거지? 어이가 없군 그래.}
 {136}{}{유머 감각이 참 독특하군. 뭐, 확인할 게 없다면 날 괴롭히지 말아줄래.}
-{137}{}{Oh, those girls are always giving me a hard time. I don't know why they keep doing it. That Lara sure is 
-cute though. I've liked her for quite some time. I knew her when she was younger. She was such a darling. 
-Now she's older, and she treats me so terribly. I've never done anything to deserve this.}
+{137}{}{아, 그 애들은 맨날 날 못살게 굴어. 왜 그러는지 모르겠어. 그래도 라라는 정말 귀엽긴 해. 꽤 오래전부터 좋아했어. 어렸을 때부터 알았는데, 정말 사랑스러운 아이였지. 이제 커서는 날 그렇게 못되게 대해. 난 이런 대접 받을 짓을 한 적이 없는데.}
 {138}{}{글쎄요, 그녀가 당신을 좋아할지도 모르죠. 생각해 본 적 있나요? 단지 당신에게 어떻게 다가가야 할지 모르는 걸지도 모릅니다. 한번 물어보세요. 정말로 그녀를 좋아한다면, 밑져야 본전 아니겠어요?}
 {139}{}{어쩌면 그녀도 널 좋아할지도 모르지.}
 {140}{}{아 그래, 그렇구나. 그럼 이만.}
 {141}{}{듣고 보니 네 말이 맞아. 잃을 게 뭐 있겠어? 다음에 그녀를 보면 데이트 신청을 해 봐야겠어. 같은 순찰조에 들어가서 근사한 저녁으로 깜짝 놀래켜 줄 수도 있겠지. 정말 고마워, 덕분에 하루가 즐거워졌어. 자, 이거 받아. 쓸 데가 있을 거야. 민첩성 강화제인데, 중독성이 세니까 조심해서 써. 잘 가.}
-{142}{}{No, that's not likely. Women sure do confuse me sometimes. I can read and understand any new 
-schematic they put in front of me, but when it comes to women I'm at a total loss. Thanks anyway.}
-{143}{}{No, that's not likely. You women sure do confuse me sometimes. I can read and understand any new 
-schematic they put in front of me, but when it comes to women I'm at a total loss. Thanks anyway.}
+{142}{}{아니, 그럴 리 없어. 여자는 가끔 정말 날 헷갈리게 해. 눈앞에 새 설계도가 놓이면 뭐든 읽고 이해하는데, 여자 문제는 완전히 속수무책이야. 어쨌든 고마워.}
+{143}{}{아니, 그럴 리 없어. 여자는 가끔 정말 날 헷갈리게 해. 눈앞에 새 설계도가 놓이면 뭐든 읽고 이해하는데, 여자 문제는 완전히 속수무책이야. 어쨌든 고마워.}
 {144}{}{보급실에 들어가려면 허가가 필요해. 오직 정해진 사람들만이 보급실에서 물건을 확인하는 허가를 줄 수 있어.}
 {145}{}{아, 그렇구나. 고마워. 그럼 누구에게 가서 말해야하지?}
 {146}{}{물건을 좀 확인하라고 허가를 받았어. 컴퓨터에 접속해서 아직 안온 게 아닌지 한번 알아봐주지 않겠어?}
 {147}{}{허가는 누가 줄 수 있는거지?}
-{148}{}{Well, there are quite a few people actually; but Talus is the person you should probably talk to. You 
-might also want to check with Mathia, she might be able to help you, too.}
+{148}{}{글쎄, 사실 꽤 여럿이야. 하지만 이야기해 볼 사람은 탈루스일 거야. 마시아한테도 물어봐. 그녀도 도움이 될지 몰라.}
 {149}{}{마디아는 어디에 있지?}
 {150}{}{테일러스는 어디에 있지?}
 {151}{}{그렇군. 고마워.}
@@ -78,27 +59,22 @@ might also want to check with Mathia, she might be able to help you, too.}
 {158}{}{고마워. 그럼 나중에 보자.}
 {159}{}{그녀는 낮동안은 원로실에 있지. 레벨 4에 있는 곳이니 한번 가봐.}
 {160}{}{고마워. 정말 도움이 됐어.}
-{161}{}{Well, here's the drug you had authorization for. Be careful with that. They can become addictive if you use 
-them too often. Detoxing and withdrawals are not much fun, but I guess they're pretty much the same thing. 
-Use at your own risk. Is there anything else I can do for you?}
+{161}{}{자, 허가받은 약이야. 조심해서 써. 너무 자주 쓰면 중독될 수 있거든. 약을 끊고 금단 증상을 겪는 건 별로 즐겁지 않지만, 뭐 그게 그거지. 책임은 본인이 지고. 더 필요한 건 없어?}
 {162}{}{아냐, 그걸로 끝이야. 고마워.}
 {163}{}{응, 필요한게 좀 더 있는데.}
-{164}{}{Well, here's the drug you wanted. That's some handy stuff. I'm sure it will be useful. Did you need 
-something else?}
+{164}{}{자, 원하던 약이야. 꽤 쓸 만한 물건이지. 분명 도움이 될 거야. 다른 필요한 건?}
 {165}{}{아냐, 그걸로 끝이야. 고마워.}
 {166}{}{응, 필요한게 좀 더 있는데.}
 {167}{}{응, 있지. 총알은 항상 부족하지, 안 그래? 하하, 자 받으라구. 또 필요한건 없어?}
 {168}{}{아냐, 그걸로 끝이야. 고마워.}
 {169}{}{응, 필요한게 좀 더 있는데.}
-{170}{}{Oh, these can really be dangerous. Just be sure you are far enough away when they go off. There 
-you are. Anything else?}
+{170}{}{아, 이건 정말 위험할 수 있어. 터질 때 충분히 멀리 있도록 조심해. 자, 여기. 다른 건 필요 없어?}
 {171}{}{아냐, 그걸로 끝이야. 고마워.}
 {172}{}{응, 필요한게 좀 더 있는데.}
 {173}{}{네가 들고 있는 물건 만한건 없지. 또 필요한건 없어?}
 {174}{}{아냐, 그걸로 끝이야. 고마워.}
 {175}{}{응, 필요한게 좀 더 있는데.}
-{176}{}{A good defense is the best offense. Or was it the other way around? Well, it doesn't matter. Here's 
-your armor. Be sure to take care of it. I can't give out more than one set. Was there another item you needed?}
+{176}{}{최선의 방어는 공격이라지. 아니, 반대였나? 뭐, 상관없어. 자, 네 아머야. 잘 관리해. 한 벌 이상은 못 줘. 다른 필요한 건 없어?}
 {177}{}{아냐, 그걸로 끝이야. 고마워.}
 {178}{}{응, 필요한게 좀 더 있는데.}
 {179}{}{제대로 쓴다면 꽤 유용할거야, 자, 받아. 또 필요한건 없어?}
@@ -151,8 +127,7 @@ your armor. Be sure to take care of it. I can't give out more than one set. Was 
 {226}{}{아 맞아, 자, 여기 네가 찾던 강화 피스톨. 자, 그걸로 된거야?}
 {227}{}{아냐, 그걸로 끝이야. 고마워.}
 {228}{}{응, 필요한게 좀 더 있는데.}
-{229}{}{A good defense is the best offense. Or was it the other way around? Well, it doesn't matter. Here's 
-your armor. Be sure to take care of it. I can't give out more than one set. Was there another item you needed?}
+{229}{}{최선의 방어는 공격이라지. 아니, 반대였나? 뭐, 상관없어. 자, 네 아머야. 잘 관리해. 한 벌 이상은 못 줘. 다른 필요한 건 없어?}
 {230}{}{아냐, 그걸로 끝이야. 고마워.}
 {231}{}{응, 필요한게 좀 더 있는데.}
 {232}{}{음... 파워 아머라. 잘 관리해. 한 벌 이상은 못 줘. 다른 건 필요 없어?}

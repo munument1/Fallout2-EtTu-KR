@@ -1,7 +1,6 @@
 {100}{}{락을 보았습니다.}
 {101}{}{한 남자를 보았습니다.}
-{102}{}{You might want to think about putting that gun away, son.
- The Crypts don't like it when people flash hardware that way.}
+{102}{}{그 총은 넣어 두는 게 좋겠어, 젊은이. 크립트는 사람들이 그렇게 무기를 내보이는 걸 싫어하거든.}
 {103}{}{아, 정말요. 제가 가서 그 문제로 그들과 대화해 보죠. 그들은 어디에 있나요?}
 {104}{}{아, 알겠어요. 술은 어디서 마실 수 있죠?}
 {105}{}{크립트가 누구죠?}
@@ -9,36 +8,26 @@
 {107}{}{[완료]}
 {108}{}{그래요, 마을 바로 안쪽에 있는 큰 건물로 가서 락이 보냈다고 하세요.}
 {109}{}{알겠어요.}
-{110}{}{The Crypts?  They are the biggest, baddest crew around.
- Don't mess with them, if you want to leave Scrapheap in one piece.}
+{110}{}{크립트요? 이 근방에서 가장 크고 가장 지독한 패거리예요. 스크랩힙에서 온전한 몸으로 나가고 싶으면 건드리지 마세요.}
 {111}{}{그들은 어디에 있나요?}
-{112}{}{They are in the big building just inside the gate.
- You looking for some steady work?  Someplace to use that gun of yours?}
+{112}{}{저 문 바로 안쪽의 큰 건물에 있어요. 안정적인 일거리를 찾아요? 그 총을 쓸 만한 곳이라도?}
 {113}{}{아니오.}
 {114}{}{네, 확실해요.}
-{115}{}{Then I suggest you turn right back around and leave.
- Scrapheap is no place for those who ain't with the Crypts.
- If you want to go in, you can -- but it's your life.}
+{115}{}{그럼 당장 돌아서서 떠나는 걸 권해요. 스크랩힙은 크립트 편이 아니면 있을 곳이 못 돼요. 들어가고 싶으면 그럴 수도 있지만 당신 목숨이에요.}
 {116}{}{알겠어요.}
 {117}{}{좋아요. 저기 큰 집에 가서 락이 보냈다고 하세요.}
 {118}{}{알겠어요.}
-{119}{}{Glad to hear that you are on the good side in Scrapheap.
- Welcome to the gang.}
+{119}{}{스크랩힙에서 좋은 쪽에 서 있다니 다행이에요. 패거리에 온 걸 환영해요.}
 {120}{}{고마워요.}
 {121}{}{실수했군. 아주 끔찍한 실수 말이야.}
 {122}{}{스크랩힙에 온 걸 환영하네, 젊은이. 멍청한 짓만 안 하면 잘 지낼 수 있을 거야.}
 {123}{}{고마워요, 여긴 뭐 하는 곳이죠?}
 {124}{}{여긴 책임자가 누구죠?}
-{125}{}{Scrapheap is the armpit of the desert.
- No better place to raise children, in my opinion.
- [Chuckles]  This place makes Junktown look like a living city of the ancients.}
+{125}{}{스크랩힙은 사막의 겨드랑이예요. 아이 키우기에 이만큼 나쁜 곳도 없죠, 내 생각엔. [낄낄 웃는다] 여기 비하면 정크타운은 고대인의 살아 있는 도시 같다니까요.}
 {126}{}{고마워요.}
-{127}{}{Well, there is a commune, run by Lex.  But the real power
- is always behind the throne.  In this case, the people
- not to mess around with are the Crypts.}
+{127}{}{음, 렉스가 이끄는 공동체가 있기는 해요. 하지만 진짜 권력은 늘 왕좌 뒤에 있는 법이죠. 이 경우엔 건드리면 안 되는 상대가 크립트고요.}
 {128}{}{고마워요.}
-{129}{}{Well, you sure do ask a lot of questions.  I think you
- should just move along now.}
+{129}{}{참, 질문 정말 많이 하네요. 이제 그만 갈 길 가는 게 좋겠어요.}
 {130}{}{알았어.}
 {131}{}{[완료]}
 {132}{}{크립트가 널 묻어버릴 거다!}

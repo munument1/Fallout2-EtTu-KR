@@ -1,5 +1,4 @@
-{100}{}{This is a badly worn-out desk with a dusty, cracked computer
- seated precariously atop it.}
+{100}{}{심하게 닳은 책상 위에 먼지 쌓인 금 간 컴퓨터가 위태롭게 얹혀 있습니다.}
 {101}{}{느슨해진 칩을 다시 끼워 넣자 놀립게도 모니터에 불이 들어옵니다.}
 {102}{}{회로의 상당 부분이 EMP 폭발로 인해 타버렸습니다.}
 {103}{}{이것은 작동하지 않습니다.}

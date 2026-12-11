@@ -81,37 +81,37 @@
 {2000}{}{물론이지. 뭘 봐줬으면 좋겠나?}
 {2001}{}{좋아, 하지만 자네가 가진 것 중에 내가 손봐줄 만한 건 없어 보이는군. 권총이나 소총을 가져오면 도와줄 수 있을 거야.}
 {2002}{}{권총이나 소총을 가져오면 도와줄 수 있을 거야.}
-	{2010}{}{Can you do anything with any of these pistols I have?}
-	{2020}{}{One of my rifles could use some attachments.}
-	{2025}{}{Can you beef up my flamethrower?}
-	{2030}{}{Can you do anything with this cattleprod here?}
-	{2040}{}{Let's see if we can make a deal instead.}
-	{2050}{}{Never mind. See you later.}
+	{2010}{}{내가 가진 이 권총들로 해 줄 수 있는 게 있나?}
+	{2020}{}{내 소총 하나에 부착물이 좀 필요한데.}
+	{2025}{}{화염방사기 좀 강화해 줄 수 있어?}
+	{2030}{}{이 전기 충격봉으로는 뭘 해 줄 수 있어?}
+	{2040}{}{대신 거래를 해 볼 수 있을지 보자고.}
+	{2050}{}{됐어. 나중에 봐.}
 
-{2100}{}{Let me see what you have.} # unused
+{2100}{}{뭘 갖고 있는지 보여 줘.} # unused
 	{2110}{}{Actually, could you upgrade one of my other weapons instead?}
-	{2120}{}{I wanted something else...}
-	{2130}{}{Actually, none of them. I have to go.}
-	{2140}{}{Too rich for my blood. I'll be back when I have more cash.}
+	{2120}{}{다른 걸 원했는데...}
+	{2130}{}{사실 아무것도. 가 봐야겠어.}
+	{2140}{}{내 형편엔 너무 비싸. 돈 더 모으면 다시 올게.}
 
 # Pistols
 {2200}{}{그 매그넘에 스피드 로더를 장착해 줄 수 있네. 비용은}
 {2201}{}{흠, 그 데저트 이글에 확장 탄창을 달면 정말 끝내주겠군. 그렇게 해줄 수 있네. 비용은}
 {2202}{}{캡일세.}
 {2203}{}{오, 세상에! 마우저 M/96을 가지고 있군! 요즘은 탄약을 구하기가 쉽지 않을 텐데. 원한다면 10mm를 쓰도록 개조해주겠네. 비용은}
-	{2210}{}{Put the speed loader on the magnum.}
-	{2220}{}{Expand the magazine in this Desert Eagle here.}
-	{2230}{}{Convert the Mauser to 10mm.}
+	{2210}{}{매그넘에 스피드 로더를 달아 줘.}
+	{2220}{}{여기 이 데저트 이글의 탄창을 늘려 줘.}
+	{2230}{}{마우저를 10mm로 개조해 줘.}
 
 # Rifles
 {2300}{}{그 헌팅 라이플에 멋진 전천후 조준경을 달아줄 수 있네. 비용은}
 {2301}{}{어설트 라이플에 확장 탄창만한 게 없지. 개조해 줄 수 있네. 비용은}
 {2302}{}{그 고급형 어설트 라이플은 좋은 총이지. 이봐, 저광도 조준경이 하나 있는데 말이야. 비용은}
 {2303}{}{자네의 컴뱃 샷건... 드럼 탄창을 달아줄 수 있네. 비용은}
-	{2310}{}{All right then...put a scope on the Colt hunting rifle.}
-	{2320}{}{Expand the magazine of the AK-112 assault rifle.}
-	{2330}{}{Attach that low-light scope on the AK-198.}
-	{2340}{}{Attach a round magazine adapter to the Winchester City-Killer.}
+	{2310}{}{좋아... 콜트 사냥용 소총에 조준경을 달아 줘.}
+	{2320}{}{AK-112 돌격소총의 탄창을 늘려 줘.}
+	{2330}{}{그 야간 조준경을 AK-198에 달아 줘.}
+	{2340}{}{윈체스터 시티킬러에 원형 탄창 어댑터를 달아 줘.}
 
 # Melee
 {2400}{}{그 가축 몰이 막대 출력을 높이고 싶나? '초강력'으로 충전해줄 수 있네. 비용은}

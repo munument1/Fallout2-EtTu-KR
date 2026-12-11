@@ -147,11 +147,11 @@
 
 # Fo1in2
 {300}{}{건 러너들과 이미 얘기해 봤어? 그들의 무기가 정말 필요해.}
-	{301}{}{Where do I find them again?}
-	{302}{}{I'm working on it.}
+	{301}{}{그놈들이 어디 있다고 했더라?}
+	{302}{}{하는 중이야.}
 
 {400}{}{짐머만과 얘기해 봤어?}
-	{401}{}{I've changed my mind. You have to deal with this on your own.}
-	{402}{}{It's not worth it. We should attack the Regulators now.}
-	{403}{}{Not yet. I'm on my way now.}
-	{404}{}{Give me the holodisk. He won't believe me otherwise.}
+	{401}{}{마음이 바뀌었어. 이건 네가 알아서 처리해.}
+	{402}{}{그럴 가치 없어. 지금 당장 레귤레이터를 치자고.}
+	{403}{}{아직. 지금 가는 길이야.}
+	{404}{}{홀로디스크를 줘. 안 그러면 그가 안 믿을 거야.}

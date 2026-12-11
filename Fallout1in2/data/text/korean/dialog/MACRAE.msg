@@ -11,8 +11,7 @@
 {110}{}{데스클로를 본적이 있는건가?}
 {111}{}{레귤레이터들을 어떻게 대하는데?}
 {112}{}{다른걸 물어봐도 될까?}
-{113}{}{Well m' specialty is fightin' with m' fists, and takin' a punch or two more than 
-the guy throwin 'em at me.}
+{113}{}{글쎄, 내 특기는 주먹싸움이라네. 나한테 주먹을 날리는 놈보다 한두 대 더 맞고도 버티는 거지.}
 {114}{}{좋은 생각은 아닌 것 같군, 나라면 차라리 총을 쓰겠어.}
 {115}{}{나한테 가르쳐 줄 수 있는 것좀 없나?}
 {116}{}{다른걸 물어봐도 될까?}
@@ -20,34 +19,26 @@ the guy throwin 'em at me.}
 {118}{}{자네 꽤 괜찮은 청년 같군 하지만 난 블레이드 녀석들을 가르치느라 바쁘다네. 상황이 좀 나아지면 그때는 시간이 날지도 모르겠군.}
 {119}{}{좋아, 이제 다른 걸 좀 물어봐도 될까?}
 {120}{}{정보고맙군.}
-{121}{}{Seen em I have. Ran like hell, I did. If yer lookin' for 'em, you'll find 'em over there. 
-[MacRae points over to the east]}
-{122}{}{I was thinkin' the Deathclaws were the spawn of an unnatural act, but 'em Regulators are evil. 
-Come once a month or so and they shows their ugly faces and drag a father away from is wee ones.}
+{121}{}{봤지, 봤고말고. 죽어라 도망쳤네. 놈들을 찾는다면 저쪽에 있을 걸세. [맥레이가 동쪽을 가리킵니다]}
+{122}{}{데스클로가 부자연스러운 짓에서 나온 놈들인 줄 알았는데, 레귤레이터 놈들은 그보다 사악하더군. 한 달에 한 번쯤 와서 그 못난 낯짝을 들이밀고는 어린것들한테서 아비를 끌고 간다네.}
 {123}{}{내가 도와줄 수 있는 일은 없는 건가?}
 {124}{}{그것 참 안됐군. 다른 것 좀 물어봐도 될까?}
 {125}{}{정보고맙군.}
 {126}{}{레이저와 이야기 하려는건가. 그녀는 착한 처녀지, 믿어도 돼.}
-{127}{}{A good group of people is what the Blades are. Stuck 'ere between the damn Regulators and the 
-Deathclaws ain't meant the happiest life for 'em, but they survive.}
-{128}{}{[MacRae claps you on the back] Thanks to you, the Blades are going to live a better life. So, 
-what can an old Scotsman do for ya?}
+{127}{}{블레이드는 좋은 사람들이지. 빌어먹을 레귤레이터와 데스클로 사이에 끼어 사는 게 행복할 리 없지만 어떻게든 버티고 있다네.}
+{128}{}{[맥레이가 당신 등을 철썩 칩니다] 자네 덕분에 블레이드가 더 나은 삶을 살게 됐네. 그래, 이 늙은 스코틀랜드인이 뭘 해 주면 되겠나?}
 {129}{}{분명 시간이 남는다면 날 가르쳐 줄 수 있다고 했었지?}
 {130}{}{최근엔 뭘하는지?}
 {131}{}{이 주변에서 뭘하는지?}
 {132}{}{문제없지.}
-{133}{}{Well it's been a wee bit quiet since the Blades helped out Adytum with the Regulators. Me 
-teaching services haven't been in such demand.}
+{133}{}{글쎄, 블레이드가 아디툼의 레귤레이터 문제를 해결한 뒤로 좀 조용해졌네. 내 가르침을 찾는 사람이 통 없어.}
 {134}{}{뭘 가르쳐 줄 수 있지?}
 {135}{}{안타깝군. 더 재미있으면 좋겠는데.}
 {136}{}{가르쳐 줄 수 있나?}
 {137}{}{꽤 흥미롭군, 하지만 지금은 가봐야해서.}
-{138}{}{Well I guess I do have the time. Might as well start right now. [MacRae starts showing you some 
-fighting stances, and ways to take punches like a true Scotsman.]}
+{138}{}{그래, 시간이야 있지. 지금 당장 시작하는 것도 좋겠군. [맥레이가 격투 자세와 진정한 스코틀랜드인처럼 주먹을 맞는 법을 가르쳐 줍니다.]}
 {139}{}{꽤 빨리 배우는 군. 그런 재능이 여행에 분명 도움이 될걸세.}
-{140}{}{Well I used to be helpin' the Blades out by teachin' them a few things about protectin' themselves 
-against the Deathclaws and the Regulators. Now with you takin' care of all that, things have been a wee 
-bit on the boring side lately.}
+{140}{}{예전엔 블레이드한테 데스클로와 레귤레이터로부터 몸을 지키는 법을 가르쳐 주고 있었지. 이제 자네가 그걸 다 처리해 버렸으니 요즘은 좀 따분하게 지낸다네.}
 {141}{}{그럼 이만.}
 
 # Fo1in2

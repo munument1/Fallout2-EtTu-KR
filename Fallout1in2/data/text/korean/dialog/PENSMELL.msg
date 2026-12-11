@@ -1,2 +1,1 @@
-{100}{}{The stench of the Brahma Pen is unlike any smell you
- have ever encountered in your Vault.}
+{100}{}{브라민 우리의 악취는 볼트에서 맡아 본 어떤 냄새와도 다릅니다.}

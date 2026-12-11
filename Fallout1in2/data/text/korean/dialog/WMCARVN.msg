@@ -93,8 +93,7 @@
 {192}{}{응.}
 {193}{}{아니!}
 {194}{}{앜!}
-{195}{}{Otherwise I'll just give it to someone else, don't worry about it. You're not obligated...
-until you leave with the caravan, right?}
+{195}{}{아니면 그냥 다른 사람한테 줄 거니까 신경 쓰지 마. 의무는 아니야... 카라반과 함께 떠나기 전까지는, 그렇지?}
 {196}{}{좀 빨리 왔군. 다음 캐러밴 일은 }
 {197}{}{1일}
 {198}{}{5일}

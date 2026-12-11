@@ -25,16 +25,16 @@
 
 # Fo1in2
    {998}{}{Zack, your gear is top quality, but I am looking for something *even more* special.}
-   {999}{}{Can we talk about the *even more* special gear again?}
+   {999}{}{*훨씬 더* 특별한 장비 얘기를 다시 할 수 있을까?}
 
 {1000}{}{미안하지만, 지금 가진 건 이게 전부야.}
 {1001}{}{데스클로가 더 이상 괴롭히지 않으니, 다시 더 좋은 재료를 구할 수 있을 거야. 시간은 좀 걸리겠지만.}
-   {1010}{}{Anything you need help with?}
+   {1010}{}{도와줄 일 있어?}
 
 {1100}{}{새로운 스캐브들을 고용하려면 비용이 들어. 작업 속도를 높이고 싶다면, 10,000캡 정도 투자하는 게 도움이 될 거야.}
-   {1110}{}{I don't have that kind of money.}
-   {1120}{}{Really hope it'll be worth it, Zack! [Pay 10.000 caps]}
-   {1130}{}{Uff. Maybe later.}
+   {1110}{}{그만한 돈은 없어.}
+   {1120}{}{그만한 값어치가 있길 바란다, 잭! [10,000캡 지불]}
+   {1130}{}{으. 나중에.}
 
 {1200}{}{그만한 돈이 생기면 다시 와.}
 {1300}{}{장담은 못 해. 이런 물건은 보통 금방 팔리니까 수시로 확인하러 와야 할 거야.}
@@ -46,27 +46,27 @@
 {2000}{}{당연히 가능하지. 뭘 가지고 있나?}
 {2001}{}{당연히 가능하지. 하지만 개조할 만한 걸 가진 것 같지 않군. 음, "일반적인" 권총이나 소총을 가져오면 도와줄 수 있을 거야.}
 {2002}{}{개조할 만한 걸 가진 것 같지 않군. 음, "일반적인" 권총이나 소총을 가져오면 도와줄 수 있을 거야.}
-	{2010}{}{Can you do anything with any of these pistols I have?}
-	{2020}{}{One of my rifles could use some attachments.}
-	{2025}{}{Can you beef up my flamethrower?}
-	{2030}{}{Can you do anything with this cattleprod here?}
-	{2040}{}{Nevermind. I was interested in something else...}
-	{2050}{}{Actually, nothing today.}
+	{2010}{}{내가 가진 이 권총들로 해 줄 수 있는 게 있어?}
+	{2020}{}{내 소총 하나에 부착물이 좀 필요해.}
+	{2025}{}{화염방사기 좀 강화해 줄 수 있어?}
+	{2030}{}{이 전기 충격봉으로는 뭘 해 줄 수 있어?}
+	{2040}{}{됐어. 다른 게 궁금했는데...}
+	{2050}{}{사실 오늘은 아무것도.}
 
-{2100}{}{Let me see what you have.} # unused
+{2100}{}{뭘 갖고 있는지 보여 줘.} # unused
 	{2110}{}{Actually, could you upgrade one of my other weapons instead?}
-	{2120}{}{Nevermind. I wanted something else...}
-	{2130}{}{Actually, none of them. I have to go.}
-	{2140}{}{Too rich for my blood. I'll be back when I have more cash.}
+	{2120}{}{됐어. 다른 걸 원했어...}
+	{2130}{}{사실 아무것도. 가 봐야겠어.}
+	{2140}{}{내 형편엔 너무 비싸. 돈 더 모으면 다시 올게.}
 
 # Pistols
 {2200}{}{그 매그넘에 스피드 로더를 달아줄 수 있어. 가격은}
 {2201}{}{그 데저트 이글 말인데... 원한다면 대용량 탄창으로 교체해 줄 수 있어. 가격은}
 {2202}{}{캡이야.}
 {2203}{}{그 레이저 권총... 새로운 조준 시스템을 달면 레이저 집속도를 높일 수 있을 거야.}
-	{2210}{}{Put the speed loader on the magnum.}
-	{2220}{}{Expand the magazine in this Desert Eagle here.}
-	{2230}{}{Upgrade the Wattz 1000 laser pistol with a new targeting system.}
+	{2210}{}{매그넘에 스피드 로더를 달아 줘.}
+	{2220}{}{여기 이 데저트 이글의 탄창을 늘려 줘.}
+	{2230}{}{와츠 1000 레이저 권총에 새 조준 장치를 달아 줘.}
 
 # Rifles
 {2300}{}{그 헌팅 라이플에 스코프를 달아줄 수 있어. 가격은}
@@ -74,11 +74,11 @@
 {2302}{}{그 고급 돌격 소총에 달 수 있는 저조도 스코프가 있어. 가격은}
 {2303}{}{그 전투 산탄총... 드럼 탄창용 어댑터를 달아줄 수 있어. 가격은}
 {2304}{}{레이저 라이플에 장착할 수 있는 특수 재활용 칩이 아직 남아 있을 거야. 가격은}
-	{2310}{}{All right then...put a scope on the Colt hunting rifle.}
-	{2320}{}{Expand the magazine of the AK-112 assault rifle.}
-	{2330}{}{Attach that low-light scope on the AK-198.}
-	{2340}{}{Attach a round magazine adapter to the Winchester City-Killer.}
-	{2350}{}{Upgrade the Wattz 2000 laser rifle recharging system.}
+	{2310}{}{좋아... 콜트 사냥용 소총에 조준경을 달아 줘.}
+	{2320}{}{AK-112 돌격소총의 탄창을 늘려 줘.}
+	{2330}{}{그 야간 조준경을 AK-198에 달아 줘.}
+	{2340}{}{윈체스터 시티킬러에 원형 탄창 어댑터를 달아 줘.}
+	{2350}{}{와츠 2000 레이저 소총의 충전 시스템을 업그레이드해 줘.}
 
 # Melee
 {2400}{}{그 전기충격기를 강화하고 싶나? 과충전 개조를 해줄 수 있어. 가격은}
