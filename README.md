@@ -9,7 +9,7 @@
 | --- | --- |
 | 폴아웃 1, 폴아웃 2 | 두 게임의 정식 파일이 모두 필요합니다. |
 | EtTu 2.0.3911 | [원본 모드](https://github.com/rotators/Fo1in2/releases/tag/v2.0.3911)를 먼저 설치합니다. 폴더 이름은 `Fallout1in2` 입니다. |
-| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta4-data.zip` 을 받습니다. |
+| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta5-data.zip` 을 받습니다. |
 | 한국어 출력 엔진 | [Fallout2 Korean Text Engine](https://github.com/munument1/Fallout2-Korean-Text-Engine/releases/latest)의 `Fallout2-Korean-Native-Setup.exe` |
 
 ## 설치
@@ -43,8 +43,10 @@
 
 CE(Fission) 실행 파일은 이 안내의 범위가 아닙니다. [별도 저장소](https://github.com/munument1/Fallout2-Fission-CE-KR)를 참고하세요.
 
-## 이번 버전에서 바뀐 것 (native-beta.4)
+## 이번 버전에서 바뀐 것 (native-beta.5)
 
+- **고유명사 표기를 통일**했습니다: 캐러밴, 애디툼, 탈리우스, 셰이디 샌즈, 해롤드, 마르셀. 같은 이름이 파일마다 다르게 적혀 있던 것을 맞췄고 레코드 ID와 개수는 그대로입니다.
+- 이전 버전(beta.4)에서 번역한 게임 화면 문구(NPC·사물·지역·퀘스트·퍽 등 약 1,300줄)도 포함됩니다.
 - **게임 화면 문구를 번역**했습니다: NPC·사물 이름(약 900곳), 지역 이름, 퀘스트 이름, 퍽 설명, 캐릭터 생성 경고, 저장/불러오기 오류, 핍보이 기념일 인사 등 약 1,300줄. 영어 원문 기준으로 번역했습니다.
 - 에투가 다시 번역한 NPC 대사 약 870줄의 **말투를 폴아웃 1 한글판 기준으로 통일**했습니다. 한 NPC가 반말·해요체·합쇼체를 오가던 문제를 정리했고, 영어 원문을 보며 번역투 문장을 입말로 다듬었습니다.
 - 케니는 합쇼체, 탄디는 반말, 쏜다이크는 하오체로 파일 전체를 맞췄습니다.
