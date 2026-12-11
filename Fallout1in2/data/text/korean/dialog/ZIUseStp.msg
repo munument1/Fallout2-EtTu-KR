@@ -9,7 +9,7 @@
 {107}{}{비켜, 거기서 당장 나와!}
 {108}{}{남의 물건에 손대는 건 무례한 짓이지.}
 
-{109}{robots}{*Show your pass*}
+{109}{robots}{*통행증을 제시하라*}
 
 #For doors
 {110}{}{거긴 못 들어가.}
@@ -22,11 +22,11 @@
 {117}{}{거기서 떨어져!}
 {118}{}{그만두지 않으면 네놈을 아주 박살을 내주마.}
 
-{119}{robots}{*Show your pass*}
+{119}{robots}{*통행증을 제시하라*}
 
 #Replicas during an attack on GG
 {120}{people}{You were warned!}
-{121}{robots}{Intruder detected!}
+{121}{robots}{침입자 감지!}
 
 {122}{}{주인은 네가 물건 건드리는 걸 달가워하지 않아.}
 {123}{}{주인은 널 들여보낼 생각이 없다.}

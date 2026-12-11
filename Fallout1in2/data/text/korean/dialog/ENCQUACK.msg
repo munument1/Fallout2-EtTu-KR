@@ -17,23 +17,21 @@
 {1000}{}{Look there, a traveler! Welcome, welcome! Do YOU suffer from syphilis? Bullet wounds? Scalpings? Swellings? Scurvy? Maybe rabies or... 
 pesky snake bites? Then step closer, Dr. Cleave O. Buker has the right medication for one such as yours!}
 {1001}{}{아! 환영합니다, 환영해요! 가까이 오세요, 클리브 O. 뷰커 박사가 당신 같은 분을 위한 딱 맞는 처방약을 가지고 있습니다!}
-	{1010}{}{This sounds like exactly what I need right now! Show me what you have to sell.}
-	{1011}{}{Uh, WOW!}
-	{1020}{}{OK, but you better not be wasting my time.}
-	{1030}{}{No thanks and goodbye.}
-	{1031}{}{Uh, na.}
+	{1010}{}{바로 지금 제게 필요한 거네요! 팔 물건을 보여 주세요.}
+	{1011}{}{어, 와우!}
+	{1020}{}{좋아요, 하지만 시간 낭비시키는 거면 가만 안 있을 겁니다.}
+	{1030}{}{됐어요, 안녕히 계세요.}
+	{1031}{}{어, 아니요.}
 
-{1100}{}{A man who knows what's good for him! Take a look at this one-hundred percent original and two-hundred percent effective miracle cure, 
-and I guarante you won't be able to get this any cheaper elsewhere around!}
-{1101}{}{A woman who knows what's good for her! Take a look at this one-hundred percent original and two-hundred percent effective miracle cure, 
-and I guarante you won't be able to get this any cheaper elsewhere around!}
+{1100}{}{자기한테 뭐가 좋은지 아시는 분이군요! 백 퍼센트 순정이고 이백 퍼센트 효과 만점인 이 기적의 만병통치약을 보십시오. 어디 가도 이보다 싸게는 못 구하실 겁니다, 보장합니다!}
+{1101}{}{자기한테 뭐가 좋은지 아시는 분이군요! 백 퍼센트 순정이고 이백 퍼센트 효과 만점인 이 기적의 만병통치약을 보십시오. 어디 가도 이보다 싸게는 못 구하실 겁니다, 보장합니다!}
 {1102}{}{한번 보고 놀라지나 마세요!}
 	{1110}{}{[MORE]}
 
 {1200}{}{이 최고급 제품은 전 세계에서 사용되며, 류머티즘에 효과가 좋습니다! 간 질환! 소화불량, 특히 모든 혈액 질환에 말이죠! ...}
-	{1210}{}{You know what? Show me your product again.}
+	{1210}{}{그러지 말고, 물건을 한 번만 더 보여 주세요.}
 	{1211}{}{Uhm...}
-	{1220}{}{Alright, I get it. Goodbye.}
+	{1220}{}{알겠어요, 알겠어. 안녕히 계세요.}
 	{1221}{}{Bye!}
 
 {1300}{}{시간 낭비라고요?! 천만에요, 손님! 이 약을 드시면 훨씬 더 많은 시간을 얻게 될 겁니다!}

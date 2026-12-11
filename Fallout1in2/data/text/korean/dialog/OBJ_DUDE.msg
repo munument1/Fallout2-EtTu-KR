@@ -9,8 +9,7 @@
 {110}{}{발이 정말 가렵다.}
 {120}{}{양발에 고약한 건막류가 생기고 있다.}
 {130}{}{신발이 너무 꽉 낀다. 건막류에 정말 염증이 생기려 하고 있다.}
-{140}{}{That nasty bunion on each foot seems to have turned into an extra toe. But at least that
- persistent, burning itch has gone away.}
+{140}{}{양쪽 발의 지긋지긋한 티눈이 발가락 하나로 자란 것 같습니다. 그래도 끈질기게 따끔거리던 가려움은 사라졌습니다.}
 {141}{}{세상에, 베스잖아!}
 
 #################################################################################
@@ -39,7 +38,7 @@
 
 {997}{}{넌 나에게 질문할 만큼 급이 높지 않다.}
 {998}{}{네가 상관할 바 아니다.}
-{999}{}{That is not your concern.}#
+{999}{}{그건 네가 상관할 일이 아니야.}#
 # TRANSLATORS: Copy the blank entries into your language's OBJ_DUDE.MSG,
 #              But leave them blank! It is intentional.
 #

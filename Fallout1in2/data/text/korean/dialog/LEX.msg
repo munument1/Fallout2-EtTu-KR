@@ -5,52 +5,36 @@
 {104}{}{[렉스가 속삭입니다.] 조심하는 게 좋을 거야. 락이 항상 진실만을 말하진 않거든.}
 {105}{}{왜 그렇게 말하는 거지?}
 {106}{}{내가 왜 널 믿어야 하지?}
-{107}{}{Rock is a member of the Crypts, a gang. He tries to get strangers, like
- yourself, into trouble. If you listen to him, you could find yourself dead
- and buried.}
+{107}{}{락은 크립트라는 갱단 일원이야. 당신 같은 낯선 이를 곤란에 빠뜨리려 하지. 그의 말을 들으면 땅에 묻힌 신세가 될 수도 있어.}
 {108}{}{당신은 누구지?}
 {109}{}{정보 고마워. 좋은 하루 보내게.}
 {110}{}{난 렉스야. 스크랩힙(Scrapheap)이 내 고향이고, 여기 사람들을 대변하고 있지.}
 {111}{}{또 내가 알아야 할 사람이 있나?}
-{112}{}{Well, there are also the Fools. They would control Scrapheap, if the
- Crypts were gone. The two gangs fight over who controls this place.
- Currently, the Crypts are on top. Now that you are here, things could change.}
+{112}{}{그리고 풀도 있어. 크립트가 없어지면 그들이 스크랩힙을 장악하려 들겠지. 두 갱단이 이곳의 주도권을 두고 싸우고 있어. 지금은 크립트가 우세하고. 당신이 온 지금은 상황이 바뀔 수도 있어.}
 {113}{}{무슨 근거로 그렇게 말하는 거야?}
-{114}{}{If you could get rid of the gangs, we would be grateful. We don't have
- the numbers or the strength to drive them off, and few people care about
- this place. If you care, then we might be able to help you.}
+{114}{}{당신이 갱단을 없애 준다면 우린 고마워할 거야. 우린 몰아낼 만한 수도 힘도 없고, 이곳에 신경 쓰는 사람도 드물어. 당신이 신경 써 준다면 우리가 도울 수 있을지도 몰라.}
 {115}{}{무슨 뜻이지?}
-{116}{}{I've heard of you. You want to find the lost city of Necropolis.
- A grateful people could provide information on where to go.}
+{116}{}{당신 얘기는 들었어. 잃어버린 도시 네크로폴리스를 찾고 있다지. 고마워하는 사람들이 어디로 가야 할지 알려 줄 수 있을 거야.}
 {117}{}{고려해 보지.}
 {118}{}{우린 그 이상을 바랄 수 없지.}
 {119}{}{잘 가.}
 {120}{}{질문이 좀 있어.}
-{121}{}{Why should you not? I have the best interests of my people at heart,
- and I would like to see you come to no harm.}
+{121}{}{왜 아니겠어? 난 우리 사람들을 가장 먼저 생각하고, 당신이 다치지 않길 바라.}
 {122}{}{무슨 뜻이야?}
-{123}{}{There are forces at work here in Scrapheap that would like to use you,
- and if that is not possible, to see you dead and buried. Choose your friends
- wisely, and your enemies with even more care. Good day.}
+{123}{}{여기 스크랩힙에는 당신을 이용하려는 세력이 있어. 그게 안 되면 당신이 땅에 묻히길 바랄 거야. 친구는 신중히 고르고, 적은 더 신중히 가려. 좋은 하루 보내.}
 {124}{}{그래, 잘 가게.}
-{125}{}{We thank you for getting rid of the Crypts and the Fools. Without the
- power generator, my people will have a poor life. Do you think you could fix it?}
+{125}{}{크립트와 풀을 없애 줘서 고마워. 발전기가 없으면 우리 사람들은 살기 힘들어져. 당신이 고쳐 줄 수 있을까?}
 {126}{}{물론이지.}
 {127}{}{직접 고쳐. 난 내 보상을 원해.}
 {128}{}{고마워.}
-{129}{}{Very well, you shall have it. You have cast my people into a cold night,
- and then abandoned us to the wolves - but I understand that your quest is
- more important.}
-{130}{}{The violence you have started may lead straight back to my people. Please
- finish it.}
+{129}{}{좋아, 그렇게 하겠어. 당신은 우리 사람들을 추운 밤에 몰아넣고 늑대 앞에 버려두고 갔지만, 당신의 임무가 더 중요하다는 건 이해해.}
+{130}{}{당신이 시작한 폭력이 우리 사람들에게 되돌아올 수도 있어. 제발 끝을 내 줘.}
 {131}{}{남에게 죽음의 위협을 떠넘기다니, 너희 겁쟁이들답군.}
 {132}{}{작업 중이야.}
-{133}{}{If you need help, I will provide it, but don't ask my people. They are
- too tired of death and pain. I will join you, if that is what you wish.}
+{133}{}{도움이 필요하면 내가 도울 테지만 우리 사람들한테는 청하지 마. 죽음과 고통에 너무 지쳐 있어. 당신이 원한다면 내가 함께 가겠어.}
 {134}{}{그래, 날 따라와서 내가 공격할 때 같이 공격해.}
 {135}{}{아니. 그냥 사회적인 의견을 말하는 것뿐이야.}
-{136}{}{Just as I suspected, you don't care about anything except your own needs.
- Join our enemies, bring fear to my people, and betray your own background.}
+{136}{}{짐작대로군, 당신은 자기 필요 말고는 아무것도 신경 쓰지 않아. 우리 적과 손잡고, 우리 사람들에게 공포를 가져다주고, 당신 자신의 뿌리마저 배신했어.}
 {137}{}{그 말을 한 대가로 널 죽여주마.}
 {138}{}{계획이 있어. 이 조직에 잠입하는 거야.}
 {139}{}{입 닥쳐.}
@@ -64,13 +48,6 @@
 {147}{}{스크랩힙에 대해 말해줘.}
 {148}{}{더 없네, 고마워.}
 {149}{}{스크랩힙은 우리 마을이야. 우리 집이었고, 조만간 다시 그렇게 되겠지.}
-{150}{}{The power generator supplies all the electicity in town. Without it,
- we would surely die. It is the most important thing in town. Whoever controls
- it, controls Scrapheap.}
-{151}{}{The Crypts are a gang run by Rayze. He's an animal and has one
- of the largest guns I've ever seen. He lets Lenny live, cuz he takes care
- of the Brahmin, which provide fuel for the generator. The Crypts are in the
- big house.}
-{152}{}{Baka leads the Fools. If she had any more men, she'd surely attack
- the Crypts and try to take back the power generator.  You can tell the
- Crypts from the Fools by their armor. Fools wear metal, Crypts leather.}
+{150}{}{발전기는 마을의 모든 전기를 공급해. 없으면 우린 틀림없이 죽어. 마을에서 가장 중요한 거야. 그걸 쥔 자가 스크랩힙을 쥐는 거지.}
+{151}{}{크립트는 레이즈가 이끄는 갱단이야. 짐승 같은 자고, 내가 본 중 가장 큰 총을 가지고 있어. 레니는 브라민을 돌보고 브라민은 발전기 연료를 대 주니까 살려 두지. 크립트는 큰 저택에 있어.}
+{152}{}{풀은 베이카가 이끌어. 인원이 더 있었다면 크립트를 공격해서 발전기를 되찾으려 했을 거야. 갑옷으로 구분할 수 있어. 풀은 금속, 크립트는 가죽을 입어.}

@@ -7,60 +7,42 @@
 {106}{}{여기서 뭐 하는 거야?}
 {107}{}{이 동물들은 뭐야?}
 {108}{}{왜 이 동물들한테서 이렇게 심한 냄새가 나?}
-{109}{}{They do? I hadn't noticed. I guess I've been hanging around them
- for so long, it doesn't bother me. They're my friends.}
-{110}{}{These are Brahmin. They're my friends. I sleep in the pen with them so
- they don't get frightened at night. This place can get a little scary, if you
- know what I mean.}
+{109}{}{그래? 몰랐어. 오래 같이 지내서 신경이 안 쓰이나 봐. 얘들은 내 친구야.}
+{110}{}{이건 브라민이야. 내 친구들이야. 밤에 무서워하지 않게 같이 우리에서 자. 이 동네는 좀 무서울 수 있거든, 무슨 말인지 알지?}
 {111}{}{무슨 소린지 모르겠어. 왜 여기가 무서운 곳이야?}
 {112}{}{한 마리 살 수 있을까?}
-{113}{}{NO! No! I'm not a slaver, like some of these people. How could you sell
- your friends!?}
+{113}{}{안 돼! 안 돼! 난 노예상인 같은 게 아니야, 저 사람들처럼! 어떻게 친구를 팔 수 있어!?}
 {114}{}{진심은 아니었어, 그냥 짐승일 뿐이잖아.}
 {115}{}{그러려던 건 아냐, 그냥 시험해 본 거야.}
 {116}{}{진정해, 그래야 돈을 더 잘 벌거든.}
-{117}{}{Oh, I understand. You don't realize how important Brahmin are to me.
- That's okay. I don't think people understand me.}
+{117}{}{아, 알겠어. 브라민이 나한테 얼마나 중요한지 모르는 거구나. 괜찮아. 사람들은 날 이해 못 해.}
 {118}{}{어, 잘 가.}
 {119}{}{넌 너무 못됐어. 네가 싫어.}
 {120}{}{상관없어.}
-{121}{}{Oh. Oh, I get it. Hey, you're kinda nice. I like you. I should warn
- you about those Fool guys. They don't like me. They don't like anyone.}
+{121}{}{아. 아, 알겠다. 이봐, 너 좀 착하다. 마음에 들어. 풀 놈들 조심하라고 말해 줄게. 걔들은 날 싫어해. 아무도 안 좋아해.}
 {122}{}{정보 고마워.}
-{123}{}{The bad people. They fight over things. Things I don't understand.
- The worst are the Fools. They pick on me. They don't like me. [sniff]
- I don't like them.}
+{123}{}{나쁜 사람들이야. 뭔가를 두고 싸워. 난 이해 못 하는 것들. 제일 나쁜 건 풀 놈들이야. 날 괴롭혀. 날 싫어해. [훌쩍] 난 걔들 싫어.}
 {124}{}{오, 또 너구나.}
 {125}{}{풀(Fools)에 대해 아는 게 있으면 말해줘.}
 {126}{}{크립트(Crypts)에 대해 아는 게 있으면 말해줘.}
 {127}{}{발전기에 대해 알고 싶어.}
 {128}{}{나중에 보자고.}
-{129}{}{I don't like the Fools, they're always picking on me. They live in the
- garage to the north. They fight the Crypts, but we all lose.}
+{129}{}{난 풀 놈들 싫어, 맨날 날 괴롭혀. 북쪽 차고에 살아. 크립트랑 싸우는데 결국 다 같이 져.}
 {130}{}{고마워.}
-{131}{}{The Crypts are really mean. They hold the 'lectricity and if we are
- bad, they take it away from us. They hate the Fools, worse than any.
- Worse than they hate my friends.}
+{131}{}{크립트는 정말 못됐어. '전기'를 쥐고 있어서, 우리가 나쁜 짓 하면 뺏어 가. 풀 놈들을 제일 미워해. 내 친구들 미워하는 것보다 더.}
 {132}{}{'전기'가 뭐야?}
 {133}{}{발전기? 오, 그건 나도 잘 몰라.}
-{134}{}{It feeds the lights. It makes all the stuff go. I don't know, but
- if we don't have it, it's not good.}
+{134}{}{불을 켜 줘. 뭐든 돌아가게 해. 난 잘 몰라, 근데 없으면 안 좋아.}
 {135}{}{너랑은 말 안 할 거야.}
-{136}{}{I'm spending some time with my friends. I spend a lot of time with them.
- They're nice. They don't treat me bad. Not like some people.
- [Lenny squints his eyes.] I hate some people. I hate the Fools.}
+{136}{}{친구들이랑 시간 보내고 있어. 많이 보내. 걔들은 착해. 날 나쁘게 안 대해. 어떤 사람들처럼 안 그래. [레니가 눈을 가늘게 뜹니다.] 난 어떤 사람들이 싫어. 풀 놈들이 싫어.}
 {137}{}{너 무서워.}
 {138}{}{친절하긴 한데, 내 질문엔 대답 안 했잖아.}
-{139}{}{Oh, sorry. Lex says I scare him, too. I don't mean it. And I never scare
- my friend.}
+{139}{}{아, 미안. 렉스도 내가 무섭대. 일부러 그러는 거 아니야. 그리고 난 내 친구는 절대 안 무섭게 해.}
 {140}{}{네 친구들이 누구야?}
 {141}{}{렉스가 누구야?}
 {142}{}{오, 난 브라민을 지키면서 아무 일도 안 생기게 감시하고 있어.}
 {143}{}{자, 그렇게 어렵지 않았지? 네 친구들이 누구야?}
-{144}{}{Lex is nice. Lex treats my friends like family. About once a month,
- he even takes one of my friends home for dinner. [Lenny smiles.] Then he
- lets them play with a bunch of sky Brahmin. Isn't that nice?}
+{144}{}{렉스는 착해. 렉스는 내 친구들을 가족처럼 대해. 한 달에 한 번쯤 내 친구 하나를 집에 데려가서 저녁도 먹여. [레니가 미소 짓습니다.] 그러고는 하늘 브라민 무리랑 놀게 해 줘. 좋지 않아?}
 {145}{}{그래, 레니, 아주 좋구나. 이제 네 친구들에 대해 말해줘.}
 {146}{}{레니, 네가 알아야 할 게 있어. 렉스가 네 친구들을 잡아먹고 있어.}
-{147}{}{No, you lie! You are a liar! Lex would never do that! You stinking
- liar! I'm going to hurt you for saying that in front of my friends.}
+{147}{}{아니야, 거짓말이야! 넌 거짓말쟁이야! 렉스는 절대 그럴 리 없어! 이 냄새나는 거짓말쟁이! 내 친구들 앞에서 그런 소릴 했으니 널 때려 줄 거야.}

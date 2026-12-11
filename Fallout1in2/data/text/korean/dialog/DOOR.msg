@@ -35,77 +35,44 @@
 {1020}{}{You see a sturdy door with a lock (which can be picked with
  lockpicks) and a highly explosive trap in the doorframe, which
  you may be able to pry open.}
-{1030}{}{You see a sturdy door with a lock on it and a highly
- explosive trap in the doorframe, which you may be able to
- pry open.}
-{1040}{}{You see a sturdy door with no apparent locking device and
- a highly explosive trap in the doorframe, which you may be able
- to pry open.}
-{1050}{}{You see a sturdy door with an old, rusty lock and a highly
- explosive trap in the doorframe, which you may be able to pry
- open.}
+{1030}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1040}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1050}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
 
-{1060}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a trap in the doorframe, which you may be able to
- pry open.}
-{1070}{}{You see a sturdy door with a lock on it and a trap in
- the doorframe, which you may be able to pry open.}
-{1080}{}{You see a sturdy door with no apparent locking device and
- a trap in the doorframe, which you may be able to pry open.}
-{1090}{}{You see a sturdy door with an old, rusty lock and a trap
- in the doorframe, which you may be able to pry open.}
+{1060}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1070}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1080}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1090}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다. 억지로 열 수 있을 것 같습니다.}
 
-{1100}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a cut wire in the doorframe, which you may be
- able to pry open.}
-{1110}{}{You see a sturdy door with a lock on it and a severed wire
- in the doorframe, which you may be able to pry open.}
-{1120}{}{You see a sturdy door with no apparent locking device and
- a severed wire in the doorframe, which you may be able to pry
- open.}
-{1130}{}{You see a sturdy door with an old, rusty lock and a cut
- wire in the doorframe, which you may be able to pry open.}
+{1100}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1110}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 끊어진 전선이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1120}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 끊어진 전선이 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1130}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다. 억지로 열 수 있을 것 같습니다.}
 
-{1140}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks), which you may be able to pry open.}
-{1150}{}{You see a sturdy door with a lock on it, which you may be
- able to pry open.}
-{1160}{}{You see a sturdy door with no apparent locking device,
- which you may be able to pry open.}
-{1170}{}{You see a sturdy door with an old, rusty lock, which
- you may be able to pry open.}
+{1140}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1150}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 억지로 열 수 있을 것 같습니다.}
+{1160}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 억지로 열 수 있을 것 같습니다.}
+{1170}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 억지로 열 수 있을 것 같습니다.}
 
 # Perception Check Success
 
 {1180}{}{You see a sturdy door with a lock (which can be picked with
  lockpicks) and a highly explosive trap in the doorframe.}
-{1190}{}{You see a sturdy door with a lock on it and a highly
- explosive trap in the doorframe.}
-{1200}{}{You see a sturdy door with no apparent locking device and
- a highly explosive trap in the doorframe.}
-{121}{}{You see a sturdy door with an old, rusty lock and a highly
- explosive trap in the doorframe.}
+{1190}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{1200}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{121}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 
-{122}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a trap in the doorframe.}
-{123}{}{You see a sturdy door with a lock on it and a trap in
- the doorframe.}
-{124}{}{You see a sturdy door with no apparent locking device and
- a trap in the doorframe.}
-{125}{}{You see a sturdy door with an old, rusty lock and a trap
- in the doorframe.}
+{122}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{123}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{124}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 함정이 있습니다.}
+{125}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
 
-{126}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) and a cut wire in the doorframe.}
-{127}{}{You see a sturdy door with a lock on it and a severed wire
- in the doorframe.}
-{128}{}{You see a sturdy door with no apparent locking device and
- a severed wire in the doorframe.}
-{129}{}{You see a sturdy door with an old, rusty lock and a cut
- wire in the doorframe.}
+{126}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
+{127}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 끊어진 전선이 있습니다.}
+{128}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 끊어진 전선이 있습니다.}
+{129}{}{튼튼한 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
 
-{130}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks) on it.}
+{130}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다.}
 {131}{}{자물쇠가 달린 튼튼한 문이 보인다.}
 {132}{}{잠금 장치가 보이지 않는 튼튼한 문이 보인다.}
 {133}{}{오래되고 녹슨 자물쇠가 달린 튼튼한 문이 보인다.}
@@ -114,33 +81,21 @@
 
 {134}{}{You see a damaged door with a lock (which can be picked with
  lockpicks) and a highly explosive trap in the doorframe.}
-{135}{}{You see a damaged door with a lock on it and a highly
- explosive trap in the doorframe.}
-{136}{}{You see a damaged door with no apparent locking device and
- a highly explosive trap in the doorframe.}
-{137}{}{You see a damaged door with an old, rusty lock and a highly
- explosive trap in the doorframe.}
+{135}{}{망가진 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{136}{}{망가진 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{137}{}{망가진 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 
-{138}{}{You see a damaged door with a lock (which can be picked with
- lockpicks) and a trap in the doorframe.}
-{139}{}{You see a damaged door with a lock on it and a trap in
- the doorframe.}
-{140}{}{You see a damaged door with no apparent locking device and
- a trap in the doorframe.}
-{141}{}{You see a damaged door with an old, rusty lock and a trap
- in the doorframe.}
+{138}{}{망가진 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{139}{}{망가진 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{140}{}{망가진 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 함정이 있습니다.}
+{141}{}{망가진 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
 
-{142}{}{You see a damaged door with a lock (which can be picked with
- lockpicks) and a cut wire in the doorframe.}
-{143}{}{You see a damaged door with a lock on it and a severed wire
- in the doorframe.}
-{144}{}{You see a damaged door with no apparent locking device and
- a severed wire in the doorframe.}
-{145}{}{You see a damaged door with an old, rusty lock and a cut
- wire in the doorframe.}
+{142}{}{망가진 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
+{143}{}{망가진 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 끊어진 전선이 있습니다.}
+{144}{}{망가진 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 끊어진 전선이 있습니다.}
+{145}{}{망가진 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
 
-{146}{}{You see a damaged door with a lock (which can be picked with
- lockpicks).}
+{146}{}{망가진 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다.}
 {147}{}{자물쇠가 달린 파손된 문이 보인다.}
 {148}{}{잠금 장치가 보이지 않는 파손된 문이 보인다.}
 {149}{}{오래되고 녹슨 자물쇠가 달린 파손된 문이 보인다.}
@@ -149,33 +104,21 @@
 
 {150}{}{You see an old door with a lock (which can be picked with
  lockpicks) and a highly explosive trap in the doorframe.}
-{151}{}{You see an old door with a lock on it and a highly
- explosive trap in the doorframe.}
-{152}{}{You see an old door with no apparent locking device and
- a highly explosive trap in the doorframe.}
-{153}{}{You see an old door with an old, rusty lock and a highly
- explosive trap in the doorframe.}
+{151}{}{낡은 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{152}{}{낡은 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
+{153}{}{낡은 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 폭발성이 매우 높은 함정이 있습니다.}
 
-{154}{}{You see an old door with a lock (which can be picked with
- lockpicks) and a trap in the doorframe.}
-{155}{}{You see an old door with a lock on it and a trap in
- the doorframe.}
-{156}{}{You see an old door with no apparent locking device and
- a trap in the doorframe.}
-{157}{}{You see an old door with an old, rusty lock and a trap
- in the doorframe.}
+{154}{}{낡은 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{155}{}{낡은 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
+{156}{}{낡은 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 함정이 있습니다.}
+{157}{}{낡은 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 함정이 있습니다.}
 
-{158}{}{You see an old door with a lock (which can be picked with
- lockpicks) and a cut wire in the doorframe.}
-{159}{}{You see an old door with a lock on it and a severed wire
- in the doorframe.}
-{160}{}{You see an old door with no apparent locking device and
- a severed wire in the doorframe.}
-{161}{}{You see an old door with an old, rusty lock and a cut
- wire in the doorframe.}
+{158}{}{낡은 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
+{159}{}{낡은 문이 보입니다. 자물쇠가 달려 있습니다. 문틀에 끊어진 전선이 있습니다.}
+{160}{}{낡은 문이 보입니다. 잠금장치는 보이지 않습니다. 문틀에 끊어진 전선이 있습니다.}
+{161}{}{낡은 문이 보입니다. 낡고 녹슨 자물쇠가 달려 있습니다. 문틀에 잘린 전선이 있습니다.}
 
-{162}{}{You see an old door with a lock (which can be picked with
- lockpicks).}
+{162}{}{낡은 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다.}
 {163}{}{자물쇠가 달린 오래된 문이 보인다.}
 {164}{}{잠금 장치가 보이지 않는 오래된 문이 보인다.}
 {165}{}{오래되고 녹슨 자물쇠가 달린 오래된 문이 보인다.}
@@ -248,8 +191,7 @@
 
 # Player uses an item on the door
 {176}{}{당신은 문의 잠금장치를 부수고 열었습니다.}
-{177}{}{You strain your back while trying to bust the lock and
- take a point of damage.}
+{177}{}{자물쇠를 부수려다 허리를 삐끗해 1포인트의 피해를 입었습니다.}
 
 # The following set of lines is to be translated as:
 # You strain your back while trying to bust the lock and
@@ -263,8 +205,7 @@
 # NPC uses an item on the door
 # The following lines are prepended by the NPC's name
 {181}{}{(이)가 문의 잠금장치를 부수고 열었습니다.}
-{182}{}{ strains his back while trying to bust the lock and takes
- a point of damage.}
+{182}{}{자물쇠를 부수려다 허리를 삐끗해 1포인트의 피해를 입습니다.}
 
 # The following line set of lines is to be translated as:
 # NPC strains his back while trying to bust the lock and
@@ -274,8 +215,7 @@
 {184}{}{포인트의 피해.}
 
 {185}{}{(은)는 잠금장치를 부수기에 너무 약합니다.}
-{186}{}{ strains her back while trying to bust the lock and takes
- a point of damage.}
+{186}{}{자물쇠를 부수려다 허리를 삐끗해 1포인트의 피해를 입습니다.}
 
 # The following line set of lines is to be translated as:
 # NPC strains her back while trying to bust the lock and
@@ -342,12 +282,9 @@
 # IT MOST LIKELY IS BEING USED BY A DOOR SCRIPT SOMEWHERE)
 {400}{}{문의 잠금을 해제했습니다.}
 
-{414}{}{You see a sturdy door with a lock (which can be picked with
- lockpicks), which you may be able to pry open.}
-{415}{}{You see a sturdy door with a lock on it, which you may be
- able to pry open.}
-{416}{}{You see a sturdy door with no apparent locking device,
- which you may be able to pry open.}
+{414}{}{튼튼한 문이 보입니다. 락픽으로 딸 수 있는 자물쇠가 달려 있습니다. 억지로 열 수 있을 것 같습니다.}
+{415}{}{튼튼한 문이 보입니다. 자물쇠가 달려 있습니다. 억지로 열 수 있을 것 같습니다.}
+{416}{}{튼튼한 문이 보입니다. 잠금장치는 보이지 않습니다. 억지로 열 수 있을 것 같습니다.}
 {417}{}{억지로 열 수도 있을 것 같은 튼튼한 문이 보입니다.}
 
 {500}{}{이 문은 너무 무거워서 억지로 열 수 없습니다.}

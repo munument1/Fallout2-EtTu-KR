@@ -59,8 +59,7 @@
 {208}{}{보안 정보}
 {209}{}{리서치 정보}
 {210}{}{전원 제어}
-{211}{}{West Tech Research Facility:                                             Founded in 2002 as a private contractor for the United States government, the company initially consisted of two divisions - 
-the Advanced Weapons Research and the Biomedical Sciences divisions.}
+{211}{}{웨스트텍 연구 시설: 2002년 미국 정부의 민간 계약업체로 설립된 이 회사는 처음에 첨단 무기 연구부와 생의학 연구부, 두 부서로 구성되어 있었다.}
 {241}{}{2069년, 웨스트 텍은 미국 정부의 단일 최대 계약업체였으며, 가장 큰 계약 건은 파워드 인팬트리 아머 모델 T-51b였습니다.}
 {242}{}{2076년 NBC의 범면역 비리온 프로젝트가 비약적으로 진전되자, 국제적 첩보 활동을 우려한 미국 국방부는,}
 {243}{}{프로젝트의 보안 및 감독을 위해 현장에 팀을 파견했습니다. 이 프로젝트는 이제 FEV(강제 진화 바이러스) 프로젝트로 명명되었습니다.}

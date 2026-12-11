@@ -1,5 +1,4 @@
-{100}{}{You see a raised plate. It looks to be part of a
- trap.}
+{100}{}{바닥에서 솟아 있는 판이 보입니다. 함정의 일부로 보입니다.}
 
 # NPC name prepends this line
 {101}{}{ sees a raised plate. It looks to be part of a

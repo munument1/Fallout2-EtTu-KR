@@ -176,7 +176,7 @@
 {275}{Ara_73}{그건 세스에게 가서 물어보게나. 그가 나보다 더 많이 알고 있을거라네.}
 {276}{}{}
 {277}{}{신뢰할 수 없는 외지인에게 쓸 시간은 없네.}
-{278}{}{Aradesh is furious and refuses to talk to you any more.}	# Line 278 was previously in GENCHAT, Line 170
+{278}{}{아라데쉬는 몹시 분노해 더 이상 당신과 이야기하려 하지 않습니다.}	# Line 278 was previously in GENCHAT, Line 170
 
 # Tell Me About generic responses
 {980}{Ara_64}{모르겠군.}

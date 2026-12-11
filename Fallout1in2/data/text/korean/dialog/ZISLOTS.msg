@@ -25,10 +25,8 @@
 # slot machine first play message
 {200}{}{(Your hand quivers as you reach for your coins. The machine continues to whisper at you.) *Come on, sugar...that's
  it...come on now...don't tease...*}
-{201}{}{You see a slot machine. Its shiny frame and golden handle gleam seductively beneath the lights. Its coin slot
- beckons you, and you feel your face flush with anticipation.}
-{202}{}{(Your hand quivers as you reach for your coins. The machine continues to whisper at you.) *Come on, honey...that's
- it...grab the handle...grip it firmly...come on now...*}
+{201}{}{슬롯머신이 보입니다. 반짝이는 틀과 금빛 손잡이가 조명 아래서 유혹하듯 빛납니다. 동전 투입구가 손짓하고, 기대감에 얼굴이 달아오르는 것이 느껴집니다.}
+{202}{}{(동전을 집으려는 손이 떨립니다. 기계는 계속 속삭입니다.) *어서, 자기야... 그래, 그렇지... 손잡이를 잡아... 꽉 쥐어... 자, 어서...*}
 
 # insert coin messages
 {250}{}{삽입:}
@@ -217,6 +215,5 @@
 {4000}{}{누군가 기계를 막고 있는 것 같습니다.}
 
 {5000}{}{기계에 저주를 걸어 모든 돈을 뱉어내게 합니다.}
-{5001}{}{The machine appears to freeze and then you hear a faint rumble as an avalanche of coins begin to fall from the
- dispenser.}
+{5001}{}{기계가 멈춘 듯하더니 희미한 진동음과 함께 배출구에서 동전이 폭포처럼 쏟아지기 시작합니다.}
 {5002}{}{[돈을 챙겨서 떠난다.]}

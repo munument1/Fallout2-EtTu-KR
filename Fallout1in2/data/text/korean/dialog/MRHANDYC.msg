@@ -68,12 +68,12 @@
 
 # Primary party dialog
 {1000}{}{462호 유닛, 대기 중입니다.}
-{1001}{}{It is } # Show current time
+{1001}{}{그것은} # Show current time
 	{1014}{}{You should perform maintenance on yourself now.}
-	{1015}{}{We need to talk about what you can do.}
-	{1020}{}{Let's talk about our formation.}
-	{1030}{}{Okay, thanks.}
-	{1040}{}{Follow me, I need your help again.}
+	{1015}{}{귀하가 할 수 있는 일에 대해 이야기해야 합니다.}
+	{1020}{}{대형에 대해 이야기합시다.}
+	{1030}{}{알겠습니다, 감사합니다.}
+	{1040}{}{따라오세요, 다시 도움이 필요합니다.}
 	{1050}{}{[Done]}
 	{1060}{}{Nevermind.}
 
@@ -103,7 +103,7 @@
 {2000}{}{거부합니다. [클릭] 효과적인 그룹 관리 능력이 초과되었습니다. [클릭] 대기 상태를 유지합니다.}
 {2001}{}{새 작업... [클릭] 확인되었습니다. 462호 유닛이 대기 상태에서 복귀합니다.}
 {2002}{}{[클릭] 알겠습니다! 재귀 작업이 생성되었습니다. 입력을 종료합니다.}
-	{2010}{}{Oh yeah, whatever then.}
+	{2010}{}{아, 그렇군요, 그럼 됐습니다.}
 
 # Fo1in2
 {3500}{}{[클릭] 유지보수 상태: 손상됨. 추가 수리가 필요합니다.}

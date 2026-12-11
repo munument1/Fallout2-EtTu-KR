@@ -3,12 +3,7 @@
 {102}{}{이거하난 확실히하죠; 당신은 제 친구와 상사를 쐈습니다, 그리고 저한테 와서 발을 건다고요? 엿이나 까잡수시죠?!}
 {103}{}{문은 저기 있어요. 나갈때 부딪히지 않게 조심하길.}
 {104}{}{안녕하세요 도둑 길드에 오신걸 환영합니다. 비밀로 해주시면 들여보내 드리지요.}
-{105}{}{Welcome to the Thieves' Circle. I'm Jasmine. I'm here to help make your infiltration of the 
-Daren Hightower estate as painless as possible. Hightower's estate is located in the Heights. It has a 
-minimum of two guards on duty at all times. The necklace is probably in a strongbox, which often have 
-some minor traps, so be careful. Here are some lockpicks and a couple of flares to make your job a little 
-easier... and a bottle of Nuka-Cola. Try not to kill Mr. Hightower. He's one of our 'favorite' people. You 
-got all that?}
+{105}{}{도둑 서클에 온 걸 환영합니다. 전 재스민이고, 대런 하이타워 저택 침투가 최대한 수월하도록 돕는 게 제 일이에요. 하이타워의 저택은 하이츠에 있고, 항상 경비가 최소 두 명은 서 있어요. 목걸이는 아마 금고에 있을 텐데, 금고엔 자잘한 함정이 있는 경우가 많으니 조심하세요. 일이 좀 쉬워지게 락픽 몇 개랑 조명탄 두어 개를 드릴게요... 그리고 누카콜라 한 병도요. 하이타워 씨는 가급적 죽이지 마세요. 우리가 '아끼는' 사람 중 하나거든요. 다 이해했죠?}
 {106}{}{'가장 좋아하는'이라뇨?}
 {107}{}{락픽과 조명탄? 그게 전부인가요?}
 {108}{}{누카콜라?}
@@ -23,8 +18,7 @@ got all that?}
 {119}{}{잘했습니다. 보상은 여깄습니다.  [재스민이 당신에게 3000 캡을 건내줍니다]}
 {121}{}{아 이것도 가져가세요, 나중에 잡히게 되면 분명 쓸모가 있을거예요.}
 {122}{}{또 뵙는군요.}
-{123}{}{Well, he's been our benefactor on many occasions. If you kill him, someone smarter may take his place. 
-We wouldn't like that.}
+{123}{}{글쎄요, 그분은 여러 번 우리 후원자가 돼 주셨어요. 그분을 죽이면 더 영리한 누군가가 그 자리를 차지할 수 있는데, 우린 그게 싫어요.}
 {124}{}{풋! 진짜 도둑은 자신의 재치 속에 살고 있는거예요. 우리는 관대합니다. 그럼 이만 떠나주시죠.}
 {125}{}{그들은 우리의 기업 후원자예요. 록슬리가 목이 말랐을 때 그들이 우리에게 수십 병을 '기부'했죠. 우리를 돕다니 정말 친절하네요.}
 {126}{}{마음에 들지않는 태도군요. 뭐 좋아요 완벽한 사람은 없으니깐요.}

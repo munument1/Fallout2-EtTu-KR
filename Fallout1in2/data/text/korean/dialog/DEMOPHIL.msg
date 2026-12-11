@@ -2,12 +2,10 @@
 {101}{}{필이 보입니다.}
 {102}{}{저건 내 개가 아니야!}
 {103}{}{그래! 저 동물을 쏴버려!}
-{104}{}{I wouldn't trust that beast, if I was you.
- That thing is a killer.}
+{104}{}{내가 당신이라면 저 짐승은 믿지 않겠소. 저놈은 살인마요.}
 {105}{}{이봐요,}
 {106}{}{이봐요,}
-{107}{}{ I would be really happy if you were to get rid of
- that damn dog.}
+{107}{}{저 빌어먹을 개를 치워 준다면 정말 기쁘겠소.}
 {108}{}{왜지?}
 {109}{}{싫어, 난 중요한 일이 아니면 하지 않아.}
 {110}{}{저건 어디서 온거지?}
@@ -16,26 +14,15 @@
 {113}{}{내가 집으로 못 들어가게 막는다오. 그게 이유요.}
 {114}{}{알겠어.}
 {115}{}{네 개가 아닌건가?}
-{116}{}{It was the 'pet' of a traveller. When the traveller died, this
- damn dog just plopped its furry ass down on my doorstep
- and wouldn't leave. It's been there for days.}
+{116}{}{어떤 여행자의 '애완동물'이었소. 여행자가 죽자 이 빌어먹을 개가 우리 집 문간에 털북숭이 엉덩이를 깔고 앉아 떠나질 않소. 며칠째 저러고 있소.}
 {117}{}{저런.}
 {118}{}{그 여행자는 누구지?}
 {119}{}{그 여행자는 어떻게 생겼지?}
-{120}{}{I don't know. Some guy. He came from the east, he said.
- Like anyone could get past the deadlands to the east.
- He ran afoul of Gizmo, trying to interfere with Gizmo's
- business.}
-{121}{}{So, Gizmo had a couple of boys beat him up and throw him from
- the casino roof. The traveller broke his damnfool neck and
- died. The dog was pissed.}
+{120}{}{모르겠소. 웬 사내였는데, 동쪽에서 왔다고 했소. 동쪽 죽음의 땅을 누가 건너올 수 있겠냐만. 기즈모의 사업을 방해하려다 그자와 틀어졌소.}
+{121}{}{그래서 기즈모가 부하 몇을 시켜 그를 두들겨 패고 카지노 옥상에서 던져 버렸소. 그 여행자는 멍청하게도 목이 부러져 죽었고, 개는 화가 났소.}
 {122}{}{그 여행자는 어떻게 생겼지?}
-{123}{}{Oh, the guy was tall, dark-haired with a little graying
- around the edges. He was dressed all in black leather,
- like that's a good idea in the desert, and carried
- a shotgun.}
-{124}{}{He had some funny accent. The dog was his constant companion,
- followed him everywhere.}
+{123}{}{아, 키가 크고 검은 머리에 가장자리가 좀 희끗희끗했소. 사막에서 좋을 리 없는데도 온통 검은 가죽옷을 입고 샷건을 들고 다녔소.}
+{124}{}{이상한 억양을 쓰더군. 개는 늘 그 곁을 지키며 어디든 따라다녔소.}
 {125}{}{정보 고맙군.}
 {126}{}{난 그 개가 싫어.}
 {127}{}{도와줘서 고맙소.}
