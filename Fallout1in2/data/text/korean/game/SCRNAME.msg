@@ -350,7 +350,7 @@
 {450}{}{홀로디스크}                                       #  CodeDisk
 {451}{}{도박꾼}                                        #  GenGambl
 {452}{}{필}                                           #  Phil
-{453}{}{도그미트}                                        #  Junkdog
+{453}{}{도그밋}                                        #  Junkdog
 {454}{}{슬롯머신}                                   #  ChepSlot
 {455}{}{슬롯머신}                                   #  GoodSlot
 {456}{}{블랙잭 테이블}                                #  LowJack
@@ -398,7 +398,7 @@
 {498}{}{찬양자}                                        #  Chanter
 {499}{}{프랜시스 수녀}                                 #  Francis
 {500}{}{우 박사}                                         #  DocWu.int
-{501}{}{루거}                                         #  Rutger
+{501}{}{룻거}                                         #  Rutger
 {502}{}{프랙스}                                          #  Phrax
 {503}{}{발전기}                                      #  DemoGen
 {504}{}{크립트 단원}                                   #  DemoCryp
@@ -433,7 +433,7 @@
 {533}{}{슈퍼 뮤턴트 보초}                            #  GenSupr
 {534}{}{크루퍼}                                        #  Krupper
 {535}{}{반 하겐}                                      #  Vanhag
-{536}{}{바스케스}                                        #  Vasquez
+{536}{}{바스케즈}                                        #  Vasquez
 {537}{}{정크타운 정찰병}                                 #  JnkScout
 {538}{}{정크타운 주민}                               #  PeasantC
 {539}{}{레이더}                                         #  GenRaid2
@@ -477,10 +477,10 @@
 {577}{}{글로우}                                       #  Glowent.int
 {578}{}{글로우}                                       #  GlowMap1.int
 {579}{}{글로우}                                       #  GlowMap2.int
-{580}{}{LA 보니야드}                                  #  LAAdytum.int
-{581}{}{LA 보니야드}                                  #  LABlades.int
-{582}{}{LA 보니야드}                                  #  LAGunRun.int
-{583}{}{LA 보니야드}                                  #  LARipper.int
+{580}{}{LA 본야드}                                  #  LAAdytum.int
+{581}{}{LA 본야드}                                  #  LABlades.int
+{582}{}{LA 본야드}                                  #  LAGunRun.int
+{583}{}{LA 본야드}                                  #  LARipper.int
 {584}{}{허브}                                        #  HubEnt.int
 {585}{}{허브}                                        #  HubDwnTn.int
 {586}{}{허브}                                        #  HubHeigt.int
@@ -497,7 +497,7 @@
 {597}{}{서프}                                           #  Surf.int
 {598}{}{문}                                           #  ChocDoor.int
 {599}{}{데인}                                           #  Dane.int
-{600}{}{조너선}                                       #  Jonathan.int
+{600}{}{조나단}                                       #  Jonathan.int
 {601}{}{브라더후드 견습생}                            #  Student.int
 {602}{}{대성당의 아이들}                      #  Cath2MV.int
 {603}{}{보안 문}                                    #  Glo4Supl.int
@@ -563,7 +563,7 @@
 {663}{}{댄의 아내}                                     #  danwife.int
 {664}{}{허브 주민}                                        #  deadguy.int
 {665}{}{데커의 경호원}                                 #  deckgrd.int
-{666}{}{데메트리}                                        #  demetre.int
+{666}{}{드미트리}                                        #  demetre.int
 {667}{}{프라이 부보안관}                                     #  fry.int
 {668}{}{문}                                           #  jondoor.int    ; Adytum - Door to Jon Zimmerman's room
 {669}{}{매우 튼튼한 보안 문}                               #  elecdoor.int
@@ -620,7 +620,7 @@
 {720}{}{브라더후드 교관}                            #  Spar.int
 {721}{}{QA Cheat}                                       #  Cheater.int
 {722}{}{이조}                                            #  Izo.int
-{723}{}{카트야}                                          #  Katja.int
+{723}{}{카차}                                          #  Katja.int
 {724}{}{맨홀}                                        #  Ady2Stor.int
 {725}{}{사다리}                                         #  Stor2Ady.int
 {726}{}{사다리}                                         #  FolDn2Up.int
@@ -630,7 +630,7 @@
 {730}{}{매우 튼튼한 보안 문}                               #  HDtVault.int
 {731}{}{미스터 핸디}                                      #  MrHandyC.int
 {732}{}{브라더후드 견습생}                            #  Student.int
-{733}{}{토머스}                                         #  Thomas.int
+{733}{}{토마스}                                         #  Thomas.int
 {734}{}{Modify Reaction}                                #  ModReact.int
 {735}{}{맨홀}                                        #  Ady2Farm.int
 {736}{}{사다리}                                         #  Farm2Ady.int
@@ -668,7 +668,7 @@
 {768}{}{이스마크}                                         #  Ismarc.int
 {769}{}{당신에게 화남}                                   #  Enemy.int
 {770}{}{알렉스}                                           #  Alex.int
-{771}{}{기디언}                                         #  Gideon.int
+{771}{}{기드온}                                         #  Gideon.int
 {772}{}{예레미야}                                       #  Jerem.int
 {773}{}{슈퍼 뮤턴트 경비}                             #  AirGrd.int
 {774}{}{슈퍼 뮤턴트 경비}                             #  AirGrd2.int
@@ -682,7 +682,7 @@
 {782}{}{죄수}                                       #  MLPrison.int
 {783}{}{죄수}                                       #  GenPris.int
 {784}{}{컴퓨터}                                       #  PrisCon.int
-{785}{}{토머스}                                         #  thomas2.int
+{785}{}{토마스}                                         #  thomas2.int
 {786}{}{마스터의 애완동물}                                   #  Monster.int
 {787}{}{컴퓨터}                                       #  PsyCon.int
 {788}{}{레이}                                            #  Ray.int
@@ -914,7 +914,7 @@
 {1014}{}{프라이 부보안관}                                    #  FryStub.int
 {1015}{}{뮤턴트 경비}                                  #  NukeGrd.int
 {1016}{}{마스터의 병사}                              #  Hord.int
-{1017}{}{두건}                                         #  Dugan.int
+{1017}{}{듀간}                                         #  Dugan.int
 {1018}{}{맥레이}                                        #  MacRae.int
 {1019}{}{크림슨 캐러밴 경비}                         #  CCGuard1.int
 {1020}{}{크림슨 캐러밴 경비}                         #  CCGuard2.int
@@ -936,7 +936,7 @@
 {1036}{}{파워 아머}                                   #  Armor.int
 {1037}{}{금고}                                       #  MitchBox.int
 {1038}{}{레이더}                                        #  FarmRaid.int
-{1039}{}{마시아}                                        #  Mathia.int
+{1039}{}{마디아}                                        #  Mathia.int
 {1040}{}{바닥}                                         #  JTile.int
 {1041}{}{브라민}                                       #  Stampede.int
 {1042}{}{브라더후드 장로}                             #  HighEld.int

@@ -4,7 +4,7 @@
 # on anything that you give her to work with.
 
 {100}{}{묵시록 추종자의 정찰병 히스가 보이나?}
-{101}{}{여기서 무엇을 하고 있나요?}
+{101}{}{여기서 뭐 하고 있어?}
 {102}{}{이거!}
 # moronic line for This
 
@@ -22,7 +22,7 @@
 {112}{}{고마워, 하지만 남자친구 있으니까. 슬슬 떠나줬으면 하는데.}
 # "I am already spoken for" == "i am already dating someone else"
 
-{113}{}{네, 그 스파이요. 성가신 해충에 대해선 들었습니다. 정말 잡고 싶네요.}
+{113}{}{그래, 그 스파이. 성가신 해충 얘긴 들었어. 정말 잡고 싶어.}
 # Spy is considered male
 
 {114}{}{스파이는 여자라는데?.}
@@ -60,7 +60,7 @@
 {130}{}{그렇게 생각한다니 정말 유감이군. 내가 스파이라고 의심받는 건 참을 수 없어. 널 해임하겠어.}
 # Spy is female. "I will remove you from service" == "i am going to have to kill you now"
 
-{131}{}{그는 밤중에 아이들에게 접근할 수 있습니다. 보초 서는 걸 본 사람도 없고요. 그게 틀림없습니다.}
+{131}{}{그 사람은 밤중에 아이들한테 접근할 수 있어. 보초 서는 걸 본 사람도 없고. 그 사람이 틀림없어.}
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
 # consider Male.
@@ -127,7 +127,7 @@
 
 {156}{}{혹시 그가 맞을지도 몰라.}
 {157}{}{왜 그가 그렇게 생각하지?}
-{158}{}{전 새로 온 정찰대원이니까요. 여기 온 지 1년 정도 됐고, 문제는 5개월 전쯤부터 시작됐죠.}
+{158}{}{난 새로 온 정찰대원이니까. 여기 온 지 1년 정도 됐고, 문제는 5개월쯤 전부터 시작됐지.}
 # scout is female
 
 {159}{}{내 생각이지만 네일의 말이 맞을지도 몰라}
@@ -159,4 +159,4 @@
 {177}{}{가버려! 내 휴식을 방해하지마!}
 
 # new:
-{200}{}{지금은 새로운 정보가 없어요.}
+{200}{}{지금은 새로운 정보가 없어.}
