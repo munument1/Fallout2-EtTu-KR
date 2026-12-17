@@ -1,0 +1,5051 @@
+[
+ {
+  "file": "game/combatai.msg",
+  "id": "1005",
+  "old": "그 정도 때렸으면 됐잖아",
+  "new": "난 이 정도면 됐어",
+  "kind": "오역",
+  "note": "\"이제 그만하겠다\"는 뜻인데 때린 쪽에 하는 말로 옮김",
+  "en": "That's enough for me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1008",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1025",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "원문은 \"그게 네 마지막 실수였다\"",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1111",
+  "old": "이놈들을 모두 땅속에 묻어버리자!",
+  "new": "이 머저리를 땅에 묻어버리자!",
+  "kind": "오역",
+  "note": "대상이 단수(this loser)",
+  "en": "Let's bury this loser!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1115",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\" (조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1123",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1125",
+  "old": "다음엔 더 위쪽을 조준해 보라고",
+  "new": "다음엔 조준이라도 좀 해보라고",
+  "kind": "오역",
+  "note": "\"더 위쪽\"은 원문에 없음",
+  "en": "Try aiming next time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1132",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm is not stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1135",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm is not stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1143",
+  "old": "다친 부분이 멈추질 않아!",
+  "new": "이 정도 상처로는 날 못 막아!",
+  "kind": "오역",
+  "note": "원문: 그런 상처로는 날 못 멈춘다",
+  "en": "That kind of wound will not stop me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1145",
+  "old": "다친 부분이 멈추질 않아!",
+  "new": "이 정도 상처로는 날 못 막아!",
+  "kind": "오역",
+  "note": "원문: 그런 상처로는 날 못 멈춘다",
+  "en": "That kind of wound will not stop me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1204",
+  "old": "이렇게 추한 꼴을 보여줄 순 없지!",
+  "new": "이걸로 끝난 줄 알지 마!",
+  "kind": "오역",
+  "note": "You ain't seen the last of me",
+  "en": "You ain't seen the last of me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1223",
+  "old": "내 웃음을 보는 것도 마지막이야",
+  "new": "네가 마지막으로 보게 될 건 내 웃는 얼굴이다",
+  "kind": "오역",
+  "note": "주어·의미가 바뀜",
+  "en": "The last thing you'll see is my grinnin' face"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1226",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1236",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm ain't stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1239",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm ain't stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1241",
+  "old": "내 몸에 총알로 흠집내는 건 이걸로 끝이다",
+  "new": "공짜로 맞아주는 건 이번 한 번뿐이다",
+  "kind": "오역",
+  "note": "\"총알로\"는 원문에 없음(근접 공격에도 나옴)",
+  "en": "That was your one free shot"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1253",
+  "old": "으으으! 저런 행동은 좀 배워야 해...",
+  "new": "으으! 저 기술은 좀 배워둬야겠는데...",
+  "kind": "직역",
+  "note": "\"저런 행동\"은 어색",
+  "en": "Ooo! I gotta learn that move..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1300",
+  "old": "남들이 날 뭐라고 부르는지 들어본 적 있나?",
+  "new": "누가 내 이름 불렀어?",
+  "kind": "오역",
+  "note": "원문: 누가 내 이름 부르는 거 들었어?",
+  "en": "Did you hear someone call my name?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1308",
+  "old": "너한테 갈때까지 좀 기다려봐...",
+  "new": "잡히기만 해봐라...",
+  "kind": "오역",
+  "note": "Wait til I get you = 잡히기만 해봐",
+  "en": "Wait til I get you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1315",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1318",
+  "old": "오늘 한 일을 후회하지 않을 거다?",
+  "new": "나 이거 후회하게 되는 건 아니겠지?",
+  "kind": "오역",
+  "note": "의미가 비문으로 틀어짐",
+  "en": "I'm not going to regret this, am I?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1328",
+  "old": "머리는 쏘지 마!",
+  "new": "내 머리 스타일 망가진다!",
+  "kind": "오역",
+  "note": "hair = 머리카락(헤어스타일)",
+  "en": "Watch the hair!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1340",
+  "old": "방금 저지른 짓을 후회하게 될 거다. 내가 그렇게 만들어주지",
+  "new": "그거 후회하게 될걸. 난 벌써 후회 중이거든",
+  "kind": "오역",
+  "note": "I sure did = 나도 후회했다(맞은 자신)",
+  "en": "You may regret doing that, I sure did"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1343",
+  "old": "이 개자식",
+  "new": "너 진짜 못됐다",
+  "kind": "말투",
+  "note": "겁 많은 코믹 인물인데 욕설로 옮김",
+  "en": "You're not very nice"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1348",
+  "old": "아악! 이런 나쁜 새끼!",
+  "new": "아악! 너 진짜 못됐어!",
+  "kind": "말투",
+  "note": "You're mean! 를 욕설로 옮김",
+  "en": "Ow! You're mean!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1433",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1436",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1501",
+  "old": "알아서 떠날 거야!",
+  "new": "난 간다!",
+  "kind": "직역",
+  "note": "I'm gone",
+  "en": "I'm gone!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1514",
+  "old": "그냥 낮잠 자는 거라 생각해!",
+  "new": "땅속에서 영원히 낮잠 자게 해주마!",
+  "kind": "오역",
+  "note": "dirt nap = 죽음",
+  "en": "You're taking a dirt nap!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1523",
+  "old": "아하! 내가 그리웠나?",
+  "new": "어이쿠! 날 놓쳤나 보지?",
+  "kind": "오역",
+  "note": "miss = 빗맞힘(말장난)",
+  "en": "Aw! Did you miss me?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1533",
+  "old": "아악... 이 빌어먹을 놈이...",
+  "new": "아악... 팔이 제대로 무장해제됐군...",
+  "kind": "오역",
+  "note": "disarming 말장난 살림",
+  "en": "Ow... you're very disarming..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1537",
+  "old": "잘 생각하는 게 좋을 거다.",
+  "new": "꽤 잘난 줄 아나 보지",
+  "kind": "오역",
+  "note": "원문: 네가 꽤 잘난 줄 아는구나",
+  "en": "You must think you're pretty good"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1541",
+  "old": "나중에 머리가 차게 되면 너도 나처럼 될 거야",
+  "new": "너도 크면 나처럼 잘하고 싶겠지",
+  "kind": "직역",
+  "note": "\"머리가 차게 되면\" 어색",
+  "en": "When you grow up, I bet you want to be good as me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1542",
+  "old": "아프긴 해도 니 얼굴보단 덜 아파보여!",
+  "new": "그래도 네 얼굴만큼 흉하진 않네!",
+  "kind": "오역",
+  "note": "원문: 적어도 네 얼굴만큼 흉하진 않았다",
+  "en": "At least that wasn't as ugly as your face!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1546",
+  "old": "어차피 무릎 굽히지 않아도 죽일 수 있어",
+  "new": "어차피 무릎 따윈 필요 없었어",
+  "kind": "오역",
+  "note": "원문: 어차피 그 무릎은 필요 없었다",
+  "en": "Didn't need that knee anyway"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1549",
+  "old": "어차피 무릎 굽히지 않아도 죽일 수 있어",
+  "new": "어차피 무릎 따윈 필요 없었어",
+  "kind": "오역",
+  "note": "원문: 어차피 그 무릎은 필요 없었다",
+  "en": "Didn't need that knee anyway"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1608",
+  "old": "적어도 싸움 하나는 끝내주지!",
+  "new": "드디어 싸움에서 내 실력을 증명할 수 있겠군!",
+  "kind": "오역",
+  "note": "원문: 이제 전투에서 실력을 증명하겠다",
+  "en": "Now I can prove myself in battle!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1615",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1616",
+  "old": "죽어라, 이 강도놈아!",
+  "new": "죽어라, 이 레이더 놈아!",
+  "kind": "용어",
+  "note": "raider = 레이더",
+  "en": "Die, you raider freak!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1625",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1708",
+  "old": "이제 도망도 못 칠 거다",
+  "new": "여기서 그런 짓 하고 무사할 줄 알아!",
+  "kind": "오역",
+  "note": "도망 이야기가 아님",
+  "en": "You ain't getting away with that here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1715",
+  "old": "내 힘을 그렇게 원하니 한번 보여주지!",
+  "new": "벌집으로 만들어주마!",
+  "kind": "오역",
+  "note": "open up on = 사격을 퍼붓다",
+  "en": "I'm gonna open up on you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1718",
+  "old": "제대로 맞은 것 같군, 앙?",
+  "new": "네가 뭐라도 되는 줄 아냐, 앙?",
+  "kind": "오역",
+  "note": "hot shot = 잘난 놈",
+  "en": "Think you some kinda of hot shot, huh?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1720",
+  "old": "도망치고 싶은 마음이 들지 않나?",
+  "new": "이러고도 무사할 줄 알았냐?",
+  "kind": "오역",
+  "note": "get away with = 무사히 넘어가다",
+  "en": "Did you expect to get away with this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1725",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1726",
+  "old": "나를 맞출 수 있다는 기대도 안한 거냐?",
+  "new": "설마 날 맞힐 줄 알았던 건 아니지?",
+  "kind": "오역",
+  "note": "빗맞힌 상대 조롱",
+  "en": "You didn't expect to tag me, did you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1800",
+  "old": "죄송합니다!",
+  "new": "살려줘!",
+  "kind": "오역",
+  "note": "Mercy = 살려달라",
+  "en": "Mercy!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1805",
+  "old": "죄송합니다!",
+  "new": "살려줘!",
+  "kind": "오역",
+  "note": "Mercy = 살려달라",
+  "en": "Mercy!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1809",
+  "old": "다치지 않고 넘어가길",
+  "new": "어쩔 수 없이 내 몸을 지켜야겠군",
+  "kind": "오역",
+  "note": "원문: 나를 방어해야겠다",
+  "en": "I guess I have to defend myself"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1810",
+  "old": "다치지 않고 넘어가길",
+  "new": "어쩔 수 없이 내 몸을 지켜야겠군",
+  "kind": "오역",
+  "note": "원문: 나를 방어해야겠다",
+  "en": "I guess I have to defend myself"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1815",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1920",
+  "old": "네 그것 좀 열어보자...",
+  "new": "배를 좀 갈라볼까...",
+  "kind": "오역",
+  "note": "open you up = 배를 가르다",
+  "en": "Let's open you up a little..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1925",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "1951",
+  "old": "내 눈을 때리다니. 똑같이 해주마.",
+  "new": "앞이 안 보여. 이제야 좀 공평해졌군",
+  "kind": "오역",
+  "note": "원문: 이제 공평해졌다",
+  "en": "I can't see. That'll make this fair"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2006",
+  "old": "너한테 갈때까지 좀 기다려봐...",
+  "new": "잡히기만 해봐라...",
+  "kind": "오역",
+  "note": "Wait til I get you = 잡히기만 해봐",
+  "en": "Wait til I get you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2009",
+  "old": "이곳에서 널 환영하는 사람은 없이",
+  "new": "이곳에서 널 환영하는 사람은 없어",
+  "kind": "오타",
+  "note": "없이 → 없어",
+  "en": "You're not welcome here"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2028",
+  "old": "젠장 똑똑하군!",
+  "new": "젠장, 쓰라리네!",
+  "kind": "오역",
+  "note": "smarts = 따끔하다(똑똑하다 아님)",
+  "en": "Damn that smarts!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2100",
+  "old": "알아서 떠날 거야!",
+  "new": "난 간다!",
+  "kind": "직역",
+  "note": "I'm gone",
+  "en": "I'm gone!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2105",
+  "old": "평화롭게 해결할 방법이 있을 거야",
+  "new": "싸움질은 이제 그만해야겠어",
+  "kind": "오역",
+  "note": "도망 대사: 싸움에 끼는 걸 그만둬야겠다",
+  "en": "I gotta stop mixing it up"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2111",
+  "old": "상처입히고 싶지 않다",
+  "new": "나 다치는 일은 없었으면 좋겠는데",
+  "kind": "오역",
+  "note": "주어가 바뀜(내가 다치지 않길)",
+  "en": "Hope I don't get hurt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2116",
+  "old": "왜 이렇게 된 거지?",
+  "new": "왜 싸움을 건 거야?",
+  "kind": "오역",
+  "note": "원문: 왜 네가 시작했나",
+  "en": "Why did you start this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2119",
+  "old": "나쁜 생각은 없어",
+  "new": "너무 심하게 다치게 하진 않았으면 좋겠군",
+  "kind": "오역",
+  "note": "원문: 너를 너무 다치게 하지 않길",
+  "en": "Hope I don't hurt you too bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2127",
+  "old": "피도 눈물도 없는 놈",
+  "new": "너도 이 싸움 내키지 않잖아",
+  "kind": "오역",
+  "note": "Your heart isn't in this = 마음이 내키지 않다",
+  "en": "Your heart isn't in this"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2144",
+  "old": "눈이 시뻘개!",
+  "new": "피눈물이 나!",
+  "kind": "오역",
+  "note": "tears of blood",
+  "en": "I have tears of blood!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2151",
+  "old": "으으으! 죽이고 갈 수밖에 없겠군...",
+  "new": "으으으! 좀 누워야겠어...",
+  "kind": "오역",
+  "note": "원문: 누워야겠다",
+  "en": "Oooo! I need to lie down..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2203",
+  "old": "내 동료들이 넌 손봐줄 거야!",
+  "new": "내 동료들이 널 손봐줄 거야!",
+  "kind": "오타",
+  "note": "넌 → 널",
+  "en": "My friends will get you for me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2215",
+  "old": "불타는 죽음 앞에서 타죽어라!",
+  "new": "이제 불타 죽어라!",
+  "kind": "직역",
+  "note": "\"불타는 죽음 앞에서 타죽어라\" 중복·어색",
+  "en": "Now you die a Burning Death!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2254",
+  "old": "거길 싸봤자 하나도 안 아프지!",
+  "new": "거길 쏴봤자 하나도 안 아프지!",
+  "kind": "오타",
+  "note": "싸봤자 → 쏴봤자",
+  "en": "You cannot hurt me there!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2301",
+  "old": "마스터님이 끝까지 널 쫓아올 것이다!",
+  "new": "마스터님께서 이 일로 널 파멸시키실 것이다!",
+  "kind": "오역",
+  "note": "destroy = 파멸시키다",
+  "en": "The Master shall destroy you for this!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2307",
+  "old": "넌 기회를 다 날려버렸어. 그러니! 대가를 치뤄라!",
+  "new": "감히 윗분들을 화나게 했으니, 이제 대가를 치러라!",
+  "kind": "오역",
+  "note": "angered your betters; 치뤄라 오타",
+  "en": "You have angered your betters, now pay the price!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2308",
+  "old": "나는 거룩한 불꽃을 휘날리며 적들을 맞는다네!",
+  "new": "거룩한 불꽃을 휘두르며 적들을 치러 가노라!",
+  "kind": "오역",
+  "note": "I come for my enemies = 적을 치러 간다",
+  "en": "I come for my enemies, wielding Holy Flame!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2313",
+  "old": "신이나 인간들 중 아무도 구원하지 못해!",
+  "new": "이제 인간도 신도 널 구하지 못한다!",
+  "kind": "직역",
+  "note": "비문",
+  "en": "Neither man nor god can save you now!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2319",
+  "old": "관속으로 떨어져라!",
+  "new": "이제 죽음의 일격을 받아라!",
+  "kind": "오역",
+  "note": "원문: 죽음의 일격이 떨어진다",
+  "en": "Now falls the death blow!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2324",
+  "old": "그거 참 인간의 정신처럼 약하구나!",
+  "new": "네 공격은 네 정신만큼이나 나약하구나!",
+  "kind": "오역",
+  "note": "your spirit = 상대의 정신",
+  "en": "Your attack is as weak as your spirit!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2325",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2354",
+  "old": "뭐하는 지 모르겠군!",
+  "new": "한심한 수작이로군, 인간!",
+  "kind": "오역",
+  "note": "pathetic tactic",
+  "en": "What a pathetic tactic, human!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2400",
+  "old": "마스터! 왜 우릴 져버리십니까!",
+  "new": "마스터! 왜 저를 저버리십니까!",
+  "kind": "오타",
+  "note": "져버리다 → 저버리다, me",
+  "en": "Master! Why have you forsaken me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2414",
+  "old": "저 불꽃을 바라보라!",
+  "new": "거룩한 불꽃을 보라!",
+  "kind": "누락",
+  "note": "Holy 누락",
+  "en": "Behold the Holy Flame!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2423",
+  "old": "마스터님에게 기도하라, 넌 그분을 건드릴 수 없다!",
+  "new": "마스터님을 찬양하라, 넌 날 해칠 수 없다!",
+  "kind": "오역",
+  "note": "Praise / 해칠 대상은 나",
+  "en": "Praise the Master, you cannot harm me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2500",
+  "old": "왜 우릴 져버리십니까!",
+  "new": "왜 저를 저버리십니까!",
+  "kind": "오타",
+  "note": "져버리다 → 저버리다, me",
+  "en": "Why have you forsaken me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2505",
+  "old": "거룩한 불꽃아, 무사히 탈출하도록 안내해주렴!",
+  "new": "거룩한 불꽃이여, 무사히 달아나도록 인도해 주소서!",
+  "kind": "말투",
+  "note": "기도 말투로 맞춤",
+  "en": "Holy Flame, guide my escape!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2514",
+  "old": "저 불꽃을 바라보라!",
+  "new": "거룩한 불꽃을 보라!",
+  "kind": "누락",
+  "note": "Holy 누락",
+  "en": "Behold the Holy Flame!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2521",
+  "old": "이단자들을 거룩한 불꽃으로 불태워라!!",
+  "new": "거룩한 불꽃 속에 타올라라, 이단자여!",
+  "kind": "오역",
+  "note": "이단자에게 하는 말",
+  "en": "Burn in Holy Fire, heathen!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2523",
+  "old": "마스터님에게 기도하라, 넌 그분을 건드릴 수 없다!",
+  "new": "거룩한 불꽃을 찬양하라, 넌 날 해칠 수 없다!",
+  "kind": "오역",
+  "note": "주체가 거룩한 불꽃, 해칠 대상은 나",
+  "en": "Praise the Holy Flame, you cannot harm me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2539",
+  "old": "Oh, oh, 이거 아픈데!",
+  "new": "오, 오, 이거 아픈데!",
+  "kind": "누락",
+  "note": "영어 Oh 미번역",
+  "en": "Oh, oh, that hurt!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2551",
+  "old": "내 죄값으로 눈을 앗아갓도다!",
+  "new": "내 죄의 대가로 눈이 멀었도다!",
+  "kind": "오타",
+  "note": "앗아갓도다 오타",
+  "en": "I have been blinded for my sins!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2601",
+  "old": "성당에서 널 주시할 것이다!",
+  "new": "성당 일은 성당이 알아서 하겠지!",
+  "kind": "오역",
+  "note": "도망 대사: 성당은 알아서 할 수 있다",
+  "en": "The Church can take care of itself!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2604",
+  "old": "또 다른 자가 널 잡으러 올 것이야",
+  "new": "딴 호구더러 너랑 붙으라고 해",
+  "kind": "오역",
+  "note": "도망 대사: 다른 호구가 상대할 것",
+  "en": "Some other patsy can take you on"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2607",
+  "old": "이 불량배들을 파묻어라!",
+  "new": "이 불량배를 파묻어라!",
+  "kind": "오역",
+  "note": "대상이 단수",
+  "en": "Let's bury this hoodlum!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2613",
+  "old": "완전히 으깨주지!",
+  "new": "이 미친놈아!",
+  "kind": "오역",
+  "note": "screwball = 괴짜·미친놈",
+  "en": "You screwball!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2616",
+  "old": "머리를 날려주지",
+  "new": "흠씬 두들겨 패주마.",
+  "kind": "오역",
+  "note": "smack around = 두들겨 패다",
+  "en": "I'm gonna smack you around."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2617",
+  "old": "머리를 날려주지",
+  "new": "흠씬 두들겨 패주마.",
+  "kind": "오역",
+  "note": "smack around = 두들겨 패다",
+  "en": "I'm gonna smack you around."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2620",
+  "old": "거룩한 불꽃에 입을 맞추게, 동지여!",
+  "new": "내 거룩한 불꽃 맛 좀 봐라, 친구!",
+  "kind": "말투",
+  "note": "불량한 경비 말투에 하게체 어색, pal = 친구",
+  "en": "Kiss my Holy Flame, pal!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2621",
+  "old": "거룩한 불꽃에 입을 맞추게, 동지여!",
+  "new": "내 거룩한 불꽃 맛 좀 봐라, 친구!",
+  "kind": "말투",
+  "note": "불량한 경비 말투에 하게체 어색, pal = 친구",
+  "en": "Kiss my Holy Flame, pal!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2714",
+  "old": "파멸을 애써 숨기고 있구나",
+  "new": "스스로 파멸을 자초했구나",
+  "kind": "오역",
+  "note": "sealed your destruction",
+  "en": "You have sealed your destruction"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2718",
+  "old": "모두 네놈 말고 불꽃을 기다린다! (불꽃을!)",
+  "new": "너를 기다리는 건 불꽃뿐이다! (불꽃!)",
+  "kind": "오역",
+  "note": "원문: 불꽃 말고는 아무것도 없다",
+  "en": "Nothing awaits you but the fire. Fire!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2719",
+  "old": "여기게 네 묘지가 될 것이다",
+  "new": "이것을 네 묘비명으로 삼아라",
+  "kind": "오역",
+  "note": "epitaph = 묘비명, 오타",
+  "en": "Let this be your epitaph"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2727",
+  "old": "네 행동은 여기에 어울리지 않아",
+  "new": "네 실력은 부족하다",
+  "kind": "오역",
+  "note": "performance is inadequate",
+  "en": "Your performance is inadequate"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2729",
+  "old": "불쾌한 고통이 계속된다",
+  "new": "불쾌한 고통이었다",
+  "kind": "오역",
+  "note": "원문 과거형",
+  "en": "That pain was unpleasant"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2730",
+  "old": "맞은 부분을 이대로 두면 안되겠어",
+  "new": "그 정도로는 날 무력화할 수 없다",
+  "kind": "오역",
+  "note": "incapacitate",
+  "en": "That will not incapacitate me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2733",
+  "old": "살짝 불쾌하군nt",
+  "new": "살짝 불쾌한 고통이었다",
+  "kind": "오타",
+  "note": "nt 찌꺼기",
+  "en": "That pain was slightly unpleasant"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2828",
+  "old": "오, 내 이쁜 얼굴이1",
+  "new": "오, 내 이쁜 얼굴이!",
+  "kind": "오타",
+  "note": "1 → !",
+  "en": "Oh, my pretty face"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2855",
+  "old": "으으으! 저런 행동은 좀 배워야 해...",
+  "new": "으으! 저 기술은 좀 배워둬야겠는데...",
+  "kind": "직역",
+  "note": "\"저런 행동\"은 어색",
+  "en": "Ooo! I gotta learn that move..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2903",
+  "old": "내 동료들이 넌 손봐줄 거야!",
+  "new": "내 동료들이 널 손봐줄 거야!",
+  "kind": "오타",
+  "note": "넌 → 널",
+  "en": "My friends will get you for me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2910",
+  "old": "비극의 주인공으로 만들어 주지",
+  "new": "고통에서 해방시켜 주마",
+  "kind": "오역",
+  "note": "put out of misery = 숨통을 끊어주다",
+  "en": "I shall put you out of your misery"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2924",
+  "old": "그거 참 인간의 정신처럼 약하구나!",
+  "new": "네 공격은 네 정신만큼이나 나약하구나!",
+  "kind": "오역",
+  "note": "your spirit = 상대의 정신",
+  "en": "Your attack is as weak as your spirit!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2925",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2926",
+  "old": "어리석은 날 쓰러트릴 수 있을까?",
+  "new": "어리석은 놈! 그러고도 날 이길 셈이냐?",
+  "kind": "오역",
+  "note": "비문, Fool 누락",
+  "en": "Fool! And you would beat me?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2937",
+  "old": "네크로폴리스가 망한 건 다 너 때문이야",
+  "new": "너 때문에 네크로폴리스가 고통받게 될 거다",
+  "kind": "오역",
+  "note": "시제(미래)",
+  "en": "Necropolis will suffer because of you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "2958",
+  "old": "뭐하는 지 모르겠군!",
+  "new": "한심한 수작이로군, 인간!",
+  "kind": "오역",
+  "note": "pathetic tactic",
+  "en": "What a pathetic tactic, human!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3019",
+  "old": "네 뼈는 쓰레기들 속에서 썩게 만들어주지!",
+  "new": "네 뼈는 황무지에서 하얗게 바래게 될 거다!",
+  "kind": "오역",
+  "note": "wastes = 황무지",
+  "en": "Your bones shall bleach in the wastes!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3025",
+  "old": "내 몸안에 흐르는 피가 너보다 더 강하다는 걸 나타내지!",
+  "new": "내 피가 네 피보다 강하다!",
+  "kind": "직역",
+  "note": "\"~는 걸 나타내지\" 어색",
+  "en": "My blood is stronger than yours!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3059",
+  "old": "으으으! 너도 우리처럼 똑같이 만들어 주마...",
+  "new": "으으으! 너를 난도질해 주마...",
+  "kind": "오역",
+  "note": "mutilate; \"우리처럼\"은 원문에 없음",
+  "en": "Ooo! I will mutilate you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3119",
+  "old": "네 뼈는 쓰레기들 속에서 썩게 만들어주지!",
+  "new": "네 뼈는 황무지에서 하얗게 바래게 될 거다!",
+  "kind": "오역",
+  "note": "wastes = 황무지",
+  "en": "Your bones shall bleach in the wastes!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3125",
+  "old": "내 몸안에 흐르는 피가 너보다 더 강하다는 걸 나타내지!",
+  "new": "내 피가 네 피보다 강하다!",
+  "kind": "직역",
+  "note": "\"~는 걸 나타내지\" 어색",
+  "en": "My blood is stronger than yours!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3138",
+  "old": "네 눈에 똑같이 갚아주마!",
+  "new": "그 대가로 네 눈알을 씹어먹어 주마!",
+  "kind": "오역",
+  "note": "feast on your eyes",
+  "en": "I will feast on your eyes for that!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3144",
+  "old": "뼈에 맞은 것 같아. 젠장! 똑같이 갚아주겠어! 공평하게!",
+  "new": "갈비뼈가 아프군. 곧 네 갈비뼈를 뽑아주마! 그래야 공평하지",
+  "kind": "오역",
+  "note": "remove yours(갈비뼈) 누락",
+  "en": "My ribs hurt. Soon I will remove yours! It's only fair"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3159",
+  "old": "으으으! 너도 우리처럼 똑같이 만들어 주마...",
+  "new": "으으으! 너를 난도질해 주마...",
+  "kind": "오역",
+  "note": "mutilate; \"우리처럼\"은 원문에 없음",
+  "en": "Ooo! I will mutilate you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3209",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3213",
+  "old": "이 공격 아픈 것 같나?",
+  "new": "제대로 아프게 해줄까?",
+  "kind": "오역",
+  "note": "put the big hurt on you",
+  "en": "I'm gonna put the big hurt on you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3225",
+  "old": "넌 죽일 수도 없고 마을을 넘볼 수도 없다",
+  "new": "셰이디 샌즈는 누구한테도 순순히 굴복하지 않아!",
+  "kind": "오역",
+  "note": "원문: 마을은 누구에게도 굴복하지 않는다",
+  "en": "Shady Sands don't roll over and die for no one"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3227",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3303",
+  "old": "나중을 기약하자. 그러면 되겠지.",
+  "new": "나중에 보자. 아마도.",
+  "kind": "오역",
+  "note": "Later. Maybe.",
+  "en": "Later. Maybe."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3307",
+  "old": "지금 몇시지?",
+  "new": "이번엔 또 뭐야?",
+  "kind": "오역",
+  "note": "What is it this time",
+  "en": "What is it this time?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3308",
+  "old": "이걸로 끝장내주지...",
+  "new": "내가 처리하지...",
+  "kind": "오역",
+  "note": "I'll deal with this",
+  "en": "I'll deal with this..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3309",
+  "old": "더 이상 참고 있으면 안되겠다!",
+  "new": "또 방해꾼이야!",
+  "kind": "오역",
+  "note": "Not another interruption",
+  "en": "Not another interruption!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3327",
+  "old": "실망하지 말고 계속 해봐",
+  "new": "본업이나 열심히 해라",
+  "kind": "오역",
+  "note": "Don't quit your day job (조롱)",
+  "en": "Don't quit your day job"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3333",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3336",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3341",
+  "old": "(다리를 감싸쥐며) 아야!",
+  "new": "(갈비뼈를 감싸쥐며) 아야!",
+  "kind": "오역",
+  "note": "ribs = 갈비뼈",
+  "en": "(Holding ribs) Ouch!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3342",
+  "old": "이리와! 더 이상 이곳에서 싸움은 안돼!",
+  "new": "이봐! 마을 안에서 싸움은 안 돼!",
+  "kind": "오역",
+  "note": "C'mon = 이봐",
+  "en": "C'mon! No fighting in the town!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3403",
+  "old": "나중을 기약하자. 그러면 되겠지.",
+  "new": "나중에 보자. 아마도.",
+  "kind": "오역",
+  "note": "Later. Maybe.",
+  "en": "Later. Maybe."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3407",
+  "old": "지금 몇시지?",
+  "new": "이번엔 또 뭐야?",
+  "kind": "오역",
+  "note": "What is it this time",
+  "en": "What is it this time?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3408",
+  "old": "이걸로 끝장내주지...",
+  "new": "내가 처리하지...",
+  "kind": "오역",
+  "note": "I'll deal with this",
+  "en": "I'll deal with this..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3409",
+  "old": "더 이상 참고 있으면 안되겠다!",
+  "new": "또 방해꾼이야!",
+  "kind": "오역",
+  "note": "Not another interruption",
+  "en": "Not another interruption!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3418",
+  "old": "너 여기서 움직이지 못하게 만들어버릴거야",
+  "new": "너 여기서 제대로 일 저질렀다",
+  "kind": "오역",
+  "note": "screwed up",
+  "en": "You really screwed up here"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3433",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3436",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3439",
+  "old": "먼저 시작한 놈이 찾게 될 거야...",
+  "new": "말썽을 일으킨 자는 말썽을 만나게 되지...",
+  "kind": "직역",
+  "note": "비문",
+  "en": "Those who start trouble will find it..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3443",
+  "old": "아야! 지금까지 있었던 일 중 가장 불쾌하군",
+  "new": "아야! 정말 불쾌하군",
+  "kind": "직역",
+  "note": "most = 매우",
+  "en": "Ouch! That was most unpleasant"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3446",
+  "old": "악! 이런 스콜피온 똥같은 놈이!",
+  "new": "악! 이런 방사능 전갈 똥 같은 놈이!",
+  "kind": "용어",
+  "note": "radscorpion = 방사능 전갈(파일 내 표기)",
+  "en": "Ack! You are akin to radscorpion dung!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3460",
+  "old": "으으으으! 이렇게 아픈 적은 처음이야! 아악!",
+  "new": "으으으으! 하나도 안 아팠어! 아악!",
+  "kind": "오역",
+  "note": "원문 농담(안 아팠다며 비명)",
+  "en": "Oooooo! I didn't feel that! Ow!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3510",
+  "old": "리퍼가 절 조각조각 찢어주겠다!",
+  "new": "리퍼가 널 조각조각 찢어주겠다!",
+  "kind": "오타",
+  "note": "절 → 널",
+  "en": "Rippers gonna rip you to pieces!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3512",
+  "old": "이구아나 꼬치처럼 비틀어주마!",
+  "new": "이구아나 꼬치처럼 저며주마!",
+  "kind": "오역",
+  "note": "carve",
+  "en": "I'm gonna carve you like an iguana-on-a-stick!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3516",
+  "old": "지금 바로, 죽음의 순간이 찾아올 것이다!",
+  "new": "죽음 1인분, 바로 대령합니다!",
+  "kind": "오역",
+  "note": "음식 주문 농담",
+  "en": "One serving of death, coming right up!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3517",
+  "old": "죽을 때는 좋은 표정으로 죽게 해줄게",
+  "new": "죽고 나면 참 예쁘겠다",
+  "kind": "오역",
+  "note": "원문: 죽으면 예쁠 것이다",
+  "en": "You'll be so pretty when you're dead"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3520",
+  "old": "네 그것 좀 열어보자...",
+  "new": "배를 좀 갈라볼까...",
+  "kind": "오역",
+  "note": "open you up = 배를 가르다",
+  "en": "Let's open you up a little..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3525",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3529",
+  "old": "지금 해보자는 거야?",
+  "new": "나한테 잘 보이려고 그러는 거야?",
+  "kind": "오역",
+  "note": "impress me",
+  "en": "You tryin' to impress me?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3532",
+  "old": "으으으, 너도 아프게 만들어주마!",
+  "new": "으으, 이제 좀 진지해졌네!",
+  "kind": "오역",
+  "note": "you're getting serious",
+  "en": "Ooo, you're getting serious!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3533",
+  "old": "이래서 이런 게 좋다니까, 그렇지 자기야?",
+  "new": "난 거친 게 좋더라, 자기야",
+  "kind": "오역",
+  "note": "I like it rough",
+  "en": "I like it rough, darling"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3535",
+  "old": "으으으, 너도 아프게 만들어주마!",
+  "new": "으으, 이제 좀 진지해졌네!",
+  "kind": "오역",
+  "note": "you're getting serious",
+  "en": "Ooo, you're getting serious!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3536",
+  "old": "이래서 이런 게 좋다니까, 그렇지 자기야?",
+  "new": "난 거친 게 좋더라, 자기야",
+  "kind": "오역",
+  "note": "I like it rough",
+  "en": "I like it rough, darling"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3542",
+  "old": "아흐으윽! 고작 이게 전부냐?",
+  "new": "아흐으윽! 이걸로 우리 끝인 거야?",
+  "kind": "오역",
+  "note": "Does this mean it's over (연애 농담)",
+  "en": "Argh! Does this mean it's over?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3545",
+  "old": "다음엔 더 쎄게 맞을 수 있길",
+  "new": "다음엔 내가 때릴 차례다",
+  "kind": "오역",
+  "note": "I get to pitch next time",
+  "en": "I get to pitch next time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3546",
+  "old": "Oh, 아파, 아파...",
+  "new": "오, 아파, 아파...",
+  "kind": "누락",
+  "note": "영어 Oh 미번역",
+  "en": "Oh, the pain, the pain..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3548",
+  "old": "으으으, 너도 아프게 만들어주마!",
+  "new": "으으, 이제 좀 진지해졌네!",
+  "kind": "오역",
+  "note": "you're getting serious",
+  "en": "Ooo, you're getting serious!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3553",
+  "old": "갑자기 안보이는데. 이봐, 너무 빠른 거 아냐!",
+  "new": "이봐, 앞이 안 보여. 짜릿한데!",
+  "kind": "오역",
+  "note": "What a rush = 짜릿하다",
+  "en": "Hey, I'm blind. What a rush!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3615",
+  "old": "블레이드의 이름을 걸고 죽여주지",
+  "new": "이래서 우리를 블레이드라고 부르는 거다",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "This is why they call us Blades"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3618",
+  "old": "어디 한번 피해봐",
+  "new": "이거 재밌겠는데",
+  "kind": "오역",
+  "note": "Gonna enjoy this",
+  "en": "Gonna enjoy this"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3622",
+  "old": "나는 신보다 더 높은 존재다!",
+  "new": "나는 신보다 더 의롭다!",
+  "kind": "오역",
+  "note": "righteous",
+  "en": "I am more righteous than God!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3624",
+  "old": "자! 네 총알도 보여줘봐라!",
+  "new": "배짱 좀 보여봐라!",
+  "kind": "오역",
+  "note": "balls = 배짱",
+  "en": "Show me some balls!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3633",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3636",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3705",
+  "old": "이렇게 당하다니 믿을 수 없어...",
+  "new": "저놈 화력이 말도 안 돼...",
+  "kind": "오역",
+  "note": "what they're packing = 상대 무장",
+  "en": "I can't believe what they're packing..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3706",
+  "old": "이 바닥에서 굴러보려면 근육을 키워야지, 앙?",
+  "new": "우리 사업에 끼어들어 보시겠다, 앙?",
+  "kind": "오역",
+  "note": "muscle in on our business",
+  "en": "Trying to muscle in on our business, huh?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3711",
+  "old": "너한테 갈때까지 좀 기다려봐...",
+  "new": "잡히기만 해봐라...",
+  "kind": "오역",
+  "note": "Wait til I get you = 잡히기만 해봐",
+  "en": "Wait til I get you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3715",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3717",
+  "old": "이 정도면 얼마나 쎈지 알아보겠나?",
+  "new": "이 화력은 어떠냐?",
+  "kind": "직역",
+  "note": "비문",
+  "en": "How's this for firepower?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3725",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3730",
+  "old": "네 머리도 맞춰서 쓰려트려주지!",
+  "new": "네 머리통을 날려주마!",
+  "kind": "오역",
+  "note": "take your head off; 오타 포함",
+  "en": "I'll take your head off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3755",
+  "old": "A아이이이이e! 아무것도 안 보여!",
+  "new": "아이이이이! 아무것도 안 보여!",
+  "kind": "오타",
+  "note": "영문자 찌꺼기",
+  "en": "Aaieeee! I'm blind!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3807",
+  "old": "공격중이다!",
+  "new": "공격받고 있다!",
+  "kind": "오역",
+  "note": "under attack = 공격받는 중",
+  "en": "We are under attack!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3808",
+  "old": "경보다! 그놈들을 쓰러트리겠어!",
+  "new": "경보를 울려라! 내가 막고 있겠다!",
+  "kind": "오역",
+  "note": "원문 지시 누락",
+  "en": "Sound an alert! I'll hold them off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3813",
+  "old": "우리 구역에서 쫓아내주지",
+  "new": "네 놈 숨통을 끊어서 우리 고생을 끝내주지",
+  "kind": "오역",
+  "note": "put out of misery 말장난",
+  "en": "I'm putting you out of our misery"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3815",
+  "old": "차라리 여기 죽치고 있는 게 낫겠다",
+  "new": "이번엔 그냥 누워 있는 게 좋을 거다",
+  "kind": "오역",
+  "note": "stay down",
+  "en": "You'd better stay down this time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3827",
+  "old": "쉽게 안 보내줄거야.",
+  "new": "난 그렇게 쉽게 안 죽어.",
+  "kind": "오역",
+  "note": "I don't kill that easy",
+  "en": "I don't kill that easy."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3832",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm ain't stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3835",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm ain't stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3906",
+  "old": "성소를 위하여!",
+  "new": "애디툼을 위하여!",
+  "kind": "용어",
+  "note": "Adytum = 애디툼",
+  "en": "For Adytum!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3910",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3912",
+  "old": "이건 성소를 위한 거야!",
+  "new": "이건 애디툼을 위한 거야!",
+  "kind": "용어",
+  "note": "Adytum = 애디툼",
+  "en": "This is for Adytum!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3915",
+  "old": "차라리 여기 죽치고 있는 게 낫겠다",
+  "new": "이번엔 그냥 누워 있는 게 좋을 거다",
+  "kind": "오역",
+  "note": "stay down",
+  "en": "You'd better stay down this time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3922",
+  "old": "총알을 함부로 낭비하는군",
+  "new": "너한텐 총알도 아깝다",
+  "kind": "오역",
+  "note": "You're a waste of ammo",
+  "en": "You're a waste of ammo"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3933",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3936",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3948",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3949",
+  "old": "난 이대로 쓰러지지 않는다, 이 개자식아.",
+  "new": "난 이대로 쓰러지지 않는다, 이 개자식아. 아악.",
+  "kind": "누락",
+  "note": "끝의 Ow 누락",
+  "en": "I'm not falling over, punk. Ow."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3951",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "3952",
+  "old": "난 이대로 쓰러지지 않는다, 이 개자식아.",
+  "new": "난 이대로 쓰러지지 않는다, 이 개자식아. 아악.",
+  "kind": "누락",
+  "note": "끝의 Ow 누락",
+  "en": "I'm not falling over, punk. Ow."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4007",
+  "old": "공격중이다!",
+  "new": "공격받고 있다!",
+  "kind": "오역",
+  "note": "under attack = 공격받는 중",
+  "en": "We are under attack!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4008",
+  "old": "우리 사이에 문제가 있어!",
+  "new": "문제가 생겼다!",
+  "kind": "오역",
+  "note": "We have problems",
+  "en": "We have problems!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4009",
+  "old": "또 싸움에 휘말리다니!",
+  "new": "다시 한 번 돌격이다!",
+  "kind": "오역",
+  "note": "Once more into the breach (돌격 구호)",
+  "en": "Once more into the breach!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4010",
+  "old": "네가 내가 아무 상관없다는 걸 알지도 못하고 날 죽이게 될 거야!",
+  "new": "네 맘대로 휘둘리느니 차라리 죽겠다!",
+  "kind": "오역",
+  "note": "비문, 원문 의미와 다름",
+  "en": "I'll die before I let you push me around!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4011",
+  "old": "또 어디서 잘못된 사람들 꾐에 빠져 다 망치고 있냐",
+  "new": "상대를 잘못 골랐어",
+  "kind": "오역",
+  "note": "messing with the wrong people",
+  "en": "You're messing with the wrong people"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4016",
+  "old": "이 시체들 때문에 또 한동안 괴롭겠군...",
+  "new": "또 하나 내 양심에 시체가 쌓이는군...",
+  "kind": "오역",
+  "note": "단수, 양심 누락",
+  "en": "Another corpse for my conscience..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4017",
+  "old": "이제 꿀을 못빨도록 해주지",
+  "new": "이번엔 영영 끝장내주마",
+  "kind": "오역",
+  "note": "put away for good",
+  "en": "I'm putting you away for good this time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4026",
+  "old": "고작 이거냐? 이 따위 실력으론 이길 수 없어!",
+  "new": "모르겠냐? 넌 못 이겨!",
+  "kind": "오역",
+  "note": "Don't you get it",
+  "en": "Don't you get it? You won't win!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4033",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4036",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4048",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4051",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4107",
+  "old": "우리 사이에 풀어야 할 문제가 있는 것 같군",
+  "new": "문제가 생긴 것 같군",
+  "kind": "오역",
+  "note": "we have a problem",
+  "en": "I think we have a problem"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4109",
+  "old": "사람들을 다른 곳으로 피신시켜야돼",
+  "new": "여기 밖에서 처리하는 게 낫겠어",
+  "kind": "오역",
+  "note": "원문: 밖에서 처리하자",
+  "en": "Better to take care of them out here"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4110",
+  "old": "또 심각한 무력 충돌이 발생했다",
+  "new": "저거 화력이 상당해 보이는데",
+  "kind": "오역",
+  "note": "serious firepower",
+  "en": "That looks like some serious firepower"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4111",
+  "old": "또 어디서 잘못된 사람들 꾐에 빠져 다 망치고 있냐",
+  "new": "상대를 잘못 골랐어",
+  "kind": "오역",
+  "note": "messing with the wrong people",
+  "en": "You're messing with the wrong people"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4119",
+  "old": "더 이상 본야드에 해로운 생물은 없길",
+  "new": "본야드의 해충이 하나 줄겠군",
+  "kind": "오역",
+  "note": "One less vermin",
+  "en": "One less vermin in the Boneyard"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4132",
+  "old": "흠, 이쪽 팔이 출혈이 심하고 안 움직이네...",
+  "new": "흠, 이 팔은 이제 완전 못 쓰겠군...",
+  "kind": "오역",
+  "note": "bloody = 강조어(출혈 아님)",
+  "en": "Well, that limb's bloody useless..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4133",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4135",
+  "old": "흠, 이쪽 팔이 출혈이 심하고 안 움직이네...",
+  "new": "흠, 이 팔은 이제 완전 못 쓰겠군...",
+  "kind": "오역",
+  "note": "bloody = 강조어(출혈 아님)",
+  "en": "Well, that limb's bloody useless..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4136",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4148",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4151",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4201",
+  "old": "지원이 충분하지 않다, 그리고 심각하게 다쳤어!",
+  "new": "엄폐물도 부족하고, 크게 다쳤어!",
+  "kind": "오역",
+  "note": "cover = 엄폐",
+  "en": "Not enough cover, and I'm hurt bad!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4208",
+  "old": "영토를 지켜라!",
+  "new": "정착지를 지켜라!",
+  "kind": "오역",
+  "note": "settlement = 정착지",
+  "en": "Defend the settlement!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4211",
+  "old": "넌 방금 살해 계약서에 서명한 거다",
+  "new": "넌 방금 네 사형 집행 영장에 서명한 거다",
+  "kind": "직역",
+  "note": "death warrant",
+  "en": "You just signed your death warrant"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4216",
+  "old": "난 좀 아플거야",
+  "new": "이거 좀 아플 거다",
+  "kind": "오역",
+  "note": "주어가 바뀜(내가 아픈 게 아님)",
+  "en": "This is going to hurt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4217",
+  "old": "널 쫓아내겠어...",
+  "new": "널 끝장내주마...",
+  "kind": "오역",
+  "note": "put away = 처치하다",
+  "en": "I'm putting you away..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4219",
+  "old": "더 이상 본야드에 해로운 생물은 없길",
+  "new": "본야드의 해충이 하나 줄겠군",
+  "kind": "오역",
+  "note": "One less vermin",
+  "en": "One less vermin in the Boneyard"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4233",
+  "old": "더 나빠질 것 같어...",
+  "new": "많이 다친 것 같아...",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "I may be hurt bad..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4235",
+  "old": "흠, 이쪽 팔이 출혈이 심하고 안 움직이네...",
+  "new": "흠, 이 팔은 이제 완전 못 쓰겠군...",
+  "kind": "오역",
+  "note": "bloody = 강조어(출혈 아님)",
+  "en": "Well, that limb's bloody useless..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4236",
+  "old": "젠장! 더 나빠질 것 같어...",
+  "new": "젠장! 많이 다친 것 같아...",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn! I may be hurt bad..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4248",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4251",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4301",
+  "old": "지원이 부족하다, 그리고 난 심각하게 다쳤어...",
+  "new": "엄폐물도 부족하고, 크게 다쳤어...",
+  "kind": "오역",
+  "note": "cover = 엄폐",
+  "en": "Not enough cover, and I'm hurt bad..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4305",
+  "old": "야만인들의 힘은 이 전쟁에서 결국 패배할 것이다",
+  "new": "힘만 믿어선 이 싸움 못 이긴다",
+  "kind": "오역",
+  "note": "Brute force won't win",
+  "en": "Brute force won't win this fight"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4307",
+  "old": "그냥 좋게좋게만 끝나진 않을거야1",
+  "new": "그냥 좋게좋게만 끝나진 않을거야!",
+  "kind": "오타",
+  "note": "1 → !",
+  "en": "This isn't going to be pretty!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4308",
+  "old": "영토를 지켜라!",
+  "new": "정착지를 지켜라!",
+  "kind": "오역",
+  "note": "settlement = 정착지",
+  "en": "Defend the settlement!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4312",
+  "old": "난 진지하다고",
+  "new": "이런 일이 즐겁진 않군",
+  "kind": "오역",
+  "note": "I take no joy in this",
+  "en": "I take no joy in this"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4316",
+  "old": "난 좀 아플거야",
+  "new": "이거 좀 아플 거다",
+  "kind": "오역",
+  "note": "주어가 바뀜(내가 아픈 게 아님)",
+  "en": "This is going to hurt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4320",
+  "old": "이런 개 같은 짓을 하다니!",
+  "new": "날 이렇게까지 하게 만들다니, 망할 놈!",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Damn you for making me do this!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4326",
+  "old": "이제 또 실수할 기회도 없을 것이다",
+  "new": "그게 네 마지막 실수다",
+  "kind": "오역",
+  "note": "That's your last mistake",
+  "en": "That's your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4328",
+  "old": "젠장. 똑똑하군",
+  "new": "젠장. 쓰라리네",
+  "kind": "오역",
+  "note": "smarts = 따끔하다",
+  "en": "Damn. That smarts"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4329",
+  "old": "뺨쪽 뼈가 부려진 것 같아. 그래도 날 멈출 순 없어.",
+  "new": "광대뼈에 금이 갔어. 그래도 이걸로 멈출 순 없어.",
+  "kind": "오타",
+  "note": "부려진 오타, cheekbone",
+  "en": "Cheekbone's cracked. Can't let it stop me."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4333",
+  "old": "젠장! 더 나빠질 것 같어",
+  "new": "젠장! 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn! I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4336",
+  "old": "젠장! 더 나빠질 것 같어",
+  "new": "젠장! 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn! I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4348",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4351",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4404",
+  "old": "다음엔 이 상황에 뒤바뀔 거야!",
+  "new": "넌 나중을 위해 아껴두지!",
+  "kind": "오역",
+  "note": "비문, saving you for later",
+  "en": "I'm saving you for later!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4410",
+  "old": "한번에 네 부위 하나씩 먹어주지!",
+  "new": "한 조각씩 뜯어먹어 주마!",
+  "kind": "직역",
+  "note": "\"네 부위\"가 모호",
+  "en": "I will eat you, one piece at a time!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4412",
+  "old": "이구아나 꼬치처럼 비틀어주마!",
+  "new": "이구아나 꼬치처럼 저며주마!",
+  "kind": "오역",
+  "note": "carve",
+  "en": "I'm gonna carve you like an iguana-on-a-stick!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4417",
+  "old": "죽을 때는 좋은 표정으로 죽게 해줄게",
+  "new": "죽고 나면 참 예쁘겠다",
+  "kind": "오역",
+  "note": "원문: 죽으면 예쁠 것이다",
+  "en": "You'll be so pretty when you're dead"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4420",
+  "old": "오늘밤엔 뱃속에 뭘 집어넣지 못하게 될 거야",
+  "new": "오늘 밤엔 구더기 밥이 될 거다",
+  "kind": "오역",
+  "note": "feeding the worms = 죽다",
+  "en": "You're gonna be feeding the worms tonight."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4425",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4438",
+  "old": "아흐으윽! 이제 실수할 여지도 없다",
+  "new": "아흐으윽! 그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "Argh! That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4442",
+  "old": "악! 나중에 흉터 생기겠는데",
+  "new": "악! 나중에 멍들겠는데",
+  "kind": "오역",
+  "note": "bruise = 멍",
+  "en": "Ack! That's gonna leave a bruise"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4508",
+  "old": "잘못된 갱들과 어울리지 마!",
+  "new": "건드릴 갱을 잘못 골랐어!",
+  "kind": "오역",
+  "note": "messin' with the wrong gang",
+  "en": "You messin' with the wrong gang!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4509",
+  "old": "아무도 우리와 대적할 수 없다!",
+  "new": "누구도 우리 구역은 못 넘봐!",
+  "kind": "오역",
+  "note": "muscles in on our turf",
+  "en": "Nobody muscles in on our turf!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4515",
+  "old": "블레이드의 이름을 걸고 죽여주지",
+  "new": "이래서 우리를 블레이드라고 부르는 거다",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "This is why they call us Blades"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4522",
+  "old": "나는 신보다 더 높은 존재다!",
+  "new": "나는 신보다 더 의롭다!",
+  "kind": "오역",
+  "note": "righteous",
+  "en": "I am more righteous than God!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4524",
+  "old": "자! 네 총알도 보여줘봐라!",
+  "new": "배짱 좀 보여봐라!",
+  "kind": "오역",
+  "note": "balls = 배짱",
+  "en": "Show me some balls!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4533",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4536",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4543",
+  "old": "뭐 이 정도는 괜찮은 건가?",
+  "new": "그게 네가 칠 수 있는 최대냐?",
+  "kind": "오역",
+  "note": "Is that as hard as you hit",
+  "en": "Is that as hard as you hit?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4604",
+  "old": "쳐웃지 마라! 나중에 무덤에 침을 뱉어주마",
+  "new": "쳐웃지 마라! 나중에 네 무덤에 오줌을 갈겨주마",
+  "kind": "오역",
+  "note": "piss = 오줌",
+  "en": "Don't laugh! I'm gonna piss on your grave"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4608",
+  "old": "잘못된 갱들과 어울리지 마!",
+  "new": "건드릴 갱을 잘못 골랐어!",
+  "kind": "오역",
+  "note": "messin' with the wrong gang",
+  "en": "You messin' with the wrong gang!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4624",
+  "old": "자! 네 총알도 보여줘봐라!",
+  "new": "배짱 좀 보여봐라!",
+  "kind": "오역",
+  "note": "balls = 배짱",
+  "en": "Show me some balls!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4633",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4636",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4705",
+  "old": "이렇게 당하다니 믿을 수 없어...",
+  "new": "저놈 화력이 말도 안 돼...",
+  "kind": "오역",
+  "note": "what they're packing = 상대 무장",
+  "en": "I can't believe what they're packing..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4710",
+  "old": "거래에 대해 의논할 시간이다",
+  "new": "상품 시연할 시간이다",
+  "kind": "오역",
+  "note": "demonstrate the merchandise",
+  "en": "Time to demonstrate the merchandise"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4715",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4717",
+  "old": "이 정도면 얼마나 쎈지 알아보겠나?",
+  "new": "이 화력은 어떠냐?",
+  "kind": "직역",
+  "note": "비문",
+  "en": "How's this for firepower?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4724",
+  "old": "기대도 안하고 때린 거지?",
+  "new": "이건 예상 못 했지?",
+  "kind": "오역",
+  "note": "You didn't expect that",
+  "en": "You didn't expect that, did you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4725",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4730",
+  "old": "네 머리도 맞춰서 쓰려트려주지!",
+  "new": "네 머리통을 날려주마!",
+  "kind": "오역",
+  "note": "take your head off; 오타 포함",
+  "en": "I'll take your head off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4807",
+  "old": "공격중이다!",
+  "new": "공격받고 있다!",
+  "kind": "오역",
+  "note": "under attack = 공격받는 중",
+  "en": "We are under attack!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4812",
+  "old": "이건 성소를 위한 거야!",
+  "new": "이건 애디툼을 위한 거야!",
+  "kind": "용어",
+  "note": "Adytum = 애디툼",
+  "en": "This is for Adytum!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4818",
+  "old": "시비를 걸지 말았어야 헀어",
+  "new": "시비를 걸지 말았어야 했어",
+  "kind": "오타",
+  "note": "헀어 → 했어",
+  "en": "You should not have started this"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4833",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4836",
+  "old": "젠장. 더 나빠질 것 같어",
+  "new": "젠장. 많이 다친 것 같아",
+  "kind": "오역",
+  "note": "hurt bad = 크게 다치다(더 나빠질 것 아님)",
+  "en": "Damn. I may be hurt bad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4838",
+  "old": "아악! 가슴 오른쪽에 맞았다!",
+  "new": "아악! 가슴에 정통으로 맞았다!",
+  "kind": "오역",
+  "note": "right in = 정통으로(오른쪽 아님)",
+  "en": "Ow! Right in the chest!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4842",
+  "old": "우읍! 복부 오른쪽에 맞았다!",
+  "new": "우읍! 배에 정통으로 맞았다!",
+  "kind": "오역",
+  "note": "right in = 정통으로(오른쪽 아님)",
+  "en": "Oof! Right in the gut!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4848",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4851",
+  "old": "젠장, 다리에 직격으로 맞았어...",
+  "new": "젠장, 무릎에 정통으로 맞았어...",
+  "kind": "오역",
+  "note": "knee = 무릎",
+  "en": "Damn, right in the knee..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4908",
+  "old": "도움을 청해도 될 것 같은 상황인데!",
+  "new": "여기 도움이 좀 필요해!",
+  "kind": "직역",
+  "note": "could use some help",
+  "en": "I could use some help here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4918",
+  "old": "이런다고 날 쫓아오지 말아줘",
+  "new": "이것 때문에 날 죽이진 말아줘",
+  "kind": "오역",
+  "note": "원문: 날 죽이지 마",
+  "en": "Please don't kill me for this"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4920",
+  "old": "병에 걸린 것 같아",
+  "new": "토할 것 같아",
+  "kind": "오역",
+  "note": "be sick = 토하다",
+  "en": "I think I'm going to be sick"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4922",
+  "old": "나는 살아남는다! 나는 살아남는다!",
+  "new": "살았다! 살았어!",
+  "kind": "오역",
+  "note": "I'm alive",
+  "en": "I'm alive! I'm alive!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4946",
+  "old": "우읍! 헉! 아흐으윽! 아악! 아악ie!",
+  "new": "우읍! 헉! 아흐으윽! 아악! 아야야!",
+  "kind": "오타",
+  "note": "ie 영문 찌꺼기",
+  "en": "Oof! Gasp! Argh! Ow! Owie!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "4958",
+  "old": "이런 느낌은 처음인데.",
+  "new": "그건 정말 너무했어.",
+  "kind": "오역",
+  "note": "most unfriendly",
+  "en": "That was most unfriendly."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5008",
+  "old": "다른 누군가가 널 무릎꿇리는 날이 오겠지",
+  "new": "누군가는 따끔한 맛을 좀 봐야겠군",
+  "kind": "오역",
+  "note": "taught a lesson",
+  "en": "Somebody gotta be taught a lesson"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5018",
+  "old": "우리 일에 끼어들지 말란 말이야",
+  "new": "우릴 건드리지 말았어야지",
+  "kind": "오역",
+  "note": "Never shoulda messed with us",
+  "en": "Never shoulda messed with us"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5019",
+  "old": "나와 함께 글로우로 가자!",
+  "new": "글로우에나 떨어져라!",
+  "kind": "오역",
+  "note": "\"지옥에나 가라\"에 해당하는 욕",
+  "en": "To the Glow w' you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5033",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5058",
+  "old": "이런 느낌은 처음인데.",
+  "new": "그건 정말 너무했어.",
+  "kind": "오역",
+  "note": "most unfriendly",
+  "en": "That was most unfriendly."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5108",
+  "old": "침입자를 맞이하라!",
+  "new": "침입자를 잡아라!",
+  "kind": "오역",
+  "note": "Get the intruder",
+  "en": "Get the intruder!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5112",
+  "old": "나와 함께 글로우로 가자!",
+  "new": "글로우에나 떨어져라!",
+  "kind": "오역",
+  "note": "\"지옥에나 가라\"에 해당하는 욕",
+  "en": "To the Glow w' you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5124",
+  "old": "전사로써의 자세가 안 되어있군",
+  "new": "전사로서의 자세가 안 되어있군",
+  "kind": "오타",
+  "note": "로써 → 로서",
+  "en": "You're no fighter"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5133",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5136",
+  "old": "아악! 이거는 기억해두지!",
+  "new": "아악! 부러졌잖아!",
+  "kind": "오역",
+  "note": "You broke it = 부러뜨렸다",
+  "en": "Ow! You broke it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5153",
+  "old": "이 화염으로 내게 저주를 내리겠다!",
+  "new": "불길로 너를 저주하리라!",
+  "kind": "오역",
+  "note": "저주 대상이 바뀜",
+  "en": "Curse you with fire!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5158",
+  "old": "네 관을 열고 잡아먹고 말겠다!",
+  "new": "네 무덤을 더럽혀 주마!",
+  "kind": "오역",
+  "note": "deface your tomb",
+  "en": "I shall deface your tomb!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5215",
+  "old": "죽음의 화염 앞에서 죽어라!",
+  "new": "이제 불타 죽어라!",
+  "kind": "직역",
+  "note": "어색한 직역",
+  "en": "Now you die burning death!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5219",
+  "old": "널 부셔버리겠다",
+  "new": "널 부숴버리겠다",
+  "kind": "오타",
+  "note": "부셔 → 부숴",
+  "en": "Now I crush you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5316",
+  "old": "네 몸을 부셔버리겠어!",
+  "new": "네 몸을 부숴버리겠어!",
+  "kind": "오타",
+  "note": "부셔 → 부숴",
+  "en": "I break your body!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5321",
+  "old": "맞아라!",
+  "new": "고통받아라!",
+  "kind": "오역",
+  "note": "Suffer",
+  "en": "Suffer!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5332",
+  "old": "아악! 이건 선택받은 자를 직접 공격한 거나 마찬가지야!",
+  "new": "아악! 하마터면 선택받은 자를 다치게 할 뻔했군!",
+  "kind": "오역",
+  "note": "almost hurt",
+  "en": "Ow! You almost hurt Chosen!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5340",
+  "old": "흠, 지 운명 지가 꼰다더니",
+  "new": "흠, 너 좀 골치 아픈 놈이겠는데",
+  "kind": "오역",
+  "note": "might be trouble",
+  "en": "Hmm, you might be trouble"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5351",
+  "old": "이건 선택받은 자를 직접 공격한 거나 마찬가지야!",
+  "new": "하마터면 선택받은 자를 다치게 할 뻔했군!",
+  "kind": "오역",
+  "note": "almost hurt",
+  "en": "You almost hurt Chosen!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5355",
+  "old": "아야! 눈이 빛나는 것처럼 타오르고 있어! 불처럼 타올라!",
+  "new": "아야! 눈이 글로우의 불길처럼 타들어가!",
+  "kind": "오역",
+  "note": "Glow fire 누락, 비문",
+  "en": "Ahhhgh! Eyes burn like Glow fire!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5415",
+  "old": "불타는 죽음 앞에서 타죽어라!",
+  "new": "이제 불타 죽어라!",
+  "kind": "직역",
+  "note": "어색한 직역",
+  "en": "Now you die a burning death!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5419",
+  "old": "널 부셔버리겠다",
+  "new": "널 부숴버리겠다",
+  "kind": "오타",
+  "note": "부셔 → 부숴",
+  "en": "Now I crush you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5515",
+  "old": "불타는 죽음 앞에서 타죽어라!",
+  "new": "이제 불타 죽어라!",
+  "kind": "직역",
+  "note": "어색한 직역",
+  "en": "Now you die a Burning Death!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5519",
+  "old": "널 부셔버리겠다",
+  "new": "널 부숴버리겠다",
+  "kind": "오타",
+  "note": "부셔 → 부숴",
+  "en": "Now I crush you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5524",
+  "old": "그런 식으로 싸우다간 혼자 걸려 넘어질 거다",
+  "new": "이렇게 비틀대는 어리석은 짓을 싸움이라고 하는 거냐?",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Do you call this stumbling foolishness a fight?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5545",
+  "old": "네가 무슨 짓을 하는지 자각이 없나 보군 인간",
+  "new": "네가 누구를 상대하는지 모르는구나, 인간",
+  "kind": "오역",
+  "note": "what you are dealing with",
+  "en": "You have no idea what you are dealing with, human"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5546",
+  "old": "내 피로 내 얼굴을 씻겠다!",
+  "new": "네 피로 내 얼굴을 씻겠다!",
+  "kind": "오역",
+  "note": "your blood",
+  "en": "I will wash my face with your blood!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5561",
+  "old": "그게 마지막 일격이 될 것이다!",
+  "new": "이번 모욕은 도저히 못 참는다!",
+  "kind": "오역",
+  "note": "final affront = 마지막 모욕",
+  "en": "That was the final affront!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5611",
+  "old": "이렇게 되다니 유감이군, 친구여",
+  "new": "그건 잘못된 선택이었어, 친구",
+  "kind": "오역",
+  "note": "bad move",
+  "en": "That was a bad move, my friend"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5657",
+  "old": "으으으으. 이런 싸구려 양아치 같은 자식",
+  "new": "으으으으, 비겁한 수를 쓰는구나, 양아치 놈.",
+  "kind": "오역",
+  "note": "cheap one = 비겁한 공격",
+  "en": "Oooooo, that was a cheap one, punk."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5709",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5713",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5727",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5805",
+  "old": "이 싸움은 내가 할만한 게 아냐...",
+  "new": "싸움이 불리하게 돌아가는군...",
+  "kind": "오역",
+  "note": "not going my way",
+  "en": "This fight is not going my way..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5809",
+  "old": "맘에 안들어...",
+  "new": "네 태도가 맘에 안 들어...",
+  "kind": "누락",
+  "note": "attitude 누락",
+  "en": "I don't like your attitude..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5813",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5815",
+  "old": "진흙탕에 쳐박아주마!",
+  "new": "땅속에서 영원히 재워주마!",
+  "kind": "오역",
+  "note": "dirt nap = 죽음",
+  "en": "I'm going to tuck you in for a dirt nap!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5817",
+  "old": "이 무례한 자식아",
+  "new": "정말 성가신 놈이군",
+  "kind": "오역",
+  "note": "nuisance",
+  "en": "You're a real nuisance"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5818",
+  "old": "니가 날 언짢게 했어!",
+  "new": "너 때문에 속이 메스꺼워!",
+  "kind": "오역",
+  "note": "sicken",
+  "en": "You sicken me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5820",
+  "old": "이제 끔찍한 일을 겪게 될 거야",
+  "new": "너 죽으면 꽤나 지저분하겠군",
+  "kind": "오역",
+  "note": "make an awful mess(시체)",
+  "en": "You're going to make an awful mess"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5822",
+  "old": "싸울 때는 항상 자세를 낮추지",
+  "new": "너 같은 놈이랑 싸우다니 내 격이 떨어지는군",
+  "kind": "오역",
+  "note": "lowering myself",
+  "en": "I'm lowering myself when I fight you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5827",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5828",
+  "old": "젠장 똑똑하군!",
+  "new": "젠장, 쓰라리네!",
+  "kind": "오역",
+  "note": "smarts = 따끔하다",
+  "en": "Damn that smarts!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5840",
+  "old": "우읍! 뼈에 맞은 것 같아",
+  "new": "우읍! 갈비뼈가 아파",
+  "kind": "오역",
+  "note": "ribs = 갈비뼈",
+  "en": "Oof! My ribs hurt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5903",
+  "old": "나중을 기약하자. 그러면 되겠지.",
+  "new": "나중에 보자. 아마도.",
+  "kind": "오역",
+  "note": "Later. Maybe.",
+  "en": "Later. Maybe."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5908",
+  "old": "다른 누군가가 널 무릎꿇리는 날이 오겠지",
+  "new": "누군가는 따끔한 맛을 좀 봐야겠군",
+  "kind": "오역",
+  "note": "taught a lesson",
+  "en": "Somebody gotta be taught a lesson"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5911",
+  "old": "아무도 허브를 망칠 수 없어!",
+  "new": "누구도 허브를 건드릴 순 없어!",
+  "kind": "오역",
+  "note": "messes with",
+  "en": "Nobody messes with the Hub!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5918",
+  "old": "우리 일에 끼어들지 말란 말이야",
+  "new": "우릴 건드리지 말았어야지",
+  "kind": "오역",
+  "note": "Never shoulda messed with us",
+  "en": "Never shoulda messed with us"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5919",
+  "old": "나와 함께 글로우로 가자!",
+  "new": "글로우에나 떨어져라!",
+  "kind": "오역",
+  "note": "\"지옥에나 가라\"에 해당하는 욕",
+  "en": "To the Glow w' you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5933",
+  "old": "아악! 내 어깨가!",
+  "new": "아악! 내 팔꿈치가!",
+  "kind": "오역",
+  "note": "elbow = 팔꿈치",
+  "en": "Ow! My elbow!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "5936",
+  "old": "아악! 내 어깨가!",
+  "new": "아악! 내 팔꿈치가!",
+  "kind": "오역",
+  "note": "elbow = 팔꿈치",
+  "en": "Ow! My elbow!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6006",
+  "old": "너한테 갈때까지 좀 기다려봐...",
+  "new": "잡히기만 해봐라...",
+  "kind": "오역",
+  "note": "Wait til I get you = 잡히기만 해봐",
+  "en": "Wait til I get you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6009",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6011",
+  "old": "싸구려 시계처럼 산산히 부숴주지",
+  "new": "싸구려 시계처럼 산산이 분해해주지",
+  "kind": "오타",
+  "note": "산산히 → 산산이, take apart",
+  "en": "I'm gonna take you apart like a cheap watch"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6013",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6023",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6040",
+  "old": "우읍! 뼈에 맞은 것 같아",
+  "new": "우읍! 갈비뼈가 아파",
+  "kind": "오역",
+  "note": "ribs = 갈비뼈",
+  "en": "Oof! My ribs hurt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6108",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6110",
+  "old": "내 월급도 받아갈 차례야...",
+  "new": "월급값 좀 해볼까...",
+  "kind": "오역",
+  "note": "earn my pay",
+  "en": "Time to earn my pay..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6111",
+  "old": "너한테 갈때까지 좀 기다려봐...",
+  "new": "잡히기만 해봐라...",
+  "kind": "오역",
+  "note": "Wait til I get you = 잡히기만 해봐",
+  "en": "Wait til I get you..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6115",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6121",
+  "old": "정의를 위해 널 없애버리겠다",
+  "new": "이번엔 영영 끝장내주마",
+  "kind": "오역",
+  "note": "for good = 영원히(정의 아님)",
+  "en": "I'm putting you away for good"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6125",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6130",
+  "old": "네 머리도 맞춰서 쓰려트려주지!",
+  "new": "네 머리통을 날려주마!",
+  "kind": "오역",
+  "note": "take your head off; 쓰려트려 오타",
+  "en": "I'll take your head off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6144",
+  "old": "오, 니가 네 갈비뼈를 부러뜨린 것 같은데!",
+  "new": "오, 갈비뼈가 부러진 것 같아!",
+  "kind": "오역",
+  "note": "누구 갈비뼈인지 틀림",
+  "en": "Oh, I think you broke a rib!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6148",
+  "old": "널 죽이려고 여기서 버틸 필요는 없는데!",
+  "new": "널 죽이는 데 서 있을 필요도 없지!",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "I don't need to stand to kill you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6151",
+  "old": "널 죽이려고 여기서 버틸 필요는 없는데!",
+  "new": "널 죽이는 데 서 있을 필요도 없지!",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "I don't need to stand to kill you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6157",
+  "old": "내일 아침에 가서야 아플 것 같아. 지금은 아무 느낌도 없어",
+  "new": "내일 아침엔 꽤 쑤시겠는데",
+  "kind": "오역",
+  "note": "원문에 없는 내용 추가",
+  "en": "I'll feel that in the morning"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6204",
+  "old": "뭐가 더 도움되는지 생각해 봤다면 알아서 마을을 떠나는 게 좋을 걸",
+  "new": "목숨이 아깝거든 이 마을에서 꺼져라",
+  "kind": "직역",
+  "note": "If you know what's good for you",
+  "en": "If you know what's good for you, you'll get out of town"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6215",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6230",
+  "old": "네 머리도 맞춰서 쓰려트려주지!",
+  "new": "네 머리통을 날려주마!",
+  "kind": "오역",
+  "note": "take your head off; 쓰려트려 오타",
+  "en": "I'll take your head off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6232",
+  "old": "이것 좀 지릴 것 같은데",
+  "new": "슬슬 열받게 하는군",
+  "kind": "오역",
+  "note": "piss me off = 화나게 하다",
+  "en": "You're beginning to piss me off"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6235",
+  "old": "이것 좀 지릴 것 같은데",
+  "new": "슬슬 열받게 하는군",
+  "kind": "오역",
+  "note": "piss me off = 화나게 하다",
+  "en": "You're beginning to piss me off"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6258",
+  "old": "어이, 그 벨트 꽉 죄고 있어.",
+  "new": "어이, 벨트 아래는 반칙이야",
+  "kind": "오역",
+  "note": "keep it above the belt",
+  "en": "Hey, keep it above the belt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6313",
+  "old": "마음껏 비명지르고 싶은 기분일꺼다",
+  "new": "마음껏 비명 질러도 돼",
+  "kind": "오역",
+  "note": "Feel free to scream",
+  "en": "Feel free to scream"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6314",
+  "old": "어디 한번 피해봐.",
+  "new": "이거 재밌겠는데.",
+  "kind": "오역",
+  "note": "Gonna enjoy this",
+  "en": "Gonna enjoy this."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6323",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6325",
+  "old": "다음엔 더 위쪽을 조준해 보라고...",
+  "new": "다음엔 조준이라도 좀 해보라고...",
+  "kind": "오역",
+  "note": "\"더 위쪽\"은 원문에 없음",
+  "en": "Try aiming next time..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6413",
+  "old": "마음껏 비명지르고 싶은 기분일꺼다",
+  "new": "마음껏 비명 질러도 돼",
+  "kind": "오역",
+  "note": "Feel free to scream",
+  "en": "Feel free to scream"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6414",
+  "old": "어디 한번 피해봐.",
+  "new": "이거 재밌겠는데.",
+  "kind": "오역",
+  "note": "Gonna enjoy this",
+  "en": "Gonna enjoy this."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6425",
+  "old": "계속 쏴봐, 멍청아!",
+  "new": "조준 좀 해라, 이 쓰레기야!",
+  "kind": "오역",
+  "note": "Try aiming",
+  "en": "Try aiming, scag!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6427",
+  "old": "H아!",
+  "new": "하!",
+  "kind": "오타",
+  "note": "영문자 찌꺼기",
+  "en": "Hah!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6429",
+  "old": "술에 취했을 때보다 더 형편없잖아",
+  "new": "젠장, 숙취보다 더 지독하네",
+  "kind": "오역",
+  "note": "hangover = 숙취",
+  "en": "Man, this is worse than a hangover"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6509",
+  "old": "아무도 이 기즈모보다 더 나간 놈이 없었지",
+  "new": "이 기즈모를 두 번 건드린 놈은 없지",
+  "kind": "오역",
+  "note": "crosses more than once",
+  "en": "Nobody crosses Gizmo more than once"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6516",
+  "old": "잘못된 사람과 어울린 게 잘못이야",
+  "new": "건드릴 사람을 잘못 골랐어",
+  "kind": "오역",
+  "note": "messed with the wrong man",
+  "en": "You messed with the wrong man"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6519",
+  "old": "네 갈비뼈를 산산조각내겠다!",
+  "new": "네 사지를 갈가리 찢어주마!",
+  "kind": "오역",
+  "note": "limb from limb",
+  "en": "I'm gonna tear you limb from limb!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6521",
+  "old": "분수에 맞게 놀아라!",
+  "new": "이거나 한번 맛봐라!",
+  "kind": "오역",
+  "note": "Try this on for size",
+  "en": "Try this on for size!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6559",
+  "old": "으으으! 글로우에서 나온 알비노보다 더 치명적인 놈이다",
+  "new": "으으으! 넌 글로우에 들어간 알비노보다 더 확실한 송장이다",
+  "kind": "오역",
+  "note": "deader than = 확실히 죽은",
+  "en": "Ooo! You is deader than an albino in the Glow"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6610",
+  "old": "너 완전 티나게 싫어하는 거 알고 있냐?",
+  "new": "날 진짜 험하게 굴게 만드는구나.",
+  "kind": "오역",
+  "note": "forcing me to be unfriendly",
+  "en": "You're forcing me to be real unfriendly."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6616",
+  "old": "왜 이렇게 된 거지?",
+  "new": "왜 싸움을 건 거야?",
+  "kind": "오역",
+  "note": "원문: 왜 네가 시작했나",
+  "en": "Why did you start this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6641",
+  "old": "내 뱃속에 있는 딸을 치지 마!",
+  "new": "숙녀의 거기를 때리다니!",
+  "kind": "오역",
+  "note": "딸·뱃속은 원문에 없음",
+  "en": "Don't hit a lady there!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6644",
+  "old": "아악! 산산히 조각내버릴 ...",
+  "new": "아악! 이 조그만 놈이 ...",
+  "kind": "오역",
+  "note": "little piece of ... (욕)",
+  "en": "Ow! You little piece of ..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6656",
+  "old": "이딴 짓 하면서 옛날에 전사랍시고 이름 걸고 다녔겠지",
+  "new": "남자들하고만 싸워봤나 보지",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "You must be used to fighting men"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6710",
+  "old": "팔라딘들이 널 주시하길",
+  "new": "팔라딘들이 이걸 보고 있으면 좋겠군",
+  "kind": "오역",
+  "note": "원문: 보고 있길 바란다(과시)",
+  "en": "I hope the Paladins are watching"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6715",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6716",
+  "old": "이쪽 최고들과 시작했지만 쩌리처럼 끝나고 마는군",
+  "new": "최고한테 덤비면 다른 놈들처럼 죽는 거다",
+  "kind": "오역",
+  "note": "Mess with the best, die like the rest",
+  "en": "Mess with the best, die like the rest"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6723",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6732",
+  "old": "부러진 팔이 계속 떨리고 있어!",
+  "new": "팔 하나 부러졌다고 멈출 줄 아냐!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm is not stopping me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6735",
+  "old": "부러진 팔이 멈추질 않아!",
+  "new": "팔 하나 부러졌다고 날 멈출 순 없어!",
+  "kind": "오역",
+  "note": "원문: 부러진 팔로는 날 못 멈춘다",
+  "en": "A busted arm is not going to stop me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6742",
+  "old": "우읍! 죽으면 형제들이 복수해줄거다!",
+  "new": "우읍! 내가 죽으면 브라더후드가 복수해줄 거다!",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "Oof! The Brotherhood will revenge me if I die!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6745",
+  "old": "오! 몸 속이 막 울려! 이 빚은 꼭 갚아주지",
+  "new": "오! 갈비뼈가 쑤셔! 이 빚은 꼭 갚아주지",
+  "kind": "오역",
+  "note": "ribs 누락",
+  "en": "Oh! My aching ribs! I will get you for that"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6749",
+  "old": "이렇게 다리를 못 쓰게 만들도록 할 수 없어.",
+  "new": "날 불구로 만들 순 없다. 아악...",
+  "kind": "직역",
+  "note": "비문, Ow 누락",
+  "en": "You are not crippling me. Ow..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6752",
+  "old": "이렇게 다리를 못 쓰게 만들도록 할 수 없어.",
+  "new": "날 불구로 만들 순 없다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "You are not crippling me."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6815",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6817",
+  "old": "이걸로 네놈과의 싸움을 마무리하지",
+  "new": "이거면 싸울 의욕도 사라지겠지",
+  "kind": "오역",
+  "note": "take the fight out of you",
+  "en": "This should take the fight out of you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6819",
+  "old": "싸움실력 좀 보여봐!",
+  "new": "이건 어떤지 한번 보자!",
+  "kind": "오역",
+  "note": "Let us see how you like this",
+  "en": "Let us see how you like this!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6833",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6836",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6840",
+  "old": "우읍! 고통스러워...내 친구들이여...",
+  "new": "우읍! 고통이여...내 오랜 친구여",
+  "kind": "오역",
+  "note": "my old friend(단수)",
+  "en": "Oof! Pain...my old friend"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6842",
+  "old": "우읍! 내 형제들이 대신 복수해줄 거다!",
+  "new": "우읍! 내가 죽으면 브라더후드가 복수해줄 거다!",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "Oof! The Brotherhood will revenge my death!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6857",
+  "old": "으으으으으, 바람구멍이 숭숭 나는구만",
+  "new": "으으으으으, 숨이 턱 막히는군",
+  "kind": "오역",
+  "note": "took the wind out",
+  "en": "Oooooo, took the wind outta me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6909",
+  "old": "또 한번의 승리를 맛볼 차롄가",
+  "new": "다시 한 번 돌격이다",
+  "kind": "오역",
+  "note": "Once more into the breach",
+  "en": "Once more into the breach"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6917",
+  "old": "이걸로 네놈과의 싸움을 마무리하지",
+  "new": "이거면 싸울 의욕도 사라지겠지",
+  "kind": "오역",
+  "note": "take the fight out of you",
+  "en": "This should take the fight out of you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6919",
+  "old": "네가 저지른 일을 갚아보자",
+  "new": "네 실력 좀 보자",
+  "kind": "오역",
+  "note": "what you're made of",
+  "en": "Let's see what you're made of"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6923",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6927",
+  "old": "전사로써의 자세가 안 되어있군",
+  "new": "전사로서의 자세가 안 되어있군",
+  "kind": "오타",
+  "note": "로써 → 로서",
+  "en": "You're no fighter"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6933",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6936",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6940",
+  "old": "우읍! 상황이 악화됐어",
+  "new": "우읍! 이보다 더한 것도 겪어봤다",
+  "kind": "오역",
+  "note": "I had worse",
+  "en": "Oof! I had worse"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6942",
+  "old": "죽으면 형제들이 복수해줄거다!",
+  "new": "내가 죽으면 브라더후드가 복수해줄 거다!",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "The Brotherhood will revenge me if I die!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6957",
+  "old": "으으으으으, 바람구멍이 숭숭 나는구만",
+  "new": "으으으으으, 숨이 턱 막히는군",
+  "kind": "오역",
+  "note": "took the wind out",
+  "en": "Oooooo, took the wind outta me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "6960",
+  "old": "어디 한번 계속 해보자고",
+  "new": "공정하게 좀 하자고",
+  "kind": "오역",
+  "note": "keep this fair(급소 공격 항의)",
+  "en": "Let's keep this fair"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7008",
+  "old": "빠르게 해야 해",
+  "new": "금방 끝나겠군",
+  "kind": "오역",
+  "note": "This should be quick",
+  "en": "This should be quick"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7009",
+  "old": "또 한번의 승리를 맛볼 차롄가",
+  "new": "다시 한 번 돌격이다",
+  "kind": "오역",
+  "note": "Once more into the breach",
+  "en": "Once more into the breach"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7014",
+  "old": "네놈의 말로가 어떤지 보여주지",
+  "new": "이렇게 하는 거다",
+  "kind": "오역",
+  "note": "This is how it is done",
+  "en": "This is how it is done"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7019",
+  "old": "네가 저지른 일을 갚아보자",
+  "new": "네 실력 좀 보자",
+  "kind": "오역",
+  "note": "what you're made of",
+  "en": "Let's see what you're made of"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7021",
+  "old": "정말 유감이야",
+  "new": "네가 거의 불쌍할 지경이군",
+  "kind": "오역",
+  "note": "almost feel sorry for you",
+  "en": "I almost feel sorry for you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7026",
+  "old": "넌 이제 실수할 여지도 없어",
+  "new": "그게 네 마지막 실수가 될 거다",
+  "kind": "오역",
+  "note": "That will be your last mistake",
+  "en": "That will be your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7033",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7036",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7040",
+  "old": "우읍! 상황이 악화됐어",
+  "new": "우읍! 우리 엄마한테 맞은 게 더 아팠다",
+  "kind": "오역",
+  "note": "원문 농담 누락",
+  "en": "Oof! I had worse done to me by my mother"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7042",
+  "old": "우읍! 죽으면 형제들이 복수해줄거다!",
+  "new": "우읍! 내가 죽으면 브라더후드가 복수해줄 거다!",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "Oof! The Brotherhood will revenge me if I die!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7044",
+  "old": "그래, 고통스럽군... 내 친구들이여...",
+  "new": "그래... 고통이여, 내 오랜 친구여",
+  "kind": "오역",
+  "note": "my old friend(단수)",
+  "en": "Yes...Pain my old friend"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7058",
+  "old": "느낌이 더 좋은데",
+  "new": "썩 좋은 기분은 아니군",
+  "kind": "오역",
+  "note": "I've felt better(반어)",
+  "en": "I've felt better"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7059",
+  "old": "굴러떨어지는 거 좋아하니, 이 비열한 놈아?",
+  "new": "이 녀석, 아래쪽 노리는 걸 좋아하는군",
+  "kind": "오역",
+  "note": "going downstairs = 급소 노림",
+  "en": "So, this punk likes going downstairs"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7060",
+  "old": "이 놈을 갈갈이 찢어버리겠다",
+  "new": "이 놈을 갈기갈기 찢어버리겠다",
+  "kind": "오타",
+  "note": "갈갈이 → 갈기갈기",
+  "en": "Time to take this punk apart"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7061",
+  "old": "더 이상 이런 짓을 못하도록 해주지",
+  "new": "또 비겁한 수 쓰는 놈이군",
+  "kind": "오역",
+  "note": "cheap shot artist",
+  "en": "Not another cheap shot artist"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7101",
+  "old": "겁쟁이처럼 실수하지 마라.",
+  "new": "이걸 비겁함으로 착각하지 마라, 똥개야.",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Do not mistake this for cowardice, cur."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7103",
+  "old": "이 빚은 나중에 갚도록 하지",
+  "new": "이번 판은 네게 양보하지, 똥개야.",
+  "kind": "오역",
+  "note": "I'll give you this one",
+  "en": "I'll give you this one, cur."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7108",
+  "old": "빠르게 해야 해",
+  "new": "금방 끝나겠군",
+  "kind": "오역",
+  "note": "This should be quick",
+  "en": "This should be quick"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7114",
+  "old": "이게 이 일의 결말이야.",
+  "new": "이렇게 하는 거다",
+  "kind": "오역",
+  "note": "This is how it's done",
+  "en": "This is how it's done"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7121",
+  "old": "엘더가 주는 선물이다, 애야.",
+  "new": "엘더가 주는 선물이다, 얘야.",
+  "kind": "오타",
+  "note": "애야 → 얘야",
+  "en": "A gift from the Elders, child."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7122",
+  "old": "날 노리고 오는 게 보여",
+  "new": "그건 뻔히 보였다",
+  "kind": "오역",
+  "note": "could see that one coming(회피)",
+  "en": "I could see that one coming"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7130",
+  "old": "으으으, 그렇게 나쁜 상황은 아냐",
+  "new": "으으으, 나쁘지 않은 공격이군",
+  "kind": "오역",
+  "note": "not a bad hit",
+  "en": "Ooo, not a bad hit"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7133",
+  "old": "팔이 못쓰게 됐네. 하긴 이번이 처음은 아니지",
+  "new": "팔에 감각이 없군. 하긴 이번이 처음은 아니지",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb. Not the first time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7136",
+  "old": "팔이 못쓰게 됐네. 하긴 이번이 처음은 아니지",
+  "new": "팔에 감각이 없군. 하긴 이번이 처음은 아니지",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb. Not the first time"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7141",
+  "old": "우읍! 형제들이 복수할 것이다!",
+  "new": "우읍! 브라더후드는 승리한다!",
+  "kind": "오역",
+  "note": "prevail, 용어",
+  "en": "Oof! The Brotherhood will prevail!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7142",
+  "old": "우읍! 죽으면 형제들이 복수해줄거다!",
+  "new": "우읍! 내가 죽으면 브라더후드가 복수해줄 거다!",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "Oof! The Brotherhood will revenge me if I die!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7146",
+  "old": "형제들이 지옥까지 쫓아갈 것이다!",
+  "new": "그 대가로 브라더후드의 분노를 맛보게 될 거다!",
+  "kind": "오역",
+  "note": "wrath of the Brotherhood",
+  "en": "You will feel that wrath of the Brotherhood for that!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7153",
+  "old": "진정해야해. 그러면 어딜 조준하는 지 알 수 있어",
+  "new": "진정해야 해. 어딜 조준할지는 알고 있어",
+  "kind": "오역",
+  "note": "I know where to aim",
+  "en": "Must stay calm. I know where to aim"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7161",
+  "old": "더 이상 이런 짓을 못하도록 해주지",
+  "new": "또 비겁한 수 쓰는 놈이군",
+  "kind": "오역",
+  "note": "cheap shot artist",
+  "en": "Not another cheap shot artist"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7214",
+  "old": "이게 이 일의 결말이야.",
+  "new": "이렇게 하는 거다",
+  "kind": "오역",
+  "note": "This is how it's done",
+  "en": "This is how it's done"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7221",
+  "old": "정말 유감이야",
+  "new": "네가 거의 불쌍할 지경이군",
+  "kind": "오역",
+  "note": "almost feel sorry for you",
+  "en": "I almost feel sorry for you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7225",
+  "old": "너 오랫동안 굴러먹지 않았냐?",
+  "new": "너 이 일 한 지 얼마 안 됐지?",
+  "kind": "오역",
+  "note": "의미 반대",
+  "en": "You haven not been doing this for very long, have you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7233",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7236",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7242",
+  "old": "우읍! 내가 죽으면 형제들이 널 끝까지 쫓아갈 거다",
+  "new": "우읍! 내가 죽으면 브라더후드가 널 끝까지 쫓아갈 거다",
+  "kind": "용어",
+  "note": "Brotherhood = 브라더후드",
+  "en": "Oof! The Brotherhood will revenge my death"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7247",
+  "old": "다리를 다쳤다고 널 못 죽일 거야 없지",
+  "new": "다리를 다쳤다고 널 못 죽일 리 없지",
+  "kind": "오타",
+  "note": "비문",
+  "en": "A leg wound will not stop me from killing you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7250",
+  "old": "다리를 다쳤다고 널 못 죽일 거야 없지",
+  "new": "다리를 다쳤다고 널 못 죽일 리 없지",
+  "kind": "오타",
+  "note": "비문",
+  "en": "A leg wound will not stop me from killing you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7258",
+  "old": "느낌이 더 좋은데",
+  "new": "썩 좋은 기분은 아니군",
+  "kind": "오역",
+  "note": "I've felt better(반어)",
+  "en": "I've felt better"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7261",
+  "old": "너같은 사람에겐 기대하는 게 있지",
+  "new": "너 같은 놈이면 그럴 줄 알았다",
+  "kind": "오역",
+  "note": "원문 의미(급소 공격)",
+  "en": "I would expect from some one like you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7300",
+  "old": "우스꽝스럽지만 어쩔 수 없어",
+  "new": "재미있었다만, 난 가봐야겠군.",
+  "kind": "오역",
+  "note": "droll, must go 누락",
+  "en": "This has been droll, but I must go."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7309",
+  "old": "더 이상 참고 있으면 안되겠다!",
+  "new": "또 방해꾼이군!",
+  "kind": "오역",
+  "note": "Not another interruption",
+  "en": "Not another interruption!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7321",
+  "old": "내가 네 삶을 끝장내도록 주문을 걸었어",
+  "new": "너를 내쫓고 네 목숨을 끊어주마",
+  "kind": "오역",
+  "note": "cast you out",
+  "en": "I cast you out and end your life"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7322",
+  "old": "아주 단조로운 공격이었다",
+  "new": "참으로 시시하군",
+  "kind": "오역",
+  "note": "singularly unimpressed",
+  "en": "I am singularly unimpressed"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7323",
+  "old": "이런 토굴같은 곳에서 10년씩이나 또 허비할 순 없어!",
+  "new": "리퍼에서 10년을 괜히 보낸 게 아니다!",
+  "kind": "오역",
+  "note": "Rippers 누락, 의미 반대",
+  "en": "I didn't spend ten years in the Rippers for nothing!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7326",
+  "old": "항상 그렇게 무능한 거냐, 아니면 최근에 발전한 게 겨우 그거냐?",
+  "new": "항상 그렇게 무능했던 거냐, 아니면 최근에 생긴 문제냐?",
+  "kind": "오역",
+  "note": "recent development",
+  "en": "Have you always been incompetent, or is this a recent development?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7327",
+  "old": "빗나갔다, 멍청한 이단자여. 이제우리가 만든 시체더미에 널 추가시켜주마.",
+  "new": "불경자, 낙오자, 멍청이. 곧 네 업적에 시체 되기도 추가해 주마.",
+  "kind": "오역",
+  "note": "원문 의미, 띄어쓰기",
+  "en": "Blasphemer, failure, fool. Soon we'll add corpse to your list of achievements"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7339",
+  "old": "쓰러트리지 않으면 똥구멍까지 홀랑 털리겠군!",
+  "new": "아주 골칫덩어리 놈이로군!",
+  "kind": "오역",
+  "note": "pain in the ass",
+  "en": "You are a true pain in the ass!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7354",
+  "old": "너를 몸 시작부터 끝까지 아주 산산조각 내주겠다!",
+  "new": "네 사지가 갈가리 찢기는 꼴을 보고야 말겠다!",
+  "kind": "직역",
+  "note": "비문",
+  "en": "I'll see you ripped apart limb from limb!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7358",
+  "old": "너도 맞춰주마!",
+  "new": "네가 고통받는 꼴을 보고 말겠다!",
+  "kind": "오역",
+  "note": "I'll see you suffer",
+  "en": "I'll see you suffer!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7400",
+  "old": "형제여, 당신은 이미 충분히 처벌받았다. 나를 두고 떠나줘",
+  "new": "얘야, 넌 이미 충분히 벌을 받았다. 이만 가거라",
+  "kind": "오역",
+  "note": "대상이 바뀜(도망 대사)",
+  "en": "Child, you have been punished enough. Away with you"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7401",
+  "old": "당신은 우리에게 저항하면 안 된다. 나중에 이 일을 문책할 거야.",
+  "new": "내게 저항해선 안 된다, 얘야. 그건 차차 고쳐 주마.",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "You should not resist me child. We will work on that."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7406",
+  "old": "처벌할 대상이 생겼다",
+  "new": "자넨 벌을 자초했네",
+  "kind": "오역",
+  "note": "You have earned punishment",
+  "en": "You have earned punishment"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7408",
+  "old": "이 악물고 있어. 난 좀 아플거야.",
+  "new": "가만히 있게. 좀 아플 걸세.",
+  "kind": "오역",
+  "note": "주어가 바뀜(내가 아픈 게 아님)",
+  "en": "Hold still. This is going to hurt."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7410",
+  "old": "활기찬 오늘 교육도, 예절도 없다. 널 직접 안내하겠다.",
+  "new": "요즘 젊은것들이란. 규율도 예절도 없지. 내가 가르쳐 주겠네.",
+  "kind": "오역",
+  "note": "Youth today 오역",
+  "en": "Youth today. No discipline. No manners. I will instruct you."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7411",
+  "old": "고통을 사서 받는 군",
+  "new": "자넨 큰 고통을 받아 마땅하네.",
+  "kind": "오역",
+  "note": "earned great pain",
+  "en": "You have earned great pain, child."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7422",
+  "old": "너의 행동은 흔들리고 약해진 마음을 반영할 뿐이다",
+  "new": "너의 행동은 병들고 뒤틀린 마음을 드러낼 뿐이다",
+  "kind": "오역",
+  "note": "sick and twisted",
+  "en": "Your actions only reflect a sick and twisted mind"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7427",
+  "old": "실패다, 불경자여. 멍청하긴. 그럼 회개해라!",
+  "new": "불경자, 낙오자, 멍청이여. 회개하라!",
+  "kind": "오역",
+  "note": "원문 나열",
+  "en": "Blasphemer, failure, fool. Repent!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7429",
+  "old": "나의 의도는 선하니 날 해치지 마시게",
+  "new": "나의 대의는 거룩하니, 자넨 날 해치지 못하네",
+  "kind": "오역",
+  "note": "cause is holy, 해치지 못함",
+  "en": "You shall not harm me, for my cause is holy"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7442",
+  "old": "헉! 자네도 칠드런일세",
+  "new": "헉! 자넨 아직 어린애일 뿐이로군",
+  "kind": "오역",
+  "note": "child ≠ 칠드런",
+  "en": "Gasp! You are but a child"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7443",
+  "old": "나의 몸은 단단하다.",
+  "new": "내 몸은 껍데기에 불과하네.",
+  "kind": "오역",
+  "note": "but a shell",
+  "en": "My body is but a shell"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7454",
+  "old": "희생 없이 이 일을 계속하는 건 마스터님에게도 너무 벅찬 일이네, 형제여.",
+  "new": "마스터님을 위해서라면 어떤 희생도 크지 않네, 형제여.",
+  "kind": "오역",
+  "note": "의미 반대",
+  "en": "No sacrifice is too great for the Master, child."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7457",
+  "old": "고통은 내 약한 정신을 나타내는 거야. 견뎌내겠어",
+  "new": "고통은 약한 정신이 만들어낸 것일 뿐. 견뎌내겠네",
+  "kind": "오역",
+  "note": "artifact of a weak mind",
+  "en": "Pain is an artifact of a weak mind. I shall endure"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7460",
+  "old": "싸움에서도 자네는 타락한 자연을 등지는군",
+  "new": "싸우는 중에도 자네의 타락한 본성이 드러나는군",
+  "kind": "오역",
+  "note": "betray = 드러내다, nature = 본성",
+  "en": "Even in battle, you betray a decadent nature"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7507",
+  "old": "거룩한 불꽃의 이름으로!!",
+  "new": "거룩한 불꽃의 이름으로 죽음을!!",
+  "kind": "누락",
+  "note": "Death 누락",
+  "en": "Death in the name of the Holy Flame!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7508",
+  "old": "어떻게 우리의 위업을 훼방놓을 수 있나!",
+  "new": "감히 우리의 위업을 훼방놓다니!",
+  "kind": "직역",
+  "note": "How dare",
+  "en": "How dare you interrupt our great work!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7517",
+  "old": "관으로 쓸 나무를 알아보아라!",
+  "new": "무덤의 평온을 맛보아라, 얘야!",
+  "kind": "오역",
+  "note": "piece(peace) of the grave",
+  "en": "Know the piece of the grave, child!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7518",
+  "old": "관속으로 떨어져라!",
+  "new": "이제 죽음의 일격을 받아라!",
+  "kind": "오역",
+  "note": "원문: 죽음의 일격이 떨어진다",
+  "en": "Now falls the death blow!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7520",
+  "old": "맞아라, 멍청하긴!",
+  "new": "고통받아라, 어리석은 자여!",
+  "kind": "오역",
+  "note": "Suffer, fool",
+  "en": "Suffer, fool!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7522",
+  "old": "너의 행동은 흔들리고 약해진 마음을 반영할 뿐이다",
+  "new": "너의 행동은 병들고 뒤틀린 마음을 드러낼 뿐이다",
+  "kind": "오역",
+  "note": "sick and twisted",
+  "en": "Your actions only reflect a sick and twisted mind"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7544",
+  "old": "마스터 님이 이 말도 안되는 상황을 타개하도록 해주실 거야",
+  "new": "마스터님께서 너의 하찮은 공격으로부터 날 지켜주신다",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "My Master protects from your feeble attempts"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7560",
+  "old": "싸움에서도 자네는 타락한 자연을 등지는군",
+  "new": "싸우는 중에도 자네의 타락한 본성이 드러나는군",
+  "kind": "오역",
+  "note": "betray = 드러내다, nature = 본성",
+  "en": "Even in battle, you betray a decadent nature"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7604",
+  "old": "이렇게 추한 꼴을 보여줄 순 없지!",
+  "new": "이걸로 끝난 줄 알지 마!",
+  "kind": "오역",
+  "note": "You ain't seen the last of me",
+  "en": "You ain't seen the last of me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7607",
+  "old": "잘못된 사람과 만나 다 망쳐버렸군!",
+  "new": "상대를 잘못 골랐어!",
+  "kind": "오역",
+  "note": "messed with the wrong people",
+  "en": "You messed with the wrong people!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7613",
+  "old": "진짜 못생겼네",
+  "new": "곧 아주 흉측한 꼴이 될 거다",
+  "kind": "오역",
+  "note": "about to get real ugly",
+  "en": "You're about to get real ugly"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7625",
+  "old": "맨날 그렇게 빗나간 건가? 그러면 날 노려줘서 오히려 고마운데.",
+  "new": "아, 과녁은 그렇게 빗맞히는 거구나! 보여줘서 고맙다.",
+  "kind": "오역",
+  "note": "원문 조롱",
+  "en": "So that's how you miss the target! Thanks for showing me."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7626",
+  "old": "이미 다른 놈한테 수십번은 더 다쳐왔다고!",
+  "new": "욕 한 마디 들은 게 더 아팠겠다!",
+  "kind": "오역",
+  "note": "hurt by a good cuss",
+  "en": "I've been more hurt by a good cuss!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7636",
+  "old": "내 오른손이가!",
+  "new": "내 멀쩡한 팔이!",
+  "kind": "오타",
+  "note": "오른손이가 비문, good arm",
+  "en": "My good arm!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7657",
+  "old": "으으으! 저런 행동은 좀 배워야 해...",
+  "new": "으으! 저 기술은 좀 배워둬야겠는데...",
+  "kind": "직역",
+  "note": "\"저런 행동\"은 어색",
+  "en": "Ooo! I gotta learn that move..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7658",
+  "old": "내일 아침에 가서야 아플 것 같아. 지금은 아무 느낌도 없어",
+  "new": "내일 아침엔 꽤 쑤시겠는데",
+  "kind": "오역",
+  "note": "원문에 없는 내용 추가",
+  "en": "I'll feel that in the morning"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7659",
+  "old": "가랭이로 쏘는 놈이 제일 싫어",
+  "new": "가랑이를 쏘는 놈이 제일 싫어",
+  "kind": "오타",
+  "note": "가랭이 → 가랑이",
+  "en": "I hate crotch shots"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7702",
+  "old": "지금은 이래도 내가 너보다 더 우위일 걸",
+  "new": "화력에서 밀리는 것 같군",
+  "kind": "오역",
+  "note": "outgunned",
+  "en": "I think I may be outgunned"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7708",
+  "old": "여기서 네놈이 제일 싫어!!",
+  "new": "여기선 너 같은 놈들 안 반겨!",
+  "kind": "오역",
+  "note": "\"너 같은 부류가 싫다\"는 뜻",
+  "en": "We don't like your kind around here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7715",
+  "old": "어떻게 이런 짓을?",
+  "new": "이건 어떠냐?",
+  "kind": "오역",
+  "note": "How do you like this = \"이건 어떠냐\"(조롱)",
+  "en": "How do you like this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7722",
+  "old": "나를 맞출 수 있다는 기대도 안한 거냐?",
+  "new": "설마 날 맞힐 줄 알았던 건 아니지?",
+  "kind": "오역",
+  "note": "빗맞힌 상대 조롱",
+  "en": "You didn't expect to tag me, did you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7725",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7730",
+  "old": "네 머리도 맞춰서 쓰려트려주지!",
+  "new": "네 머리통을 날려주마!",
+  "kind": "오역",
+  "note": "take your head off; 오타 포함",
+  "en": "I'll take your head off!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7738",
+  "old": "경찰을 공격한 건 법에 대항하는 행동이다!",
+  "new": "경찰관 폭행은 불법이다!",
+  "kind": "직역",
+  "note": "against the law",
+  "en": "It's against the law to hit an officer!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7741",
+  "old": "그래 이거야! 이제야 널 진심으로 공격할 수 있게 됐어!",
+  "new": "좋아! 이제 너한테 질렸다!",
+  "kind": "오역",
+  "note": "I've had enough of you",
+  "en": "That's it! I've had enough of you!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7742",
+  "old": "널 꼭 몰아내겠어",
+  "new": "그 죗값으로 널 감방에 처넣겠다",
+  "kind": "오역",
+  "note": "put you away = 투옥",
+  "en": "Gonna put you away for that"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7757",
+  "old": "내일 아침에 가서야 아플 것 같아. 지금은 아무 느낌도 없어",
+  "new": "내일 아침엔 꽤 쑤시겠는데",
+  "kind": "오역",
+  "note": "원문에 없는 내용 추가",
+  "en": "I'll feel that in the morning"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7760",
+  "old": "개인적으로 이러는 거 아니다!",
+  "new": "이제 감정 섞였다 이거지!",
+  "kind": "오역",
+  "note": "getting personal",
+  "en": "Now you're getting personal!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7800",
+  "old": "이걸로 끝난 게 아냐. 너 자신을 도박에 들게 하지 마!",
+  "new": "이걸로 끝난 게 아냐. 어림도 없지!",
+  "kind": "오역",
+  "note": "Not by a long shot",
+  "en": "This isn't over. Not by a long shot!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7816",
+  "old": "잘못된 사람과 어울린 게 잘못이야",
+  "new": "건드릴 사람을 잘못 골랐어",
+  "kind": "오역",
+  "note": "messed with the wrong man",
+  "en": "You messed with the wrong man"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7817",
+  "old": "그 누구도 허브에서 날 이길 수 없어",
+  "new": "누구도 내게서 허브를 빼앗을 순 없어",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Nobody's taking the Hub away from me"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7819",
+  "old": "아무도 나 데커의 일을 망칠 수 없어!",
+  "new": "누구도 이 데커는 못 건드린다!",
+  "kind": "오역",
+  "note": "Nobody messes with Decker",
+  "en": "Nobody messes with Decker!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7821",
+  "old": "분수에 맞게 놀아라!",
+  "new": "이거나 한번 맛봐라!",
+  "kind": "오역",
+  "note": "Try this on for size",
+  "en": "Try this on for size!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7823",
+  "old": "머리보다 몸이 먼저 움직이는군!",
+  "new": "네 분수를 한참 넘었어!",
+  "kind": "오역",
+  "note": "in way over your head",
+  "en": "You're in way over your head!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7824",
+  "old": "난 싸우면서 내 스스로를 냉정하게 다룰 수 있어",
+  "new": "아직 싸움 실력은 녹슬지 않았어",
+  "kind": "오역",
+  "note": "handle myself in a fight",
+  "en": "I can still handle myself in a fight"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7844",
+  "old": "아악! 지금까지 있었던 일 중 가장 불쾌하군",
+  "new": "아악! 정말 불쾌하군",
+  "kind": "직역",
+  "note": "most = 매우",
+  "en": "Ow! That was most unpleasant"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7846",
+  "old": "헉! 바람이 빠진다...",
+  "new": "헉! 숨이... 안... 쉬어져...",
+  "kind": "오역",
+  "note": "outta air",
+  "en": "Gasp! I... outta... air..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7900",
+  "old": "이걸로 끝난 게 아냐. 너 자신을 도박에 들게 하지 마!",
+  "new": "이걸로 끝난 게 아냐. 어림도 없지!",
+  "kind": "오역",
+  "note": "Not by a long shot",
+  "en": "This isn't over. Not by a long shot!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7913",
+  "old": "두목님이 네놈이 존경이 없다고 말씀하신다",
+  "new": "두목님께선 네가 예의를 좀 배워야 한다고 생각하신다",
+  "kind": "직역",
+  "note": "비문",
+  "en": "Decker thinks you need to learn respect"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7916",
+  "old": "잘못된 사람과 어울린 게 잘못이야",
+  "new": "건드릴 사람을 잘못 골랐어",
+  "kind": "오역",
+  "note": "messed with the wrong man",
+  "en": "You messed with the wrong man"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7919",
+  "old": "아무도 나 데커의 일을 망칠 수 없어!",
+  "new": "누구도 데커 님은 못 건드린다!",
+  "kind": "오역",
+  "note": "부하의 대사인데 \"나 데커\"로 옮김",
+  "en": "Nobody messes with Decker!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7921",
+  "old": "분수에 맞게 놀아라!",
+  "new": "이거나 한번 맛봐라!",
+  "kind": "오역",
+  "note": "Try this on for size",
+  "en": "Try this on for size!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7923",
+  "old": "머리보다 몸이 먼저 움직이는군!",
+  "new": "네 분수를 한참 넘었어!",
+  "kind": "오역",
+  "note": "in way over your head",
+  "en": "You're in way over your head!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7926",
+  "old": "이제 실수할 여지도 없다",
+  "new": "그게 네 마지막 실수였다",
+  "kind": "오역",
+  "note": "That was your last mistake",
+  "en": "That was your last mistake"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7940",
+  "old": "하! 이런 건 다른 일하면서도 다치는 정도일 뿐이야!",
+  "new": "하! 운동하다 생긴 멍이 이것보다 크다!",
+  "kind": "오역",
+  "note": "bruises from working out",
+  "en": "Ha! I've got bigger bruises from working out!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7944",
+  "old": "아악! 꺼저라, 이 버릇없는 자식아!",
+  "new": "아악! 꺼져라, 이 버릇없는 자식아!",
+  "kind": "오타",
+  "note": "꺼저라 → 꺼져라",
+  "en": "Ow! Piss off you brat!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "7959",
+  "old": "으으으! 이제 나도 재밌는 광경을 보여줄게",
+  "new": "으으으! 이게 웃기다고 생각하지?",
+  "kind": "오역",
+  "note": "I bet you think that's funny",
+  "en": "Ooo! I bet you think that's funny"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8000",
+  "old": "우리 아빠가 널 혼내줄 거야! 여기서 계속 기다려!",
+  "new": "우리 아빠가 널 혼내줄 거야! 아빠 오기만 해봐!",
+  "kind": "오역",
+  "note": "Wait 'til he gets here",
+  "en": "My dad's gonna kill you! Wait 'til he gets here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8010",
+  "old": "누군가는 널 쓰려트려야 해",
+  "new": "누가 널 갈기갈기 찢어버려야 돼!",
+  "kind": "오타",
+  "note": "쓰려트려야 오타, rip apart",
+  "en": "Somebody needs to rip you apart!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8012",
+  "old": "방사능 전갈의 머리다!",
+  "new": "방사능 전갈 대가리!",
+  "kind": "오역",
+  "note": "욕설(머리 = 대가리)",
+  "en": "Radscorpion head!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8018",
+  "old": "지렁이가 발에 채이는 글로우에서 태어난 놈!",
+  "new": "구더기 끓는 글로우 출신아!",
+  "kind": "직역",
+  "note": "worm ridden",
+  "en": "Worm ridden Glow Baby!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8021",
+  "old": "방사능 전갈 성애자 자식! 전갈 놈들이랑 같이 잠들어라!",
+  "new": "방사능 전갈 성애자 자식! 방사능 전갈이랑 같이 자지!",
+  "kind": "오역",
+  "note": "sleep with = 같이 잔다",
+  "en": "Radscorpion lover! You sleep with radscorpions!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8035",
+  "old": "으으으으, 이거 아픈데s",
+  "new": "으으으으, 이거 아파",
+  "kind": "오타",
+  "note": "s 찌꺼기",
+  "en": "Oooo, that hurts"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8039",
+  "old": "아야! 이 사악한 놈아!",
+  "new": "아야! 너무해!",
+  "kind": "말투",
+  "note": "아이 대사: That was mean",
+  "en": "Ouch! That was mean!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8040",
+  "old": "아악! 내가 더 자라면 널 죽여버릴거야!",
+  "new": "아악! 내가 더 컸으면 널 두들겨 팼을 거야!",
+  "kind": "오역",
+  "note": "beat you up",
+  "en": "Ow! If I was bigger, I'd beat you up!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8046",
+  "old": "아악! 아악! 이런 나쁜 새끼!",
+  "new": "아악! 아악! 나빠!",
+  "kind": "말투",
+  "note": "아이 대사에 욕설",
+  "en": "Ow! Ow! You're mean!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8123",
+  "old": "분석 결과 타겟의 공격 빗나감.",
+  "new": "분석 결과 타겟의 공격력 미미함.",
+  "kind": "오역",
+  "note": "offense negligible",
+  "en": "Analysis. Target offense negligible."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8133",
+  "old": "제어 장치 타격 접수됨. 보완 위치 접근 중...",
+  "new": "제어 장치 타격 접수됨. 보정 시도 중...",
+  "kind": "오역",
+  "note": "compensate = 보정",
+  "en": "Manipulator hit registered. Attempting to compensate"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8136",
+  "old": "제어 장치 타격 접수됨. 보완 위치 접근 중...",
+  "new": "제어 장치 타격 접수됨. 보정 시도 중...",
+  "kind": "오역",
+  "note": "compensate = 보정",
+  "en": "Manipulator hit registered. Attempting to compensate"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8143",
+  "old": "전투 전술 부분 접근중",
+  "new": "전투 기동 시도 중",
+  "kind": "오역",
+  "note": "combat maneuver",
+  "en": "Attempting combat maneuver"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8149",
+  "old": "동력 장치 타격 접수됨. 보완 위치 접근중...",
+  "new": "동력 장치 타격 접수됨. 보정 시도 중...",
+  "kind": "오역",
+  "note": "compensate = 보정",
+  "en": "Motivator hit registered. Attempting to compensate"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8152",
+  "old": "동력 장치 타격 접수됨. 보완 위치 접근중...",
+  "new": "동력 장치 타격 접수됨. 보정 시도 중...",
+  "kind": "오역",
+  "note": "compensate = 보정",
+  "en": "Motivator hit registered. Attempting to compensate"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8157",
+  "old": "조정 장치 손상! 조정 장치 손상됨!",
+  "new": "조정 장치 손상! 조정 기능 저하!",
+  "kind": "오역",
+  "note": "Regulation impaired",
+  "en": "Regulator damage! Regulation impaired!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8206",
+  "old": "더 이상 이런 무뇌아들을 받아들일 순 없어!",
+  "new": "또 머저리 놈이 나타났군!",
+  "kind": "오역",
+  "note": "Not another bonehead",
+  "en": "Not another bonehead!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8208",
+  "old": "이제 도망도 못 칠 거다",
+  "new": "여기서 그런 짓 하고 무사할 줄 알아!",
+  "kind": "오역",
+  "note": "도망 이야기가 아님",
+  "en": "You ain't getting away with that here!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8220",
+  "old": "도망치고 싶은 마음이 들지 않나?",
+  "new": "이러고도 무사할 줄 알았냐?",
+  "kind": "오역",
+  "note": "get away with",
+  "en": "Did you expect to get away with this?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8225",
+  "old": "네놈의 최후의 일격이란 게 고작 이거냐?",
+  "new": "고작 그게 네 실력이냐?",
+  "kind": "오역",
+  "note": "\"최후의 일격\"은 원문에 없음(best you can do)",
+  "en": "Is that the best you can do?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8226",
+  "old": "나를 맞출 수 있다는 기대도 안한 거냐?",
+  "new": "설마 날 맞힐 줄 알았던 건 아니지?",
+  "kind": "오역",
+  "note": "빗맞힌 상대 조롱",
+  "en": "You didn't expect to tag me, did you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8232",
+  "old": "팔이 부러져도 너 하나쯤을 뻥 차줄 수 있어",
+  "new": "날 불구로 만들어도 네 엉덩이는 걷어차 줄 수 있어",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "You can cripple me, but I'll still kick your butt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8235",
+  "old": "팔이 부러져도 너 하나쯤을 뻥 차줄 수 있어",
+  "new": "날 불구로 만들어도 네 엉덩이는 걷어차 줄 수 있어",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "You can cripple me, but I'll still kick your butt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8240",
+  "old": "아악! 좋아, 이렇게 됐군!",
+  "new": "아악! 좋아, 이제 참을 만큼 참았다!",
+  "kind": "오역",
+  "note": "that does it",
+  "en": "Ow! Okay, that does it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8241",
+  "old": "아악! 미쳐버릴 것 같아",
+  "new": "아악! 이제 화났다",
+  "kind": "오역",
+  "note": "Now I'm mad = 화나다",
+  "en": "Ow! Now I'm mad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8245",
+  "old": "우읍! 이게 샷건을 가져와서 쏴버린 다음 묻어버릴 거야...",
+  "new": "우읍! 이 샷건을 확 쑤셔 박아버릴...",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Oof! I'm gonna take this shotgun and shove it..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8248",
+  "old": "팔이 부러져도 너 하나쯤을 뻥 차줄 수 있어",
+  "new": "날 불구로 만들어도 네 엉덩이는 걷어차 줄 수 있어",
+  "kind": "오역",
+  "note": "다리 부위인데 \"팔\"로 옮김",
+  "en": "You can cripple me, but I'll still kick your butt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8251",
+  "old": "팔이 부러져도 너 하나쯤을 뻥 차줄 수 있어",
+  "new": "날 불구로 만들어도 네 엉덩이는 걷어차 줄 수 있어",
+  "kind": "오역",
+  "note": "다리 부위인데 \"팔\"로 옮김",
+  "en": "You can cripple me, but I'll still kick your butt"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8253",
+  "old": "아무것도 안 보여! 날 훼방놓기 시작했군!",
+  "new": "아무것도 안 보여! 슬슬 짜증나게 하는군!",
+  "kind": "오역",
+  "note": "bug me",
+  "en": "I can't see! You're starting to bug me!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8257",
+  "old": "개인적으로 이러는 거 아니다!",
+  "new": "이제 감정 섞였다 이거지!",
+  "kind": "오역",
+  "note": "getting personal",
+  "en": "Now you're getting personal!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8403",
+  "old": "난 네 공격을 피해서 크게 다치게 할거야",
+  "new": "이건 너한텐 엄청 아프고 나한텐 하나도 안 아플 거다.",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "This is gonna hurt you a lot, and me not at all."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8502",
+  "old": "움직이고 있다.",
+  "new": "진입한다.",
+  "kind": "오역",
+  "note": "Moving in",
+  "en": "Moving in."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8504",
+  "old": "오늘 좋은 날이네.",
+  "new": "좋은 하루 보내라.",
+  "kind": "오역",
+  "note": "Have a nice day(조롱)",
+  "en": "Have a nice day."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8507",
+  "old": "더 가까이 쏴. 네놈의 무기는 핵무기가 아냐.",
+  "new": "아깝군. 하지만 핵폭탄은 아니었거든.",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "Close, but that wasn't a nuke."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8613",
+  "old": "우리가 친구였던 시절을 생각해봐!",
+  "new": "우리가 한때 친구였다니!",
+  "kind": "오역",
+  "note": "And to think",
+  "en": "And to think that we used to be friends!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8616",
+  "old": "네 비극을 끝내줘야겠어",
+  "new": "네 고통을 끝내주마",
+  "kind": "오역",
+  "note": "put out of misery",
+  "en": "I'm putting you out of your misery"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8617",
+  "old": "널 내 비극에서 쫓아내야겠어",
+  "new": "이걸로 내 고통도 끝내야겠어",
+  "kind": "오역",
+  "note": "out of my misery(말장난)",
+  "en": "I'm putting you out of my misery"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8620",
+  "old": "널 쫓아내야겠어",
+  "new": "널 처리해야겠어",
+  "kind": "오역",
+  "note": "put you away",
+  "en": "I've got to put you away"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8623",
+  "old": "우리가 더 어렸다면 우릴 쓰러트리는 게 쉬웠겠지?",
+  "new": "어릴 때는 더 잘 싸웠잖아",
+  "kind": "오역",
+  "note": "원문 의미",
+  "en": "You fought better when we were kids"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8633",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8636",
+  "old": "팔이 못쓰게 됐네",
+  "new": "팔에 감각이 없어",
+  "kind": "오역",
+  "note": "went numb",
+  "en": "My arm just went numb"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8640",
+  "old": "아악! 좋아, 이렇게 됐군!",
+  "new": "아악! 좋아, 이제 참을 만큼 참았다!",
+  "kind": "오역",
+  "note": "that does it",
+  "en": "Ow! Okay, that does it!"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8641",
+  "old": "아악! 미쳐버릴 것 같아",
+  "new": "아악! 이제 화났다",
+  "kind": "오역",
+  "note": "Now I'm mad = 화나다",
+  "en": "Ow! Now I'm mad"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8645",
+  "old": "계집애같이 노는 건 여전하구나",
+  "new": "여전히 계집애처럼 때리는구나",
+  "kind": "오역",
+  "note": "hit like a sissy",
+  "en": "You still hit like a sissy"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8657",
+  "old": "넌 절대 변하지 않았어, 맞지??",
+  "new": "넌 하나도 안 변했구나?",
+  "kind": "직역",
+  "note": "never change",
+  "en": "You never change, do you?"
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8658",
+  "old": "느낌이 더 좋은데...",
+  "new": "썩 좋은 기분은 아니군...",
+  "kind": "오역",
+  "note": "I've felt better(반어)",
+  "en": "I've felt better..."
+ },
+ {
+  "file": "game/combatai.msg",
+  "id": "8725",
+  "old": "너같은 놈에게 맞을 순 없지!",
+  "new": "내 명예가 너보다 강하다!",
+  "kind": "오역",
+  "note": "My honor is stronger",
+  "en": "My honor is stronger than yours!"
+ }
+]

@@ -1,0 +1,1145 @@
+[
+ {
+  "file": "dialog/diska.msg",
+  "id": "103",
+  "old": "디스크에 '알파 실험 기록'이라고 적힌 낡고 바랜 라벨이 붙어 있는 것을 발견했다.",
+  "new": "디스크에 '알파 실험 기록'이라고 적힌 낡고 바랜 라벨이 붙어 있는 것을 발견했습니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체로",
+  "en": "You notice the disk has a faded and worn label that reads \"Alpha Experiments Log"
+ },
+ {
+  "file": "dialog/diska.msg",
+  "id": "104",
+  "old": "알파 실험 디스크를 보았다.",
+  "new": "알파 실험 디스크가 보입니다.",
+  "kind": "말투",
+  "note": "조사 문구 합쇼체로",
+  "en": "You see: Alpha Experiments Disk."
+ },
+ {
+  "file": "dialog/fevdisk.msg",
+  "id": "100",
+  "old": "묘하게 생긴 디스켓이다. 아마 핍보이 2000에 사용할 수 있을 것이다.",
+  "new": "묘하게 생긴 디스켓입니다. 아마 핍보이 2000에서 사용할 수 있을 것 같습니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체로",
+  "en": "This is a strange-looking diskette of some sort. Perhaps it can be used in your "
+ },
+ {
+  "file": "dialog/fevdisk.msg",
+  "id": "104",
+  "old": "보임: FEV 실험 디스크.",
+  "new": "FEV 실험 디스크가 보입니다.",
+  "kind": "직역",
+  "note": "조사 문구 자연스럽게",
+  "en": "You see: FEV Experiments Disk."
+ },
+ {
+  "file": "dialog/feardark.msg",
+  "id": "100",
+  "old": "이런 천연의 어둠은 본 적이 없다. 거의 부자연스럽게 느껴질 정도다.",
+  "new": "이런 자연적인 어둠은 처음 봅니다. 거의 부자연스럽게 느껴질 정도입니다.",
+  "kind": "말투",
+  "note": "게임 메시지 합쇼체로",
+  "en": "Never before have you seen a natural darkness like this one. It almost looks unn"
+ },
+ {
+  "file": "dialog/feardark.msg",
+  "id": "101",
+  "old": "간신히 공포를 억누르고 어둠 속으로 발을 내디뎠다.",
+  "new": "간신히 공포를 억누르고 어둠 속으로 발을 내디뎠습니다.",
+  "kind": "말투",
+  "note": "게임 메시지 합쇼체로",
+  "en": "You barely manage to keep your fears in check, but you are able to move into the"
+ },
+ {
+  "file": "dialog/farmpart.msg",
+  "id": "100",
+  "old": "수압 펌프, 전기 섬유 코일 와이어, 자기 진공 씰, 멀티탭, 3핀 어댑터... 꽤 다양한 부품들이군.",
+  "new": "수압 펌프, 전기 섬유 코일 와이어, 자기 진공 씰, 멀티탭, 3핀 대 3핀 어댑터... 꽤 다양한 부품들입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체로",
+  "en": "Hydro-pressurization pump, electro-fibrous coil wire, magnetic vacuum seal, powe"
+ },
+ {
+  "file": "dialog/farmpart.msg",
+  "id": "101",
+  "old": "이러한 것들이 밀리 단위의 수경농법이 가능하게 한다고 할 수 있지.",
+  "new": "마일스라면 이 부품들로 수경 농장을 고칠 수 있을 것 같습니다.",
+  "kind": "오역",
+  "note": "Miles(인물)를 밀리 단위로 오역, 뜻 전체가 틀림",
+  "en": "These parts could probably be used by Miles to fix the hydroponics farms."
+ },
+ {
+  "file": "dialog/elecdoor.msg",
+  "id": "100",
+  "old": "이 문은 부비트랩과 함께 잠겨있습니다.",
+  "new": "이 문의 자물쇠에는 부비트랩이 설치되어 있습니다.",
+  "kind": "직역",
+  "note": "부비트랩과 함께 잠겨있다는 어색한 직역",
+  "en": "The lock on this door is booby-trapped."
+ },
+ {
+  "file": "dialog/electrap.msg",
+  "id": "100",
+  "old": "당신 부근에 있는 바닥은 전기로 움직이는 것 같습니다.",
+  "new": "당신 바로 옆의 바닥에 전기가 흐르고 있습니다.",
+  "kind": "오역",
+  "note": "electrified를 전기로 움직인다고 오역",
+  "en": "The section of the floor adjacent to you is electrified."
+ },
+ {
+  "file": "dialog/electrap.msg",
+  "id": "101",
+  "old": "전기로 움직이는 바닥이 작동할 수 없게 되었습니다.",
+  "new": "전기가 흐르는 바닥 한 구역이 무력화되었습니다.",
+  "kind": "오역",
+  "note": "electrified 오역",
+  "en": "A section of the electrified floor has been disabled."
+ },
+ {
+  "file": "dialog/fieldgen.msg",
+  "id": "100",
+  "old": "포스필드 방출기에 전선을 다시 감으려 했지만 실패했습니다.",
+  "new": "포스필드 방출기의 배선을 다시 연결하려 했지만 실패했습니다.",
+  "kind": "직역",
+  "note": "re-wire를 전선을 감는다고 옮김",
+  "en": "Your attempt to re-wire the field emitter fails."
+ },
+ {
+  "file": "dialog/dirtnap.msg",
+  "id": "102",
+  "old": "물의 흐름이 멈춥니다. 당신의 목숨도요.",
+  "new": "흐름이 멈추면 네 목숨도 끝이다.",
+  "kind": "말투",
+  "note": "위협 대사인데 존댓말로 튐(101과 맞춤)",
+  "en": "The flow ends. So does your life."
+ },
+ {
+  "file": "dialog/gengrda.msg",
+  "id": "100",
+  "old": "이봐, 정말 덥군 그래..",
+  "new": "이봐, 정말 덥군 그래.",
+  "kind": "오타",
+  "note": "마침표 중복",
+  "en": "Boy, it sure is hot."
+ },
+ {
+  "file": "dialog/gengrda.msg",
+  "id": "103",
+  "old": "레이더의 소굴로 들어가지만 안으려면 좋으련만.",
+  "new": "레이더 놈들과 마주치지 않으면 좋겠는데.",
+  "kind": "오역",
+  "note": "레이더 소굴로 들어간다는 비문/오역",
+  "en": "I hope we don't run into any raiders."
+ },
+ {
+  "file": "dialog/gastrap.msg",
+  "id": "105",
+  "old": "가스 함정을 발동시켰습니다!",
+  "new": "이(가) 가스 함정을 발동시켰습니다!",
+  "kind": "누락",
+  "note": "앞에 붙는 이름 뒤 주격 조사 누락",
+  "en": " sets off a gas trap!"
+ },
+ {
+  "file": "dialog/gdoor.msg",
+  "id": "101",
+  "old": "우연히 락픽이 문에 걸려버렸습니다.",
+  "new": "실수로 문 자물쇠가 걸려서 움직이지 않게 되었습니다.",
+  "kind": "오역",
+  "note": "jam the lock: 락픽이 걸린 게 아니라 자물쇠가 막힘",
+  "en": "You accidentally jam the lock on the door."
+ },
+ {
+  "file": "dialog/enemy.msg",
+  "id": "105",
+  "old": "너와는 아무 말도하지 않을꺼야.",
+  "new": "너랑은 엮이고 싶지 않아.",
+  "kind": "오역",
+  "note": "I want nothing to do with you 오역, 맞춤법(꺼야)",
+  "en": "I want nothing to do with you."
+ },
+ {
+  "file": "dialog/farli.msg",
+  "id": "100",
+  "old": "팔라딘 팔라가 보입니다.",
+  "new": "팔라딘 팔리가 보입니다.",
+  "kind": "오타",
+  "note": "이름 팔리로 통일",
+  "en": "You see: Paladin Farli."
+ },
+ {
+  "file": "dialog/farli.msg",
+  "id": "104",
+  "old": "팔리, 니 코",
+  "new": "팔리, 니 코 ",
+  "kind": "오타",
+  "note": "뒤에 이름이 붙으므로 끝 공백 필요",
+  "en": "Farli, nee ko "
+ },
+ {
+  "file": "dialog/farli.msg",
+  "id": "105",
+  "old": "마착 오 드레이크.",
+  "new": " 마착 오 드레이크.",
+  "kind": "오타",
+  "note": "앞에 이름이 붙으므로 앞 공백 필요",
+  "en": " mat'chak o Drake."
+ },
+ {
+  "file": "dialog/farli.msg",
+  "id": "107",
+  "old": "다시보면 친구간에 인사라도 하자구.",
+  "new": "우리 둘 다 아는 그 친구를 다시 만나거든 안부 좀 전해 줘.",
+  "kind": "오역",
+  "note": "공통의 친구에게 안부 전하라는 뜻이 틀림",
+  "en": "Say hello to our mutual friend if you see him again."
+ },
+ {
+  "file": "dialog/farli.msg",
+  "id": "108",
+  "old": "이 형제는 고향을 생각나게 하는군.",
+  "new": "브라더후드를 보면 고향이 생각나는군.",
+  "kind": "용어",
+  "note": "Brotherhood를 '이 형제'로 오역",
+  "en": "The Brotherhood reminds me of home."
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "100",
+  "old": "당신은 파 고 트레이더의 상인을 보고있습니다t.",
+  "new": "파 고 트레이더스의 상인이 보입니다.",
+  "kind": "오타",
+  "note": "끝에 t. 오타, 어색한 문장",
+  "en": "You see a Far Go Trader merchant."
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "101",
+  "old": "당장나가!.",
+  "new": "당장 꺼져!",
+  "kind": "오타",
+  "note": "!. 중복 부호",
+  "en": "Get the hell out."
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "102",
+  "old": "당장 나가지 않으면 후회도 못하게 죽여버리겠어!.",
+  "new": "당장 꺼지지 않으면 후회할 틈도 없이 죽여버리겠어!",
+  "kind": "오타",
+  "note": "!. 중복 부호",
+  "en": "Take off or you won't live to regret it."
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "105",
+  "old": "벌 받을 준비가 된거야??",
+  "new": "또 혼나고 싶어?",
+  "kind": "오타",
+  "note": "?? 중복, 어색한 직역",
+  "en": "Ready for some more punishment?"
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "106",
+  "old": "내가 너를 다치게 하지마!",
+  "new": "또 손봐 주게 만들지 마!",
+  "kind": "오역",
+  "note": "'내가 너를 다치게 하지마' 비문/오역",
+  "en": "Don't make me hurt you again!"
+ },
+ {
+  "file": "dialog/genfgt.msg",
+  "id": "107",
+  "old": "죽고 싶지 않으면 꺼져라..",
+  "new": "죽고 싶어 환장했어? 꺼져.",
+  "kind": "직역",
+  "note": "원문 의문문 반영, 마침표 중복",
+  "en": "Do you have a death wish or something? Get lost."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "100",
+  "old": "당신은 장거리 무역단 캐러밴 상인단에 상인을 보고 있습니다.",
+  "new": "장거리 무역단 캐러밴 행렬의 상인이 보입니다.",
+  "kind": "직역",
+  "note": "어색한 직역 문장",
+  "en": "You see a merchant from the Far Go Traders' caravan train."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "101",
+  "old": "당신은 크림슨 캐러밴 캐러밴 상인단에 상인을 보고 있습니다.",
+  "new": "크림슨 캐러밴 행렬의 상인이 보입니다.",
+  "kind": "직역",
+  "note": "캐러밴 중복, 어색한 직역",
+  "en": "You see a merchant from the Crimson Caravans' caravan train."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "102",
+  "old": "당신은 물상인 캐러밴 상인단에 상인을 보고 있습니다.",
+  "new": "물 상인 캐러밴 행렬의 상인이 보입니다.",
+  "kind": "용어",
+  "note": "물 상인 띄어쓰기, 어색한 직역",
+  "en": "You see a merchant from the Water Merchants' caravan train."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "103",
+  "old": "허브로 돌아갈래? 400 스크랩을 줄께..",
+  "new": "허브로 돌아갈래? 400캡 더 줄게.",
+  "kind": "용어",
+  "note": "caps를 스크랩으로 옮김, another 누락",
+  "en": "Did you want to return to the Hub? I'll pay you another 400 caps."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "104",
+  "old": "허브로 돌아갈래? 600 스크랩을 줄께..",
+  "new": "허브로 돌아갈래? 600캡 더 줄게.",
+  "kind": "용어",
+  "note": "caps를 스크랩으로 옮김, another 누락",
+  "en": "Did you want to return to the Hub? I'll pay you another 600 caps."
+ },
+ {
+  "file": "dialog/fgtrtnvn.msg",
+  "id": "105",
+  "old": "허브로 돌아갈래? 200 스크랩을 줄께..",
+  "new": "허브로 돌아갈래? 200캡 더 줄게.",
+  "kind": "용어",
+  "note": "caps를 스크랩으로 옮김, another 누락",
+  "en": "Did you want to return to the Hub? I'll pay you another 200 caps."
+ },
+ {
+  "file": "dialog/dogmeat.msg",
+  "id": "110",
+  "old": "도그밋을 보았다.",
+  "new": "도그밋이 보입니다.",
+  "kind": "말투",
+  "note": "조사 문구 합쇼체로",
+  "en": "You see: Dogmeat."
+ },
+ {
+  "file": "dialog/genmercb.msg",
+  "id": "101",
+  "old": "당장 네 도움은 필요없어, 나중에 도와줘.",
+  "new": "지금은 네 도움이 필요 없어. 나중이라면 모를까.",
+  "kind": "오역",
+  "note": "'나중에 도와줘'로 뜻이 바뀜",
+  "en": "I do not need your services right now. Perhaps later."
+ },
+ {
+  "file": "dialog/gendisk.msg",
+  "id": "100",
+  "old": "당신은 홀로 디스크 앞에 서 있습니다.",
+  "new": "홀로디스크가 보입니다.",
+  "kind": "오역",
+  "note": "홀로디스크 앞에 서 있다는 오역",
+  "en": "You see: Holodisk."
+ },
+ {
+  "file": "dialog/gendisk.msg",
+  "id": "104",
+  "old": "이 디스크는 다른 디스크를 위한 코드를 말하고 있는것 같습니다",
+  "new": "이 디스크는 다른 디스크의 암호에 대해 이야기하는 것 같습니다.",
+  "kind": "직역",
+  "note": "passcode 의미 보강, 마침표 누락",
+  "en": "This disk seems to talk about some passcode on another disk."
+ },
+ {
+  "file": "dialog/gendisk.msg",
+  "id": "107",
+  "old": "당신은 가치없는 디스크를 버렸습니다.",
+  "new": "디스크를 버렸습니다.",
+  "kind": "오역",
+  "note": "원문에 없는 '가치없는' 추가",
+  "en": "You discard the disk."
+ },
+ {
+  "file": "dialog/demopeas.msg",
+  "id": "107",
+  "old": "개 일은 고마워.",
+  "new": "그 개를 처리해 줘서 고마워.",
+  "kind": "직역",
+  "note": "'개 일은 고마워' 어색한 직역",
+  "en": "Thanks for dealing with that dog."
+ },
+ {
+  "file": "dialog/gary.msg",
+  "id": "1101",
+  "old": "지금 서 있는 곳이 거기요.",
+  "new": "지금 네가 서 있는 데가 거기야.",
+  "kind": "말투",
+  "note": "주된 반말과 맞춤",
+  "en": "Yer standin' in it."
+ },
+ {
+  "file": "dialog/gary.msg",
+  "id": "1102",
+  "old": "그는 겁쟁이입니다. 그와 그의 구울들을 쓸어버려야 합니다.",
+  "new": "그놈은 겁쟁이야. 그놈이랑 그놈 구울들을 싹 쓸어버려야 해.",
+  "kind": "말투",
+  "note": "갑자기 합쇼체로 튐",
+  "en": "He's a wuss. We should just wipe him and his ghouls out."
+ },
+ {
+  "file": "dialog/gary.msg",
+  "id": "1103",
+  "old": "여기가 거기요.",
+  "new": "여기가 거기야.",
+  "kind": "말투",
+  "note": "주된 반말과 맞춤",
+  "en": "That's here."
+ },
+ {
+  "file": "dialog/gary.msg",
+  "id": "1107",
+  "old": "겁쟁이 구울놈들.",
+  "new": "구울보다 더 약해빠졌다.",
+  "kind": "오역",
+  "note": "노멀이 구울보다 약하다는 뜻을 '겁쟁이 구울놈들'로 오역",
+  "en": "Wimpier than ghouls."
+ },
+ {
+  "file": "dialog/fke_dude.msg",
+  "id": "104",
+  "old": "당신은",
+  "new": "당신은 ",
+  "kind": "오타",
+  "note": "뒤에 단어가 이어 붙으므로 끝 공백 필요",
+  "en": "You are "
+ },
+ {
+  "file": "dialog/fke_dude.msg",
+  "id": "113",
+  "old": "오염되었습니다",
+  "new": " 오염되었습니다",
+  "kind": "오타",
+  "note": "앞 단어와 이어 붙으므로 앞 공백 필요",
+  "en": " irradiated"
+ },
+ {
+  "file": "dialog/fke_dude.msg",
+  "id": "116",
+  "old": "방사능 오염 수치:",
+  "new": "방사능 오염 수치: ",
+  "kind": "오타",
+  "note": "뒤에 숫자가 붙으므로 끝 공백 필요",
+  "en": "Irradiation level: "
+ },
+ {
+  "file": "dialog/fke_dude.msg",
+  "id": "118",
+  "old": "현재 중독 단계:",
+  "new": " 현재 중독 단계: ",
+  "kind": "오타",
+  "note": "앞 문장과 숫자 사이 공백 필요",
+  "en": " You are poisoned at level "
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "101",
+  "old": "난 네가 죽을때까지 따라 다닐꺼야.",
+  "new": "죽는 한이 있어도 너를 따르겠어.",
+  "kind": "오타",
+  "note": "맞춤법(꺼야), 어색한 문장",
+  "en": "I will follow you unto death."
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "103",
+  "old": "니콜은 우리보고 되도록 많이 패라고했어.",
+  "new": "니콜이 되도록 큰 피해를 입히라고 했어.",
+  "kind": "직역",
+  "note": "'많이 패라' 어색한 의역",
+  "en": "Nicole says we must cause as much damage as possible."
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "105",
+  "old": "어디까지 말했지?",
+  "new": "지금 수다 떨 때야?",
+  "kind": "오역",
+  "note": "'어디까지 말했지?'로 오역",
+  "en": "What are we doing chatting?"
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "106",
+  "old": "난 그 갈색 로브를 걸친 놈들이 싫어, 고맙군.",
+  "new": "난 저 갈색 로브 입은 머저리들이 싫다고, 알겠어?",
+  "kind": "직역",
+  "note": "비꼬는 thank you very much를 '고맙군'으로 직역",
+  "en": "I don't like these brown-robed shitheads, thank you very much."
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "110",
+  "old": "내가 생각할땐 난 곧 아파질것같군.",
+  "new": "속이 메스꺼워서 토할 것 같아.",
+  "kind": "직역",
+  "note": "'내가 생각할땐 난 곧 아파질것같군' 비문",
+  "en": "I think I'm going to be sick."
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "111",
+  "old": "니콜은 우리보고 니가 '성당'을 떠난 순간 바로 돌아오라고 했어.",
+  "new": "니콜이 네가 대성당을 떠나는 즉시 돌아오라고 했어.",
+  "kind": "용어",
+  "note": "'성당'을 대성당으로",
+  "en": "Nicole told us to return as soon as you left the Cathedral."
+ },
+ {
+  "file": "dialog/folinvad.msg",
+  "id": "112",
+  "old": "만나서 반가웠어. 잘 지내라고.",
+  "new": "만나서 반가워. 자, 한판 붙어 보자고.",
+  "kind": "오역",
+  "note": "Let's get it on을 '잘 지내라고'로 오역",
+  "en": "Glad to meet ya. Let's get it on."
+ },
+ {
+  "file": "dialog/doclockr.msg",
+  "id": "200",
+  "old": "이(가) 보관함을 연다.",
+  "new": "이(가) 사물함의 잠금을 해제했습니다.",
+  "kind": "말투",
+  "note": "게임 메시지 합쇼체, 사물함으로 통일",
+  "en": " unlocks the locker."
+ },
+ {
+  "file": "dialog/genmerca.msg",
+  "id": "100",
+  "old": "안녕하십니까! 무엇을 도와드릴까요?",
+  "new": "안녕! 뭘 도와줄까?",
+  "kind": "말투",
+  "note": "같은 상인 대사(105~)가 반말인데 혼자 합쇼체",
+  "en": "Hello! What can I do for you?"
+ },
+ {
+  "file": "dialog/genmerca.msg",
+  "id": "114",
+  "old": "내가 참여해도 될까?",
+  "new": "나도 같이 가도 될까?",
+  "kind": "직역",
+  "note": "'내가 참여해도 될까?' 어색한 직역",
+  "en": "Do you mind if I join you?"
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "103",
+  "old": "안녕, 좋은 점심이야!",
+  "new": "좋은 오후일세!",
+  "kind": "말투",
+  "note": "하게체 인물, '좋은 점심이야' 직역",
+  "en": "Good afternoon!"
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "104",
+  "old": "안녕, 좋은 저녁이지!",
+  "new": "좋은 저녁일세, 친구!",
+  "kind": "말투",
+  "note": "하게체 인물, friend 누락",
+  "en": "Evening, friend!"
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "107",
+  "old": "이 나무를 가꾸려고 노력하는 중이지, 그게 바로 내가 일하는거야.",
+  "new": "이 나무들을 살려 보려고 애쓰는 중인데, 효과가 있는 것 같네.",
+  "kind": "오역",
+  "note": "it's working(효과 있음) 오역",
+  "en": "I'm trying to save these trees and I think it's working."
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "108",
+  "old": "분명 비료를 취급하는 캐러밴도 있겠지.",
+  "new": "비료를 파는 캐러밴이 있어야 하는데. 그럼 돈 좀 될 텐데 말이야.",
+  "kind": "누락",
+  "note": "Now there's some money 누락",
+  "en": "There should be a fertilizer caravan. Now there's some money."
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "109",
+  "old": "자 들어오게, 방은 많아.",
+  "new": "자, 들어오게. 자리는 넉넉하다네.",
+  "kind": "말투",
+  "note": "하게체로 맞춤",
+  "en": "Come on in, there's plenty of room."
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "111",
+  "old": "농사야 말로 내 적성에 맞는 일이야.",
+  "new": "농사야말로 내 적성에 맞는다네.",
+  "kind": "말투",
+  "note": "하게체로 맞춤",
+  "en": "Farming suits me."
+ },
+ {
+  "file": "dialog/femfarmr.msg",
+  "id": "116",
+  "old": "하루가 더 길었으면 좋겠군, 해야 할 일들이 너무나도 많아.",
+  "new": "하루가 더 길었으면 좋겠군. 해야 할 일이 너무나 많다네.",
+  "kind": "말투",
+  "note": "하게체로 맞춤",
+  "en": "I wish the days were longer; there's so much to do."
+ },
+ {
+  "file": "dialog/diskd.msg",
+  "id": "103",
+  "old": "디스크에 '델타 실험 기록'이라고 적힌 낡고 바랜 라벨이 붙어 있는 것을 발견했다.",
+  "new": "디스크에 '델타 실험 기록'이라고 적힌 낡고 바랜 라벨이 붙어 있는 것을 발견했습니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체로",
+  "en": "You notice the disk has a faded and worn label that reads \"Delta Experiments Log"
+ },
+ {
+  "file": "dialog/diskd.msg",
+  "id": "104",
+  "old": "델타 실험 디스크를 보았다.",
+  "new": "델타 실험 디스크가 보입니다.",
+  "kind": "말투",
+  "note": "조사 문구 합쇼체로",
+  "en": "You see: Delta Experiments Disk."
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "102",
+  "old": "난 아무짓도 하지않아.",
+  "new": "너랑 엮여서 골치 아파지고 싶지 않아.",
+  "kind": "오역",
+  "note": "'난 아무짓도 하지않아'로 오역",
+  "en": "I don't want any trouble with you."
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "104",
+  "old": "놈이 총을 들고있다!",
+  "new": "저 여자가 총을 들고 있다!",
+  "kind": "오역",
+  "note": "여성 변형인데 '놈이'로 옮김",
+  "en": "She's got a gun!"
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "106",
+  "old": "너에 대해 꽤나 안좋은 소식을 들었어.",
+  "new": "너에 대해 안 좋은 얘기를 잔뜩 들었어. 멋진데.",
+  "kind": "누락",
+  "note": "Neat 누락",
+  "en": "I've heard a lot of bad things about you. Neat."
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "114",
+  "old": "잘지내나? 난 아주 잘지낸다네.",
+  "new": "안녕, 오늘 어때? 난 그럭저럭이야.",
+  "kind": "말투",
+  "note": "혼자 하게체, '아주 잘지낸다' 과장",
+  "en": "Hey, how are you doing today? I'm doing okay."
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "115",
+  "old": "잘지내나? 난 아주 잘지낸다네.",
+  "new": "안녕, 오늘 밤 어때? 난 그럭저럭이야.",
+  "kind": "말투",
+  "note": "혼자 하게체, tonight 반영",
+  "en": "Hey, how are you doing tonight? I'm doing okay."
+ },
+ {
+  "file": "dialog/gengambl.msg",
+  "id": "118",
+  "old": "이봐 마실것 좀 갔다 줘. 갖다줄꺼지?",
+  "new": "이봐, 마실 것 좀 갖다 줄래?",
+  "kind": "오타",
+  "note": "갔다→갖다, 어색한 반복",
+  "en": "Gimme sumthing to drink, will you bub?"
+ },
+ {
+  "file": "dialog/fgtgard.msg",
+  "id": "100",
+  "old": "당신은 장거리 무역단의 경비를 봅니다.",
+  "new": "장거리 무역단의 경비원이 보입니다.",
+  "kind": "직역",
+  "note": "'경비를 봅니다' 어색한 직역",
+  "en": "You see a guard for the Far Go Traders."
+ },
+ {
+  "file": "dialog/fgtgard.msg",
+  "id": "101",
+  "old": "이 빌어먹을 물 장수들은 우릴 아주 돌아버리게 한다니까.",
+  "new": "빌어먹을 물 상인 놈들이 우리 모두를 등쳐먹고 있다니까.",
+  "kind": "오역",
+  "note": "ripping off(바가지)를 '돌아버리게 한다'로 오역, 용어",
+  "en": "Those damn Water Merchants are ripp'n us all off."
+ },
+ {
+  "file": "dialog/fgtgard.msg",
+  "id": "103",
+  "old": "당신은 룻거와 이야기하려고 합니다.",
+  "new": "룻거와 얘기해 보는 게 좋을 거야.",
+  "kind": "오역",
+  "note": "'당신은 룻거와 이야기하려고 합니다'로 주어/뜻 오역",
+  "en": "You'll want to talk to Rutger."
+ },
+ {
+  "file": "dialog/fgtgard.msg",
+  "id": "111",
+  "old": "뮤턴트에 대해 이야기하는 걸 들었어. 자네가 그놈들한테 대가를 치르게 했으면 좋겠군.",
+  "new": "자네가 슈퍼 뮤턴트 짓이라고 했다더군. 그놈들한테 톡톡히 대가를 치르게 했으면 좋겠군.",
+  "kind": "오역",
+  "note": "Super Mutants 누락, '네가 그렇게 말했다'는 뜻 틀림",
+  "en": "Heard you say it was Super Mutants. Hope you made 'em pay."
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "101",
+  "old": "조용히 좀 해줄수 있겠나? 공부를 해야되서 말이네.",
+  "new": "조용히 좀 해 주겠나? 공부를 해야 돼서 말이네.",
+  "kind": "오타",
+  "note": "해야되서→해야 돼서",
+  "en": "Please be quiet, I am trying to study."
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "109",
+  "old": "저기 저 성당의 후예들에게 무슨일이 일어나는지 누가 알고있겠나?",
+  "new": "성당의 후예들의 대성당 지하에서 무슨 일이 벌어지는지 누가 알겠나?",
+  "kind": "오역",
+  "note": "below the Cathedral(대성당 지하) 누락",
+  "en": "Who knows what goes on below the Children's Cathedral?"
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "111",
+  "old": "니콜은 지식의 우리가 신성함을 이해하는데 도와준다네.",
+  "new": "니콜은 우리가 지식의 신성함을 이해하도록 도와준다네.",
+  "kind": "오타",
+  "note": "어순이 꼬인 비문",
+  "en": "Nicole helps us understand the holiness of knowledge."
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "115",
+  "old": "성당의 후예들은 '성당'으로 부터 왔다네.",
+  "new": "성당의 후예들이 대성당에서 쫓겨났다네.",
+  "kind": "오역",
+  "note": "'성당으로부터 왔다'로 정반대 오역",
+  "en": "The Children have been driven from the Cathedral."
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "116",
+  "old": "자네 혼자인가?",
+  "new": "자네가 해낸 거지, 안 그런가?",
+  "kind": "오역",
+  "note": "You were the one을 '자네 혼자인가?'로 오역",
+  "en": "You were the one, weren't you?"
+ },
+ {
+  "file": "dialog/folschol.msg",
+  "id": "117",
+  "old": "지금 우리는 문명 재건을 위한 지식을 습득하는데 있어 아주 안전하다네.",
+  "new": "이제 우리는 문명 재건에 필요한 지식을 안심하고 찾을 수 있다네.",
+  "kind": "직역",
+  "note": "어색한 직역",
+  "en": "Now we are safe to discover the knowledge needed to rebuild civilization."
+ },
+ {
+  "file": "dialog/flip.msg",
+  "id": "107",
+  "old": "베어 버려!",
+  "new": "롭!",
+  "kind": "오역",
+  "note": "저지능 플레이어 소리말을 '베어 버려!'로 옮김",
+  "en": "Lop!"
+ },
+ {
+  "file": "dialog/flip.msg",
+  "id": "116",
+  "old": "다시 함께 있을 수 있다니, 못기다리겠어.",
+  "new": "다시 함께할 날이 너무 기다려져.",
+  "kind": "직역",
+  "note": "'못기다리겠어' 직역",
+  "en": "I can't wait to be together again."
+ },
+ {
+  "file": "dialog/flip.msg",
+  "id": "118",
+  "old": "너무 많이는 아니었으면 좋겠어.",
+  "new": "너무 아프지는 않았으면 좋겠어.",
+  "kind": "직역",
+  "note": "고통이 너무 심하지 않길 바란다는 뜻",
+  "en": "Not too much, I hope."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "101",
+  "old": "나는 저 오래된 터빈 엔진이 정말 좋은건가 궁금해.",
+  "new": "옛날 터빈 엔진은 실제로 어땠을지 궁금해.",
+  "kind": "오역",
+  "note": "'정말 좋은건가'로 오역",
+  "en": "I wonder what the old turbine engines were really like."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "102",
+  "old": "이건 최상의 물건 될꺼야. 만약 우리가 자동차로 일한다면 말이지.",
+  "new": "제대로 굴러가는 자동차가 있으면 정말 좋을 텐데.",
+  "kind": "오역",
+  "note": "뜻이 통하지 않는 오역",
+  "en": "It would be great if we had a working automobile."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "103",
+  "old": "인간이 달에 갔었다는 걸 알고 있었나요? 아니면 그렇게들 말하더군요.",
+  "new": "인간이 달에 갔었다는 걸 알고 있었나요? 적어도 그렇게들 말하더군요.",
+  "kind": "직역",
+  "note": "Or I think를 '아니면'으로 직역",
+  "en": "Did you know man has been on the moon? Or I think that's what they said."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "104",
+  "old": "난 내가 필요한 서류를 못찼겠어.",
+  "new": "필요한 파일을 못 찾겠어.",
+  "kind": "오타",
+  "note": "못찼겠어 오타",
+  "en": "I can't find the file I need."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "105",
+  "old": "난 언젠가 팔라딘이 될꺼야.",
+  "new": "난 언젠가 팔라딘이 될 거야.",
+  "kind": "오타",
+  "note": "될꺼야 맞춤법",
+  "en": "I'll be a Paladin someday."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "110",
+  "old": "난 . . . 엇? 오, 당신이 내가 생각하는 걸 망쳤군.",
+  "new": "난... 어? 아, 너 때문에 무슨 생각 하던 중이었는지 까먹었잖아.",
+  "kind": "직역",
+  "note": "'내가 생각하는 걸 망쳤군' 어색한 직역",
+  "en": "I wonder... huh? Oh, you made me lose my train of thought."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "111",
+  "old": "새 프로토타입을 시용 하는건 정말 즐거운 일이지.",
+  "new": "새 프로토타입 만드는 건 정말 즐거운 일이지.",
+  "kind": "오타",
+  "note": "시용 오타",
+  "en": "I love working on new prototypes."
+ },
+ {
+  "file": "dialog/genknigh.msg",
+  "id": "113",
+  "old": "내 마지막 프로토 타입이 작동을 안하는지 이해 할수가 없어.",
+  "new": "지난번 프로토타입이 왜 작동하지 않았는지 모르겠어.",
+  "kind": "오타",
+  "note": "'왜' 누락된 비문",
+  "en": "I can't figure out why my last prototype didn't work."
+ },
+ {
+  "file": "dialog/genchant.msg",
+  "id": "100",
+  "old": "성당의 후예들의 숭배자가 보입니다",
+  "new": "성당의 후예들의 찬송자가 보입니다.",
+  "kind": "오타",
+  "note": "마침표 누락, chanter 의미",
+  "en": "You see a chanter from the Children."
+ },
+ {
+  "file": "dialog/genchant.msg",
+  "id": "104",
+  "old": "계속 하세요.",
+  "new": "노래로 먹고살 생각은 접으시는 게 좋겠네요.",
+  "kind": "오역",
+  "note": "Don't quit your day job(노래 못한다는 농담)을 '계속 하세요'로 오역",
+  "en": "Don't quit your day job."
+ },
+ {
+  "file": "dialog/genchant.msg",
+  "id": "106",
+  "old": ". . . 하지만.. 난 마스터에게 키스하네 . . .",
+  "new": "...하지만 이젠 마스터의 엉덩이에 입 맞추네...",
+  "kind": "누락",
+  "note": "behind(엉덩이) 누락, 농담이 안 통함",
+  "en": "...but now I kiss the Master's behind..."
+ },
+ {
+  "file": "dialog/genchant.msg",
+  "id": "108",
+  "old": "그분은 네가 가장 예상하지 못한 때, 가장 예상하지 못한 곳에서 널 찾아내실 거야! 마스터를 찬양하라! 성스러운 불꽃을 찬양하라! 세상을 찬양하라!",
+  "new": "그분은 네가 가장 예상하지 못한 때, 가장 예상하지 못한 곳에서 널 찾아내실 거야! 마스터를 찬양하라! 신성한 불꽃을 찬양하라! 세상을 찬양하라!",
+  "kind": "용어",
+  "note": "같은 파일의 '신성한 불꽃'으로 통일",
+  "en": "He finds you when and where you least expect it! Praise the Master! Praise the H"
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "101",
+  "old": "안녕하신가. 나는 보안관 토니 프라이라고 하네.",
+  "new": "안녕하세요, 친구. 보안관 토니 프라이입니다. 필요한 게 있으면 말씀하세요.",
+  "kind": "말투",
+  "note": "이후 존댓말 인물인데 혼자 하게체",
+  "en": "Hello, friend. Deputy Tony Fry at your service."
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "103",
+  "old": "당장 내 앞에서 비키지 않는다면 당장 땅에 묻어주도록하지.",
+  "new": "비켜. 안 그러면 땅속 6피트 아래 묻히게 될 거다.",
+  "kind": "직역",
+  "note": "'당장' 중복된 어색한 문장",
+  "en": "Get out of my way or they'll have to plant you six feet under."
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "108",
+  "old": "오, 새로 오신 분이군요! 허브에 오신 걸 환영합니다! 상단 일행인 줄 알았는데, 같이 들어오셨나요?",
+  "new": "오, 새로 오신 분이군요! 허브에 오신 걸 환영합니다! 캐러밴 일행인 줄 알았는데, 같이 들어오셨나요?",
+  "kind": "용어",
+  "note": "caravan은 캐러밴",
+  "en": "Oh, a newcomer! Welcome to the Hub! I thought you were part of the caravans. Did"
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "111",
+  "old": "놀랍지 않네요. 실종 사건이 잇따르고 있긴 해도, 우리 도시의 새로운 주민 대부분은 상단을 따라 들어오니까요. 살기 좋은 도시지만 누구와 어울릴지는 조심하세요. 데커나 그의 부하들 같은 놈들과 엮이면 큰 곤경에 처할 수 있습니다.",
+  "new": "놀랍지 않네요. 실종 사건이 잇따르고 있긴 해도, 우리 도시의 새로운 주민 대부분은 캐러밴을 따라 들어오니까요. 살기 좋은 도시지만 누구와 어울릴지는 조심하세요. 데커나 그의 부하들 같은 놈들과 엮이면 큰 곤경에 처할 수 있습니다.",
+  "kind": "용어",
+  "note": "caravan은 캐러밴",
+  "en": "I'm not surprised. Most of the new members of our city come in with the caravans"
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "115",
+  "old": "그거 놀랍군요. 밖은 꽤 험한데 말이죠, 특히 상단들이 실종되는 요즘 같은 때엔요. 하지만 이제 안전합니다. 몰티즈 팔콘 근처에는 가지 마세요. 데커와 그 일당은 골칫덩이들이거든요.",
+  "new": "그거 놀랍군요. 밖은 꽤 험한데 말이죠, 특히 캐러밴들이 실종되는 요즘 같은 때엔요. 하지만 이제 안전합니다. 몰티즈 팔콘 근처에는 가지 마세요. 데커와 그 일당은 골칫덩이들이거든요.",
+  "kind": "용어",
+  "note": "caravan은 캐러밴",
+  "en": "That's surprising. It's been pretty rough out there, especially with the missing"
+ },
+ {
+  "file": "dialog/depfry.msg",
+  "id": "119",
+  "old": "그런 것 같군. 다른 궁금한 거라도 있어?",
+  "new": "그런 것 같네요. 다른 궁금한 건 없으세요?",
+  "kind": "말투",
+  "note": "존댓말 인물인데 반말로 튐",
+  "en": "Guess so. So did you have any other questions?"
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "100",
+  "old": "블레이즈의 일원인 스네이크입니다.",
+  "new": "블레이드의 일원인 스네이크가 보입니다.",
+  "kind": "용어",
+  "note": "Blades는 블레이드",
+  "en": "You see: Snake, a member of the Blades."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "101",
+  "old": "블레이즈의 일원인 돌건입니다.",
+  "new": "블레이드의 일원인 돌건이 보입니다.",
+  "kind": "용어",
+  "note": "Blades는 블레이드",
+  "en": "You see: Dolgan, a member of the Blades."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "115",
+  "old": "리퍼놈들을 혼내 준건 아주 잘했어. 도와줄 일이라도 있어?",
+  "new": "레귤레이터 놈들을 박살 낸 건 정말 잘했어. 뭘 도와줄까?",
+  "kind": "오역",
+  "note": "Regulators를 리퍼로 오역",
+  "en": "Great job on hacking up those Regulators. What can I do for you?"
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "106",
+  "old": "그건 아마 책들 일거라고 생각합니다.",
+  "new": "아마 북스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(북스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Books."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "107",
+  "old": "그건 아마 흉터들 일거라고 생각합니다.",
+  "new": "아마 스카스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(스카스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Scars."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "108",
+  "old": "그건 아마 사수들 일거라고 생각합니다.",
+  "new": "아마 거너인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(거너)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Gunner."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "109",
+  "old": "그건 아마 트위치 일거라고 생각합니다.",
+  "new": "아마 트위치인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(트위치)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Twitch."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "110",
+  "old": "그건 아마 망치 일거라고 생각합니다.",
+  "new": "아마 해머인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(해머)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Hammer."
+ },
+ {
+  "file": "dialog/dolgan.msg",
+  "id": "111",
+  "old": "그건 아마 면도날 일거라고 생각합니다.",
+  "new": "아마 레이저인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(레이저)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Razor."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "105",
+  "old": "그건 아마 책들 일거라고 생각합니다.",
+  "new": "아마 북스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(북스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Books."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "106",
+  "old": "그건 아마 흉터들 일거라고 생각합니다.",
+  "new": "아마 스카스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(스카스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Scars."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "107",
+  "old": "그건 아마 사수들 일거라고 생각합니다.",
+  "new": "아마 거너인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(거너)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Gunner."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "108",
+  "old": "그건 아마 트위치 일거라고 생각합니다.",
+  "new": "아마 트위치인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(트위치)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Twitch."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "109",
+  "old": "그건 아마 망치 일거라고 생각합니다.",
+  "new": "아마 해머인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(해머)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Hammer."
+ },
+ {
+  "file": "dialog/fire.msg",
+  "id": "110",
+  "old": "그건 아마 면도날 일거라고 생각합니다.",
+  "new": "아마 레이저인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(레이저)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Razor."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "105",
+  "old": "그건 아마 책들 일거라고 생각합니다.",
+  "new": "아마 북스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(북스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Books."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "106",
+  "old": "그건 아마 흉터들 일거라고 생각합니다.",
+  "new": "아마 스카스인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(스카스)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Scars."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "107",
+  "old": "그건 아마 사수들 일거라고 생각합니다.",
+  "new": "아마 거너인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(거너)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Gunner."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "108",
+  "old": "그건 아마 트위치 일거라고 생각합니다.",
+  "new": "아마 트위치인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(트위치)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Twitch."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "109",
+  "old": "그건 아마 망치 일거라고 생각합니다.",
+  "new": "아마 해머인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(해머)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Hammer."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "110",
+  "old": "그건 아마 면도날 일거라고 생각합니다.",
+  "new": "아마 레이저인 것 같습니다.",
+  "kind": "오역",
+  "note": "블레이드 대원 별명(레이저)을 일반 명사 복수형으로 오역",
+  "en": "You think that might be Razor."
+ },
+ {
+  "file": "dialog/dragon.msg",
+  "id": "100",
+  "old": "블레이즈의 일원인 드래곤입니다.",
+  "new": "블레이드의 일원인 드래곤이 보입니다.",
+  "kind": "용어",
+  "note": "Blades는 블레이드",
+  "en": "You see: Dragon, a member of the Blades."
+ }
+]

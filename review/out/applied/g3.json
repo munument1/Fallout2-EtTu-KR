@@ -1,0 +1,2144 @@
+[
+ {
+  "file": "game/intrface.msg",
+  "id": "102",
+  "old": "중독됨",
+  "new": "약물 중독",
+  "kind": "오역",
+  "note": "ADDICT(약물 중독)와 POISONED(독)가 둘 다 \"중독됨\"으로 같아 구분 불가",
+  "en": "ADDICT"
+ },
+ {
+  "file": "game/options.msg",
+  "id": "214",
+  "old": "업음",
+  "new": "없음",
+  "kind": "오타",
+  "note": "업음 -> 없음",
+  "en": "None"
+ },
+ {
+  "file": "game/options.msg",
+  "id": "211",
+  "old": "자주",
+  "new": "자세히",
+  "kind": "오역",
+  "note": "전투 메시지 Verbose는 \"자주\"가 아니라 자세히",
+  "en": "Verbose"
+ },
+ {
+  "file": "game/options.msg",
+  "id": "212",
+  "old": "적음",
+  "new": "간략히",
+  "kind": "오역",
+  "note": "전투 메시지 Brief는 \"적음\"이 아니라 간략히",
+  "en": "Brief"
+ },
+ {
+  "file": "game/options.msg",
+  "id": "213",
+  "old": "단일 목표만",
+  "new": "조준 시에만",
+  "kind": "오역",
+  "note": "Targeting Only는 조준할 때만 표시",
+  "en": "Targeting Only"
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "18",
+  "old": "모션 감지기가 아직 충전되지 않았습니다.",
+  "new": "모션 감지기에 남은 충전량이 없습니다.",
+  "kind": "오역",
+  "note": "no charges remaining: 충전이 안 된 것이 아니라 남은 충전량이 없음",
+  "en": "The motion sensor has no charges remaining."
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "100",
+  "old": "게임 저장 설정 파일 오류!",
+  "new": "게임 설정 파일 저장 오류!",
+  "kind": "오역",
+  "note": "게임 설정 파일 저장 오류인데 \"게임 저장 설정 파일\"로 어순이 틀림",
+  "en": "Error saving game config file!"
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "1001",
+  "old": "당신은 몹시 매스꺼움을 느끼며 구토를 하고 있습니다, 머리가 띵합니다.",
+  "new": "당신은 몹시 매스꺼움을 느끼며, 가벼운 구토를 한 뒤 약간 피로해졌습니다.",
+  "kind": "오역",
+  "note": "after some mild vomiting, slightly fatigued: \"머리가 띵\" 오역, 가벼운 구토 누락",
+  "en": "You feel very nauseous, and after some mild vomiting, slightly fatigued."
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "1002",
+  "old": "당신은 몹시 피곤하며, 구토가 멈추지 않습니다, 게다가 회복될 기미마저 보이질 않습니다.",
+  "new": "당신은 몹시 피곤하며, 구토가 멈추지 않습니다. 게다가 회복 속도까지 떨어졌습니다.",
+  "kind": "오역",
+  "note": "recovery time is impaired: 회복 기미가 없다가 아니라 회복이 더뎌짐",
+  "en": "You are very fatigued, the vomiting does not stop, and your recovery time is imp"
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "1003",
+  "old": "당신은 끔찍한 내출혈에 시달리고 있습니다. 너무 아프군요, 게다가 머리카락까지 빠지고 있습니다.",
+  "new": "당신은 끔찍한 출혈에 시달리고 있습니다. 몸이 몹시 아프고, 머리카락까지 빠지고 있습니다.",
+  "kind": "말투",
+  "note": "게임 메시지 합쇼체 유지(\"너무 아프군요\")",
+  "en": "You are hemorrhaging violently. You are very sick, and your hair is falling out."
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "4000",
+  "old": "당신의 서투른 조작으로, 폭발물은 폭발하고 말았습니다.",
+  "new": "당신의 서투른 조작으로, 폭발물이 예정보다 일찍 터져 버렸습니다.",
+  "kind": "누락",
+  "note": "prematurely(예정보다 일찍) 누락",
+  "en": "Due to your inept handling, the explosive detonates prematurely."
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "5001",
+  "old": "는(은) 탄약이 떨어 졌습니다. 탄약:",
+  "new": "는(은) 탄약이 떨어졌습니다. 무기:",
+  "kind": "오역",
+  "note": "뒤에 붙는 것은 무기 이름이므로 \"탄약:\"이 아니라 무기",
+  "en": "is out of ammo for the"
+ },
+ {
+  "file": "game/misc.msg",
+  "id": "8500",
+  "old": "야생 생존 기술을 성공적으로 사용하여 경험치 %d포인트를 얻었습니다.",
+  "new": "야생활동 기술을 성공적으로 사용하여 경험치 %d포인트를 얻었습니다.",
+  "kind": "용어",
+  "note": "기술 이름은 야생활동(skill.msg)",
+  "en": "You gain %d experience points for successful use of the outdoorsman skill."
+ },
+ {
+  "file": "game/scrnset.msg",
+  "id": "111",
+  "old": "재생 빈도",
+  "new": "주사율",
+  "kind": "오역",
+  "note": "Refresh Rate는 재생 빈도가 아니라 주사율",
+  "en": "Refresh Rate"
+ },
+ {
+  "file": "game/scrnset.msg",
+  "id": "501",
+  "old": "전체 화면 모드에서의 화면 해상도, 색상 모드, 재생 빈도를 설정합니다.",
+  "new": "전체 화면 모드에서의 화면 해상도, 색상 모드, 주사율를 설정합니다.",
+  "kind": "오역",
+  "note": "Refresh Rate는 주사율",
+  "en": "Setup the Screen Resolution, Colour mode and Refresh Rate for FullScreen Mode."
+ },
+ {
+  "file": "game/scrnset.msg",
+  "id": "503",
+  "old": "전체 화면의 재생 빈도를 설정합니다. 드라이버 기본값을 사용하려면 '0'으로 설정하십시오.",
+  "new": "전체 화면의 주사율를 설정합니다. 드라이버 기본값을 사용하려면 '0'으로 설정하십시오.",
+  "kind": "오역",
+  "note": "Refresh Rate는 주사율",
+  "en": "Setup the Fullscreen Refresh Rate here. Set this to '0' for the driver default s"
+ },
+ {
+  "file": "game/worldmap.msg",
+  "id": "231",
+  "old": "크래쉬 하우스",
+  "new": "크래시 하우스",
+  "kind": "용어",
+  "note": "다른 파일 다수 표기 크래시 하우스",
+  "en": "Crash House"
+ },
+ {
+  "file": "game/worldmap.msg",
+  "id": "282",
+  "old": "여과조",
+  "new": "배양 탱크",
+  "kind": "오역",
+  "note": "Vats는 FEV 배양조. 퀘스트에서 배양 탱크로 씀",
+  "en": "Vats"
+ },
+ {
+  "file": "game/worldmap.msg",
+  "id": "790",
+  "old": "고철 더미",
+  "new": "스크랩힙",
+  "kind": "용어",
+  "note": "Scrapheap은 다른 파일 모두 스크랩힙(41회)",
+  "en": "Scrapheap"
+ },
+ {
+  "file": "game/worldmap.msg",
+  "id": "1503",
+  "old": "이건 자동차입니다. 움직일 것 같지는 않군요.",
+  "new": "이건 자동차입니다. 작동하지 않는 것 같습니다.",
+  "kind": "말투",
+  "note": "사물 설명 합쇼체, running=작동",
+  "en": "This is a car.  It doesn't look like it's running."
+ },
+ {
+  "file": "game/map.msg",
+  "id": "236",
+  "old": "크래쉬 하우스",
+  "new": "크래시 하우스",
+  "kind": "용어",
+  "note": "크래시 하우스로 통일",
+  "en": "Crash House"
+ },
+ {
+  "file": "game/map.msg",
+  "id": "296",
+  "old": "Vats 1 층",
+  "new": "배양 탱크 1 층",
+  "kind": "누락",
+  "note": "Vats 미번역, 배양 탱크로",
+  "en": "Vats Level 1"
+ },
+ {
+  "file": "game/map.msg",
+  "id": "297",
+  "old": "Vats 2 층",
+  "new": "배양 탱크 2 층",
+  "kind": "누락",
+  "note": "Vats 미번역, 배양 탱크로",
+  "en": "Vats Level 2"
+ },
+ {
+  "file": "game/map.msg",
+  "id": "1521",
+  "old": "자전거 방전됨",
+  "new": "오토바이 연료 바닥남",
+  "kind": "오역",
+  "note": "Bike는 오토바이(worldmap 410), Outta Power는 연료가 떨어짐",
+  "en": "Bike Outta Power"
+ },
+ {
+  "file": "game/map.msg",
+  "id": "1559",
+  "old": "영원의 수호자",
+  "new": "영겁의 수호자",
+  "kind": "용어",
+  "note": "worldmap/pro_scen 표기 영겁의 수호자로 통일",
+  "en": "Guardian of Forever"
+ },
+ {
+  "file": "game/map.msg",
+  "id": "1000",
+  "old": "오류 : 하드디스크에 지명을 저장할 만한 공간이 남아있지 않습니다!",
+  "new": "오류 : 하드디스크에 맵을 저장할 만한 공간이 남아있지 않습니다!",
+  "kind": "오역",
+  "note": "지명이 아니라 지도(맵)를 저장할 공간",
+  "en": "Error: Not enough disk space to save map!"
+ },
+ {
+  "file": "game/scrname.msg",
+  "id": "542",
+  "old": "통",
+  "new": "배양 탱크",
+  "kind": "오역",
+  "note": "Vats는 통이 아니라 배양 탱크",
+  "en": "Vats"
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "105",
+  "old": "의사가 해독제를 합성하는 것을 돕으십시오.",
+  "new": "의사가 해독제를 합성하는 것을 도우십시오.",
+  "kind": "오타",
+  "note": "돕으십시오 -> 도우십시오",
+  "en": "Help the medic to synthesize Antidote."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "900",
+  "old": "기사 진입 권한을 얻으십시오.",
+  "new": "기지 진입 권한을 얻으십시오.",
+  "kind": "오타",
+  "note": "기사(knight) -> 기지(base)",
+  "en": "Gain entry to the base."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "901",
+  "old": "들키지 않고 기사에 진입하십시오.",
+  "new": "들키지 않고 기지에 진입하십시오.",
+  "kind": "오타",
+  "note": "기사 -> 기지",
+  "en": "Gain entry to the base undetected."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "708",
+  "old": "워터 머천트의 경비원이 되십시오.",
+  "new": "물 상인의 경비원이 되십시오.",
+  "kind": "용어",
+  "note": "Water Merchants -> 물 상인",
+  "en": "Become a guard for the Water Merchants."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "1108",
+  "old": "건 러너가 블레이즈에 보급을 하도록 설득하십시오.",
+  "new": "건 러너스가 블레이드에 보급을 하도록 설득하십시오.",
+  "kind": "용어",
+  "note": "Blades -> 블레이드, Gun Runners는 같은 파일 1102의 건 러너스",
+  "en": "Convince the Gun Runners to supply the Blades."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "1201",
+  "old": "래가 마스터에 대항하여 당신의 편에 서도록 설득하십시오.",
+  "new": "레이가 마스터에 대항하여 당신의 편에 서도록 설득하십시오.",
+  "kind": "용어",
+  "note": "Rae는 RAE.msg 등에서 레이",
+  "en": "Convince Rae to join you against the Master."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "600",
+  "old": "워터셰드의 슈퍼 뮤턴트들을 소탕하십시오.",
+  "new": "분수계의 슈퍼 뮤턴트들을 소탕하십시오.",
+  "kind": "용어",
+  "note": "Watershed는 다른 파일 다수(26회)가 분수계",
+  "en": "Destroy the Super Mutants at the Watershed."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "604",
+  "old": "워터셰드의 슈퍼 뮤턴트들이 평화롭게 떠나도록 허용하십시오.",
+  "new": "분수계의 슈퍼 뮤턴트들이 평화롭게 떠나도록 허용하십시오.",
+  "kind": "용어",
+  "note": "Watershed -> 분수계",
+  "en": "Allow the Super Mutants at the Watershed to leave peacefully."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "608",
+  "old": "워터셰드로 들어가는 입구를 찾으십시오.",
+  "new": "분수계로 들어가는 입구를 찾으십시오.",
+  "kind": "용어",
+  "note": "Watershed -> 분수계",
+  "en": "Find an entrance into the Watershed."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "607",
+  "old": "세트의 '죽음의 전당'에 잠입하십시오.",
+  "new": "세트의 '죽은 자들의 전당'에 잠입하십시오.",
+  "kind": "용어",
+  "note": "Hall of the Dead는 scrname/set 대화에서 죽은 자들의 전당",
+  "en": "Sneak into Set's Hall of The Dead."
+ },
+ {
+  "file": "game/quests.msg",
+  "id": "1107",
+  "old": "마더 데스클로를 죽이십시오.",
+  "new": "어미 데스클로를 죽이십시오.",
+  "kind": "용어",
+  "note": "scrname 1021 어미 데스클로와 통일",
+  "en": "Kill the Mother Deathclaw."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "200",
+  "old": "소형 화기 기술은 권총, 소총, 산탄총 같은 모든 전통적인 발사형 무기의 효력을 결정 합니다..",
+  "new": "소형 화기 기술은 권총, 기관단총, 소총 같은 소형 총기를 다루고 관리하는 능력입니다.",
+  "kind": "오역",
+  "note": "원문 무기는 권총, SMG, 소총(산탄총 아님). 마침표 중복",
+  "en": "The use, care and general knowledge of small firearms - pistols, SMGs and rifles"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "202",
+  "old": "에너지 무기 기술은 레이저 무기, 플라즈마 무기 같은 에너지 무기의 효과를 결정 합니다..",
+  "new": "에너지 무기 기술은 레이저나 플라즈마 기술을 쓰는 에너지 무기를 장전하고 다루고 관리하는 능력입니다.",
+  "kind": "오타",
+  "note": "마침표 중복(..) 및 원문 의미 보강",
+  "en": "The care and feeding of energy-based weapons.  How to arm and operate weapons th"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "203",
+  "old": "격투 기술은 맨손 공격력에 영향을 주며, 너클이나 파워 피스트 같은 맨손 격투에 사용되는 무기의 효력을 결정합니다.",
+  "new": "무술, 권투 등 여러 맨손 격투술을 합친 기술입니다. 손과 발로 싸웁니다.",
+  "kind": "오역",
+  "note": "원문은 무술·권투 등 손발을 쓰는 격투 설명인데 다른 내용으로 번역됨",
+  "en": "A combination of martial arts, boxing and other hand-to-hand martial arts.  Comb"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "204",
+  "old": "근접 무기 기술은 단순한 쇠파이프에서 최첨단 초강력 쇠망치에 이르는 모든 근접 무기의 효과를 결정 합니다.",
+  "new": "칼, 쇠망치, 창, 곤봉처럼 사거리가 없는 무기를 써서 근접전을 벌이는 기술입니다.",
+  "kind": "오역",
+  "note": "원문 예시(칼, 쇠망치, 창, 곤봉) 대신 없는 내용으로 번역됨",
+  "en": "Using non-ranged weapons in hand-to-hand, or melee combat - knives, sledgehammer"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "205",
+  "old": "칼과 창 그리고 수류탄등 원거리 무기들을 좀 더 정확하게 투척 할 수 있게 해 줄 것 입니다.",
+  "new": "투척용 칼, 창, 수류탄처럼 근력으로 던지는 원거리 무기를 다루는 기술입니다.",
+  "kind": "직역",
+  "note": "투척 기술 설명이 효과문처럼 어색함",
+  "en": "The skill of muscle-propelled ranged weapons, such as throwing knives, spears an"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "206",
+  "old": "보편적인 치료 기술 입니다. 염좌, 염증등 사소한 상처 등을 치료 할 수 있습니다. 이 기술을 이용하면 단지 휴식을 취하는 것 보다 좀 더 많은 체력을 회복 시킬 수 있습니다.",
+  "new": "일반적인 치료 기술입니다. 작은 베인 상처, 찰과상 같은 가벼운 부상을 치료합니다. 게임에서는 그냥 쉬는 것보다 시간당 더 많은 체력을 회복할 수 있습니다.",
+  "kind": "오역",
+  "note": "small cuts, abrasions를 염좌, 염증으로 오역",
+  "en": "General healing skill.  Used to heal small cuts, abrasions and other minor ills."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "207",
+  "old": "깊은 상처나 절단된 사지를 회복 할 수 있습니다. 만약 이 기술 없이 당신의 절단된 사지를 회복 시키려면 당신은 많은 시간이 필요하게 될 것 입니다.",
+  "new": "심한 부상과 불구가 된 팔다리를 치료하는 기술입니다. 이 기술이 없으면 불구가 된 팔다리를 회복하는 데 훨씬 오랜 시간이 걸립니다.",
+  "kind": "오역",
+  "note": "crippled(불구)를 절단된 사지로 오역",
+  "en": "The healing of major wounds and crippled limbs.  Without this skill, it will tak"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "208",
+  "old": "주의를 끌지 않도록 조용히 움직이세요. 만약 성공한다면 누구도 당신을 알아채지 못 할 것 입니다. 은신 중에는 달릴 수 없습니다.",
+  "new": "조용히 움직여 남의 눈에 띄지 않는 능력입니다. 성공하면 적이 당신을 찾아내기가 훨씬 어려워집니다. 은신 중에는 달릴 수 없습니다.",
+  "kind": "오역",
+  "note": "much harder to locate를 \"누구도 알아채지 못함\"으로 과장, 명령형 어색",
+  "en": "Quiet movement, and the ability to remain unnoticed. If successful, you will be "
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "210",
+  "old": "다른 사람들의 물건을 당신의 것으로 만들 수 있는, 즉 무에서 유를 창조해낼 수 있는 기술 입니다.",
+  "new": "남의 물건을 당신 것으로 만드는 능력입니다. 사람이나 장소에서 물건을 훔칠 때 씁니다.",
+  "kind": "오역",
+  "note": "\"무에서 유를 창조\" 없는 내용, 사람/장소에서 훔친다는 내용 누락",
+  "en": "The ability to make the things of others your own.  Can be used to steal from pe"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "211",
+  "old": "덫을 찾아내고 제거 하세요. 게다가 이걸 역이용해서 적들을 골탕 먹일 수 있습니다.",
+  "new": "함정을 찾아내고 제거하는 기술입니다. 폭파를 위해 폭발물을 설치하는 데에도 쓰입니다.",
+  "kind": "오역",
+  "note": "폭파용 폭발물 설치 내용을 \"적을 골탕\"으로 오역",
+  "en": "The finding and removal of traps.  Also the setting of explosives for demolition"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "212",
+  "old": "여러가지 신기술인 컴퓨터, 생물학, 물리학, 지리학을 이용할 수 있습니다.",
+  "new": "컴퓨터, 생물학, 물리학, 지질학 등 다양한 첨단 기술 분야를 다룹니다.",
+  "kind": "오역",
+  "note": "geology는 지리학이 아니라 지질학",
+  "en": "Covers a variety of high technology skills, such as computers, biology, physics "
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "214",
+  "old": "설득 기술은 대화를 통해 상대에게 얼마만큼 영향을 줄 수 있는지를 결정하고 상대가 숨기고 싶어하는 정보를 말하게 만들어 줍니다.",
+  "new": "실용적이고 효율적으로 의사소통하는 능력입니다. 당신의 입장이 옳다고 남을 설득하는 기술이며, 들키지 않고 거짓말하는 능력이기도 합니다.",
+  "kind": "오역",
+  "note": "원문(실용적 의사소통, 설득, 들키지 않고 거짓말)과 다른 내용",
+  "en": "The ability to communicate in a practical and efficient manner. The skill of con"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "505",
+  "old": "당신은 기술을 연마 하기 위해 %d 만큼의 경험치를 얻었습니다.",
+  "new": "당신은 기술을 연마한 대가로 %d 만큼의 경험치를 얻었습니다.",
+  "kind": "오역",
+  "note": "for honing your skills는 연마한 대가로",
+  "en": "You earn %d XP for honing your skills."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "513",
+  "old": "편안히 잠들게 합니다.",
+  "new": "죽은 자는 편히 잠들게 두십시오.",
+  "kind": "오역",
+  "note": "Let the dead rest in peace를 행동문으로 오역",
+  "en": "Let the dead rest in peace."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "533",
+  "old": "오른발 손상",
+  "new": "오른다리 손상",
+  "kind": "오역",
+  "note": "leg를 발로 오역",
+  "en": "crippled right leg"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "534",
+  "old": "왼발 손상",
+  "new": "왼다리 손상",
+  "kind": "오역",
+  "note": "leg를 발로 오역",
+  "en": "crippled left leg"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "572",
+  "old": "당신은 %s 를(을) 심다가 붙잡혔습니다.",
+  "new": "당신은 %s 를(을) 몰래 넣다가 붙잡혔습니다.",
+  "kind": "직역",
+  "note": "planting은 몰래 넣는 것(심다 아님)",
+  "en": "You're caught planting the %s."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "573",
+  "old": "당신은 %s 를(을) 심습니다.",
+  "new": "당신은 %s 를(을) 몰래 넣었습니다.",
+  "kind": "직역",
+  "note": "planting은 몰래 넣는 것(심다 아님)",
+  "en": "You plant the %s."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "590",
+  "old": "당신은 그 기술에 대한 댓가로 벌금을 부과 했습니다.  잠시만 기다리세요.",
+  "new": "그 기술을 너무 무리해서 사용했습니다.  잠시 기다리십시오.",
+  "kind": "오역",
+  "note": "taxed your ability(무리하다)를 \"벌금 부과\"로 오역",
+  "en": "You've taxed your ability with that skill.  Wait a while."
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "306",
+  "old": "+ (집중 + 지능)/2",
+  "new": "+ (인지력 + 지식)/2",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (PE + IN)/2"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "307",
+  "old": "+ (집중 + 지능)/2",
+  "new": "+ (인지력 + 지식)/2",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (PE + IN)/2"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "309",
+  "old": "+ (집중 + 민첩)/2",
+  "new": "+ (인지력 + 민첩)/2",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (PE + AG)/2"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "311",
+  "old": "+ (집중 + 민첩)/2",
+  "new": "+ (인지력 + 민첩)/2",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (PE + AG)/2"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "312",
+  "old": "+ (2 x 지능)",
+  "new": "+ (2 x 지식)",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (2 x IN)"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "313",
+  "old": "+ 지능",
+  "new": "+ 지식",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ IN"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "314",
+  "old": "+ (2 x 매력)",
+  "new": "+ (2 x 카리스마)",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (2 x CH)"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "315",
+  "old": "+ (2 x 매력)",
+  "new": "+ (2 x 카리스마)",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (2 x CH)"
+ },
+ {
+  "file": "game/skill.msg",
+  "id": "317",
+  "old": "+ (인내 + 지능)/2",
+  "new": "+ (지구력 + 지식)/2",
+  "kind": "용어",
+  "note": "능력치 이름을 stat.msg(인지력/지식/카리스마/지구력)와 통일",
+  "en": "+ (EN + IN)/2"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "204",
+  "old": "지식과 지적 능력입니다. 누구에게나 높은 지력은 필요하지요. 영향: 레벨당 추가 스킬 포인트, 대화 선택지, 많은 스킬.",
+  "new": "지식, 지혜, 빠른 사고력입니다. 높은 지식은 누구에게나 중요합니다. 영향: 레벨당 추가 스킬 포인트, 대화 선택지, 많은 스킬.",
+  "kind": "말투",
+  "note": "설명문 합쇼체, 능력치 이름 지식으로 통일",
+  "en": "Knowledge, wisdom and the ability to think quickly. A high Intelligence is impor"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "205",
+  "old": "잘 움직일 수 있는 능력입니다. 활동적인 사람에게 민첩은 중요하게 작용합니다. 영향: AP, 회피율, 전투 순서, 많은 스킬.",
+  "new": "협응력과 잘 움직이는 능력입니다. 활동적인 사람에게 민첩은 중요하게 작용합니다. 영향: AP, 회피율, 많은 스킬.",
+  "kind": "오역",
+  "note": "원문 영향 목록에 전투 순서(Sequence)는 없음",
+  "en": "Coordination and the ability to move well. A high Agility is important for any a"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "214",
+  "old": "하루가 지날때 마다 회복력의 수치로 체력을 회복합니다.  휴식을 취하면 6시간마다 회복됩니다.",
+  "new": "하루가 지날때 마다 회복력의 수치로 체력을 회복합니다.  휴식을 취하면 3시간마다 회복됩니다.",
+  "kind": "오역",
+  "note": "휴식 시 회복 주기는 3시간(원문), 6시간으로 틀림",
+  "en": "At the end of each day, your character will heal 1 HP for each point of Healing "
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "224",
+  "old": "이 수치에 의해 들어오는 데미지 수치가 결정됩니다. 데미지 저항력은 착용하는 갑옷에 의해 변합니다.",
+  "new": "받는 모든 데미지가 이 수치만큼 줄어듭니다. 데미지 저항력은 방어구를 착용하여 높일 수 있습니다.",
+  "kind": "오역",
+  "note": "받는 피해가 이 수치만큼 줄어든다는 뜻, 방어구로 높일 수 있음",
+  "en": "Any damage taken is reduced by this amount. Damage Resistance can be increased b"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "500",
+  "old": "레벨업당 올라갑니다. 매 포인트 마다 아무 스킬이나 1%, 특성 스킬은 2% 올릴 수 있습니다.",
+  "new": "레벨업당 올라갑니다. 매 포인트 마다 아무 스킬이나 1%, 지정 기술은 2% 올릴 수 있습니다.",
+  "kind": "용어",
+  "note": "tag skill은 editor.msg의 지정 기술(특성은 trait)",
+  "en": "Points earned by going up a level. Can be used to increase a skill by 1%, or a t"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "502",
+  "old": "특정한 일, 전투 승리시 보상으로 주어집니다. 높은 경험치는 곧 높은 레벨을 의미합니다.",
+  "new": "특정한 일, 전투 승리시 보상으로 주어집니다. 레벨이 높을수록 다음 레벨에 더 많은 경험치가 필요합니다.",
+  "kind": "오역",
+  "note": "높은 레벨일수록 더 많은 경험치가 필요하다는 뜻",
+  "en": "A reward for completing specific tasks, or defeating enemies in combat. More exp"
+ },
+ {
+  "file": "game/stat.msg",
+  "id": "504",
+  "old": "당신이 행한 행위에 대한 결과입니다. 중요한 정본느 표시될 것입니다..",
+  "new": "당신이 행한 행위에 대한 결과입니다. 중요한 정보가 표시됩니다.",
+  "kind": "오타",
+  "note": "정본느 -> 정보가, 마침표 중복",
+  "en": "The effects of actions that you have taken. Important information will be displa"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "201",
+  "old": "당신은 조금 느리지만 조금 더 큽니다. 당신은 많이 빚 맟추지만, 당신을 그들을 맞췄을 때 그들은 상당한 고통을 느끼게 될 것 입니다! 당신의 총 액션 포인트는 줄어들고, 힘이 증가합니다.",
+  "new": "당신은 조금 느리지만 조금 더 큽니다. 자주 맞히지는 못하겠지만, 맞혔을 때 상대는 확실히 아픔을 느낄 것입니다! 총 액션 포인트가 줄어들지만, 힘이 증가합니다.",
+  "kind": "오타",
+  "note": "\"많이 빚 맟추지만, 당신을 그들을\" 비문",
+  "en": "A little slower, but a little bigger.  You may not hit as often, but they will f"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "202",
+  "old": "당신은 다른 볼트거주자 보다 크지 않지만, 그들은 당신만큼 민첩하지 못함니다. 당신은 많은 무게를 나르지는 못하지만 좀더 민첩합니다.",
+  "new": "당신은 다른 볼트 거주자들만큼 크지는 않지만, 그 때문에 느려진 적은 없습니다. 많은 무게를 나르지는 못하지만 좀 더 민첩합니다.",
+  "kind": "오역",
+  "note": "never slowed you down을 \"그들은 당신만큼 민첩하지 못함니다\"로 오역, 오타",
+  "en": "You are not quite as big as the other Vault-Dwellers, but that never slowed you "
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "203",
+  "old": "당신의 한손은 매우 특별합니다. 당신은 한손 무기를 매우 훌륭하게 다룹니다, 하지만 양손 무기를 다루는 데는 익숙하지 않습니다.",
+  "new": "당신은 한쪽 손을 유난히 잘 씁니다. 한손 무기는 매우 훌륭하게 다루지만, 양손 무기는 다루기 어렵습니다.",
+  "kind": "직역",
+  "note": "dominant를 \"매우 특별합니다\"로 직역",
+  "en": "One of your hands is very dominant.  You excel with single-handed weapons, but t"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "204",
+  "old": "당신의 공격은 더 정교함을 보임니다. 당신은 많은 데미지를 주지는 못하지만, 더 많은 치명타를 유도합니다.",
+  "new": "당신의 공격은 매우 정교합니다. 많은 데미지를 주지는 못하지만, 더 많은 치명타를 유도합니다.",
+  "kind": "오타",
+  "note": "보임니다 -> 보입니다",
+  "en": "Your attacks show a lot of finesse.  You don't do as much damage, but you cause "
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "205",
+  "old": "당신은 주위의 위험 따위엔 상관하지 않습니다, 이는 당신을 전투 중 더 빨리 행동하게 해주었습니다.  이것은 당신의 방어계급을 낯추지만, 당신의 공격 순서를 빨리 돌아오게 해줍니다.",
+  "new": "당신은 주위의 위협에 전혀 신경 쓰지 않기 때문에 한 턴에 훨씬 더 빨리 행동할 수 있습니다. 회피율이 착용한 방어구의 수치만 남지만, 전투에서 공격 순서가 훨씬 빨라집니다.",
+  "kind": "오역",
+  "note": "AC가 착용한 방어구 수치로만 낮아짐(누락), 낯추지만 오타, 용어 회피율",
+  "en": "By not paying attention to any threats, you can act a lot faster in a turn.  Thi"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "206",
+  "old": "당신은 무기를 강하게 휘두릅니다, 이건 잘이 아니고 더 강하게 입니다. 당신의 공격들은 매우 강력하지만, 정교함이 부족합니다. 당신은 좋은 치명타를 거의 만들지 못하지만, 더 강한 근접공격을 합니다.",
+  "new": "당신은 무기를 더 잘이 아니라 더 세게 휘두릅니다. 공격은 매우 잔혹하지만 정교함이 부족합니다. 좋은 치명타는 거의 나오지 않지만, 근접 공격 데미지가 항상 더 높습니다.",
+  "kind": "직역",
+  "note": "\"이건 잘이 아니고 더 강하게 입니다\" 비문",
+  "en": "You swing harder, not better.  Your attacks are very brutal, but lack finesse.  "
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "207",
+  "old": "당신은 다른 사람들 보다 더 빨리 공격하기 때문에 목표물에 조준을할 시간이 없습니다.  이 퍽은 당신이 무기를 사용할때 드는 액션 포인트를 1 줄여줍니다.",
+  "new": "당신은 다른 사람들보다 더 빨리 공격하기 때문에 목표물을 조준할 시간이 없습니다.  이 특성은 무기를 사용할 때 드는 액션 포인트를 1 줄여줍니다.",
+  "kind": "오역",
+  "note": "특성인데 \"이 퍽\"이라고 함, 띄어쓰기",
+  "en": "You don't have time to aim for a targeted attack, because you attack faster than"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "209",
+  "old": "좋은점은 전투에서 당신을 향한 치명타가 더 많이 실패한다는것이고, 나쁜 점 은 당신도 마찬가지 라는 것 입니다.",
+  "new": "좋은 점은 전투에서 주위의 모든 이들이 치명적 실패를 더 자주 한다는 것이고, 나쁜 점은 당신도 마찬가지라는 것입니다!",
+  "kind": "오역",
+  "note": "주위 모두의 치명적 실패가 늘어난다는 뜻인데 \"당신을 향한 치명타가 실패\"로 오역",
+  "en": "The good thing is that everyone around you has more critical failures in combat,"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "210",
+  "old": "당신은 전투 스킬에 대한 공부를 조금 밖에 하지 않았습니다. 당신의 전투 스킬은 낮은 레벨에서 시작합니다, 하지만 응급치료, 의학, 연설, 거래 스킬같은 비전투 스킬에서 당신은 다른 사람 보다 더 뛰어납니다.",
+  "new": "당신은 자라면서 전투와 거리가 먼 기술을 공부했습니다. 전투 기술은 낮은 수준에서 시작하지만, 응급 치료, 의학, 설득, 흥정 기술이 크게 향상됩니다.",
+  "kind": "용어",
+  "note": "기술 이름: 응급 치료, 의학, 설득, 흥정",
+  "en": "You studied less-combative skills as you were growing up.  Your combat skills st"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "211",
+  "old": "당신은 약물에 더 쉽게 중독 됩니다. 그 대신 약물의 효과가 두배로 발생할 수 있습니다, 그러나 당신은 그 짜릿한 효과로부터 빨리 벗어날 것입니다.",
+  "new": "당신은 약물에 더 쉽게 중독됩니다. 약물 사용 시 중독될 확률이 보통의 두 배이지만, 약물의 나쁜 효과로부터 더 빨리 회복합니다.",
+  "kind": "오역",
+  "note": "중독 확률이 2배, 약물의 나쁜 효과에서 빨리 회복(원문)인데 \"효과가 두배, 짜릿한 효과에서 벗어남\"으로 오역",
+  "en": "You are more easily addicted to chems.  Your chance to be addicted by chem use i"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "212",
+  "old": "당신은 일반적인 약물의 효과를 절반만 받습니다, 그대신 중독 확률도 50% 감소함니다.",
+  "new": "약물의 효과가 보통의 절반 시간만 지속되지만, 중독될 확률도 보통의 50%밖에 되지 않습니다.",
+  "kind": "오역",
+  "note": "효과 지속 시간이 절반(효과량 아님), 감소함니다 오타",
+  "en": "Chems only affect you half as long as normal, but your chance to be addicted is "
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "213",
+  "old": "야행성 인간은 해가지면 더 활발해짐니다. 당신의 지식과 관찰력은 밤에 증가하지만 낮에는 감소함니다.",
+  "new": "야행성 인간인 당신은 해가 지면 더 또렷해집니다. 지식과 인지력이 밤에는 증가하지만 낮에는 감소합니다.",
+  "kind": "용어",
+  "note": "Perception=인지력, Intelligence=지식, 오타(해가지면, 활발해짐니다, 감소함니다)",
+  "en": "As a night-time person, you are more awake when the sun goes down.  Your Intelli"
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "214",
+  "old": "당신은 일반인보다 많은 시간을 당신의 기술 향상을 위해 사용했습니다, 그래서 당신은 더 높은 스킬레벨로 시작함니다. 그에 대한 댓가로 당신은 많은 추가 능력을 얻을 수 없습니다. 당신은 4개 레벨마다 1개의 퍽을 얻을것입니다.",
+  "new": "당신은 일반인보다 많은 시간을 기술 향상에 썼기 때문에 더 높은 스킬 레벨로 시작합니다. 그 대가로 추가 능력은 많이 얻지 못합니다. 4레벨마다 퍽을 1개 얻습니다.",
+  "kind": "오타",
+  "note": "시작함니다, 얻을것입니다 등 오타",
+  "en": "Since you spent more time improving your skills than a normal person, you start "
+ },
+ {
+  "file": "game/trait.msg",
+  "id": "215",
+  "old": "당신은 어느 누구보다 뛰어난 능력을 가지고 있습니다, 그래서 당신은 당신의 스킬을 연마하는데 시간을 투자하지 않았습니다. 당신의 모든 능력치에 +1을 받습니다, 그러나 시작시 모든 스킬에 -10%를 받고, 레벨마다 5적은 스킬포인트를 받습니다.",
+  "new": "당신은 타고난 능력이 대부분의 사람보다 뛰어나서, 기술을 연마하는 데는 시간을 많이 쓰지 않았습니다. 모든 기본 능력치가 +1이지만, 시작 시 모든 스킬이 -10%이고, 레벨마다 스킬 포인트를 5 적게 받습니다.",
+  "kind": "오타",
+  "note": "\"5적은 스킬포인트\" 비문",
+  "en": "You have more innate abilities than most, so you have not spent as much time hon"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "127",
+  "old": "퍽은 당신에게 추가적인 능력들을 줍니다. 3업 마다. 당신은 퍽을 하나 골라 추가할 수 있을 것 입니다.",
+  "new": "퍽은 추가 능력을 부여합니다. 3레벨마다 퍽을 하나 골라 추가할 수 있습니다.",
+  "kind": "직역",
+  "note": "\"3업 마다.\" 비문",
+  "en": "Perks add additional abilities. Every third experience level, you can choose one"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "129",
+  "old": "당신이 죽인 생물체들의 숫자를 기록해 놓은 곳 입니다.",
+  "new": "당신이 죽였거나 당신 앞에서 죽은 생물의 종류와 수를 기록합니다.",
+  "kind": "누락",
+  "note": "생물의 종류, 당신 앞에서 죽은 것도 센다는 내용 누락",
+  "en": "A counter that keeps track of the type and numbers of creatures you have slaught"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "147",
+  "old": "부가 특성은 당신의 캐릭터를 더 자세히 설명해 줄겁니다.  모든 특성은 장점과 단점이 있습니다. 두 가지의 특성을 고르십시오.",
+  "new": "부가 특성은 당신의 캐릭터를 더 자세히 설명해 줍니다.  모든 특성에는 장점과 단점이 있습니다. 캐릭터 생성 시 최대 두 가지 특성을 고를 수 있습니다.",
+  "kind": "오역",
+  "note": "최대 두 가지까지 고를 수 있음(필수 아님)",
+  "en": "Optional traits describe your character in more detail.  All traits will have po"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "155",
+  "old": "새로운 기술을 택하십시오",
+  "new": "새 지정 기술을 고르십시오",
+  "kind": "용어",
+  "note": "TAG SKILL -> 지정 기술",
+  "en": "PICK A NEW TAG SKILL"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "302",
+  "old": "방어 계급",
+  "new": "회피율",
+  "kind": "용어",
+  "note": "Armor Class는 stat.msg에서 회피율",
+  "en": "Armor Class"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "305",
+  "old": "피해 저항력.  ",
+  "new": "데미지 저항력  ",
+  "kind": "용어",
+  "note": "데미지 저항력으로 통일, 한국어에 불필요한 약어 마침표 제거",
+  "en": "Damage Res.  "
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "306",
+  "old": "독 저항력.   ",
+  "new": "독 저항력   ",
+  "kind": "오타",
+  "note": "약어 마침표 제거",
+  "en": "Poison Res.   "
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "307",
+  "old": "방사능 저항력.",
+  "new": "방사능 저항력",
+  "kind": "오타",
+  "note": "약어 마침표 제거",
+  "en": "Radiation Res."
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "317",
+  "old": "오쪽른 다리 불구",
+  "new": "오른쪽 다리 불구",
+  "kind": "오타",
+  "note": "오쪽른 -> 오른쪽",
+  "en": "Crippled Right Leg"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "402",
+  "old": "당신의 캐릭터는 한 쪽 눈이나 양쪽 눈 을 심하게 다쳤습니다. 이것은 당신의 관찰력에 영향을 미칩니다.",
+  "new": "당신의 캐릭터는 한 쪽 눈이나 양쪽 눈 을 심하게 다쳤습니다. 이것은 당신의 인지력에 영향을 미칩니다.",
+  "kind": "용어",
+  "note": "Perception=인지력",
+  "en": "This means your character has been seriously hit in one or both of your eyes.  T"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "403",
+  "old": "당신의 캐릭터는 왼팔을 심하게 다쳤습니다, 이 팔은 제 구실을 하지 못합니다.  만약 한쪽 팔이 쓸수없게 된다면, 당신은 양손무기를 사용할 수 없습니다.  만약 양쪽 팔 모두 사용할 수 없다면 당신은 공격을 할 수 없습니다.",
+  "new": "당신의 캐릭터는 오른팔을 심하게 다쳤습니다, 이 팔은 제 구실을 하지 못합니다.  만약 한쪽 팔이 쓸수없게 된다면, 당신은 양손무기를 사용할 수 없습니다.  만약 양쪽 팔 모두 사용할 수 없다면 당신은 무기로 공격을 할 수 없습니다.",
+  "kind": "오역",
+  "note": "오른팔 설명인데 왼팔로 번역, 양팔 불구 시 \"무기로\" 공격 불가(누락)",
+  "en": "The right arm has been severely hurt, and cannot function well.  If one arm has "
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "404",
+  "old": "당신의 캐릭터는 왼팔을 심하게 다쳤습니다, 이 팔은 제 구실을 하지 못합니다.  만약 한쪽 팔이 쓸수없게 된다면, 당신은 양손무기를 사용할 수 없습니다.  만약 양쪽 팔 모두 사용할 수 없다면 당신은 공격을 할 수 없습니다.",
+  "new": "당신의 캐릭터는 왼팔을 심하게 다쳤습니다, 이 팔은 제 구실을 하지 못합니다.  만약 한쪽 팔이 쓸수없게 된다면, 당신은 양손무기를 사용할 수 없습니다.  만약 양쪽 팔 모두 사용할 수 없다면 당신은 무기로 공격을 할 수 없습니다.",
+  "kind": "누락",
+  "note": "양팔 불구 시 \"무기로\" 공격 불가",
+  "en": "Your character's left arm has been severely hurt, and cannot function well.  If "
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "626",
+  "old": "        턴:",
+  "new": "        공격 순서:",
+  "kind": "오역",
+  "note": "Sequence는 턴이 아니라 공격 순서",
+  "en": "        Sequence:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "627",
+  "old": "     관찰력:",
+  "new": "     인지력:",
+  "kind": "용어",
+  "note": "Perception=인지력",
+  "en": "     Perception:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "628",
+  "old": "       방어구 종류:",
+  "new": "       회피율:",
+  "kind": "오역",
+  "note": "Armor Class를 방어구 종류로 오역",
+  "en": "       Armor Class:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "637",
+  "old": "       데미지 저항력.:",
+  "new": "       데미지 저항력:",
+  "kind": "오타",
+  "note": "마침표+콜론 중복",
+  "en": "       Damage Res.:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "638",
+  "old": "        민첩함:",
+  "new": "        민첩:",
+  "kind": "용어",
+  "note": "Agility=민첩",
+  "en": "        Agility:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "639",
+  "old": "    방사능 저항력.:",
+  "new": "    방사능 저항력:",
+  "kind": "오타",
+  "note": "마침표+콜론 중복",
+  "en": "    Radiation Res.:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "641",
+  "old": "       독 저항력.:",
+  "new": "       독 저항력:",
+  "kind": "오타",
+  "note": "마침표+콜론 중복",
+  "en": "       Poison Res.:"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "650",
+  "old": " ::: 재능 :::",
+  "new": " ::: 특성 :::",
+  "kind": "용어",
+  "note": "Traits=특성(재능 아님)",
+  "en": " ::: Traits :::"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1103",
+  "old": "당신은 어린아이를 죽였습니다. 다른 사람들에게 이것은 매우 나쁜 뜻으로 해석됩니다. 당신은 나쁜, 아주 나쁜 캐릭터를 만들고 말았습니다.",
+  "new": "당신은 어린아이를 죽였습니다. 황무지의 미래인 아이들을 말입니다. 이것은 정말 나쁜 짓으로 여겨집니다. 이 사악하고도 사악한 인간 같으니.",
+  "kind": "오역",
+  "note": "You evil, evil person을 \"나쁜 캐릭터를 만들고 말았습니다\"로 오역",
+  "en": "You have killed children, the youth of the wasteland. This is considered to be a"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1104",
+  "old": "당신은 전쟁 전 음료인 누카콜라를 사랑합니다.",
+  "new": "당신은 핵전쟁 이후 세계의 탄산음료인 누카콜라를 정말 좋아합니다.",
+  "kind": "오역",
+  "note": "post-nuclear world의 탄산음료인데 \"전쟁 전 음료\"로 오역",
+  "en": "You thoroughly enjoy Nuka-Cola, the pop of the post-nuclear world."
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1106",
+  "old": "당신은 멘타츠에 중독됐습니다. 당신은 이것을 섭취하는 것과 투여 중지 둘 중 하나를 택해야 합니다.",
+  "new": "당신은 멘타츠에 중독됐습니다. 이 약물을 계속 복용하지 않으면 금단 증상을 겪게 됩니다.",
+  "kind": "오역",
+  "note": "\"섭취와 투여 중지 중 택일\" 오역, 복용하지 않으면 금단 증상",
+  "en": "You are suffering from Mentat addiction. You must take this particular chem or s"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1107",
+  "old": "당신은 싸이코에 중독됐습니다. 만약 당신이 정해진 시간에 싸이코를 투여하지 않는다면, 당신은 고통을 받을 것 입니다. 만약 그렇게 된다면... 다른 사람들도 고통 받겠지요.",
+  "new": "당신은 싸이코에 중독됐습니다. 정해진 때에 싸이코를 투여하지 않으면 당신이 고통받습니다. 투여한다면... 다른 사람들이 고통받겠지요.",
+  "kind": "오역",
+  "note": "If you do, others will suffer: 투여하면 다른 사람들이 고통받음",
+  "en": "You have a chem addiction. If you do not take Psycho on a regular schedule, you "
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1108",
+  "old": "당신은 라드 어웨이에 중독됐습니다. 생명에 지장은 없지만, 당신은 라드 어웨이를 꼭 먹어야 합니다.",
+  "new": "당신은 라드어웨이에 중독됐습니다. 생명에 지장은 없지만, 라드어웨이를 정기적으로 복용해야 합니다.",
+  "kind": "용어",
+  "note": "아이템명 라드어웨이로 통일, 먹는다 -> 정기적으로 복용",
+  "en": "Your body has become addicted to Radaway. While not life threatening, you must t"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "1114",
+  "old": "당신은 북부 캘리포니아의 헤비급 챔피언입니다. 명성, 존경, 수천 명의 사랑을 얻었으며... 맷집과 비무장 기술에 보너스를 받습니다.",
+  "new": "당신은 북부 캘리포니아의 헤비급 챔피언입니다. 명성, 존경, 수천 명의 사랑을 얻었으며... 맷집과 격투 기술에 보너스를 받습니다.",
+  "kind": "용어",
+  "note": "Unarmed 기술 이름은 격투",
+  "en": "You are the heavyweight champion of Northern California. You have gained fame, r"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "158",
+  "old": "라다웨이 중독",
+  "new": "라드어웨이 중독",
+  "kind": "용어",
+  "note": "아이템 이름 라드어웨이(pro_item/editor)와 통일",
+  "en": "Radaway Addiction"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1104",
+  "old": "보너스 이동 퍽의 레벨당 매 턴 이동 전용 AP를 2씩 추가로 얻습니다. 즉, 레벨당 2헥스씩 무료로 더 이동할 수 있습니다.",
+  "new": "이동 보너스 퍽의 레벨당 매 턴 이동 전용 AP를 2씩 추가로 얻습니다. 즉, 레벨당 2헥스씩 무료로 더 이동할 수 있습니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 이동 보너스",
+  "en": "For each level of Bonus Move, you get 2 free APs each turn that can only be used"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1107",
+  "old": "전투 시 적보다 먼저 행동할 확률이 높아집니다. 이 퍽의 레벨당 반응 수치가 +2 증가합니다.",
+  "new": "전투 시 적보다 먼저 행동할 확률이 높아집니다. 이 퍽의 레벨당 공격 순서가 +2 증가합니다.",
+  "kind": "용어",
+  "note": "Sequence는 공격 순서",
+  "en": "You are more likely to move before your opponents in combat, since your Sequence"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1108",
+  "old": "이 퍽의 레벨당 회복률 수치가 +1 보너스를 받습니다. 따라서 더 빨리 치료됩니다.",
+  "new": "이 퍽의 레벨당 체력 회복 속도가 +1 증가합니다. 따라서 더 빨리 치료됩니다.",
+  "kind": "용어",
+  "note": "Healing Rate는 체력 회복 속도",
+  "en": "With each level of this Perk, you will get a +1 bonus to your Healing Rate.  Thu"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1110",
+  "old": "야간 시야 퍽이 있으면 어둠 속에서 더 잘 볼 수 있습니다. 이 퍽의 레벨당 전체 어둠 보정치가 10%씩 감소합니다.",
+  "new": "야간투시 퍽이 있으면 어둠 속에서 더 잘 볼 수 있습니다. 이 퍽의 레벨당 전체 어둠 보정치가 10%씩 감소합니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 야간투시",
+  "en": "With the Night Vision Perk, you can see in the dark better.  Each level of this "
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1117",
+  "old": "당신은 야생의 달인입니다. 이 퍽은 적대적인 환경에서 살아남는 능력을 부여합니다. 생존을 위한 야생 생존 기술에 레벨당 +20% 보너스를 받습니다.",
+  "new": "당신은 야생의 달인입니다. 이 퍽은 적대적인 환경에서 살아남는 능력을 부여합니다. 생존을 위한 야생활동 기술에 레벨당 +20% 보너스를 받습니다.",
+  "kind": "용어",
+  "note": "기술 이름 야생활동",
+  "en": "You are a master of the outdoors.  This Perk confers the ability to survive in h"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1119",
+  "old": "교육받음 퍽의 레벨당 레벨업 시 기술 포인트를 +2 더 얻습니다. 이 퍽은 모험 초기에 습득하는 것이 가장 좋습니다.",
+  "new": "교육이수 퍽의 레벨당 레벨업 시 기술 포인트를 +2 더 얻습니다. 이 퍽은 모험 초기에 습득하는 것이 가장 좋습니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 교육이수",
+  "en": "Each level of Educated will add +2 skill points when you gain a new experience l"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1120",
+  "old": "신체를 치료하는 일이 더 쉬워집니다. 응급처치나 의사 기술을 사용할 때 이 퍽의 레벨당 생명력을 4~10포인트 추가로 회복합니다.",
+  "new": "신체를 치료하는 일이 더 쉬워집니다. 응급 치료나 의학 기술을 사용할 때 이 퍽의 레벨당 체력을 4~10포인트 추가로 회복합니다.",
+  "kind": "용어",
+  "note": "기술 이름 응급 치료/의학, HP는 체력",
+  "en": "The healing of bodies comes easier to you with this Perk.  Each level of this Pe"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1124",
+  "old": "학살자가 지상에 강림했습니다! 맨손 전투 시 모든 명중 공격이 치명타로 업그레이드되어 파괴와 혼돈을 불러옵니다.",
+  "new": "살인자가 지상에 강림했습니다! 맨손 전투 시 모든 명중 공격이 치명타로 업그레이드되어 파괴와 혼돈을 불러옵니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 살인자",
+  "en": "The Slayer walks the earth!  In Hand-to-Hand combat, all of your hits are upgrad"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1126",
+  "old": "은신 중 적의 뒤를 공격할 때 맨손 공격을 사용하면 두 배의 피해를 입힙니다. '소리 없는 죽음'은 바로 그런 퍽입니다.",
+  "new": "은신 중 적의 뒤를 공격할 때 맨손 공격을 사용하면 두 배의 피해를 입힙니다. '암살자'는 바로 그런 퍽입니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 암살자",
+  "en": "While Sneaking, if you hit a critter in the back, you will cause double damage u"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1129",
+  "old": "이 퍽의 레벨당 생명력이 4점씩 추가로 증가합니다. 많아 보이지 않을 수도 있지만, 티끌 모아 태산입니다.",
+  "new": "이 퍽의 레벨당 체력이 4점씩 추가로 증가합니다. 많아 보이지 않을 수도 있지만, 티끌 모아 태산입니다.",
+  "kind": "용어",
+  "note": "HP는 체력",
+  "en": "With each level of this Perk, you gain an additional 4 Hit Points.  This may not"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1130",
+  "old": "이 퍽이 있으면 전투에서 적중당할 확률이 줄어듭니다. 레벨마다 방어 등급(AC)에 +5%가 추가되며, 착용한 방어구의 AC 보너스에 중첩됩니다.",
+  "new": "이 퍽이 있으면 전투에서 적중당할 확률이 줄어듭니다. 레벨마다 회피율(AC)에 +5%가 추가되며, 착용한 방어구의 AC 보너스에 중첩됩니다.",
+  "kind": "용어",
+  "note": "Armor Class는 회피율",
+  "en": "You are less likely to be hit in combat, if you have this Perk.  Every level wil"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1133",
+  "old": "의무병 퍽은 응급처치와 의사 기술에 +20% 보너스를 일회성으로 부여합니다. 치유 기술은 언제나 좋은 법입니다.",
+  "new": "위생병 퍽은 응급 치료와 의학 기술에 +20% 보너스를 일회성으로 부여합니다. 치유 기술은 언제나 좋은 법입니다.",
+  "kind": "용어",
+  "note": "퍽 이름 위생병, 기술 이름 응급 치료/의학",
+  "en": "The Medic Perk will give you a one-time bonus of +20% to the First Aid and Docto"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1144",
+  "old": "길잡이는 최단 경로를 더 잘 찾아냅니다. 이 퍽의 레벨마다 월드맵 이동 시간이 25%씩 단축됩니다.",
+  "new": "개척자는 최단 경로를 더 잘 찾아냅니다. 이 퍽의 레벨마다 월드맵 이동 시간이 25%씩 단축됩니다.",
+  "kind": "용어",
+  "note": "퍽 이름은 개척자",
+  "en": "The Pathfinder is better able to find the shortest route.  With this Perk, your "
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1150",
+  "old": "달변가는 자신이 무슨 말을 하는지 이해하지 못해도 대화의 선택지를 늘리는 법을 터득했습니다. 이 퍽의 레벨마다 대화용으로만 지능(IN)이 1씩 증가합니다.",
+  "new": "유창한 입담꾼은 자신이 무슨 말을 하는지 이해하지 못해도 대화의 선택지를 늘리는 법을 터득했습니다. 이 퍽의 레벨마다 대화용으로만 지식(IN)이 1씩 증가합니다.",
+  "kind": "용어",
+  "note": "퍽 이름 유창한 입담꾼, Intelligence=지식",
+  "en": "A Smooth Talker has learned to increase their options in dialogue, without under"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1152",
+  "old": "기술이 향상되어 주력 기술(Tag Skill)을 하나 더 선택할 수 있습니다. 해당 기술은 즉시 +20% 증가하며, 기술 포인트 투자 시 2%씩 증가합니다.",
+  "new": "기술이 향상되어 지정 기술을 하나 더 선택할 수 있습니다. 해당 기술은 즉시 +20% 증가하며, 기술 포인트 투자 시 2%씩 증가합니다.",
+  "kind": "용어",
+  "note": "tag skill=지정 기술(editor.msg)",
+  "en": "Your skills have improved to the point where you can pick an additional Tag Skil"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1181",
+  "old": "야외에서 더 경계심이 강해져 적이 몰래 다가오기 어렵습니다. 이 퍽을 얻으면 무작위 조우에서 배치를 결정할 때 지각력이 +3 됩니다.",
+  "new": "야외에서 더 경계심이 강해져 적이 몰래 다가오기 어렵습니다. 이 퍽을 얻으면 무작위 조우에서 배치를 결정할 때 인지력이 +3 됩니다.",
+  "kind": "용어",
+  "note": "Perception=인지력",
+  "en": "You are more alert outdoors and enemies are less likely to sneak up on you.  Wit"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1186",
+  "old": "이 퍽을 얻으면 지각력이 +1 됩니다.",
+  "new": "이 퍽을 얻으면 인지력이 +1 됩니다.",
+  "kind": "용어",
+  "note": "Perception=인지력",
+  "en": "With this Perk you gain +1 to your Perception."
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1188",
+  "old": "이 퍽을 얻으면 매력이 +1 됩니다.",
+  "new": "이 퍽을 얻으면 카리스마가 +1 됩니다.",
+  "kind": "용어",
+  "note": "Charisma=카리스마",
+  "en": "With this Perk you gain +1 to your Charisma."
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1189",
+  "old": "이 퍽을 얻으면 지능이 +1 됩니다.",
+  "new": "이 퍽을 얻으면 지식이 +1 됩니다.",
+  "kind": "용어",
+  "note": "Intelligence=지식",
+  "en": "With this Perk you gain +1 to your Intelligence."
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1190",
+  "old": "이 퍽을 얻으면 민첩성이 +1 됩니다.",
+  "new": "이 퍽을 얻으면 민첩이 +1 됩니다.",
+  "kind": "용어",
+  "note": "Agility=민첩",
+  "en": "With this Perk you gain +1 to your Agility."
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1194",
+  "old": "아이템 칸이 둘 다 비어 있으면, 턴이 끝날 때 남은 행동 포인트 하나당 방어도가 +1이 아니라 +2 오르고, 맨손 기술의 1/12이 더해집니다.",
+  "new": "아이템 칸이 둘 다 비어 있으면, 턴이 끝날 때 남은 행동 포인트 하나당 회피율이 +1이 아니라 +2 오르고, 격투 기술의 1/12이 더해집니다.",
+  "kind": "용어",
+  "note": "Armor Class=회피율, Unarmed=격투",
+  "en": "If both item slots are empty, each unused action point gives you a +2 instead of"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1198",
+  "old": "살아 있는 생물과 그 강점·약점을 더 잘 이해합니다. 의술이 일회성으로 +10% 오르고, 공격할 때마다 살아 있는 생물에게 +5의 피해를 더 줍니다.",
+  "new": "살아 있는 생물과 그 강점·약점을 더 잘 이해합니다. 의학이 일회성으로 +10% 오르고, 공격할 때마다 살아 있는 생물에게 +5의 피해를 더 줍니다.",
+  "kind": "용어",
+  "note": "Doctor 기술=의학",
+  "en": "You have a better understanding of living creatures and their strengths and weak"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1200",
+  "old": "웅변가는 화술과 거래 기술에 +20% 보너스를 일회성으로 부여받습니다. 어린아이의 입에서 나오는 말 같은 그런 거죠.",
+  "new": "연설가는 설득과 흥정 기술에 +20% 보너스를 일회성으로 부여받습니다. 어린아이의 입에서 나오는 말 같은 그런 거죠.",
+  "kind": "용어",
+  "note": "퍽 이름 연설가, 기술 이름 설득/흥정",
+  "en": "Being a Speaker means that you have a one-time bonus of +20% to the Speech and B"
+ },
+ {
+  "file": "game/perk.msg",
+  "id": "1206",
+  "old": "대도는 은신, 자물쇠 따기, 소매치기, 함정 기술에 +10% 보너스를 일회성으로 부여받습니다. 부자의 것을 훔쳐서 당신에게 주십시오.",
+  "new": "대도는 은신, 자물쇠따기, 훔치기, 함정 기술에 +10% 보너스를 일회성으로 부여받습니다. 부자의 것을 훔쳐서 당신에게 주십시오.",
+  "kind": "용어",
+  "note": "기술 이름 자물쇠따기/훔치기",
+  "en": "A Master Thief has a one-time bonus of +10% to the Sneak, Lockpick, Steal and Tr"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "301",
+  "old": "여러가지 첨단 기술들을 담고있는 옷. 천년동안 사용할 수 있는 마이크로 퓨젼 리엑터에 의해 작동합니다.",
+  "new": "첨단 기술로 만들어진 독립형 갑옷입니다. 100년 동안 쓸 수 있는 연료를 갖춘 마이크로 퓨젼 리엑터로 작동합니다.",
+  "kind": "오역",
+  "note": "a hundred years(100년)를 천년으로 오역",
+  "en": "A self-contained suit of advanced technology armor. Powered by a micro-fusion re"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "901",
+  "old": "H&K MP9 모델, 서브 머신건. 중형 SMG입니다, 단발형과 버스트형 으로 조절할 수 있습니다.  최소 힘: 4.",
+  "new": "H&K MP9 모델, 서브 머신건(10mm 버전). 중형 SMG입니다, 단발형과 버스트형 으로 조절할 수 있습니다.  최소 힘: 4.",
+  "kind": "누락",
+  "note": "(10mm variant) 누락",
+  "en": "H&K MP9 Submachinegun (10mm variant). A medium-sized SMG, capable of single shot"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "1201",
+  "old": "락웰 CZ53 모델, 개인용 미니건. 배럴이 여럿 달린 이 총은 60,000 RPM의 속도로 5mm 탄약을 뿜어냅니다.  최소 힘: 7.",
+  "new": "락웰 CZ53 모델, 개인용 미니건. 배럴이 여럿 달린 이 총은 60,000 RPM이 넘는 속도로 5mm 탄약을 뿜어냅니다.  최소 힘: 7.",
+  "kind": "누락",
+  "note": "over 60,000 RPM의 \"이상\" 누락",
+  "en": "A Rockwell CZ53 Personal Minigun. A multi-barreled chaingun firing 5mm ammunitio"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "1301",
+  "old": "락웰 빅 바주카 모델, 로켓런쳐. 관통형 로켓이나 폭발형 로켓을 발사합니다.  최소 힘: 6.",
+  "new": "락웰 빅 바주카 모델, 로켓런쳐. 고급 3파운드 방아쇠가 달려 있습니다. 관통형 로켓이나 폭발형 로켓을 발사합니다.  최소 힘: 6.",
+  "kind": "누락",
+  "note": "고급 3파운드 방아쇠 언급 누락",
+  "en": "A Rockwell BigBazooka rocket launcher. With the deluxe 3 lb. trigger. Fires AP o"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "1501",
+  "old": "윈체스터 P94 모델, 플라즈마 라이플 입니다.  전문가용 에너지 무기, 달궈진 플라즈마를 쏩니다. 마이크로 퓨젼셀로 작동됩니다.  최소 힘: 6.",
+  "new": "윈체스터 P94 모델, 플라즈마 라이플 입니다.  산업용 에너지 무기로, 초전도 총열을 통해 과열된 플라즈마 탄을 쏩니다. 마이크로 퓨젼셀로 작동됩니다.  최소 힘: 6.",
+  "kind": "오역",
+  "note": "industrial-grade는 산업용, 초전도 총열로 과열 플라즈마 탄을 쏨",
+  "en": "A Winchester Model P94 Plasma Rifle. An industrial-grade energy weapon, firing s"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "1801",
+  "old": "고대의 데저트 이글 권총. 44 구경입니다.  20세기 영화에 대한 관심은 이 총을 가장 인기 있는 총으로 만들었습니다.  최소 힘: 4.",
+  "new": "고대의 데저트 이글 권총으로, .44 매그넘 탄을 사용합니다.  20세기 후반 영화들에 대한 관심 덕분에 역대 가장 인기 있는 권총 중 하나가 되었습니다.  최소 힘: 4.",
+  "kind": "오역",
+  "note": ".44 매그넘 탄 사용, late 20th century 영화, 역대 가장 인기 있는 \"권총\"",
+  "en": "An ancient Desert Eagle pistol, in .44 Magnum. Interest in late 20th century fil"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "2100",
+  "old": "청동 너클",
+  "new": "황동 너클",
+  "kind": "오역",
+  "note": "Brass는 청동이 아니라 황동",
+  "en": "Brass Knuckles"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "23401",
+  "old": "브래스 너클의 개선형. 침박힌 너클은 목표물의 살을 찢으며 더 많은 피해를 입힐것입니다. 최소 힘 : 1.",
+  "new": "황동 너클의 개선형. 침박힌 너클은 목표물의 살을 찢으며 더 많은 피해를 입힐것입니다. 최소 힘 : 1.",
+  "kind": "용어",
+  "note": "Brass Knuckles 이름 통일(황동 너클)",
+  "en": "An improved version of the classic Brass Knuckles. The Spiked Knuckles do more d"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "2301",
+  "old": "AK-112 5mm 돌격 소총입니다. 예전 군에서 쓰던 모형이며, 전쟁이 시작될 즈음에 사용되지 않기 시작했습니다.  단발과 버스트로 조절이 가능하고, 고 압축 5mm탄약을 발사합니다.  최소 힘: 5.",
+  "new": "AK-112 5mm 돌격 소총입니다. 예전 군에서 쓰던 모형이며, 전쟁이 시작될 즈음에 사용되지 않기 시작했습니다.  단발과 버스트로 조절이 가능하고, 고속 5mm탄약을 발사합니다.  최소 힘: 5.",
+  "kind": "오역",
+  "note": "high velocity는 고속(고 압축 아님)",
+  "en": "An AK-112 5mm Assault Rifle. An old military model, out of use around the time o"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "2801",
+  "old": "H&K L30 개틀링 레이져. 군용으로 개발됬습니다, 전쟁이 시작될때 프로토타입으로 배급된 무기입니다. 여러개의 배럴은 과열되기전에 더 많은 발사를 할 수있게 합니다. 마이크로 퓨젼 셀로 작동됩니다.  최소 힘: 6.",
+  "new": "H&K L30 개틀링 레이저. 군용으로 개발되었습니다, 전쟁이 시작될때 프로토타입으로 배급된 무기입니다. 여러개의 배럴은 과열되기전에 더 많은 발사를 할 수있게 합니다. 마이크로 퓨젼 셀로 작동됩니다.  최소 힘: 6.",
+  "kind": "오타",
+  "note": "개발됬습니다 -> 개발되었습니다, 레이져 -> 레이저",
+  "en": "An H&K L30 Gatling Laser. Designed specifically for military use, these were in "
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "2901",
+  "old": "캘리버 탄약.: 10mm, 할로우-포인트 덮개",
+  "new": "탄약. 구경: 10mm, 재킷 할로우 포인트.",
+  "kind": "오타",
+  "note": "\"캘리버 탄약.: 10mm, 할로우-포인트 덮개\" 비문",
+  "en": "Ammunition. Caliber: 10mm, jacketed hollow-point."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "4601",
+  "old": "중간 크기의 가방입니다. 브라민 털로 만들어져 있습니다.",
+  "new": "작은 가방입니다. 브라민 털을 엮어 만들었습니다.",
+  "kind": "오역",
+  "note": "A small sized bag을 중간 크기로 오역",
+  "en": "A small sized bag. Made from weaved brahmin hairs."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "4901",
+  "old": "해독제. 우유빛 액체와 방사능 전갈의 살점이 들어있습니다.",
+  "new": "직접 만든 해독제가 든 병입니다. 우윳빛 액체에 라드스콜피온 살점이 떠 있습니다.",
+  "kind": "용어",
+  "note": "radscorpion=라드스콜피온, home-brewed(직접 만든) 누락",
+  "en": "A bottle containing a home-brewed antidote for poison. A milky liquid with float"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "9201",
+  "old": "방사능 전갈의 절단된 꼬리 입니다.",
+  "new": "라드스콜피온의 잘린 꼬리입니다.",
+  "kind": "용어",
+  "note": "radscorpion=라드스콜피온",
+  "en": "The severed tail of a radscorpion."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5301",
+  "old": "뇌에 영향을 미치는 약. 기억과 관련된 능력이 향상되고, 더 빨리 움직이고 생각할 수 있습니다. 중독성 : 상당함.",
+  "new": "뇌에 영향을 미치는 약. 기억과 관련된 능력이 향상되고, 다른 정신 작용도 빨라집니다. 중독성 : 상당함.",
+  "kind": "오역",
+  "note": "speeds other mental processes인데 \"더 빨리 움직이고\"로 오역",
+  "en": "A pillbox of mind-altering chems. Increases memory related functions, and speeds"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5401",
+  "old": "로보코 스텔스 보이 3001 개인 은신 장치. 빛을 반사해서 반대쪽에 물건을 보이게 하는 장치입니다.",
+  "new": "로보코 스텔스 보이 3001 개인 은신 장치. 물체 한쪽에서 반사된 빛을 반대쪽으로 전달하는 변조장을 만들어 냅니다.",
+  "kind": "오역",
+  "note": "물체 한쪽에서 반사된 빛을 반대쪽으로 전달하는 변조장을 생성(투명화)",
+  "en": "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field t"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21001",
+  "old": "로보코 스텔스 보이 3001 개인 은신 장치. 빛을 반사해서 반대쪽에 물건을 보이게 하는 장치입니다.",
+  "new": "로보코 스텔스 보이 3001 개인 은신 장치. 물체 한쪽에서 반사된 빛을 반대쪽으로 전달하는 변조장을 만들어 냅니다.",
+  "kind": "오역",
+  "note": "물체 한쪽에서 반사된 빛을 반대쪽으로 전달하는 변조장을 생성(투명화)",
+  "en": "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field t"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5500",
+  "old": "워터칩",
+  "new": "워터 칩",
+  "kind": "용어",
+  "note": "워터칩 -> 워터 칩",
+  "en": "Water Chip"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5501",
+  "old": "컴퓨터 워터 제어 칩. 당신의 볼트가 필요한 칩과 비슷하게 생겼습니다.",
+  "new": "정수 시설 제어 컴퓨터 시스템 칩. 당신의 볼트에 필요한 칩과 놀랄 만큼 비슷하게 생겼습니다.",
+  "kind": "직역",
+  "note": "정수 제어 컴퓨터 칩, \"놀랄 만큼\" 누락",
+  "en": "A water purification control computer system chip. Looks suprisingly like the ch"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5701",
+  "old": "작은 마이크와 수신기입니다.",
+  "new": "작은 마이크와 송신기입니다.",
+  "kind": "오역",
+  "note": "transmitting device는 수신기가 아니라 송신기",
+  "en": "A miniature microphone and transmitting device."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "5901",
+  "old": "왓츠 전자장비 C-U 모델 모션 센서. 움직이는 생명체를 먼 거리에서 잡아 냅니다.",
+  "new": "왓츠 전자장비 C-U 모델 모션 센서. 튜닝된 레이더 장치로 수 미터 거리의 생명체 움직임을 감지합니다. 소지하고 있으면 황무지를 여행할 때도 도움이 됩니다(야생활동 기술 +20%).",
+  "kind": "누락",
+  "note": "소지 시 황무지 여행에 도움(야생활동 +20%) 누락, 튜닝된 레이더 사용 누락",
+  "en": "A Wattz Electronics C-U model motion sensor. Detects the movement of biological "
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "7201",
+  "old": "메이드 인 USA 딱지가 붙은 가서류가방. 가죽이고 좋은 상태입니다, 하지만 비밀번호 입력기는 고장나 있습니다.",
+  "new": "메이드 인 USA 딱지가 붙은 서류가방. 가죽이고 좋은 상태입니다, 하지만 비밀번호 입력기는 고장나 있습니다.",
+  "kind": "오타",
+  "note": "가서류가방 -> 서류가방",
+  "en": "A briefcase, with a Made-in-the-USA label. Leather. Good condition, but the comb"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "7501",
+  "old": "좋은 도구 상자, 유용한 도구들을 담고 있습니다.",
+  "new": "펜치를 비롯한 여러 유용한 도구가 든 공구 세트입니다.",
+  "kind": "누락",
+  "note": "pliers(펜치) 언급 누락, 공구 세트",
+  "en": "A tool set, containing various useful tools, including pliers."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "7601",
+  "old": "전기공학에 대한 책. 표지에 이렇게 써져있습니다 \"모든 어린이에게 전기공의 피를 심자!\"",
+  "new": "전자공학에 대한 학습서. 표지에 이렇게 써져있습니다 \"누구에게나 있는 꿈나무 전기공을 위하여!\"",
+  "kind": "오역",
+  "note": "budding young electrician in everyone(누구에게나 있는 꿈나무 전기공)을 \"어린이에게 피를 심자\"로 오역",
+  "en": "A study book on the field of electronics. A note on the cover says that it is fo"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "7801",
+  "old": "가수의 그림. 아주 오래 되 보입니다. 그림은 코팅이 되있습니다.",
+  "new": "가수의 그림. 아주 오래되어 보입니다. 그림에는 펠트 코팅이 되어 있는데, 아직 상태가 좋습니다.",
+  "kind": "누락",
+  "note": "펠트 코팅이 아직 상태가 좋다는 내용 누락",
+  "en": "An image of a singer. Obviously, very old. The image has a felt coating that is "
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "8101",
+  "old": "조각조각 잘려 요리된 이구아나 입니다.",
+  "new": "껍질째 통으로 구운 이구아나입니다.",
+  "kind": "오역",
+  "note": "roasted in its own skin(껍질째 구움)을 \"조각조각 잘려\"로 오역",
+  "en": "A cooked iguana, roasted in its own skin."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "8201",
+  "old": "열쇠.  특별한 잠금 장치를 열 수 있습니다.",
+  "new": "열쇠.  특정한 자물쇠를 열 수 있습니다.",
+  "kind": "오역",
+  "note": "particular lock은 특정한 자물쇠",
+  "en": "A key. A key will open a particular lock."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "8501",
+  "old": "군용 플라스틱 폭탄. 안정적이고, 매우 강력합니다. 타이머가 함께 있음.",
+  "new": "군용 플라스틱 폭탄 상표인 코덱스 한 덩어리. 안정적이고, 매우 강력합니다. 타이머가 함께 있음.",
+  "kind": "누락",
+  "note": "코덱스(Cordex) 상표명 누락",
+  "en": "A chunk of Cordex, a military brand of plastic explosives. Highly stable, very d"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "20901",
+  "old": "군용 플라스틱 폭탄. 안정적이고, 매우 강력합니다. 타이머가 달려있습니다. 그리고 타이머는 똑딱거리고 있습니다.",
+  "new": "군용 플라스틱 폭탄 상표인 코덱스 한 덩어리. 안정적이고, 매우 강력합니다. 타이머가 달려있습니다. 그리고 타이머는 똑딱거리고 있습니다.",
+  "kind": "누락",
+  "note": "코덱스(Cordex) 상표명 누락",
+  "en": "A chunk of Cordex, a military brand of plastic explosives. Highly stable, very d"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "9101",
+  "old": "이 검정색 가방은 의사의 기구들과 약들을 담고 있습니다.",
+  "new": "이 갈색 가방은 의사의 기구들과 약들을 담고 있습니다.",
+  "kind": "오역",
+  "note": "brown bag을 검정색으로 오역",
+  "en": "This brown bag contains instruments and chems used by doctors in the application"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "9401",
+  "old": "윈체스터 위도우메이커 더블배럴 12 게이지 샷건입니다. 짧은 마호가니 나무로 만든 손잡이가 달려있습니다.  최소 힘 : 4.",
+  "new": "윈체스터 위도우메이커 더블배럴 12 게이지 샷건입니다. 총열이 짧고 마호가니 손잡이가 달려있습니다.  최소 힘 : 4.",
+  "kind": "오역",
+  "note": "짧은 것은 총열, 손잡이는 마호가니",
+  "en": "A Winchester Widowmaker double-barreled 12-gauge shotgun. Short barrel, with mah"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "9501",
+  "old": "샷건 탄약. 경고문이 써져 있습니다 : \"12 게이지 샷건 쉘, 세살 이하의 어린이는 사용금지.\"",
+  "new": "샷건 탄약. 경고문이 써져 있습니다 : \"12 게이지 샷건 쉘, 세 살 미만의 어린이는 사용금지.\"",
+  "kind": "오역",
+  "note": "under the age of 3은 3세 미만",
+  "en": "Shotgun ammunition. This particular ammo is marked: \"12-gauge shells, not for us"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "9801",
+  "old": "쓰레기 더미입니다.",
+  "new": "쓰레기 부품 더미입니다. 온갖 것이 조금씩 섞여 있습니다.",
+  "kind": "누락",
+  "note": "\"A little bit of everything\" 누락",
+  "en": "A pile of junk parts. A little bit of everything."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "10001",
+  "old": "왓츠 전자사의 2043B 라디오 입니다. RS-121 인터페이스가 적용되있습니다.",
+  "new": "왓츠 전자사의 2043B 라디오 통신기 입니다. 믿을 수 있고, 튼튼하며, 위장 도색이 되어 있습니다. RS-121 인터페이스가 적용되어 있습니다.",
+  "kind": "누락",
+  "note": "Dependable, rugged, and camouflaged 누락",
+  "en": "A model 2043B Radio Communicator, from the fine people at Wattz Electronics. Dep"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "10201",
+  "old": "총에 관련된 잡지. 총기에 대한 설명이 쓰여있습니다.",
+  "new": "총기 잡지. 총기의 실제 사용법을 다루며, 이따금 편파적인 리뷰도 실려 있습니다.",
+  "kind": "누락",
+  "note": "\"이따금 편파적인 리뷰\" 누락",
+  "en": "A gun rag. A magazine devoted to the practical use of firearms, and the occasion"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "10301",
+  "old": "야채와 고기들이 꼬챙이에 꽃혀 있습니다.",
+  "new": "야채와 고기들이 꼬챙이에 꽂혀 있습니다.",
+  "kind": "오타",
+  "note": "꽃혀 -> 꽂혀",
+  "en": "Some charred meat and vegetables on a cooking stick."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "10601",
+  "old": "누카콜라입니다, 전쟁 전의 음료입니다. 미적지근한 맛입니다.",
+  "new": "누카콜라입니다, 핵전쟁 이후 세계의 탄산음료입니다. 미지근하고 김이 빠졌습니다.",
+  "kind": "오역",
+  "note": "post-nuclear world 음료를 전쟁 전 음료로 오역, flat(김 빠짐) 누락",
+  "en": "A bottle of Nuka-Cola, the flavored softdrink of the post-nuclear world. Warm an"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "11101",
+  "old": "44 매그넘의 총알입니다, 풀 매탈 제킷.",
+  "new": "탄약 상자, .44 매그넘 캘리버, 풀 메탈 재킷.",
+  "kind": "오타",
+  "note": "풀 매탈 제킷 오타",
+  "en": "A brick of ammunition, .44 Magnum caliber, full metal jacket."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "11200",
+  "old": "자기",
+  "new": "유골함",
+  "kind": "오역",
+  "note": "Urn은 자기(磁器)가 아니라 유골함(quests/대화 표기)",
+  "en": "Urn"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "11201",
+  "old": "아름다운 금색 자기입니다. '해리엇' 이라는 이름이 쓰여있고, 안에는 재가 들어있습니다.",
+  "new": "아름다운 금색 유골함입니다. '해리엇' 이라는 이름이 쓰여있고, 안에는 재가 들어있습니다.",
+  "kind": "오역",
+  "note": "Urn=유골함",
+  "en": "A beautiful golden urn, with the name \"Harriet\" inscribed on the front and ashes"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "11301",
+  "old": "대성당의 후예들이 입던 로브입니다.",
+  "new": "대성당의 아이들이 입던 로브입니다.",
+  "kind": "용어",
+  "note": "Children of the Cathedral=대성당의 아이들",
+  "en": "Robes from the Children of the Cathedral."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "14101",
+  "old": "대성당의 후예들의 트레이드 마크 문양같이 생긴 배지 입니다. 한쪽이 올록볼록 합니다. 당신은 이것이 열쇠라고 생각합니다.",
+  "new": "대성당의 아이들의 상징처럼 생긴 배지 입니다. 한쪽이 올록볼록 해서, 마치 열쇠 같다는 생각이 듭니다.",
+  "kind": "용어",
+  "note": "대성당의 아이들, \"열쇠라고 생각합니다\" 단정 완화",
+  "en": "A badge in the shape of the Children of the Cathedral symbol. On one side you no"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "14201",
+  "old": "대성당의 후예들의 트레이드 마크 문양같이 생긴 배지 입니다. 한쪽이 올록볼록 합니다. 당신은 이것이 열쇠라고 생각합니다.",
+  "new": "대성당의 아이들의 상징처럼 생긴 배지 입니다. 한쪽이 올록볼록 해서, 마치 열쇠 같다는 생각이 듭니다.",
+  "kind": "용어",
+  "note": "대성당의 아이들, \"열쇠라고 생각합니다\" 단정 완화",
+  "en": "A badge in the shape of the Children of the Cathedral symbol. On one side you no"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "11401",
+  "old": "손모양의 사이버네틱 조작기. 상태는 그렇게 좋지 않습니다.",
+  "new": "손모양의 사이버네틱 조작기. 허술하게 떼어 낸 탓에 손상되어 있습니다.",
+  "kind": "누락",
+  "note": "허술하게 떼어 내서 손상됐다는 이유 누락",
+  "en": "A cybernetic manipulator, in the shape and form of a hand. Damaged due to the sl"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12101",
+  "old": "9x19mm 의 총알 콜렉션. 원형으로 유지하기 위해서 엄청난 기름칠이 가해졌을 겁니다. 보통 총알.",
+  "new": "오래된 9x19mm 탄 묶음. 외부 환경으로부터 보존하기 위해 기름이 두껍게 발라져 있습니다. 보통 총알.",
+  "kind": "오역",
+  "note": "ancient 누락, 보존 위해 두껍게 기름칠됨",
+  "en": "A collection of ancient 9x19mm rounds. Heavy grease to preserve them from the en"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12401",
+  "old": "맥주.",
+  "new": "집에서 담근 맥주.",
+  "kind": "누락",
+  "note": "home brewed(집에서 담근) 누락",
+  "en": "Some type of home brewed beer."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12601",
+  "old": "물이나 다른 액체를 보관하기 위해 만들어진 관.",
+  "new": "물이나 다른 액체를 담아 보관하는 용기.",
+  "kind": "오역",
+  "note": "container를 관으로 오역",
+  "en": "A container for the holding and preservation of water or other liquids."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12800",
+  "old": "신발장",
+  "new": "사물함",
+  "kind": "오역",
+  "note": "Footlocker는 신발장이 아니라 침대 발치의 사물함(설명문도 사물함)",
+  "en": "Footlocker"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12900",
+  "old": "신발장",
+  "new": "사물함",
+  "kind": "오역",
+  "note": "Footlocker는 신발장이 아니라 침대 발치의 사물함(설명문도 사물함)",
+  "en": "Footlocker"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "13000",
+  "old": "신발장",
+  "new": "사물함",
+  "kind": "오역",
+  "note": "Footlocker는 신발장이 아니라 침대 발치의 사물함(설명문도 사물함)",
+  "en": "Footlocker"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "13100",
+  "old": "신발장",
+  "new": "사물함",
+  "kind": "오역",
+  "note": "Footlocker는 신발장이 아니라 침대 발치의 사물함(설명문도 사물함)",
+  "en": "Footlocker"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12801",
+  "old": "당신의 기본 사물함.  물건을 넣고 잠글 수 있습니다. 당신의 침대 끝에 놓여있습니다.",
+  "new": "평범한 사물함.  물건을 넣고 잠글 수 있습니다. 침대 발치에 놓여있습니다.",
+  "kind": "직역",
+  "note": "Your basic은 \"당신의 기본\"이 아니라 \"흔한\"",
+  "en": "Your basic footlocker. Holds stuff, sits at foot of bed, can be locked."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "12901",
+  "old": "당신의 기본 사물함.  물건을 넣고 잠글 수 있습니다. 당신의 침대 끝에 놓여있습니다.",
+  "new": "평범한 사물함.  물건을 넣고 잠글 수 있습니다. 침대 발치에 놓여있습니다.",
+  "kind": "직역",
+  "note": "Your basic은 \"당신의 기본\"이 아니라 \"흔한\"",
+  "en": "Your basic footlocker. Holds stuff, sits at foot of bed, can be locked."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "13001",
+  "old": "당신의 기본 사물함.  물건을 넣고 잠글 수 있습니다. 당신의 침대 끝에 놓여있습니다.",
+  "new": "평범한 사물함.  물건을 넣고 잠글 수 있습니다. 침대 발치에 놓여있습니다.",
+  "kind": "직역",
+  "note": "Your basic은 \"당신의 기본\"이 아니라 \"흔한\"",
+  "en": "Your basic footlocker. Holds stuff, sits at foot of bed, can be locked."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "13101",
+  "old": "당신의 기본 사물함.  물건을 넣고 잠글 수 있습니다. 당신의 침대 끝에 놓여있습니다.",
+  "new": "평범한 사물함.  물건을 넣고 잠글 수 있습니다. 침대 발치에 놓여있습니다.",
+  "kind": "직역",
+  "note": "Your basic은 \"당신의 기본\"이 아니라 \"흔한\"",
+  "en": "Your basic footlocker. Holds stuff, sits at foot of bed, can be locked."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "14301",
+  "old": "A DKS-501 저격 라이플. 매우 좋은 장거리 무기입니다. 원래 .308 구경 총알을 사용하지만. 이 것은 .223 총알을 사용할수 있도록 개조됬습니다. 최소 힘 : 5.",
+  "new": "DKS-501 저격 라이플. 매우 좋은 장거리 무기입니다. 원래 .308 구경 총알을 사용하지만, 이 것은 더 흔한 .223 총알을 사용하도록 개조되었습니다. 최소 힘 : 5.",
+  "kind": "오타",
+  "note": "\"A DKS-501\", 개조됬습니다 오타",
+  "en": "A DKS-501 Sniper Rifle. Excellent long range projectile weapon. Originally .308,"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "14401",
+  "old": "더 강력한 치료약입니다. 너무 강력한 화학 기운은 당신이 이것을 사용하고 난 후 아프게 만들겁니다.",
+  "new": "고급 치료약입니다. 매우 강력합니다. 사용된 약품이 워낙 강력해서, 슈퍼 스팀팩은 일정 시간이 지난 뒤 약간의 피해를 입힙니다.",
+  "kind": "오역",
+  "note": "일정 시간 뒤 약간의 피해를 입힌다는 내용이 \"아프게 만들겁니다\"로 뭉개짐",
+  "en": "An advanced healing chem. Very powerful. Superstims will cause a small amount of"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "15701",
+  "old": "작업대. 예, 이것은 오래된 작업대입니다. 잘 정돈 되있습니다.",
+  "new": "작업대. 예, 어디에나 있는 흔하고 낡은 작업대입니다. 거기 놓여 있으니 보기에도 좋군요.",
+  "kind": "오역",
+  "note": "Looks nice sitting there를 \"잘 정돈 되있습니다\"로 오역",
+  "en": "A workbench. Yep, your standard old, run of the mill, workbench. Looks nice sitt"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "16000",
+  "old": "소 지지개",
+  "new": "가축 몰이 막대",
+  "kind": "용어",
+  "note": "소 지지개는 없는 말, 같은 아이템 39900/대화의 가축 몰이 막대로 통일",
+  "en": "Cattle Prod"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "16001",
+  "old": "왓츠 사의 농부의 친구 모델의 소 지지개 입니다.  작은 에너지 셀을 사용합니다. 최소 힘 : 4.",
+  "new": "왓츠 사의 농부의 친구 모델의 가축 몰이 막대 입니다.  작은 에너지 셀을 사용합니다. 최소 힘 : 4.",
+  "kind": "용어",
+  "note": "가축 몰이 막대로 통일",
+  "en": "A Farmer's Best Friend model cattle prod from Wattz Electronics. Uses small ener"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "16301",
+  "old": "전쟁전에 만들어진 BB탄 입니다.  스텐인리스로 만들어져 여전히 최상의 품질을 유지하고 있습니다.",
+  "new": "전쟁전에 만들어진 BB탄 입니다.  스테인리스로 만들어져 여전히 최상의 품질을 유지하고 있습니다.",
+  "kind": "오타",
+  "note": "스텐인리스 -> 스테인리스",
+  "en": "A package of BB's from before the war. In excellent condition. Stainless steel."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "18101",
+  "old": "보통 책상입니다. 한 개를 봤다면.. 다른 것도 다 본셈입니다. 다 똑같이 생겻거든요.",
+  "new": "보통 책상입니다. 한 개를 봤다면.. 다른 것도 다 본셈입니다. 다 똑같이 생겼거든요.",
+  "kind": "오타",
+  "note": "생겻거든요 오타",
+  "en": "A generic desk. Seen one desk, you've seen them all."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "19401",
+  "old": "브리는 이 홀로 테잎에 브라더후드의 의학기록을 담아 두었습니다. 핍보이에 다운로드 할 수 있습니다.",
+  "new": "브라더후드의 브리가 이 홀로 테잎에 의학적 증거를 추가해 두었습니다. 핍보이에 다운로드 할 수 있습니다.",
+  "kind": "오역",
+  "note": "BoS의 브리가 의학적 증거를 추가한 것(브라더후드 의학기록 아님)",
+  "en": "This holotape has been updated with medical evidence from Vree of the BoS. It ca"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21101",
+  "old": "Ed의 뼈 입니다.  Ed는 죽었습니다.",
+  "new": "에드입니다.  에드는 죽었습니다.",
+  "kind": "직역",
+  "note": "Ed 미번역",
+  "en": "You see Ed. Ed's dead."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21301",
+  "old": "기즈모는 정크타운의 악의 제왕이였지만 죽었습니다. 냄새가 지독합니다.",
+  "new": "정크타운의 범죄 두목이었던 기즈모가 죽었습니다. 냄새도 지독합니다.",
+  "kind": "오타",
+  "note": "이였지만 오타, crime boss",
+  "en": "Gizmo, former crime boss of Junktown, is dead. And pretty stinky, too."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21700",
+  "old": "맥슨의 일기입니다",
+  "new": "맥슨의 일기",
+  "kind": "오타",
+  "note": "아이템 이름에 \"입니다\"가 붙음",
+  "en": "Maxson's Journal"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21801",
+  "old": "가벼운 치료를 원하시면 여기를 선택하십시요.",
+  "new": "가벼운 치료를 원하시면 여기를 선택하십시오.",
+  "kind": "오타",
+  "note": "십시요 -> 십시오",
+  "en": "Barter for this option if you want light healing."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "21901",
+  "old": "보통 치료를 원하시면 여기를 선택하십시요..",
+  "new": "보통 치료를 원하시면 여기를 선택하십시오.",
+  "kind": "오타",
+  "note": "십시요 -> 십시오, 마침표 중복",
+  "en": "Barter for this option if you want medium healing."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22001",
+  "old": "많은 치료를 원하시면 여기를 선택하십시요..",
+  "new": "많은 치료를 원하시면 여기를 선택하십시오.",
+  "kind": "오타",
+  "note": "십시요 -> 십시오, 마침표 중복",
+  "en": "Barter for this option if you want lots of care and heavy healing."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22200",
+  "old": "필드 스위치.",
+  "new": "필드 스위치",
+  "kind": "오타",
+  "note": "이름 끝 마침표 제거",
+  "en": "Field Switch"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22201",
+  "old": "커다랗고 간단한 버튼이 달려있는 통신기. 거대한 손을 위해 디자인된 것처럼 보입니다.",
+  "new": "커다랗고 간단한 토글 버튼이 달려있는 전자 통신기. 최근에 만들어졌고, 아주 큰 손에 맞게 디자인된 것처럼 보입니다.",
+  "kind": "누락",
+  "note": "최근에 만들어졌다는 내용 누락",
+  "en": "An electronic transmission device, with a very simple, and large, toggle button."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22601",
+  "old": "당신은 스파게티가 무엇을 뜻하는 지 모릅니다.",
+  "new": "당신은 \"즉석 스파게티\"가 무슨 뜻인지 전혀 모릅니다.",
+  "kind": "누락",
+  "note": "\"즉석\" 누락",
+  "en": "You have no idea what \"Instant Spaghetti\" means."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22701",
+  "old": "흠,, 당신은 이것이 먹을 수 있는 것인지 궁금합니다.. 이게 먹는 것 인가도요...",
+  "new": "TV 디너입니다. 확실하진 않지만, 지금은 절대 먹을 수 없는 물건입니다. 애초에 먹을 수 있는 것이었는지도 잘 모르겠습니다.",
+  "kind": "오역",
+  "note": "TV 디너, 지금은 절대 먹을 수 없다는 내용 오역",
+  "en": "A television dinner. You're not sure, but it's definitely not edible. You're not"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "22901",
+  "old": "당신은 심장 수축기를 보고 있습니다. 이 이상한 기계 조각은 매우 작습니다.",
+  "new": "당신은 수축기 동력전달장치를 보고 있습니다. 이 이상한 기계 조각은 매우 작습니다.",
+  "kind": "용어",
+  "note": "Systolic Motivator는 quests 807의 수축기 동력전달장치",
+  "en": "You see a Systolic Motivator. This unusual piece of machinery is very small."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "23501",
+  "old": "BeatCo의 \"큰 손가락\" 파워 피스트.  맨손격투 궁극의 무기입니다. 작은 에너지 셀로 작동합니다. 최소 힘 : 1.",
+  "new": "BeatCo의 \"큰 손가락\" 파워 피스트.  많은 이들이 맨손격투 궁극의 무기로 여깁니다. 다른 이들은 그저 겁낼 뿐이죠. 작은 에너지 셀로 작동합니다. 최소 힘 : 1.",
+  "kind": "누락",
+  "note": "\"많은 이들이 여김\", \"다른 이들은 그저 겁낼 뿐\" 누락",
+  "en": "A \"Big Frigger\" Power Fist from BeatCo. Considered by many to be the ultimate we"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "23601",
+  "old": "고 품질의 컴뱃 나이프,S harpWit사에서 생산 됐습니다. 날은 10년간 사용할 수있다는 보장이 되있습니다! 최소 힘 : 2.",
+  "new": "고 품질의 컴뱃 나이프 스탈로나로, SharpWit사에서 생산됐습니다. 날은 10년 넘게 사용해도 날카로움이 보장됩니다! 최소 힘 : 2.",
+  "kind": "오타",
+  "note": "S harpWit 오타, 스탈로나 이름, 10년 이상 누락",
+  "en": "A high-quality combat knife, the Stallona is from SharpWit, Inc. The edge of thi"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "24001",
+  "old": "이 빛나는 갑옷은 에너지 무기의 공격을 더 잘 막아 냅니다. 세개의 테슬라 유인 코어는 에너지 공격의 대부분을 흡수해 버립니다.",
+  "new": "이 빛나는 갑옷은 에너지 무기의 공격을 더 잘 막아 냅니다. 세 개의 테슬라 유인 코일 막대가 에너지 공격의 상당 부분을 분산시킵니다.",
+  "kind": "오역",
+  "note": "Coil Rods가 에너지 공격의 상당 부분을 분산(흡수 아님)",
+  "en": "This shining armor provides superior protection against energy attacks. The thre"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "24201",
+  "old": "윈체스터 도시-킬러 12 게이지 컴뱃 샷건. 아주 좋은 상태입니다, 사막 사양으로 개조 되있습니다. 최소 힘 : 5.",
+  "new": "윈체스터 도시-킬러 12 게이지 컴뱃 샷건 불펍 모델. 아주 좋은 상태입니다, 신뢰성을 높이는 사막전용 밀봉 개조가 되어 있습니다. 최소 힘 : 5.",
+  "kind": "누락",
+  "note": "불펍 모델, 신뢰성을 높이는 사막전 밀봉 개조 누락",
+  "en": "A Winchester City-Killer 12-gauge combat shotgun, bullpup variant. In excellent "
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "25001",
+  "old": "인간의 뼈 무덤입니다.",
+  "new": "인간의 뼈 더미입니다.",
+  "kind": "오역",
+  "note": "pile(더미)를 무덤으로 오역",
+  "en": "A pile of human bones."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "25501",
+  "old": "수제 레이저 권총입니다. 필요 힘: 3.",
+  "new": "수제 레이저 권총입니다. 최소 힘: 3.",
+  "kind": "용어",
+  "note": "Min ST는 다른 항목과 같이 최소 힘",
+  "en": "A handmade laser pistol. Min ST: 3."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "32701",
+  "old": "색소로 칠해진 완숙 닭고기 달걀입니다.",
+  "new": "색소로 칠한 완숙 달걀입니다.",
+  "kind": "직역",
+  "note": "닭고기 달걀 어색",
+  "en": "This is a hard boiled chicken egg painted with colored dyes."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "46200",
+  "old": "M.B. 홀로디스크 4",
+  "new": "군사 기지 홀로디스크 4",
+  "kind": "용어",
+  "note": "같은 시리즈 45800-46100의 군사 기지 홀로디스크와 통일",
+  "en": "M.B. Holodisk 4"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "47401",
+  "old": "데이지가 담긴 화분이다. 멋지지 않은가?",
+  "new": "데이지가 담긴 화분입니다. 멋지지 않나요?",
+  "kind": "말투",
+  "note": "사물 설명 합쇼체",
+  "en": "A flower pot of daisies. Aren't they nice?"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "50001",
+  "old": "AK-112의 후속작인 AK-198은 미 육군 특수부대용으로 한정 수량 수입된 최신 군용 모델이다. 단발 및 풀오토 사격이 가능하다. 이 변종은 점사 시 탄창 전체를 소모하는 고화력 풀오토 방식이다. 최소 힘: 5.",
+  "new": "AK-112의 후속작인 AK-198은 미 육군 특수부대용으로 한정 수량 수입된 최신 군용 모델입니다. 단발 및 풀오토 사격이 가능합니다. 이 변종은 점사 시 탄창 전체를 소모하는 고화력 풀오토 방식입니다. 최소 힘: 5.",
+  "kind": "말투",
+  "note": "사물 설명 합쇼체",
+  "en": "The successor to the AK-112, the AK-198 is a modern military model that was impo"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "50801",
+  "old": "공기 주입식 고무 성인용 인형이다. 이 모델의 이름은 \"탄디\"다.",
+  "new": "공기 주입식 고무 성인용 인형입니다. 이 모델의 이름은 \"탄디\"입니다.",
+  "kind": "말투",
+  "note": "사물 설명 합쇼체",
+  "en": "An inflatable rubber sex doll. This model is called \"Tandi\"."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "49901",
+  "old": "이 핍보이 언어 강화기는 저장용 홀로디스크, 미세 섬유 코드, 헤드기어, 그리고 사용자의 오른쪽 눈에 배치하는 광학 센서로 구성되어 있습니다. 사용 시 광학 플래시가 사전 전체 내용을 사용자의 기억 속에 전송하여 화술 능력을 영구적으로 향상시킵니다.",
+  "new": "이 핍보이 언어 강화기는 저장용 홀로디스크, 미세 섬유 코드, 헤드기어, 그리고 사용자의 오른쪽 눈에 배치하는 광학 센서로 구성되어 있습니다. 사용 시 광학 플래시가 사전 전체 내용을 사용자의 기억 속에 전송하여 설득 기술을 영구적으로 향상시킵니다.",
+  "kind": "용어",
+  "note": "Speech 기술=설득",
+  "en": "This Pip Boy lingual enhancer consists of a storage holodisk, a microfilament co"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "51601",
+  "old": "이 핍보이 의료 강화기는 저장용 홀로디스크, 미세 섬유 코드, 헤드기어, 그리고 사용자의 왼쪽 눈에 배치하는 광학 센서로 구성되어 있습니다. 사용 시 광학 플래시가 의학적 기술과 지식 사전을 사용자의 기억 속에 전송하여 의술 능력을 영구적으로 향상시킵니다.",
+  "new": "이 핍보이 의료 강화기는 저장용 홀로디스크, 미세 섬유 코드, 헤드기어, 그리고 사용자의 왼쪽 눈에 배치하는 광학 센서로 구성되어 있습니다. 사용 시 광학 플래시가 의학적 기술과 지식 사전을 사용자의 기억 속에 전송하여 의학 기술을 영구적으로 향상시킵니다.",
+  "kind": "용어",
+  "note": "Doctor 기술=의학",
+  "en": "This Pip Boy medical enhancer consists of a storage holodisk, microfilament cord"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "31301",
+  "old": "이것이 세계에서 가장 강력한 권총이고 네 머리를 깔끔하게 날려버릴 수 있다는 걸 생각하면, 스스로에게 질문 하나를 던져야 할 거다. '운이 좋은가?' 어때, 애송아? 최소 근력: 5.",
+  "new": "이것이 세계에서 가장 강력한 권총이고 네 머리를 깔끔하게 날려버릴 수 있다는 걸 생각하면, 스스로에게 질문 하나를 던져야 할 거다. '운이 좋은가?' 어때, 애송아? 최소 힘: 5.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "Being that this is the most powerful handgun in the world, and can blow your hea"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "31901",
+  "old": "이 작은 칼의 날은 스프링으로 고정되어 있습니다. 손잡이의 버튼을 누르면 기분 좋은 \"쉭\" 소리와 함께 날이 튀어나옵니다. 최소 근력: 1.",
+  "new": "이 작은 칼의 날은 스프링으로 고정되어 있습니다. 손잡이의 버튼을 누르면 기분 좋은 \"쉭\" 소리와 함께 날이 튀어나옵니다. 최소 힘: 1.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "The blade of this small knife is held by a spring. When a button on the handle i"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "32001",
+  "old": "한쪽 끝을 날카롭게 깎은 나무 막대기입니다. 최소 근력: 4.",
+  "new": "한쪽 끝을 날카롭게 깎은 나무 막대기입니다. 최소 힘: 4.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "A wood pole sharpened at one end. Min ST: 4."
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "33201",
+  "old": "이 저렴한 MAC-27 기관단총은 점령된 캐나다의 육군 후방 부대와 경찰 병력을 위해 설계되었습니다. 튼튼하고 신뢰할 수 있습니다. 최소 근력: 4.",
+  "new": "이 저렴한 MAC-27 기관단총은 점령된 캐나다의 육군 후방 부대와 경찰 병력을 위해 설계되었습니다. 튼튼하고 신뢰할 수 있습니다. 최소 힘: 4.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "This cheap MAC-27 submachinegun was designed for use by Army's rear echelons and"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35001",
+  "old": "텍사스인의 꿈인 DKS-802는 저격 기술의 궁극적인 정점입니다. 다소 까다롭고 걸림 현상이 발생하기 쉽지만, 이 거대한 무기의 정확도는 추가적인 유지보수 요구 사항을 충분히 보상하고도 남습니다. 최소 근력: 8.",
+  "new": "텍사스인의 꿈인 DKS-802는 저격 기술의 궁극적인 정점입니다. 다소 까다롭고 걸림 현상이 발생하기 쉽지만, 이 거대한 무기의 정확도는 추가적인 유지보수 요구 사항을 충분히 보상하고도 남습니다. 최소 힘: 8.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "A Texan's dream, the DKS-802 is the ultimate refinement of the sniper's art. Alt"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35101",
+  "old": "AK-112의 후속 기종인 AK-198은 미 육군 특수 부대용으로 소량 수입된 현대 군용 모델입니다. 단발 및 풀오토 사격이 가능합니다. 최소 근력: 5.",
+  "new": "AK-112의 후속 기종인 AK-198은 미 육군 특수 부대용으로 소량 수입된 현대 군용 모델입니다. 단발 및 풀오토 사격이 가능합니다. 최소 힘: 5.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "The successor to the AK-112, the AK-198 is a modern military model that was impo"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35201",
+  "old": "구형 유럽제 돌격 소총인 G66은 유럽 연방(EC)의 해체 이후 생존주의자들과 민병대들에 의해 소량 수입되었습니다. 최소 근력: 5.",
+  "new": "구형 유럽제 돌격 소총인 G66은 유럽 연방(EC)의 해체 이후 생존주의자들과 민병대들에 의해 소량 수입되었습니다. 최소 힘: 5.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "An old European assault rifle, the G66 has been imported in limited numbers by s"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35301",
+  "old": "전쟁 당시 시험 제작된 무기입니다. 주로 고강도 폴리머로 제조되어 거의 파괴되지 않습니다. 가볍고 발사 속도가 빠르며 정확하며 도구 없이도 분해할 수 있습니다. 최소 근력: 5.",
+  "new": "전쟁 당시 시험 제작된 무기입니다. 주로 고강도 폴리머로 제조되어 거의 파괴되지 않습니다. 가볍고 발사 속도가 빠르며 정확하며 도구 없이도 분해할 수 있습니다. 최소 힘: 5.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "This was an experimental weapon at the time of the war. Manufactured, primarily,"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35401",
+  "old": "기존의 시티-킬러보다 한 단계 발전한 시티-스위퍼는 폭동 및 실험실 표본을 진압하기 위해 특별히 설계되었습니다. 표준 12게이지 산탄을 사용합니다. 최소 근력: 5.",
+  "new": "기존의 시티-킬러보다 한 단계 발전한 시티-스위퍼는 폭동 및 실험실 표본을 진압하기 위해 특별히 설계되었습니다. 표준 12게이지 산탄을 사용합니다. 최소 힘: 5.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "A step above the original City-Killer, the City-Sweeper was designed specificall"
+ },
+ {
+  "file": "game/pro_item.msg",
+  "id": "35501",
+  "old": "휴대용 미니건과 더 우수한 설계들이 도입되면서 도태된 후 주 방위군 부대로 회수된 구형 분대 자동화기입니다. 최소 근력: 6.",
+  "new": "휴대용 미니건과 더 우수한 설계들이 도입되면서 도태된 후 주 방위군 부대로 회수된 구형 분대 자동화기입니다. 최소 힘: 6.",
+  "kind": "용어",
+  "note": "Min ST는 다른 아이템과 같이 \"최소 힘\"",
+  "en": "An old squad automatic weapon, recalled to National Guard units after the introd"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "654",
+  "old": "::: 소지품 :::",
+  "new": " ::: 소지품 :::",
+  "kind": "오타",
+  "note": "인쇄용 양식의 앞 공백이 원문과 달리 빠짐",
+  "en": " ::: Inventory :::"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "656",
+  "old": "::: 중독 :::",
+  "new": " ::: 중독 :::",
+  "kind": "오타",
+  "note": "인쇄용 양식의 앞 공백이 원문과 달리 빠짐",
+  "en": " ::: Addictions :::"
+ },
+ {
+  "file": "game/editor.msg",
+  "id": "657",
+  "old": "::: 평판 :::",
+  "new": " ::: 평판 :::",
+  "kind": "오타",
+  "note": "인쇄용 양식의 앞 공백이 원문과 달리 빠짐",
+  "en": " ::: Reputation :::"
+ }
+]

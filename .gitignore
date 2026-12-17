@@ -12,3 +12,8 @@ Desktop.ini
 dist/
 __pycache__/
 *.pyc
+
+# Review: English source clone (see review/HANDOFF.md)
+review/src/
+__pycache__/
+review/work/
