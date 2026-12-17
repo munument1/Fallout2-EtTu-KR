@@ -326,8 +326,8 @@
 {426}{}{브라더후드 팔라딘 경비}                      #  PaladinB
 {427}{}{브라더후드 팔라딘}                            #  PaladinC
 {428}{}{푸른 페인트가 칠해진 엘리베이터}                 #  GloBlElv
-{429}{}{브라더후드 나이트}                             #  KnightA
-{430}{}{브라더후드 나이트}                             #  KnightB
+{429}{}{브라더후드 기사}                             #  KnightA
+{430}{}{브라더후드 기사}                             #  KnightB
 {431}{}{책상}                                           #  GlowDesk
 {432}{}{무기 체계 작동 중}                          #  WeapSys
 {433}{}{이상한 홀로디스크}                               #  Artifact
@@ -715,13 +715,13 @@
 {815}{}{정크타운 주민}                               #  JunkPeas.int
 {816}{}{브라더후드 교관}                         #  Teacher.int
 {817}{}{브라더후드 서기}                             #  Genscrib.int
-{818}{}{브라더후드 나이트}                             #  Genknigh.int
+{818}{}{브라더후드 기사}                             #  Genknigh.int
 {819}{}{브라더후드 팔라딘}                            #  Genpalad.int
 {820}{}{슬롯머신}                                   #  Hslots.int
 {821}{}{계단}                                      #  RipUp2Dn.int
 {822}{}{계단통}                                      #  RipDn2Up.int
 {823}{}{브라더후드 서기}                             #  Rd1Scrb1.int
-{824}{}{브라더후드 나이트}                             #  Rd1Knig.int
+{824}{}{브라더후드 기사}                             #  Rd1Knig.int
 {825}{}{컴퓨터 단말기}                              #  term.int
 {826}{}{컴퓨터 단말기}                              #  term1.int
 {827}{}{컴퓨터 단말기}                              #  term2.int
@@ -767,7 +767,7 @@
 {867}{}{Temporary Place}                                #  TEMP
 {868}{}{Temporary Place}                                #  TEMP
 {869}{}{Temporary Place}                                #  TEMP
-{870}{}{나이트 래리}                                   #  LaryKnig.int
+{870}{}{기사 래리}                                   #  LaryKnig.int
 {871}{}{브리의 서기}                                  #  VreScrib.int
 {872}{}{브리의 경비}                                   #  vregrd.int
 {873}{}{맥슨의 경비}                                 #  MaxGrd.int
@@ -862,7 +862,7 @@
 {962}{}{스테이플턴 부인}                                    #  Staple.int
 {963}{}{경보등}                                    #  Klaxon.int
 {964}{}{토글 스위치}                                  #  Toggle.int
-{965}{}{나이트 폴}                                    #  Paul.int
+{965}{}{기사 폴}                                    #  Paul.int
 {966}{}{레온}                                           #  HtwrLeon.int
 {967}{}{바닥}                                          #  VPlasTrap.int
 {968}{}{바닥}                                          #  VExldTrap.int

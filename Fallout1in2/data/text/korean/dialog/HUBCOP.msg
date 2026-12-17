@@ -45,7 +45,7 @@
 {120}{}{만약 너가 또 쌈질하다가 우리에게 걸리면, 넌 빵살이좀 할꺼다!}
 # "You're going in" equals "You are going to jail"
 
-{121}{}{그 소식 들었어? 장거리 무역단이 싹 쓸렸대.}
+{121}{}{그 소식 들었어? 파 고 트레이더스가 싹 쓸렸대.}
 # Far Go Traders is a merchant's guild
 
 {122}{}{물 상인들이 사라졌으니, 차라리 잘된 일이지.}

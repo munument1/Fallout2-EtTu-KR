@@ -56,7 +56,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 - editor 처치 수 표기(킬 카운터, 학살 현황, 킬 카운트) 통일
 - 모제르 / 마우저
 - map 도시 폐허 / 유적, 신전 / 사원, worldmap 잔해 / 폐허
-- Far Go Traders(파고 / 장거리 무역단), Friendly Lending
+- Far Go Traders(확정: 파 고 트레이더스. 서기/기사/급수탑도 확정), Friendly Lending
 - proto 545 "야."→"." 는 게임 안에서 확인 필요
 
 ## 영어 원문 가져오기
