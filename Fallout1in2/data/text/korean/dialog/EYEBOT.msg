@@ -1,5 +1,5 @@
 # Fo1in2
-{100}{}{플로팅 아이를 보았습니다.}
+{100}{}{플로팅 아이가 보입니다.}
 
 # Message log entries from investigating and using skills
 {150}{}{로봇이 오프라인 상태입니다.}

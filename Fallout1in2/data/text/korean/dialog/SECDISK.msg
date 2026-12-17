@@ -15,7 +15,7 @@
 # "muerte" is "death" in Spanish, leave as-is, do not translate. (Wasteland reference)
 #
 {105}{}{사용자 이름: "admin". 비밀번호: "muerte". 보안 우회 프로토콜: 감마 오미크론 델타.}
-{106}{}{**디스크-시작**}
-{107}{}{**디스크-끝**}
+{106}{}{**BEGIN-DISK**}
+{107}{}{**END-DISK**}
 {108}{}{[계속]}
 {109}{}{핍보이 2000에 표시됨: '사용자 이름: "admin". 비밀번호: "muerte". 보안 우회: 감마 오미크론 델타.'}

@@ -1,0 +1,18 @@
+[
+{
+"file": "dialog/secdisk.msg",
+"id": "106",
+"old": "**디스크-시작**",
+"new": "**BEGIN-DISK**",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/secdisk.msg",
+"id": "107",
+"old": "**디스크-끝**",
+"new": "**END-DISK**",
+"kind": "오역",
+"note": ""
+}
+]

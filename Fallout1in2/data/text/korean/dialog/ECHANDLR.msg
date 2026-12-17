@@ -1,6 +1,6 @@
 # Cave encounter - Super Mutant centaur handler 
 
-{100}{}{보임: 켄타우로스 조련사}
+{100}{}{켄타우로스 조련사가 보입니다.}
 {101}{}{슈퍼 뮤턴트 켄타우로스 조련사가 보입니다.}
 
 # Floats
