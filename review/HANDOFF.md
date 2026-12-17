@@ -87,3 +87,9 @@ python tools/build_translation.py --output dist/x.zip  # 빌드 확인 (CI와 �
 ## 커밋 방식
 
 묶음 하나 = 커밋 하나. 메시지에 묶음 범위와 고친 줄 수. 커밋 전 `validate.py`와 빌드를 통과시키세요.
+
+
+## 2차 다듬기 (주요 인물 NPC 대사 재독)
+- 읽음: ARADESH MASTER OVER DECKER KILLIAN GIZMO LASHER MORPH MAXSON CABBOT JAIN HAROLD LARS HBETH RHOMBUS VREE TALUS MILES BUTCH RUTGER TANDI MARCELLE NICOLE LAURA KANE SET LOXLEY VIOLA DANE (NPC 대사만, 플레이어 선택지는 안 읽음)
+- 안 읽음: 나머지 NPC 약 4,000줄, 플레이어 선택지 약 8,000줄. 띄어쓰기/표기는 전체 일괄 정리 완료.
+- 사마엘(Sammael) 표기 확정. 키워드 줄은 용어 통일만 적용.
