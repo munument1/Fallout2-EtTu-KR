@@ -1,0 +1,6041 @@
+[
+ {
+  "file": "game/pipboy.msg",
+  "id": "310",
+  "old": "아침까지 휴식한다 (0600)",
+  "new": "아침까지 휴식한다 (0800)",
+  "kind": "오역",
+  "note": "원문 시각 0800인데 0600으로 표기",
+  "en": "Rest until morning (0800)"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "210",
+  "old": "지위",
+  "new": "현황",
+  "kind": "오역",
+  "note": "Status(상태 화면)를 사회적 지위로 오역",
+  "en": "Status"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "600",
+  "old": "지위",
+  "new": "현황",
+  "kind": "오역",
+  "note": "Status(상태 화면)를 사회적 지위로 오역",
+  "en": "Status"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "607",
+  "old": "긴 시간동안.",
+  "new": "안녕히.",
+  "kind": "오역",
+  "note": "So long(작별 인사)을 \"긴 시간동안\"으로 오역",
+  "en": "So long."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "704",
+  "old": "워터칩 찾기.",
+  "new": "워터 칩 찾기.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기 통일",
+  "en": "Find the Water Chip."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "740",
+  "old": "레이더스",
+  "new": "레이더",
+  "kind": "용어",
+  "note": "Raiders 용어 통일",
+  "en": "Raiders"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "780",
+  "old": "군사 기지",
+  "new": "마리포사 군사 기지",
+  "kind": "누락",
+  "note": "지명 마리포사 누락",
+  "en": "Mariposa Military Base"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1010",
+  "old": "능에 대한 면역력이 우리가 예상한 것보다 훨씬.",
+  "new": "능에 대한 면역력이 우리가 예상한 것보다 훨씬",
+  "kind": "오타",
+  "note": "마침표 위치 오류(문장 중간에 마침표)",
+  "en": "appears unchanged, their immunity to infection "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1011",
+  "old": "우수하게 나타났다",
+  "new": "우수하게 나타났다.",
+  "kind": "오타",
+  "note": "문장 끝 마침표 누락",
+  "en": "and radiation is exceeding all earlier expectations."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1012",
+  "old": "추가 메모: 엽록소에도 실험해 봤지만 이 바이러스에",
+  "new": "추가 메모: 엽록체에도 실험해 봤지만 이 바이러스에",
+  "kind": "오역",
+  "note": "chloroplasts는 엽록소가 아니라 엽록체",
+  "en": "Addendum: chloroplasts seem unaffected by the virion."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1019",
+  "old": "39개의 늘어난 개체에서 바이러스의 전염에 대한 저항을",
+  "new": "서로 다른 39종의 바이러스 감염에 대한 저항력을",
+  "kind": "오역",
+  "note": "39 separate viral contagions resisted를 \"39개의 늘어난 개체\"로 오역",
+  "en": "28%, and 39 separate viral contagions were resisted"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1033",
+  "old": "증가한 근육 선조직들 중에서는 간장, 심장, 신장 같은",
+  "new": "가장 크게 증가한 곳은 횡문근 조직과 간, 심장, 신장 같은",
+  "kind": "오역",
+  "note": "근육 조직과 내부 장기가 함께 커졌다는 뜻을 왜곡",
+  "en": "Dissection revealed the most increase in size in "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1034",
+  "old": "내부 장기가 가장 크게 증가했다.",
+  "new": "일부 내부 장기였다.",
+  "kind": "오역",
+  "note": "근육 조직과 내부 장기가 함께 커졌다는 뜻을 왜곡",
+  "en": "striated muscle tissue and certain internal organs, "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1038",
+  "old": " 점이다. 이 중요한 현상을 연구하기 위해 다른 실험이",
+  "new": " 점이다. 이 결과가 유의미한지 확인하려면 추가 실험이",
+  "kind": "오역",
+  "note": "confirm this finding as significant 의미 왜곡",
+  "en": "control group. More testing will be needed to "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1045",
+  "old": "뇌파 활동을 분석해 보니 초당 3.2번의 활동이 기록되었다.",
+  "new": "뇌파 활동은 평균 3.2초 만에 증가했다.",
+  "kind": "오역",
+  "note": "주입 후 평균 3.2초 만에 활동 증가를 \"초당 3.2번\"으로 오역",
+  "en": "infection. Increased electrical activity in the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1050",
+  "old": "전두엽과 대뇌 계통에서 조직 간 결합이 늘어나면서,",
+  "new": "개체를 희생시켜 관류 처리한 뇌 조직을 살펴보니, 특히 변연계와",
+  "kind": "오역",
+  "note": "수상돌기 연결 증가를 뇌혈관 손상으로 오역",
+  "en": "Sacrifice and profusion yielded brain tissue that"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1051",
+  "old": "조직이 증가한 대신 뇌혈관 어딘가가 손상된 것으로",
+  "new": "전두엽 피질에서 수상돌기 간 연결이 증가한 것으로",
+  "kind": "오역",
+  "note": "수상돌기 연결 증가를 뇌혈관 손상으로 오역",
+  "en": "showed increased dendritic connection, especially "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1052",
+  "old": "보인다.",
+  "new": "나타났다.",
+  "kind": "오역",
+  "note": "수상돌기 연결 증가를 뇌혈관 손상으로 오역",
+  "en": "in the limbic system and frontal cortex."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1055",
+  "old": "실험체 10-011을 사용하는 경우 유사 분열 주기가 최대",
+  "new": "실험체 11-011을 사용하여 유사 분열 주기의 효율을",
+  "kind": "오역",
+  "note": "배치 번호 11-011을 10-011로 잘못 적고 효율 향상을 \"짧아졌다\"로 오역",
+  "en": "With batch 11-011, we have improved the mitotic "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1056",
+  "old": "43% 짧아졌다. 우리는 너구리 53마리를 대상으로 새 실험",
+  "new": "43% 높였다. 우리는 너구리 53마리를 대상으로 새 실험",
+  "kind": "오역",
+  "note": "효율 43% 향상",
+  "en": "cycle efficiency by 43%. We have infected 53 "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1061",
+  "old": "하려다가 사살당하거나 생포되었다. 바넷 소령은 남아있는",
+  "new": "했고, 추적해서 사살해야 했다. 바넷 소령은 남아있는",
+  "kind": "오역",
+  "note": "탈출해 추적 사살해야 했다는 뜻을 \"사살당하거나 생포\"로 오역",
+  "en": "Unfortunately, several subjects escaped confinement"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1062",
+  "old": "개체를 전부 제거하라고 지시했다. 제거 이후 전체 개체",
+  "new": "개체를 전부 제거하라고 지시했다.",
+  "kind": "오역",
+  "note": "블록 재배치(두 쌍 실종 중복 해소)",
+  "en": "and had to be hunted down and dispatched. Major "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1063",
+  "old": "중 2마리가 사라진 것으로 밝혀졌다.",
+  "new": "하지만 그 가운데",
+  "kind": "오역",
+  "note": "Two pairs(두 쌍)를 2마리로 오역, 중복 줄 정리",
+  "en": "Barneet ordered the remaining subjects terminated."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1064",
+  "old": "두 쌍의 소재가 파악되지 않았습니다.",
+  "new": "두 쌍의 소재가 파악되지 않았다.",
+  "kind": "말투",
+  "note": "앞 줄과 중복된 문장 정리, 기록체(~다)로 통일",
+  "en": "Two pairs were unaccounted for."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1067",
+  "old": "우리는 바넷 소령의 자문 팀이 제공한, 새로운 구조의",
+  "new": "우리는 바넷 소령의 자문 팀이 제공한 몇 가지 새로운",
+  "kind": "오역",
+  "note": "유전자 서열 접합을 \"세포 주입\"으로 오역",
+  "en": "We have spliced several new gene sequences, supplied"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1068",
+  "old": "몇몇 세포를 FEV에 주입했다. 실험체 11-101a를 이용한",
+  "new": "유전자 서열을 FEV에 접합했다. 실험체 11-101a를 이용한",
+  "kind": "오역",
+  "note": "유전자 서열 접합을 \"세포 주입\"으로 오역",
+  "en": "by Major Barnett's advisory team, into FEV. With "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1072",
+  "old": "드러나지 않았다. 14주의 연구 기간 동안 실험체 10-011과",
+  "new": "드러나지 않았다. 우리는 실험체 11-011과 92쌍의",
+  "kind": "오역",
+  "note": "11-011과 92쌍 대립유전자 교차 \"계획\"을 10-011로 실험했다고 오역",
+  "en": "increased aggressiveness, while no significant "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1073",
+  "old": "92가지의 대립 형질을 합성해 실험을 계속했고, 그 과정",
+  "new": "대립 유전자를 교차시키는 실험을 시도할 계획이다.",
+  "kind": "오역",
+  "note": "계획을 이미 수행한 것으로 오역",
+  "en": "intelligence increase was noted. We plan to attempt"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1074",
+  "old": "실험한 개체들은 전부 제거되었다.",
+  "new": "실험 개체들은 모두",
+  "kind": "오역",
+  "note": "14주 연구 후 제거 순서 정리, 중복 해소",
+  "en": "crossover of 92 allele pairs with batch 11-011. All"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1075",
+  "old": "실험 대상들은 14주간의 연구 후 폐기되었습니다.",
+  "new": "14주간의 연구를 마친 뒤 제거되었다.",
+  "kind": "말투",
+  "note": "중복 줄 정리, 기록체(~다)로 통일",
+  "en": "subjects were terminated after 14 weeks of study."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1083",
+  "old": "발작으로 심한 고통을 받다가 죽었다. 나머지 실험체는 전부",
+  "new": "발작으로 심한 고통을 받다가 죽었다.",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "have led to isolating the subjects. Two subjects "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1084",
+  "old": "제거되었다.",
+  "new": "나머지 실험체는 전부",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "suffered violent epileptic seizures and died. All "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1085",
+  "old": "남은 실험 대상들이 폐기되었습니다.",
+  "new": "제거되었다.",
+  "kind": "말투",
+  "note": "앞 줄과 중복된 문장 정리, 기록체(~다)로 통일",
+  "en": "remaining subjects terminated."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1090",
+  "old": "연구를 계속할 계획을 가지고 있다. 나는 이 실험에 반대하며,",
+  "new": "연구를 계속할 계획을 가지고 있다. 나는 이에 반대하며,",
+  "kind": "오역",
+  "note": "블록 재배치",
+  "en": "plans to continue the project experiments on "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1091",
+  "old": "나를 비롯해 몇몇 연구원이 인간을 대상으로 하는 실험에 반대",
+  "new": "나와 내 연구진은 인간을 대상으로 하는 실험을",
+  "kind": "오역",
+  "note": "\"권장하지 않는다\"는 뜻을 왜곡, 중복 해소",
+  "en": "volunteer subjects. I am against this, and would "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1092",
+  "old": "한다는 의견을 전하기 위해 이 기록을 여기 두려고 한다.",
+  "new": "권장하지 않는다는 점을",
+  "kind": "오역",
+  "note": "중복 해소",
+  "en": "like it noted here that research on human subjects"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "1093",
+  "old": "본인이나 본인의 팀원들에게는 권장되지 않습니다.",
+  "new": "여기 기록으로 남겨 둔다.",
+  "kind": "오역",
+  "note": "\"본인에게 권장되지 않는다\"로 오역된 중복 줄",
+  "en": "is not recommended by myself or my staff."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "2000",
+  "old": "감마-오미크론-델타 보안코드 수정.",
+  "new": "보안 해제 코드: 감마 오미크론 델타.",
+  "kind": "오역",
+  "note": "override(해제)를 \"수정\"으로 오역",
+  "en": "Security override Gamma Omicron Delta."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3000",
+  "old": "맥슨 대장이 옳았다. 여기는 죽음만이 존재한다.",
+  "new": "맥슨 대위가 옳았다. 여기는 죽음만이 존재한다.",
+  "kind": "용어",
+  "note": "Capt. 맥슨 계급 표기 대위로 통일(412 참조)",
+  "en": "Capt. Maxson was right. This place is death."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3016",
+  "old": "문에, 보안 시설을 염두에 둘 필요도 없었다. 1층엔 건질",
+  "new": "문에, 보안 시설을 염두에 둘 필요도 없었다. 적어도 그렇게",
+  "kind": "누락",
+  "note": "\"Or so we thought\" 누락",
+  "en": "was off, so we didn't need to circumvent the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3017",
+  "old": "만한 게 없었기 때문에, 우린 다음 층으로 내려가 계속 수",
+  "new": "생각했다. 1층엔 건질 만한 게 없어서, 우린 다음 층으로",
+  "kind": "누락",
+  "note": "\"Or so we thought\" 누락",
+  "en": "security. Or so we thought. There wasn't much of "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3018",
+  "old": "색하기로 했다.",
+  "new": "내려가 계속 수색하기로 했다.",
+  "kind": "누락",
+  "note": "앞 줄 재배치",
+  "en": "value on this level, so we pushed on."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3025",
+  "old": "갈기갈기 찣겨져나갔다. 파워 아머가 그렇게 무력하게",
+  "new": "갈기갈기 찢겨 나갔다. 파워 아머가 그렇게 무력하게",
+  "kind": "오타",
+  "note": "찣 오타",
+  "en": "Jensen was cut to ribbons before he knew what had "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3026",
+  "old": "찢겨지는 건 처음이었다. 우리 일행은 좌우로 갈라졌고,",
+  "new": "찢겨지는 건 처음이었다. 대원들이 여기저기서 쓰러졌고,",
+  "kind": "오역",
+  "note": "\"좌우로 갈라져 한 명을 더 잃었다\"로 오역",
+  "en": "happened. We'd never seen weapons cut through power"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3027",
+  "old": "생존자 중 한명을 더 잃었다. 나는 우리 부대를 수습하려",
+  "new": "살아남은 자들은 이성을 잃었다. 나는 부대를 수습하려",
+  "kind": "오역",
+  "note": "살아남은 자들이 이성을 잃었다는 뜻 누락",
+  "en": "armor like that. Men started dropping right and "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3028",
+  "old": "했지만, 나와 함께 1층에 돌아온 사람은 소토와 카마릴로",
+  "new": "했지만, 소토와 카마릴로",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "left, and the ones who were still alive lost it. I"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3029",
+  "old": "두 사람 뿐이었다.",
+  "new": "두 사람만이",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "tried to regroup, but only Soto and Camarillo made"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3030",
+  "old": "나와 함께 여기 첫 번째 층으로 다시 올라왔다.",
+  "new": "나와 함께 여기 1층으로 다시 올라왔다.",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "it back up here to the first level with me."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3033",
+  "old": "냄새는 내 파워 아머의 유압이 풀렸으며 애초 계획과는 다",
+  "new": "냄새는 내 파워 아머가 더 이상 밀폐되지 않아 애초 계획과는 다",
+  "kind": "오역",
+  "note": "air tight가 아님(밀폐 깨짐)을 \"유압이 풀렸다\"로 오역",
+  "en": "where his arm was taken off means that my power "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3035",
+  "old": "유압이 계속 빠져나가고 경보가 울리고 있었다. 내 아머가",
+  "new": "유압액이 걱정스러울 정도로 빠르게 새고 있었다. 내 아머가",
+  "kind": "오역",
+  "note": "at an alarming rate를 \"경보가 울린다\"로 오역",
+  "en": "a lot more rads than I had planned on. I'm leaking"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3036",
+  "old": "완전히 멈추게 전에, 우린 최대한 빨리 이곳을 벗어나야",
+  "new": "완전히 멈추기 전에, 우린 최대한 빨리 이곳을 벗어나야",
+  "kind": "오타",
+  "note": "\"멈추게 전에\" 비문",
+  "en": "hydraulics at an alarming rate. We need to get far"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3039",
+  "old": "카마릴로는 겉으로는 멀쩡했지만, 1시간 동안 불지",
+  "new": "카마릴로는 겉으로는 멀쩡했지만, 1시간쯤 전에 불지",
+  "kind": "오역",
+  "note": "wandered off about an hour ago(떠나버림)를 \"1시간 동안 돌아다녔다\"로 오역",
+  "en": "Camarillo seemed fine physically, but he wandered"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3040",
+  "old": "옥 어쩌고 중얼거리면서 여기저기 돌아다녔다. 방사능",
+  "new": "옥 어쩌고 중얼거리면서 어디론가 가버렸다. 방사능",
+  "kind": "오역",
+  "note": "떠나버렸다는 뜻 누락",
+  "en": "off about an hour ago, mumbling something about "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3045",
+  "old": "때문에 너무 늦게 전에 어떻게든 카마릴로를 찾기 위해",
+  "new": "때문에 너무 늦기 전에 어떻게든 카마릴로를 찾기 위해",
+  "kind": "오타",
+  "note": "\"늦게 전에\" 비문",
+  "en": "anti-rads, so I've got to try to find Camarillo"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "3048",
+  "old": "미 육군 병장 D.앨런 기록.",
+  "new": "미군 병장 D. 앨런 기록.",
+  "kind": "오역",
+  "note": "United States Armed Forces를 육군으로 한정",
+  "en": "Sgt. D. Allen , United States Armed Forces."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4000",
+  "old": "PVP 프로토타입 관찰 기록",
+  "new": "범면역성 바이러스 시제품 프로젝트",
+  "kind": "오역",
+  "note": "프로젝트명 오역",
+  "en": "Prototype Panimmunity Virion Project"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4002",
+  "old": "중국 정부의 바이러스 및 세균무기에 대항해",
+  "new": "중국 정부가 사용하는 세균 및 바이러스 무기에",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "In the hopes of countering the current "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4003",
+  "old": "새로운 바이러스 조직을 만들었다. 이 바이러스는",
+  "new": "대항하기 위해, 우리는 단백질-지질 막으로 감싸인",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "bacteriological and viral agents employed by the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4004",
+  "old": "단백질-지방질 막으로 감싸진 RNA를 포함하고 있으며",
+  "new": "리보핵산(RNA)으로 이루어진 바이러스 조각을",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "Chinese government, we have manufactured a virus "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4005",
+  "old": "RAA의 배열 순서가 특이하다.",
+  "new": "만들어냈다. 이 비리온에는 방사선을 쪼인",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "fragment consisting of ribonucleic acid (RNA) "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4006",
+  "old": "이 아미노산은 DNA의 모든 위치에서 결합이 가능하며",
+  "new": "아미노산(IAA)이 특수한 순서로 배열되어 있으며,",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "encased in a protein-lipid sheath. This virion "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4007",
+  "old": "자기복제하지 않고 결합 부위에서 강제로 유사분열을",
+  "new": "이 아미노산은 디옥시리보핵산(DNA)의 비특이적",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "contains a specially arranged sequence of irradiated"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4008",
+  "old": "일으킨다. 그 결과로 숙주 세포에 4중 나선 구조의",
+  "new": "결합 부위에 달라붙어 복제를 동반하지 않는",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "amino acids (IAA) that are capable of attaching to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4009",
+  "old": "DNA가 만들어졌다.",
+  "new": "유사분열을",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "non-specific binding sites on deoxyribonucleic "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4010",
+  "old": "산(DNA)을 제거하고 비복제성 유사분열을 강제로",
+  "new": "강제로 일으킬 수 있다.",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "acid (DNA) and force a non-replicating mitosis to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4011",
+  "old": "일으킵니다. 그 결과 숙주 세포는",
+  "new": "그 결과 숙주 세포는",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "occur. The resulting host cell is left with a "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4012",
+  "old": "4중 나선 DNA 구조를 갖게 됩니다.",
+  "new": "4중 나선 DNA 구조를 갖게 된다.",
+  "kind": "오역",
+  "note": "블록 전체 재번역: RAA 오타, 결합/유사분열 설명 오역, 뒷줄 중복·말투 혼재",
+  "en": "quadruple-helix DNA structure."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4015",
+  "old": "뚫고 들어가 숙주 DNA의 핵에 접근 하자마자 구조 분열이",
+  "new": "뚫고 들어가 핵 속의 숙주 DNA에 직접 달라붙는다.",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "penetrates the cell membrane and attaches directly"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4016",
+  "old": "일어났다. 분열 후기 기간 동안 일어날 동원체 섬유의 배열을",
+  "new": "그러면 거의 즉시 구조의 유사분열이 시작된다.",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "to the host DNA in the nucleus. Mitosis of the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4017",
+  "old": "통제해 세포질 분열이 되지 않자 전체 분열 주기가 2시간",
+  "new": "분열 후기 동안 동원체 섬유의 배치를 통제하여",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "structure begins almost immediately. Cytokinesis "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4018",
+  "old": "정도 길어졌다. 그래도 새로운 구조의 표현 형질을",
+  "new": "세포질 분열이 일어나지 않도록 막는다.",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "is prevented by controlling the disposition of the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4019",
+  "old": "관찰하려면 몇일 혹은 몇주가 걸려야 알 수 있을 것 같다.",
+  "new": "전체 유사분열 주기는 약 2시간이 걸리지만,",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "kinetochore fibers during anaphase. The entire "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4020",
+  "old": "유사분열 주기는 약 2시간 동안 지속되지만,",
+  "new": "새로운 구조의 표현형이",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "mitotic cycle lasts approximately 2 hours, although"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4021",
+  "old": "새로운 구조의 표현형이 나타나는 데는",
+  "new": "겉으로 드러나기까지는",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "phenotypical expression of the new structure may "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4022",
+  "old": "수일 또는 수주가 걸릴 수 있습니다.",
+  "new": "수일에서 수주가 걸릴 수도 있다.",
+  "kind": "오역",
+  "note": "분열 주기 약 2시간을 \"2시간 길어졌다\"로 오역, 뒷줄 중복 정리",
+  "en": "take days or weeks to become apparent."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4026",
+  "old": "동안 DNA끼리 결합 중에 오류도 일어나지 않는다. 조직에 방사능",
+  "new": "동안 DNA끼리 결합 중에 오류도 거의 일어나지 않는다.",
+  "kind": "말투",
+  "note": "뒷줄 중복 정리, 기록체(~다)로 통일",
+  "en": "almost entirely immune to errors introduced in "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4027",
+  "old": "을 쬐게 하고 리보솜 안에서 이루어지는 염기 결합 서열과 단백질",
+  "new": "방사능에 노출된 조직을 살펴본 결과,",
+  "kind": "말투",
+  "note": "뒷줄 중복 정리, 기록체(~다)로 통일",
+  "en": "base pairing during replication due to multiplicity"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4028",
+  "old": "합성 과정을 지켜본 결과 돌연변이는 발생하지 않았다.",
+  "new": "염기 서열에서 돌연변이가 발견되지 않았으며",
+  "kind": "말투",
+  "note": "뒷줄 중복 정리, 기록체(~다)로 통일",
+  "en": "of the base sequence. Radiation-exposed tissue "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4029",
+  "old": "염기 서열에서 돌연변이가 발견되지 않았으며 리보솜의",
+  "new": "리보솜의 단백질 합성 기제도",
+  "kind": "말투",
+  "note": "뒷줄 중복 정리, 기록체(~다)로 통일",
+  "en": "showed no mutation in the base sequence and protein"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4030",
+  "old": "단백질 합성 기제도 손상되지 않았습니다.",
+  "new": "손상되지 않았다.",
+  "kind": "말투",
+  "note": "뒷줄 중복 정리, 기록체(~다)로 통일",
+  "en": "synthesis mechanisms in the ribosomes were unimpaired."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4033",
+  "old": "분비성 세포뿐만 아니라 대부분의 근육 조직과 뼈 조직도 영향을",
+  "new": "가장 큰 영향을 받은 것은 근육 조직과 뼈 조직, 그리고 분비성",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "DNA. Most affected was muscle and bone tissue, as "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4034",
+  "old": "받았으며 새로운 바이러스에 수용적이다. 놀라운 사실은, 일반적으로",
+  "new": "세포였는데, 이 세포들이 바이러스를 가장 잘 받아들이는 듯하다.",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "well as secretory cells, as these cells seem most "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4035",
+  "old": "복제되지 않는다고 알려진 신경세포도 자기복제를 실행했다는 점이다.",
+  "new": "감각 세포가 가장 적은 영향을 받았다. 놀랍게도, 일반적으로",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "receptive to virion. Sensory cells are the least "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4036",
+  "old": "이 세포에 대해 알아내기 위해 더 깊고 폭넓은 연구가 필요하다.",
+  "new": "복제하지 않는 신경 세포와 비체세포마저",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "affected. Surprisingly, even normally non-replicating"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4037",
+  "old": "신경 세포와 비체세포가 유사분열을 시작하도록",
+  "new": "유사분열을 시작하도록",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "nerve cells and nonsomatic cell were induced to "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4038",
+  "old": "유도되었습니다. 이 세포들에 대한 결과를 확인하려면",
+  "new": "유도되었다. 이 세포들에 대한 결과를 확인하려면",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "begin mitosis. Further experiments will be necessary"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "4039",
+  "old": "추가 실험이 필요할 것입니다.",
+  "new": "추가 실험이 필요할 것이다.",
+  "kind": "누락",
+  "note": "\"감각 세포가 가장 적게 영향\" 누락, 비체세포 누락, 뒷줄 중복 정리",
+  "en": "to determine the results on these cells."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5000",
+  "old": "군대에서 신체 조직 재생을 위한 파동 관련 기술에 관한",
+  "new": "군은 파동 기술이 생명체에 미치는 영향을",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "The Military has deemed it necessary for us to research"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5001",
+  "old": "우리의 연구를 주시하고 있다. 연구는 빛과 소리를 이용",
+  "new": "우리가 더 깊이 연구해야 한다고 판단했다.",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "further in depth the effects of wave technology upon"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5002",
+  "old": "하는 데 집중되었다. 큰 진폭과 주기의 빛의 파동을 생성",
+  "new": "우리는 빛과 소리를 연구의 기반으로 삼았다.",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "living organisms. We have taken light and sound as the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5003",
+  "old": "하여, 몇 피트의 강철도 잘라낼 수 있는 레이저 장치를",
+  "new": "빛 파동의 진폭을 조절하고 주파수를 증폭하여,",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "basis of our studies. By manipulating the amplitude of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5004",
+  "old": "만들 수 있게 되었다. 그러나 실제로 사용할 수 있게 하려면",
+  "new": "몇 피트 두께의 강철도 잘라낼 수 있는 레이저를",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "the light waves and magnifying the frequency, we have"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5005",
+  "old": "더 많은 연구가 필요하다. 우린 이 연구에 참여할 다른",
+  "new": "얻을 수 있었다. 그러나 안타깝게도 그런 작업에",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "been able to get lasers which will cut through a few"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5006",
+  "old": "과학자들을 알아보고 있다.",
+  "new": "필요한 동력은 아직 완전히 개발되지 않았다.",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "feet a steel. Unfortunately, the power to do such a"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5007",
+  "old": "작업이 완전히 진행되지 않았습니다. 다른",
+  "new": "이 문제는 다른 과학자들이",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "task has not been fully developed. We have other"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "5008",
+  "old": "과학자들이 이 문제를 조사하고 있습니다.",
+  "new": "조사하고 있다.",
+  "kind": "오역",
+  "note": "\"신체 조직 재생 기술을 군이 주시\" 등 첫 문장 오역, 뒷줄 중복 정리",
+  "en": "scientists looking into this."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6003",
+  "old": "생명체를 가지고 돌아왔다. 이 생물들은 인간과도 비슷하고,",
+  "new": "생명체와 마주쳤다. 이 생명체는 인간형으로 보이며,",
+  "kind": "오역",
+  "note": "\"한때 인간이었을 가능성\"을 \"여러 인종 중 하나\"로 오역",
+  "en": "expedition came across an unusual creature. This creature"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6004",
+  "old": "여러 인종들 중 하나일 가능성이 높았다. 그러나 이 생물의",
+  "new": "한때는 인간이었을 가능성이 꽤 높다.",
+  "kind": "오역",
+  "note": "\"한때 인간이었을 가능성\"을 \"여러 인종 중 하나\"로 오역",
+  "en": "appears to be humanoid, and quite possibly was once of a"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6005",
+  "old": "구조는 일반적인 사람의 몸과는 다른 점이 너무 많다.",
+  "new": "그러나 이 생명체의 구조는",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "human state. However, there are many differences in the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6006",
+  "old": "일반적인 인간보다 이 생명체의 구조가 더 복잡합니다.",
+  "new": "일반적인 인간과 다른 점이 많다.",
+  "kind": "오역",
+  "note": "\"구조가 더 복잡하다\"는 중복·오역 줄 정리",
+  "en": "structure of this creature than that of normal humans."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6002",
+  "old": "정말 놀랍다. 정찰을 나갔다 돌아온 몇몇 나이트들이 낯선",
+  "new": "정말 놀랍다. 정찰을 나갔던 몇몇 나이트들이 낯선",
+  "kind": "오역",
+  "note": "came across(마주침)를 \"가지고 돌아왔다\"로 의역",
+  "en": "This is truly amazing. Some of the Knights on a patrolling"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6009",
+  "old": "점을 발견했다. 아무래도 완전히 썩어서 쓸모없게 되기 전에",
+  "new": "점을 발견했다. 혹시라도 부패가 진행되기 전에",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "discovered to have a cellular structure akin to that of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6010",
+  "old": "자세히 조사하고 구체적인 상태를 기록해야 할 것 같다.",
+  "new": "이 개체의 각종 수치를",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "humans. Before any possible decomposition can take "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6011",
+  "old": "우선, 이 피실험자의 통계 수치를 기록하고 있습니다.",
+  "new": "기록해 두고자 한다.",
+  "kind": "말투",
+  "note": "중복 줄 정리, 기록체 통일",
+  "en": "place, I am taking down the statistics of this subject."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6022",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6023",
+  "old": "    근육:  77.41%",
+  "new": "질량 구성:",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "Mass Breakdown:"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6024",
+  "old": "    뼈  :  10.23%",
+  "new": "    근육:  77.41%",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Muscle Mass: 77.41% "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6025",
+  "old": "    지방:   3.02%",
+  "new": "    뼈  :  10.23%",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Bone Mass:   10.23%"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6026",
+  "old": "    혈관:   9.34%",
+  "new": "    지방:   3.02%",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Fat Mass:     3.02%"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6027",
+  "old": "세포 구조:",
+  "new": "    조직:   9.34%",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Tissue Mass:  9.34%"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6028",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6029",
+  "old": "    세포가 유사분열하는 속도가 정상적인 인간에 비해",
+  "new": "세포 구조:",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "Cellular Structure:"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6030",
+  "old": "     15% 정도 더 빠름.",
+  "new": "    세포 분열 속도가 빠름.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Cells undergo cellular division at an increased rate."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6031",
+  "old": "    이렇게 형성된 세포는 겉보기엔 인간의 세포 구조와",
+  "new": "    유사분열 속도가 정상적인 인간에 비해",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Mitosis occurs at a rate 15% quicker than that of "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6032",
+  "old": "    비슷함.",
+  "new": "     15% 정도 더 빠름.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    normal humans."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6033",
+  "old": "    유전자 구조를 분석한 결과, 이 개체와 호모 사피엔스",
+  "new": "    세포 구조가 인간과 매우 비슷해",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Cellular structure appears to be highly similar to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6034",
+  "old": "    사이에서 강한 연관성을 찾을 수 있었음. 핵 전쟁의 영향",
+  "new": "    보임.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    humans."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6035",
+  "old": "    을 받아 돌연변이가 되었거나 생존자들이 생물학적 영향을",
+  "new": "    유전자 구조를 분석한 결과, 이 개체와 호모 사피엔스",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    Genetic structure shows a strong correlation"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6036",
+  "old": "    받았다고 추측됨.",
+  "new": "    사이에서 강한 연관성이 나타남. 전쟁 때 남은 핵 및",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    between the subject and Homo Sapiens. Possible a"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6037",
+  "old": "    DNA 부분은 이상 없으며 열성 인자 발견 없음. 질병이 발생할",
+  "new": "    생화학 물질로 인한 돌연변이일 가능성이",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    mutation from the nuclear and biochemical agents"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6038",
+  "old": "    수 있는 유전자는 변이 과정에서 모조리 사라진 것으로",
+  "new": "    있음.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    remnant from the war."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6039",
+  "old": "    보임.",
+  "new": "    DNA 가닥이 매우 완전한 것으로 보임. 질병을 일으키는",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    DNA strands appear to be very complete. All recessive"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6040",
+  "old": "    RNA 부분도 서로 신호를 보내고 받는데 문제가 없는",
+  "new": "    열성 유전자는 모두 체내에서 제거된 것으로",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    genes for ailments appear to have been eradicated"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6041",
+  "old": "    것으로 보임.",
+  "new": "    보임.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    from the system."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6042",
+  "old": "더 원활한 신호 전달을 위해 RNA 가닥 또한",
+  "new": "    RNA 가닥 또한 신호를 더 원활하게 전달하도록",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    The RNA strands also appear to have been manipulated"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6043",
+  "old": "조작된 것으로 보입니다.",
+  "new": "    조작된 것으로 보임.",
+  "kind": "오역",
+  "note": "표 줄이 한 칸씩 밀려 단락 표시 자리에 엉뚱한 문장, Tissue Mass를 혈관으로 오역 등 블록 정렬",
+  "en": "    to allow for a greater transmission of signals."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6050",
+  "old": "대해 작성한 보고서를 보면, 주변 건물, 높은 방사능 피폭량,",
+  "new": "대해 작성한 보고서를 보면, 그곳은 황량하고 방사능이 높으며,",
+  "kind": "오역",
+  "note": "발견 장소 설명 오역, 6053에 다음 단락 제목이 잘못 들어감",
+  "en": "on the reports the Knights gave of the area in which the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6051",
+  "old": "화학적 변화의 아주 높은 변화를 추측하게 한다. 다만 궁금한 건",
+  "new": "화학 물질의 농도가 극도로 높은 곳이다. 이 개체가 그런 곳에서",
+  "kind": "오역",
+  "note": "발견 장소 설명 오역, 6053에 다음 단락 제목이 잘못 들어감",
+  "en": "subject was discovered, barren, high radiation, extremely"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6052",
+  "old": "이 개체가 얼마나 오랫동안 살아있었나 하는 점이다. 죽음의",
+  "new": "그토록 오래 살아남았다는 것이 놀라울 따름이다.",
+  "kind": "오역",
+  "note": "발견 장소 설명 오역, 6053에 다음 단락 제목이 잘못 들어감",
+  "en": "high concentrations of chemical agents, it is a wonder"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6053",
+  "old": "개체 A에 대한 실험 결과:",
+  "new": "가능한 사인(死因)을 밝히기 위해",
+  "kind": "오역",
+  "note": "발견 장소 설명 오역, 6053에 다음 단락 제목이 잘못 들어감",
+  "en": "the subject survived as long as it did. Performing tests"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6054",
+  "old": "가능한 사인(死因)을 결정하기 위해.",
+  "new": "실험을 진행하고 있다.",
+  "kind": "오역",
+  "note": "발견 장소 설명 오역, 6053에 다음 단락 제목이 잘못 들어감",
+  "en": "to determine possible cause of death."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6056",
+  "old": "?  피실험자 A에 대해 실시된 테스트 결과:",
+  "new": "개체 A에 대한 실험 결과:",
+  "kind": "오타",
+  "note": "앞의 ? 깨진 문자 제거, 용어 통일",
+  "en": "�  Results from tests conducted upon Subject A:"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6059",
+  "old": "    발견 당시 발견지점 근처에 탄환에 쓰이는 검은색 화약가루가",
+  "new": "    상처 부위 근처의 검은 화약 화상 흔적으로 보아 총상일",
+  "kind": "오역",
+  "note": "powder burns(화약 화상)로 총상 추정한다는 뜻 오역",
+  "en": "    Black powder burns near the area suggest possible "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6060",
+  "old": "    있었음.",
+  "new": "    가능성이 있음.",
+  "kind": "오역",
+  "note": "총상 추정",
+  "en": "    bullet."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6064",
+  "old": "    피부가 말라서 떨어져 나가거나 부패할 가능성이 있음.",
+  "new": "    피부가 말라서 벗겨지고 있음. 외부 노출 때문일 수 있음.",
+  "kind": "오역",
+  "note": "Possible exposure를 \"부패할 가능성\"으로 오역",
+  "en": "    Skin dried out and flaking. Possible exposure."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6072",
+  "old": "    이상 장치 검사            :        정상",
+  "new": "    위상 변이 바이러스        :        음성",
+  "kind": "오역",
+  "note": "Phase Shifting Virus를 \"이상 장치 검사\"로 오역",
+  "en": "    Phase Shifting Virus:    Clean"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6073",
+  "old": "    감마선 입자 검사          :        정상",
+  "new": "    감마 사이클로트론 바이러스:        음성",
+  "kind": "오역",
+  "note": "Gamma Cyclotronic Virus를 \"감마선 입자 검사\"로 오역",
+  "en": "    Gamma Cyclotronic Virus: Clean"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6074",
+  "old": "    강제 증식 바이러스(FEV II): 매우 초과됨",
+  "new": "    강제 진화 바이러스 II     : 심각한 과다 투여",
+  "kind": "오역",
+  "note": "FEV는 강제 진화 바이러스(1001 참조), Severe overdose",
+  "en": "    Forced Evolutionary Virus II: Severe overdose"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6080",
+  "old": "같다. 혼란스러운 건 이 개체의 바이러스 감염의 범위",
+  "new": "같다. 정말 놀라운 건 이 개체의 바이러스 감염 범위",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "least two people and three animals the size of dogs."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6081",
+  "old": "에 관한 것이다. 전쟁 이전엔 과학자들이 바이러스를 ",
+  "new": "다. 전쟁 이전에 몇몇 과학자들이 이런 바이러스로 ",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "What is truly astonishing is the extent of viral"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6082",
+  "old": "가지고 행한 실험에 대한 기록을 읽은 적이 있으나, 현",
+  "new": "실험을 했다는 기록을 읽은 적이 있지만,",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "infection in the subject. I had read once that some"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6083",
+  "old": "재는 몽땅 파괴되어 참고하기 어렵게 됐다.",
+  "new": "연구 기록은 모두",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "pre-War scientists were conducting experiments with"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6084",
+  "old": "그러한 바이러스였으나, 모든 연구 기록이",
+  "new": "파괴되어",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "such a virus, but all of the research notes were"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6085",
+  "old": "파괴되었습니다.",
+  "new": "남아 있지 않다.",
+  "kind": "말투",
+  "note": "astonishing을 \"혼란스러운\"으로 오역, 뒷줄 중복 정리",
+  "en": "destroyed."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6090",
+  "old": "인간이 가지는 열성 유전자가 우성 유전자들 간의 결합으로 ",
+  "new": "인간에게 흔한 열성 유전자들은 ",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "account for the enhanced muscle and bone structure. "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6091",
+  "old": "완전히 사라져 있었다. 그러나 이 과정이 완전하지는 않아서, ",
+  "new": "가장 이상적인 조합을 이루도록 조작되어 있었다. ",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "Additionally, the recessive genes which are commonly "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6092",
+  "old": "여러 가지 부작용도 발견되었다. 가장 눈에 띄는 부분은 돌연",
+  "new": "어떤 과정을 거쳐 이렇게 되는지는 확실하지 않지만,",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "found in humans have been manipulated in such a way as "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6093",
+  "old": "변이 개체의 생식 능력이 불임 수준으로 저하된 점이다.",
+  "new": "심각한 부작용도 있다. 가장 대표적인 것이 불임이다.",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "to bring about the best possible combination. While"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6094",
+  "old": "실험 개체가 돌연변이든 아니든 번식하여 새로운 개체를 만들어",
+  "new": "이 개체는 돌연변이든 아니든",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "the process by which this happens is uncertain, it does"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6095",
+  "old": "내는 게 불가능해졌다. 또 피부의 색소가 손실되기도 했고, 기대",
+  "new": "어떤 생물과도 번식할 수 없었을 것이다.",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "have some severe side effects. Chief among them is"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6096",
+  "old": "수명이 10% 증가하는 대신 뇌가 압박을 받으면서 지능이 30% 정도",
+  "new": "다른 부작용으로는",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "sterility. The test subject would have been unable to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6097",
+  "old": "줄어들 것으로 추정된다.",
+  "new": "표피 색소의 변화가 있다.",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "reproduce with any creature, whether clean or mutated."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6098",
+  "old": "다른 부작용으로는 표피 색소의 변화가 포함됩니다.",
+  "new": "기대 수명은 10% 늘어난다.",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "Other side effects include an alteration of pigment of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6099",
+  "old": "기대 수명은 10% 증가합니다.",
+  "new": "반면 이 변종으로 인해",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "the epidermis. The life expectancy is increased by 10%."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6100",
+  "old": "이 변종으로 인해 지능은 30% 감소합니다.",
+  "new": "지능은 30% 감소한다.",
+  "kind": "오역",
+  "note": "열성 유전자 조작을 \"사라졌다\"로 오역, 뒷줄 중복·말투 혼재 정리",
+  "en": "Intellect is decreased by this strain by 30%."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6107",
+  "old": "존재할 것이라고 보는 게 합리적인 결론이다. 물론 섣불리 결론을",
+  "new": "존재할 것이라고 보는 게 합리적이다.",
+  "kind": "오역",
+  "note": "\"섣불리 결론 내리긴 힘들다\" 첨가, 중복 정리",
+  "en": "concentration of the virus, it stands to reason that"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6108",
+  "old": "내리긴 힘들지만 말이다.",
+  "new": "그곳이 어디일지는",
+  "kind": "오역",
+  "note": "중복 정리",
+  "en": "there could be some place which is creating them."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "6109",
+  "old": "그들이 어디에 있을지 감히 짐작조차 할 수 없습니다.",
+  "new": "감히 짐작조차 할 수 없다.",
+  "kind": "말투",
+  "note": "기록체 통일",
+  "en": "As to where they could be, I cannot hazard a guess."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7002",
+  "old": "기억한다. 나는 세계가 뒤집혔을 때 보여주신 아버지의 결정을",
+  "new": "기억한다. 혁명의 때가 왔을 때, 나는 아버지의 신념을",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "remember mostly his strength. When it came time for"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7003",
+  "old": "존중했다. 긴급한 상황임에도 아버지는 다치고 아픈 사람들을",
+  "new": "존중했다. 아버지는 다치고 몸이 불편한 이들을, 심지어 과학자들까지",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "the revolution, I respected his convictions. He stayed"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7004",
+  "old": "위해 그곳에 남으셨고, 나와 내 어머니는 아버지의 친한 친구를",
+  "new": "돕기 위해 그곳에 남으셨고, 나와 어머니의 안위를",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "behind, to help those who were disabled and wounded,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7005",
+  "old": "따라가게 되었다. 아버지는 우리에게 다른 피난민들과 함께",
+  "new": "가장 친한 친구에게 맡기셨다. 그리고 우리에게",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "even the scis. He put the well being of myself and my"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7006",
+  "old": "사막으로 대피하라고 하셨다.",
+  "new": "다른 반란자들과 함께",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "mother into the hands of his best friend, and ordered"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7007",
+  "old": "다른 반란군들과 함께 우리를 사막으로 내몰았습니다.",
+  "new": "사막으로 떠나라고 명하셨다.",
+  "kind": "누락",
+  "note": "\"과학자들까지\" 누락, 반란자를 피난민으로 오역, 뒷줄 중복 정리",
+  "en": "us into the desert with the other rebels."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7009",
+  "old": "그 피난민들 중 소수의 사람들만이 폐허로 돌아왔다. 그 때 나는",
+  "new": "얼마 되지 않는 우리는 황무지로 행군했다. 그때 내 머릿속엔",
+  "kind": "오역",
+  "note": "\"소수만 폐허로 돌아왔다\" 오역, 국기 누락, 뒷줄 중복 정리",
+  "en": "We, very few, marched into the wastes. The only thought"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7010",
+  "old": "아버지를 다시 보지 못할 것이라고 생각했다. 당신은 죽음을 각오하고",
+  "new": "아버지를 다시는 보지 못할 거라는 생각뿐이었다. 아버지는 남는 것이",
+  "kind": "오역",
+  "note": "\"소수만 폐허로 돌아왔다\" 오역, 국기 누락, 뒷줄 중복 정리",
+  "en": "on my mind was that I would never see my father again."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7011",
+  "old": "남아계셨고, 계속 그곳에 계실 것이다. 당신은 CIC와 차고 계신 뱃지에",
+  "new": "곧 죽음이라는 걸 알고 계셨다. 그럼에도 남으셨다. 아버지는",
+  "kind": "오역",
+  "note": "\"소수만 폐허로 돌아왔다\" 오역, 국기 누락, 뒷줄 중복 정리",
+  "en": "He knew that to stay behind was death. And still, he"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7012",
+  "old": "걸린 신념을 지키려 하셨다.",
+  "new": "국기와 최고 통수권자, 그리고 자신이 달고 있던",
+  "kind": "오역",
+  "note": "\"소수만 폐허로 돌아왔다\" 오역, 국기 누락, 뒷줄 중복 정리",
+  "en": "stayed. He respected the flag, the CIC and the badge"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7013",
+  "old": "그가 입고 있었던 것 말입니다.",
+  "new": "배지를 존중하셨다.",
+  "kind": "오역",
+  "note": "\"소수만 폐허로 돌아왔다\" 오역, 국기 누락, 뒷줄 중복 정리",
+  "en": "that he wore."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7015",
+  "old": "그러나 그건 얼마나 헛된 죽음이었는가.",
+  "new": "정말 바보 같은 짓이었다.",
+  "kind": "오역",
+  "note": "What an idiot의 어조를 \"헛된 죽음\"으로 바꿈",
+  "en": "What an idiot."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7020",
+  "old": "살아남을 것이다. 우리는 우리의 행동에 책임을 지고, 다른",
+  "new": "살아남을 것이다. 우리는 우리의 행동에 책임을 질 것이며,",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "the end of civilization. We will take responsibility"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7021",
+  "old": "사람들도 자신의 행동에 책임을 지도록 만들겠다.",
+  "new": "다른 사람들에게도",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "for our actions, and we will hold accountable the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7022",
+  "old": "타인의 행동들.",
+  "new": "그들의 행동에 대한 책임을 물을 것이다.",
+  "kind": "오역",
+  "note": "\"타인의 행동들.\" 조각 줄 정리",
+  "en": "actions of others."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7025",
+  "old": "오브 스틸은 정의의 이름이다. 우리 모두는 형제다. 우리는",
+  "new": "오브 스틸은 그 이름에 걸맞다. 우리는 형제다. 우리는",
+  "kind": "오역",
+  "note": "justly named를 \"정의의 이름\"으로 오역",
+  "en": "of Steel is justly named. We are a Brotherhood. Unlike"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7026",
+  "old": "내 아버지처럼 나서지 않고 물러서 우리의 신념과 믿음에 동의하는",
+  "new": "내 아버지와 달리, 우리의 신념과 믿음을 함께하는 이들과",
+  "kind": "오역",
+  "note": "stand back to back with(등을 맞대고 함께 섬)를 \"물러서 보호\"로 오역",
+  "en": "my father, we will stand back to back with those that"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7027",
+  "old": "모든 사람들을 보호할 것이다. 우리는 강철이다. 우리는 단단하다.",
+  "new": "등을 맞대고 설 것이다. 우리는 강철이다. 우리는 단단하다.",
+  "kind": "오역",
+  "note": "stand back to back 오역",
+  "en": "share our convictions and beliefs. We are Steel. We are"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7030",
+  "old": "우리를 불태운 그 불을 항상 기억하라.",
+  "new": "우리를 단련한 그 불길을 항상 기억하라.",
+  "kind": "오역",
+  "note": "forged(단련됨)를 \"불태운\"으로 오역",
+  "en": "Always remember the fires that we were forged in."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "7032",
+  "old": "이제 우린 이전 시대와는 다른 정신을 가지고 움직인다.",
+  "new": "지난 시대의 표어이자, 지금 우리의 표어다.",
+  "kind": "오역",
+  "note": "\"이전 시대와는 다른 정신\"으로 반대로 오역",
+  "en": "The motto from a previous time, and our motto now."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8004",
+  "old": " 오버.",
+  "new": " 이상.",
+  "kind": "용어",
+  "note": "같은 교신 안의 \"이상\" 표기 통일",
+  "en": "ahead. Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8008",
+  "old": "중위님에게 그들을 보내겠다고 연락하라. 우리처럼 되는 과정에서도 ",
+  "new": "중위님께 이들을 먼저 보내겠다고 전하라. 이들이라면 그 과정을 ",
+  "kind": "오역",
+  "note": "might be able to survive를 단정으로 오역, 중복 줄 정리",
+  "en": "badly contaminated. Tell the Lieutenant that we're "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8009",
+  "old": "죽지 않을 것이다. 우리는 여기서 몇일 더 머무르면서 또 다른 캐러밴을",
+  "new": "견뎌낼 수도 있을 것이다. 우리는 여기서 며칠 더 머무르면서 ",
+  "kind": "오역",
+  "note": "might be able to survive를 단정으로 오역, 중복 줄 정리",
+  "en": "sending them ahead, they might be able to survive the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8010",
+  "old": "습격하겠다. 오버.",
+  "new": "다른 캐러밴을",
+  "kind": "오역",
+  "note": "might be able to survive를 단정으로 오역, 중복 줄 정리",
+  "en": "process. We're going to wait here for a few more days"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8011",
+  "old": "다른 상단을 가로채기 위해. 이상.",
+  "new": "가로챌 생각이다. 이상.",
+  "kind": "오역",
+  "note": "might be able to survive를 단정으로 오역, 중복 줄 정리",
+  "en": " to try to intercept another caravan. Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8012",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8013",
+  "old": "메시지 수신: 알았다. 사상자가 있는가 ",
+  "new": "메시지 수신: 알았다. 확보 과정에서 ",
+  "kind": "직역",
+  "note": "어순 비문 정리",
+  "en": "Message received: Roger that. Were any casualties "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8014",
+  "old": "확보 중에 발생했나? 이상.",
+  "new": "사상자가 발생했나? 이상.",
+  "kind": "직역",
+  "note": "어순 비문 정리",
+  "en": "accrued during the acquisition? Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8015",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8016",
+  "old": "메시지 송신: 발생하지 않았다. 깔끔하게 해냈다. 아, 보고할",
+  "new": "메시지 송신: 아니다. 이번에도 깔끔하게 해냈다. 그리고 기지,",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "Message sent: Negative. Another clean sweep. Base, also"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8017",
+  "old": "내용이 있다. 수색 1팀에서 지난번과 똑같은 문제가 발생했다.",
+  "new": "수색 1팀에게 그쪽이 겪었던 문제가 우리에게도 생겼다고 전해 달라.",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "tell Scavenger Team one that we've run across the same"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8019",
+  "old": "부대 정찰병 중 몇몇은 어젯밤에 무언가 거대하고 빠른 것이",
+  "new": "부대 정찰병 몇몇은 어젯밤에 무언가 거대하고 빠른 것이",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "his perimeter patrol. A few of our other scouts reported"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8020",
+  "old": "캠프 주변을 배회했다고 보고했다. 내일 아침 6시에 내가 그",
+  "new": "캠프 근처에서 목격됐다고 보고했다. 내일 아침 0600시에 내가",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "that there was something big and fast seen near our"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8021",
+  "old": "장소에 한번 가서 점검하겠다.",
+  "new": "직접 확인해 보겠다.",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "camp last night. I'll be checking it out personally "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8022",
+  "old": "내일 아침 0600시에. 이상.",
+  "new": "이상.",
+  "kind": "오역",
+  "note": "\"1팀에 그쪽과 같은 문제가 생겼다고 전하라\"를 \"1팀에서 문제 발생\"으로 오역, 중복 정리",
+  "en": "at 0600 hours tomorrow morning. Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8023",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8025",
+  "old": "산 채로 잡아와라. 마스터가 매우 기뻐하실 거다.",
+  "new": "산 채로 잡아와라. 마스터께서",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "If possible, try to capture it. The Master would be"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "8026",
+  "old": "매우 흡족해하신다. 이상.",
+  "new": "매우 흡족해하실 거다. 이상.",
+  "kind": "오역",
+  "note": "\"흡족해하신다\" 현재형 중복 정리",
+  "en": "very pleased. Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9003",
+  "old": "일어나는 진실을 알리기 위해 이 기록을 남긴다.",
+  "new": "실제로 일어난 일을 알리기 위해",
+  "kind": "오역",
+  "note": "\"여기.\" 조각 줄 정리",
+  "en": "us, and I'd like for people to know what really happened"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9004",
+  "old": "여기.",
+  "new": "이 기록을 시작한다.",
+  "kind": "오역",
+  "note": "\"여기.\" 조각 줄 정리",
+  "en": "here. "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9019",
+  "old": "대신 그들이 받은 명령이 무엇인지 조사해서 밝혀내자고 했다.",
+  "new": "대신 과학자들을 심문해서",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "a scientist today, and demanded that we interrogate"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9020",
+  "old": "그들의 명령이 무엇이었는지 알아내기 위해.",
+  "new": "그들이 받은 명령이 무엇이었는지 알아내자고 했다.",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "them to find out what their orders were."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9025",
+  "old": "알려주었다. 그가 받은 명령은 정부가 내린 것이지만, 그건 내 알",
+  "new": "알려주었다. 그는 정부로부터 명령을 받았다고 했지만, 난 믿지",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "of their inhuman experiments. He said his orders came"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9026",
+  "old": "바가 아니었다. 그는 공포에 질려 어떻게 명령을 따르게 됐는지,",
+  "new": "않았다. 그는 명령을 따랐을 뿐이라고, 자기도 군인이라고",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "from the government, but I didn't buy it. He started"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9027",
+  "old": "어떻게 군인이 되었는지를 피력했고, 난 그런 그를 총으로 쏴버렸다.",
+  "new": "소리치기 시작했고, 난 그대로 그를 총으로 쏴버렸다.",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "screaming about how he was following orders, how he was"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9028",
+  "old": "나 스스로에게 기지 내 폭동의 위기를 막기 위한 조치라고 말하며",
+  "new": "부하들 사이에서 전면적인 폭동이 일어나는 걸 막기 위해서였다고",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "a military man, and I just shot him. I tell myself it"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9029",
+  "old": "넘어가려 했지만, 그렇게 말하는 나조차도 이게 맞는지 잘 모르겠다.",
+  "new": "스스로에게 말하고 있지만,",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "was to keep him from causing a full mutiny among the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9030",
+  "old": "사람들, 하지만 잘 모르겠습니다.",
+  "new": "정말 그런지는 잘 모르겠다.",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역, 중복 정리",
+  "en": "men, but I'm not so sure."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9033",
+  "old": "다시 문을 열어 대령과 이야기해보려 시도했으나, 그는 현실로 ",
+  "new": "다시 문 너머로 대령과 이야기해보려 했으나, 그는 현실 감각을 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복·말투 정리",
+  "en": "I tried again to speak to the colonel through the door, "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9034",
+  "old": "돌아올 생각을 아예 하지 않는 것 같았다. 내가 다른 사람들과",
+  "new": "완전히 잃어버린 것 같았다. 나는 몇몇 부하들과 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복·말투 정리",
+  "en": "but he seems to have completely lost touch with reality."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9035",
+  "old": "함께 문을 부수고 들어갔을 때, 대령은 미안하다고 말하고",
+  "new": "함께 문을 부수고 들어갔지만, 대령이 자기 머리를 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복·말투 정리",
+  "en": "I broke down the door with several of the men just in "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9036",
+  "old": "총으로 자신의 머리를 쏴버렸다.",
+  "new": "날려버리는 걸 지켜볼 수밖에 없었다.",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복·말투 정리",
+  "en": "time to watch him blow his head off. Right before he "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9037",
+  "old": "방아쇠를 당길 때 그는 미안하다고 말했습니다.",
+  "new": "방아쇠를 당기기 직전, 그는 미안하다고 말했다.",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복·말투 정리",
+  "en": "pulled the trigger he said he was sorry."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9040",
+  "old": "책임자들을 죽이면서 내가 이들의 지도자가 된 것을 실감한다.",
+  "new": "그 먹물을 죽이면서 내가 이들의 지도자라는 게 확실해진 것 같다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "By killing the egghead, I seem to have confirmed my "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9041",
+  "old": "사람들은 별다른 의문 없이 나를 따른다. 심문은 언제나 심문자를",
+  "new": "사람들은 이제 아무 의문 없이 나를 따른다. 심문은 언제나",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "position as leader of the men. They follow me without "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9042",
+  "old": "처형하는 것으로 마무리되었다. 그나마 쉘맨이 가장 오래 살아남았",
+  "new": "처형으로 끝났다. 쉘맨이 가장 오래 버텼지만",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "question now. The interrogations invariably end up being"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9043",
+  "old": "으나 최후는 같았다. 그녀가 받은 명령을 아주 자세히 말해주어",
+  "new": "결과는 같았다. 명령에 대한 그녀의 주장은 지어냈다고 보기엔",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "executions. Shellman held out the longest, but the end "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9044",
+  "old": "일의 전말을 완전히 파악할 수 있었다. 이 일의 결말이 어떻게 될",
+  "new": "너무 구체적이었다. 이 모든 일이 어떻게 끝날지 생각하면",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "result was the same. Her arguments about orders were"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9045",
+  "old": "지 알게 되자, 뱃속이 뒤틀리는 느낌이 들었다. 과학자를 죽이면서,",
+  "new": "뱃속이 뒤틀리는 듯한 불길한 느낌이 든다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "a bit too specific to be completely made up. I'm getting"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9046",
+  "old": "자기 자신에게 그럴듯한 이유를 만들어 거짓말하는 것도 그만두게",
+  "new": "이제는 과학자들을 처형하는 이유에 대해",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "a real bad feeling in my gut about how this is all going"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9047",
+  "old": "되었다.",
+  "new": "나 자신에게조차",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "to end up. I don't even lie to myself anymore about my "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9048",
+  "old": "과학자들을 처형한 이유들.",
+  "new": "거짓말하지 않는다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "reasons for executing the scientists."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9053",
+  "old": "궁금하다. 이해할 수 없는 상황이다. 지금 오고 있는 걸지도",
+  "new": "궁금하다. 도무지 이해가 안 된다. 뭐, 이제는 오겠지.",
+  "kind": "오역",
+  "note": "they'll come now를 \"오고 있는 걸지도\"로 오역",
+  "en": "what was happening when we stopped responding to their"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9054",
+  "old": "모르지. 나는 일행들 모두에게 연방에서 독립할 거라",
+  "new": "나는 우리가 연방에서 탈퇴했다고",
+  "kind": "오역",
+  "note": "외부에 탈퇴를 선언한 것을 \"일행에게 독립할 거라\" 선언으로 오역",
+  "en": "transmissions. It doesn't make any sense. Well, they'll"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9056",
+  "old": "제퍼슨 데이비스는 엿이나 먹으라지.",
+  "new": "제퍼슨 데이비스, 부러워 죽겠지?",
+  "kind": "오역",
+  "note": "eat your heart out(부러워해라) 오역",
+  "en": "Jefferson Davis, eat your heart out."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9061",
+  "old": "없다. 불길하다.",
+  "new": "없다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "Government's command and what happens? Nothing."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9062",
+  "old": "뭔가 안 좋은 일이 벌어지고 있습니다.",
+  "new": "뭔가 안 좋은 일이 닥쳐오고 있다.",
+  "kind": "말투",
+  "note": "기록체 통일",
+  "en": "Something bad is coming down."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9066",
+  "old": "떨어지길. 그들이 원자폭탄을 발사해버렸다. 통신이 끊겼을 때, ",
+  "new": "떨어지길. 놈들이 결국 원자폭탄을 날렸다. 폰펠든에게서 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "all to hell. They finally let the A-bombs fly. We were "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9067",
+  "old": "우린 폰펠든이 말한 상황에 처하게 되었다. 생각해 보니까",
+  "new": "진실을 캐내려던 와중에 외부와의 연락이 완전히 끊겼다. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "right in the middle of trying to pry the real story out "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9068",
+  "old": "연구 센터도 공격받았다는 느낌이 든다. 잘은 모르겠지만 ",
+  "new": "연구 센터가 큰 타격을 입었을 거란 느낌이 든다. 이유는 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "of von Felden when we completely lost contact. I have a "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9069",
+  "old": "왠지 느낌이 그렇다. 우리가 공격 목표가 되지 않았다는 게 ",
+  "new": "모르겠다. 그냥 직감이다. 우리가 공격 목표가 되지 않았다는 게 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "feeling the research center was hit hard. I don't know "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9070",
+  "old": "믿어지지 않는다. 중국이 이 기회를 노리고 있겠지. ",
+  "new": "믿어지지 않는다. 중국은 곧 그 실수를 만회하려 하겠지. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "why, just call it a gut feeling. It seems inconceivable "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9071",
+  "old": "다행히도 바로 그저께 우리 가족들을 시설로 들어오게 한 ",
+  "new": "다행히도 바로 그저께 외부에 있던 가족들을 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "that we were not targeted. I'm sure China will make up "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9072",
+  "old": "상태다. 방사능 낙진이 이곳까지 덮칠지는 잘 모르겠다. ",
+  "new": "시설 안으로 옮겨 두었다. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "for that oversight real soon. Luckily, we had moved our "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9073",
+  "old": "그저께 외부에서 가족들을 시설 안으로 들였습니다.",
+  "new": "낙진이 이 지역까지",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "families from outside into the facility the day before "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9074",
+  "old": "낙진이 이 지역까지 도달했는지는 아직",
+  "new": "도달했는지는 아직",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "yesterday. We do not yet know if the fallout has reached "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9075",
+  "old": "알 수 없습니다.",
+  "new": "알 수 없다.",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, 낙진 문장 중복·말투 정리",
+  "en": "this area."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9080",
+  "old": "같다. 파워 아머를 입었기 때문에 방사능에 피폭될 위험은 없지만, ",
+  "new": "같다. 파워 아머를 입었기 때문에 방사능에 피폭될 위험은 없었지만, ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복·말투 정리",
+  "en": "radiation has not spread this far. Since he was wearing "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9081",
+  "old": "만약 그가 방사능에 노출된다면 우린 그를 내보내야 한다. 여기엔 ",
+  "new": "만약 그가 방사능에 노출되었다면 ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복·말투 정리",
+  "en": "his Power Armor, there was no threat to him from "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9082",
+  "old": "중독을 치료할 시설이 없다. ",
+  "new": "추방할 수밖에 없었을 것이다. ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복·말투 정리",
+  "en": "radiation, but if he had been exposed he would have had "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9083",
+  "old": "추방당할 운명입니다. 이곳엔 적절한 오염 제거",
+  "new": "이곳엔 적절한 오염 제거",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복·말투 정리",
+  "en": "to be exiled. We don't have adequate decontamination "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9084",
+  "old": "시설이 없습니다.",
+  "new": "시설이 없다.",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복·말투 정리",
+  "en": "facilities here."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9088",
+  "old": "나도 잘 모르겠다... 그래야 좀 편해질 것 같았다. 마지막 과학자를",
+  "new": "나도 잘 모르겠다... 아마 양심의 가책을 덜고 싶었던 거겠지. 마지막 과학자가",
+  "kind": "오역",
+  "note": "ease my conscience, last one was dying 의미 왜곡",
+  "en": "I don't know why... perhaps it was to ease my conscience."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9089",
+  "old": "죽일 때부터 난 진실과 마주했다고 믿게 된 것이다. ",
+  "new": "죽어갈 때가 되어서야 난 비로소 그들의 이야기를 ",
+  "kind": "오역",
+  "note": "\"그들의 이야기를 믿기 시작했다\" 오역",
+  "en": "I finally started to believe their stories when the last "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9090",
+  "old": "한 명씩 죽어가고 있었습니다.",
+  "new": "믿기 시작했다. ",
+  "kind": "오역",
+  "note": "\"한 명씩 죽어가고 있었습니다\" 오역",
+  "en": "one was dying. "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9092",
+  "old": "신이시여, 제가 어찌하면 좋겠습니까? ",
+  "new": "신이시여, 저는 대체 무엇이 되어버린 겁니까? ",
+  "kind": "오역",
+  "note": "what have I become 오역",
+  "en": "My God, what have I become? "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9095",
+  "old": "오늘 우리는 이 버림받은 곳을 떠난다. 나는 이들이 로스트 힐에 ",
+  "new": "오늘 우리는 이 버림받은 곳을 떠난다. 나는 로스트 힐에 있는 ",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange(다음 핵 공격)를 \"다시 쓰일 때\"로 오역, 중복 정리",
+  "en": "We're leaving this godforsaken place today. I'm leading "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9096",
+  "old": "에 있는 옛 벙커로 이주하도록 이끈다. 이 기록은 이 장소가",
+  "new": "옛 정부 벙커로의 이주를 이끈다. 다음 핵 공격으로 이곳이",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange(다음 핵 공격)를 \"다시 쓰일 때\"로 오역, 중복 정리",
+  "en": "the exodus to the old government bunker at Lost Hills. "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9097",
+  "old": "어떤 용도로든 다시 쓰일 때를 대비해 묻어놓는다. 누가",
+  "new": "무너질 때 함께 묻히도록 이 기록을 남겨둔다. 누가",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange(다음 핵 공격)를 \"다시 쓰일 때\"로 오역, 중복 정리",
+  "en": "I'm leaving this log behind to be buried when this place"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9098",
+  "old": "알겠는가? 언젠가 누군가가 이 기록을 찾아낼 지도.....",
+  "new": "알겠는가? 어쩌면 누군가가",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange(다음 핵 공격)를 \"다시 쓰일 때\"로 오역, 중복 정리",
+  "en": "goes in the next exchange. Who knows, maybe someone"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "9099",
+  "old": "언젠가 그것을 찾아낼 것입니다...",
+  "new": "언젠가 이 기록을 찾아낼지도...",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange(다음 핵 공격)를 \"다시 쓰일 때\"로 오역, 중복 정리",
+  "en": "will find it someday..."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10003",
+  "old": "강도 무리와 정신나간 살인자들이 우리 그룹을 습격하곤 ",
+  "new": "강도 무리와 정신나간 살인자들이 그 숭고한 무리를 ",
+  "kind": "말투",
+  "note": "\"우리 그룹\"/조각 줄 정리",
+  "en": "frequently beset by the fallout of humanity. Roving "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10004",
+  "old": "했다. ",
+  "new": "여러 차례 습격하려 ",
+  "kind": "말투",
+  "note": "조각 줄 정리",
+  "en": "bands of psychotic marauders attempted several attacks "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10005",
+  "old": "그 숭고한 집단에 대해.",
+  "new": "했다.",
+  "kind": "오역",
+  "note": "\"그 숭고한 집단에 대해.\" 조각 줄 정리",
+  "en": "on that noble group. "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10008",
+  "old": "주요 멤버들의 가족들은 그렇지 못했다. 습격자들이 ",
+  "new": "가족들은 그렇지 못했다. 습격자 놈들은 자신들이 ",
+  "kind": "오역",
+  "note": "쉽게 격퇴당한다는 걸 깨달았다는 뜻 오역",
+  "en": "Armor of Power. Members of their families were not so "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10009",
+  "old": "나타나 그들을 물리치고 나면, 그들은 더 이상 정면으로 ",
+  "new": "손쉽게 격퇴당한다는 걸 깨닫고는 더 이상 정면으로 ",
+  "kind": "오역",
+  "note": "쉽게 격퇴당한다는 걸 깨달았다는 뜻 오역",
+  "en": "lucky. Once the vermin found out they were easily "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10012",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10016",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10020",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10026",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10031",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10038",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10014",
+  "old": "많은 수가 쓰러졌다. 그래도 맥슨과 뜻을 같이 한 멤버들은 ",
+  "new": "많은 수가 쓰러졌다. 하지만 그렇게 쓰러진 이 한 명마다, 우리의 ",
+  "kind": "오역",
+  "note": "\"한 명 쓰러질 때마다 둘을 죽였다\"를 \"두 명 빼고 무사히 건넜다\"로 오역",
+  "en": "of the Exodus that was struck down in this way, our "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10015",
+  "old": "두명만 빼고 황무지를 무사히 살아서 건넜다.",
+  "new": "고귀한 형제들은 황무지의 목숨 둘을 앗아갔다.",
+  "kind": "오역",
+  "note": "두 목숨 반격 의미 오역",
+  "en": "noble brethren took two lives from the wasteland."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10018",
+  "old": "인도자인 맥슨 대장은 이 곳을 우리의 새로운 거처로 선언했고",
+  "new": "인도자인 맥슨 대위는 이 곳을 우리의 새로운 거처로 선언했고",
+  "kind": "용어",
+  "note": "Capt. 계급 대위로 통일",
+  "en": "bunker. Capt. Maxson, the great deliverer, decreed this"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10019",
+  "old": "모두가 동의했다.",
+  "new": "모든 것이 평안했다.",
+  "kind": "오역",
+  "note": "all was well을 \"모두가 동의했다\"로 오역",
+  "en": "to be our new home, and all was well."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10022",
+  "old": "외부 세게의 테러로부터 우리를 지켜줄 안전지대가 되었다. ",
+  "new": "외부 세계의 공포로부터 우리를 구원해 줄 안식처가 되었다. ",
+  "kind": "오타",
+  "note": "세게 오타, salvation 의미",
+  "en": "temple and our salvation from the terrors of the outside"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10023",
+  "old": "우리는 요새를 구축했으며 이전 어느 곳에서도 볼수 없는 ",
+  "new": "우리는 요새를 쌓아 올려 영광스러운 모습으로 가꾸어 ",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "world. We began to build and shape our fortress into "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10024",
+  "old": "성스럽고 아름다운 기술의 성전을 만들어나갔다. ",
+  "new": "나갔으니, 그 아름다움은 ",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "something glorious, the beauty of which the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10025",
+  "old": "기술적으로 결핍된 세상이 한 번도 보지 못한 것이었다.",
+  "new": "기술을 잃은 세상이 한 번도 보지 못한 것이었다.",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "technologically bereft world had never seen before."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10027",
+  "old": "그러나 더 많은 기술을 원하는 이들도 있었다. 이 무례한 ",
+  "new": "그러나 더 많은 것을 원하는 이들도 있었다. 이 들뜬 ",
+  "kind": "오역",
+  "note": "restless를 \"무례한\"으로 오역",
+  "en": "Yet there were those who sought still more. These "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10028",
+  "old": "사람들은 어딘가에 있을 더 뛰어난 기술을 찾아 ",
+  "new": "자들은 그곳에 있다고 알려진 첨단 기술을 찾아 ",
+  "kind": "말투",
+  "note": "조각 줄 정리",
+  "en": "restless souls demanded we look to the southeast for "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10029",
+  "old": "남동쪽으로 더 내려가야 한다고 주장했다. ",
+  "new": "남동쪽으로 눈을 돌려야 한다고 ",
+  "kind": "말투",
+  "note": "조각 줄 정리",
+  "en": "the advanced technology that was supposedly housed "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10030",
+  "old": "그곳에.",
+  "new": "요구했다.",
+  "kind": "오역",
+  "note": "\"그곳에.\" 조각 줄 정리",
+  "en": "there."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10032",
+  "old": "맥슨 대장이 이 철없는 놈들에게 근처의 연구 시설은  ",
+  "new": "맥슨 대위는 이 성급한 젊은이들에게, 우리가 살아남았을 때 ",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "Capt. Maxson warned these impetuous youths that the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10033",
+  "old": "모두 파괴되었을 거라고 경고했으나, 어차피 그들은 듣지 ",
+  "new": "그 연구 시설은 분명 파괴되었을 거라고 경고했으나, 그들은 ",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "research facility was doubtlessly destroyed when we"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10034",
+  "old": "않으려 했다. 인도자의 이름을 말하면서 그가 겁쟁이가 ",
+  "new": "그의 말을 들으려 하지 않았다. 그들은 축성된 아머를 입고 ",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "were spared, but they would not hear his words. They"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10035",
+  "old": "된 건가 하는 의문을 제기하고는, 정화된 아머를 입고선 ",
+  "new": "그들만의 '성배'를 찾아 떠났다. 떠나기 전에 그들은 ",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "took their sanctified armor and headed off to find their"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10036",
+  "old": "그들만의 '성배' 를 찾아 떠나버렸다! ",
+  "new": "인도자의 이름을 함부로 부르며, ",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "Holy Grail, but not before they spoke the Deliverer's"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "10037",
+  "old": "그의 이름을 헛되이 부르며, 그의 용기 그 자체를 의심했다!",
+  "new": "그의 용기마저 의심했다!",
+  "kind": "누락",
+  "note": "\"우리가 살아남았을 때\" 누락, 대장/대위 통일, 중복 정리",
+  "en": "name in vain, questioning his very bravery!"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11000",
+  "old": "위기 상황 동안 벌어진 로버트 스핀덜 대령의 죽음 이후, ",
+  "new": "위기 상황 동안 벌어진 로버트 스핀덜 대령의 때아닌 죽음 이후, ",
+  "kind": "오역",
+  "note": "\"지휘관들에게 명령을 내려\" 오역, 중복 정리",
+  "en": "By my orders, as active commanding officer following"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11001",
+  "old": "부대 지휘관들에게 명령을 내려 기지 내 보안요원들을 ",
+  "new": "현 지휘관인 나의 명령에 따라 기지 보안팀 전원이 ",
+  "kind": "오역",
+  "note": "\"지휘관들에게 명령을 내려\" 오역, 중복 정리",
+  "en": "the untimely death of Colonel Robert Spindel during"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11002",
+  "old": "모두 로스트 힐의 벙커에 배치했다. ",
+  "new": "로스트 힐의 ",
+  "kind": "오역",
+  "note": "\"지휘관들에게 명령을 내려\" 오역, 중복 정리",
+  "en": "this time of crisis, the full base security team has"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11003",
+  "old": "로스트 힐의 보안 벙커에 배치되었다.",
+  "new": "보안 벙커에 배치되었다.",
+  "kind": "오역",
+  "note": "\"지휘관들에게 명령을 내려\" 오역, 중복 정리",
+  "en": "been deployed to the security bunker at Lost Hills."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11004",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11007",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11011",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11016",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11020",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11025",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11029",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11034",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11005",
+  "old": "그리고 이 명령은 지휘관들의 가족들과 일반 병사들에게도",
+  "new": "이 지시에는 장교와 사병들의 가족들도",
+  "kind": "오역",
+  "note": "장교·사병의 가족을 \"지휘관 가족과 일반 병사\"로 오역",
+  "en": "This directive also includes the families of the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11006",
+  "old": "적용되게 했다.",
+  "new": "포함된다.",
+  "kind": "오역",
+  "note": "장교·사병의 가족",
+  "en": "officers and enlisted men."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11008",
+  "old": "이런 지시를 내리지 않았다면, 육군의 기록 담당자들은 ",
+  "new": "육군성의 적법한 대표자로부터 별도의 ",
+  "kind": "오역",
+  "note": "\"별도 지시가 없는 한 유지\" 의미를 완전히 오역",
+  "en": "Unless otherwise directed, from a proper "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11009",
+  "old": "다음과 같은 명령에 따라 실행된 일들을 기록했을 것이다. ",
+  "new": "지시가 없는 한, 이 명령은 ",
+  "kind": "오역",
+  "note": "의미 오역",
+  "en": "representative of the War Department, this order "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11013",
+  "old": "08시를 기해 기지를 비우고 로스트 힐 기지로 이동한다. ",
+  "new": "08시까지 기지를 비워야 한다. ",
+  "kind": "오역",
+  "note": "블록 정리(잔류 불허는 원문에 없음)",
+  "en": "families, are to vacate the base by 0800, 25 Oct 2077."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11014",
+  "old": "잔류는 불허한다. ",
+  "new": "모든 인원은 지휘에 따라 이동하여 ",
+  "kind": "오역",
+  "note": "No leave has been granted를 \"잔류 불허\"로 오역",
+  "en": "All personnel, traveling under command, will make "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11015",
+  "old": "로스트 힐 기지로 향하는 중이다. 휴가는 허가되지 않았다.",
+  "new": "로스트 힐 기지로 향한다. 휴가는 허가되지 않는다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "their way to Lost Hills base. No leave has been granted."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11017",
+  "old": "명령 2: 모든 민간인은 이 기지에 남아야 하며, 다음 명령은 ",
+  "new": "명령 2: 모든 민간인은 적법한 지휘 체계로부터 ",
+  "kind": "오역",
+  "note": "명령 대기 의미 오역, \"구조.\" 조각 정리",
+  "en": "Operative 2: All civilian personnel are directed to "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11018",
+  "old": "적법한 지휘 체계를 전달할 때까지 보류한다.",
+  "new": "명령이 내려올 때까지 ",
+  "kind": "오역",
+  "note": "명령 대기 의미 오역",
+  "en": "remain at base, pending orders from their legal command"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11019",
+  "old": "구조.",
+  "new": "이 기지에 남는다.",
+  "kind": "오역",
+  "note": "\"구조.\" 조각 줄 정리",
+  "en": "structure."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11022",
+  "old": "판단되는 물품을 즉시 지급한다. 시간이 허락하는 동안 ",
+  "new": "판단되는 물품을 즉시 지급한다. 정식 승인은 ",
+  "kind": "오역",
+  "note": "Proper authorization will follow 오역",
+  "en": "of base military personnel is to be immediately drawn "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11023",
+  "old": "이에 적절한 권한이 부여될 것이다. ",
+  "new": "시간이 ",
+  "kind": "오역",
+  "note": "조각 정리",
+  "en": "from stores. Proper authorization will follow, time "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11024",
+  "old": "허용하는 한.",
+  "new": "허락하는 대로 뒤따를 것이다.",
+  "kind": "오역",
+  "note": "조각 정리",
+  "en": "permitting."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11026",
+  "old": "명령 4: 이 군사 명령의 대상이 되는 군인과 민간인은",
+  "new": "명령 4: 모든 군법은 군인 및 합동 군사 작전에",
+  "kind": "오역",
+  "note": "harshly enforced(엄격 적용) 누락, 조각 정리",
+  "en": "Operative 4: All codes of military justice will be "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11027",
+  "old": "군사 재판의 법에 따라 행동해야 한다.",
+  "new": "참여하는 민간인에게",
+  "kind": "오역",
+  "note": "조각 정리",
+  "en": "harshly enforced, on military personnel and civilian "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11028",
+  "old": "합동 군사 작전 요원들.",
+  "new": "엄격하게 적용된다.",
+  "kind": "오역",
+  "note": "\"합동 군사 작전 요원들.\" 조각 정리",
+  "en": "personnel in joint military operations."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11030",
+  "old": "명령 5: 단절되지 않으며 권한을 가진 단체와 육군성의 통신이 ",
+  "new": "명령 5: 육군성과 지속적이고 공인된 통신이 ",
+  "kind": "말투",
+  "note": "조각 정리",
+  "en": "Operative 5: Until such time as consistent and "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11031",
+  "old": "이루어질 때까지 이 명령은 이전의 명령체계들보다 더 높은 ",
+  "new": "확립될 때까지, 이 명령은 이전에 수립된 ",
+  "kind": "말투",
+  "note": "조각 정리",
+  "en": "authorized communication can be established with the "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11032",
+  "old": "우선순위를 가진다. ",
+  "new": "어떤 명령보다도 ",
+  "kind": "말투",
+  "note": "조각 정리",
+  "en": "War Department, these orders will have precedence over"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "11033",
+  "old": "이전에 수립된 모든 명령.",
+  "new": "우선한다.",
+  "kind": "말투",
+  "note": "\"이전에 수립된 모든 명령.\" 조각 정리",
+  "en": "any previously established orders."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12005",
+  "old": "VAT 통을 빠져나왔다는 게 믿기지 않는다. 그 진득한 액체 속에서 ",
+  "new": "마침내 그 통에서 기어 나왔다는 게 믿기지 않는다. 그 진득한 액체는 ",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "I can't believe that I was finally able to drag myself"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12006",
+  "old": "거의 익사할 뻔했다. 내 오른쪽에 해롤드가 서 있었는데, VAT 통에",
+  "new": "내게 아무 영향도 주지 않았지만, 거의 익사할 뻔했다. 해롤드가",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "out of that vat. The slime did not affect me, but I"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12007",
+  "old": "빠진 이후 그가 어떻게 되었는지 잘 모르겠다. 나를 도와주려고 한",
+  "new": "어떻게 되었는지 모르겠다. 크레인이 나를 통 속으로 쳐서 떨어뜨렸을 때",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "nearly drowned. I don't know what happened to Harold-"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12008",
+  "old": "흔적이 없는 걸로 보아 죽었을 것이다. 프랜신은 로봇들 중 하나에게",
+  "new": "그는 바로 내 옆에 서 있었다. 죽은 게 틀림없다. 살아 있었다면",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "he was standing right next to me when the crane"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12009",
+  "old": "살해당했다.",
+  "new": "나를 도우려 했을 테니까. 프랜신은 죽었다.",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "knocked me into the vat. He must have been killed or"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12010",
+  "old": "그는 나를 도우려 했을 것이다. 프랜신은 죽었다, 살해당했다",
+  "new": "저 로봇들 중 하나에게",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "he would have tried to help me. Francine is dead, killed"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12011",
+  "old": "저 로봇들 중 하나에게.",
+  "new": "살해당했다.",
+  "kind": "오역",
+  "note": "\"내 오른쪽에\", 크레인·액체 영향 없음 누락, 중복 정리",
+  "en": "by one of those robots."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12015",
+  "old": "끄고 이 내용을 기록했는데, 점점 의식이 흐려져 간다. 고통이 점점",
+  "new": "끄고 이 내용을 기록했는데, 이제 점점 의식이 흐려져 간다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "hack the computer to turn off the robots and record"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12016",
+  "old": "커진다...",
+  "new": "고통이",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "this, but now my mind is slipping away."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12017",
+  "old": "통증이 심하다...",
+  "new": "심하다...",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "There is much pain..."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12021",
+  "old": "돌연변이들의 근원이었다. 내 피부가 곪아터지고 벗겨나갔다. 다른",
+  "new": "돌연변이들의 근원이었다. 내 피부가 곪아 터지고 벗겨지기 시작했다. 다른",
+  "kind": "말투",
+  "note": "블록 정리",
+  "en": "of all the mutations we traced to here. My skin is"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12022",
+  "old": "부위에서는 거품이 일어나고 초록색 점액이 계속 스며나오고 있다.",
+  "new": "부위에서는 거품이 일어나고 초록색 점액 같은 것이",
+  "kind": "말투",
+  "note": "블록 정리",
+  "en": "to fester and peel. In other areas it is bubbling and"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12023",
+  "old": "몇 일동안 참을 수 없는 고통이 계속되었다.",
+  "new": "스며 나오기 시작했다.",
+  "kind": "오역",
+  "note": "\"며칠 동안 참을 수 없는 고통\"은 반대 의미(다음 줄과 모순)",
+  "en": "starting expelling a green mucus-like substance. Some"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12029",
+  "old": "여기저기 아픈 건 여전하지만 말이다. 눈에 보이는 모든 게 점차",
+  "new": "여기저기 아픈 건 여전하지만 말이다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "from the vat room. Strangely, I'm actually feeling"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12030",
+  "old": "작아져 보인다.",
+  "new": "모든 게",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "stronger, though I'm still in a lot of pain. Everything"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12037",
+  "old": "집어넣으면서 그 쥐와 교감을 하게 되었다. 아마 그랬을 것이다.",
+  "new": "집어넣자마자 그 쥐의 정신이 느껴졌다. 아마 그랬을 것이다.",
+  "kind": "오역",
+  "note": "feel its mind를 \"교감\"으로, 중복 정리",
+  "en": "covered the poor creature. As soon as it had sucked"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12038",
+  "old": "진짜와 가짜도 점차 헷갈리고 미쳐가는 것 같다. 어쩌면 이 모든 게",
+  "new": "어쩌면 정말로 나는",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "the rodent into my gut I could actually feel its mind."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12039",
+  "old": "꿈이고 실제로 난 VAT 통에서 죽어가고 있는 것인지도 모른다.",
+  "new": "서서히 미쳐가는 중이라",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "I think. There is the very real possibility that I'm"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12040",
+  "old": "서서히 미쳐가고 있으며 더 이상 무엇이 실재이고",
+  "new": "더 이상 무엇이 실재이고",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "going slowly insane and can no longer differentiate"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12041",
+  "old": "무엇이 환각인지 구분할 수 없다.",
+  "new": "무엇이 환각인지 구분할 수 없는 건지도 모른다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "between what is real and what is a hallucination."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12046",
+  "old": "날이 갈수록 주변 사물이 또렷하게 보인다. 이 독극물이 내 지성을",
+  "new": "날이 갈수록 모든 것이 명료해진다. 이 독극물이 내 지성을",
+  "kind": "오역",
+  "note": "Things are becoming more clear를 시각으로 오역",
+  "en": "Things are becoming more clear to me every day."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12048",
+  "old": "수 있다. 이건 마치 정치적 전략을 완전히 벌거벗긴 것 같다. 만약",
+  "new": "수 있다. 마치 모든 겉치레가 벗겨져 나간 것만 같다.",
+  "kind": "오역",
+  "note": "layers of artifice를 \"정치적 전략\"으로 오역",
+  "en": "I can understand even the most complex philosophical"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12049",
+  "old": "동물도 VAT 통에 오랫동안 담그면 무슨 일이 일어날까? 동물의 지능도",
+  "new": "문득 궁금해진다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "questions simply and directly. It's as if all the layers"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12050",
+  "old": "발달할까?",
+  "new": "만약",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "of artifice have been stripped away. I wonder what"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12057",
+  "old": "담궜는데, 둘이 녹아서 엉겨붙었다. 이들은 더 이상 둘이 아니라 ",
+  "new": "담갔는데, 둘이 하나로 합쳐졌다. 더 이상 두 생물이라고 할 수는 없지만, ",
+  "kind": "오역",
+  "note": "\"둘이 아니라 하나\"는 원문(하나 이상)과 다름",
+  "en": "surroundings. I dipped a dog and a rat at the same"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12058",
+  "old": "하나다. 이게 바로 미래의 모습이다. 서로 다른 생물들이 조화하여",
+  "new": "그렇다고 하나만도 아니다. 어쩌면 이것이 미래의 모습일지도 모른다.",
+  "kind": "오역",
+  "note": "원문 의미 반영",
+  "en": "time today, and they were fused together. It's not"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12059",
+  "old": "유니티를 이루는 것 말이다. 나는 다른 동물들을 합체하는 걸 지우고",
+  "new": "서로 다른 생물들이 모여",
+  "kind": "오역",
+  "note": "\"합체를 지우고 자양분으로만 쓴다\"는 반대 의미 오역 정리",
+  "en": "quite two creatures anymore, but it's more than one."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12060",
+  "old": "자양분으로만 쓴다. 이제난 세계의 통일을 이룩하는 연주자다.",
+  "new": "조화로운 통합을",
+  "kind": "오역",
+  "note": "instrument를 \"연주자\"로 오역",
+  "en": "Perhaps this is the future - a coming together of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12061",
+  "old": "평범한 인간 이상의 존재다.",
+  "new": "이루는 것 말이다.",
+  "kind": "오역",
+  "note": "중복 정리",
+  "en": "different creatures in some sort of harmonious unity."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12068",
+  "old": "이제 다른 사람들에게도 융화에 참여할 영광스런 기회를 주어야겠다.",
+  "new": "이제 다른 사람들도 영광스러운",
+  "kind": "말투",
+  "note": "조각 정리",
+  "en": "It is time to bring others into the glory that is the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12069",
+  "old": "통합.",
+  "new": "통합으로 이끌 때다.",
+  "kind": "말투",
+  "note": "\"통합.\" 조각 정리",
+  "en": "Unity."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12072",
+  "old": "마침내 길 잃은 영혼 하나가 내 집에 들어왔다. 그를 빠트리기 전",
+  "new": "마침내 길 잃은 영혼 하나가 내 집에 들어왔다. 너무 놀란 나머지",
+  "kind": "오역",
+  "note": "\"내가 그를 놀라게 했다\"는 주어 반대 오역, 먹어버린 실수 누락",
+  "en": "A lost soul has finally strayed into my home. I was so"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12073",
+  "old": "내가 그를 너무 놀라게 한 것 같다. 아무래도 조심해야 할 것 같다. ",
+  "new": "통에 담그기도 전에 그를 먹어버렸다. 다시는 하지 않을 실수다. ",
+  "kind": "오역",
+  "note": "\"내가 그를 놀라게 했다\"는 주어 반대 오역, 먹어버린 실수 누락",
+  "en": "surprised I consumed him before dipping, a mistake I"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12074",
+  "old": "새로 태어난 내 모습을 감당하기에는 그가 너무 순진했다.",
+  "new": "그의 정신은 너무나 원시적이어서",
+  "kind": "오역",
+  "note": "\"내가 그를 놀라게 했다\"는 주어 반대 오역, 먹어버린 실수 누락",
+  "en": "shall not make again. His mind was so primitive as to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12075",
+  "old": "나의 정교한 인지 능력에는 혐오스럽게 느껴질 것이다.",
+  "new": "나의 정교한 인지 능력으로는 혐오스러울 정도였다.",
+  "kind": "오역",
+  "note": "\"내가 그를 놀라게 했다\"는 주어 반대 오역, 먹어버린 실수 누락",
+  "en": "be repulsive to my refined cognitive abilities."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12078",
+  "old": "세계의 유니티에 더 즐겁게 참여하기 위해, 몇몇 바이러스를 내 몸에",
+  "new": "통합에 더 걸맞은 존재가 되기 위해, 바이러스를 소량씩 내 몸에",
+  "kind": "직역",
+  "note": "블록 정리",
+  "en": "I've begun to modify myself to be more pleasing to the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12081",
+  "old": "이 정보는 새로 자라서 기지 컴퓨터와 연결된 내 신경세포를 통해 얻었다.",
+  "new": "이 정보는 기지 컴퓨터와 새로 형성된",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "Forced Evolutionary Virus. This information was acquired"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12082",
+  "old": "기지 컴퓨터와 새롭게 형성된 나의 신경 링크로부터.",
+  "new": "나의 신경 링크를 통해 얻었다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "from my newly grown neurolink with the base computer."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12087",
+  "old": "크기만 한 돌대가리 뮤턴트들이었다. 내가 그들을 가지고 경이로운 합체를",
+  "new": "크고 멍청한 뮤턴트들뿐이었다. 대부분은 내가 그들을 경이로운 통합에",
+  "kind": "오역",
+  "note": "\"이전으로 돌릴 수 없다\" 등 기억 상실 의미 오역, 중복 정리",
+  "en": "correctly. The best I've been able to create are some"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12088",
+  "old": "실행하기 이전으로 돌릴 수도 없다. 지금은 내 먹이로 쓰고 있다. ",
+  "new": "입문시키기 전의 일을 아무것도 기억하지 못한다. ",
+  "kind": "오역",
+  "note": "\"이전으로 돌릴 수 없다\" 등 기억 상실 의미 오역, 중복 정리",
+  "en": "big and dumb mutants. Most can recall nothing from"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12089",
+  "old": "합체시켜도 내 지능에 도움되는 것도 없다.",
+  "new": "이제는 그저",
+  "kind": "오역",
+  "note": "\"이전으로 돌릴 수 없다\" 등 기억 상실 의미 오역, 중복 정리",
+  "en": "before I initiated them into the wondrous Unity. I only"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12090",
+  "old": "이제 그것들을 연료로 삼는다. 그들의 정신은 아무것도 아니다",
+  "new": "연료로 삼아 먹을 뿐이다. 그들의 정신은",
+  "kind": "오역",
+  "note": "\"이전으로 돌릴 수 없다\" 등 기억 상실 의미 오역, 중복 정리",
+  "en": "feed on them for fuel, now. Their minds are nothing"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12091",
+  "old": "나에게.",
+  "new": "나에게 아무것도 아니다.",
+  "kind": "오역",
+  "note": "\"이전으로 돌릴 수 없다\" 등 기억 상실 의미 오역, 중복 정리",
+  "en": "to me."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12092",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12098",
+  "old": "더 용이해지는 것 같다. 지금까지 다른 개체의 지능을 내 안으로",
+  "new": "더 용이해지는 것 같다. 그의 정신을 우리 안으로",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "as it seems the conversion is more successful in the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12099",
+  "old": "융화했을 때 이 정도까지의 희열은 처음 느껴보았다.",
+  "new": "받아들였을 때 느낀 영광은",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "cases with less radiation damage. I have never known"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12100",
+  "old": "그의 정신을 우리와 하나로 합쳤을 때 느꼈던 그 영광이란.",
+  "new": "지금껏 맛본 적 없는 것이었다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "such glory as I felt when taking his mind into our own."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12101",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12104",
+  "old": "우리는 이들을 움직여 더 많은 사람들이 있는 곳을 찾고 사람들을",
+  "new": "우리가 더 많은 사람이 사는 곳을 찾아 받아들이는 동안, 이들이",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "unifying the wonderful diversity of life. We have trained"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12105",
+  "old": "납치해오도록 훈련시켰다. 또 요즘은 하나의 몸만으로 활동하기엔 ",
+  "new": "이곳에서 우리의 일을 계속하도록 훈련시켰다. 또 요즘은 ",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "them to continue our work here while we search out"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12106",
+  "old": "한계를 느끼고 있다. 계속하려면 지식이 쌓여있고 살아있는 것을",
+  "new": "움직이는 몸의 한계를 느끼기 시작했다.",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "more populated areas to take into ourselves. We are"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12107",
+  "old": "원활하게 공급할 수 있는, 영원히 머물 수 있는  거처를 찾아야 한다.",
+  "new": "더 많은 지식이 쌓여 있고 생체 물질을 꾸준히 공급받을 수 있는",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "beginning to feel the limitations of a body that is mobile."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12108",
+  "old": "우리는 더 많은 물자가 비축된 영구적인 거처를 찾아야만 한다.",
+  "new": "영구적인 거처를",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "We must find a permanent home, with a greater store of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12109",
+  "old": "지식, 그리고 지속적인 생체 질량 공급.",
+  "new": "찾아야만 한다.",
+  "kind": "오역",
+  "note": "\"사람들을 납치해오도록 훈련\" 오역, 중복 정리",
+  "en": "knowledge, and a steady supply of bio-mass."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12110",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락-종료**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12113",
+  "old": "도착했을 때, 전 세계에 평화와 통일을 가져올 때까지 세력을 키우고 ",
+  "new": "도착하면, 온 세상에 ",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "new unification center. When we have arrived we will"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12114",
+  "old": "잡아먹는 계획을 재개할 것이다.",
+  "new": "평화와 통합을 가져올 때까지",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "continue to grow and feed until we have brought peace"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "12115",
+  "old": "그리고 온 세상에 통합을.",
+  "new": "계속 성장하고 양분을 취할 것이다.",
+  "kind": "말투",
+  "note": "\"그리고 온 세상에 통합을.\" 조각 정리",
+  "en": "and unity to the entire world."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13003",
+  "old": "일어나는 진실을 알리기 위해 이 기록을 남긴다.",
+  "new": "실제로 일어난 일을 알리기 위해",
+  "kind": "오역",
+  "note": "\"마침내... 했을 때\" 깨진 줄 정리",
+  "en": "of us, and I'd like for people to know what really"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13004",
+  "old": "이곳에서 벌어진 일이다. 우리가 마침내... 했을 때 아수라장이 되었다.",
+  "new": "이 기록을 시작한다.",
+  "kind": "오역",
+  "note": "\"우리가 마침내... 했을 때\" 깨진 줄 정리",
+  "en": "happened here. All hell broke loose when we finally"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13012",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13020",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13029",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13036",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13047",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13056",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13062",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13075",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13084",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13090",
+  "old": "    세포가 분열하는 비율이 높음.",
+  "new": "**단락 끝**",
+  "kind": "오역",
+  "note": "단락 표시 자리에 엉뚱한 문장(세포 분열) 삽입",
+  "en": "**END-PAR**"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13018",
+  "old": "대신 그들이 받은 명령이 무엇인지 조사해서 밝혀내자고 했다.",
+  "new": "대신 과학자들을 심문해서",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "executing a scientist today, and demanded that we"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13019",
+  "old": "그들의 명령이 무엇이었는지 알아내기 위해 심문하라.",
+  "new": "그들이 받은 명령이 무엇이었는지 알아내자고 했다.",
+  "kind": "말투",
+  "note": "\"심문하라.\" 명령형 오역 정리",
+  "en": "interrogate them to find out what their orders were."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13024",
+  "old": "알려주었다. 그가 받은 명령은 정부가 내린 것이지만, 그건 내 알",
+  "new": "알려주었다. 그는 정부로부터 명령을 받았다고 했지만, 난 믿지",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역",
+  "en": "inhuman experiments. He said his orders came from the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13025",
+  "old": "바가 아니었다. 그는 공포에 질려 어떻게 명령을 따르게 됐는지,",
+  "new": "않았다. 그는 명령을 따랐을 뿐이라고, 자기도 군인이라고",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역",
+  "en": "Gov't., but I didn't buy it. He started screaming about"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13026",
+  "old": "어떻게 군인이 되었는지를 피력했고, 난 그런 그를 총으로 쏴버렸다.",
+  "new": "소리치기 시작했고, 난 그대로 그를 총으로 쏴버렸다.",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역",
+  "en": "how he was following orders, how he was a military man,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13027",
+  "old": "나 스스로에게 기지 내 폭동의 위기를 막기 위한 조치라고 말하며",
+  "new": "부하들 사이에서 전면적인 폭동이 일어나는 걸 막기 위해서였다고",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역",
+  "en": "and I just shot him. I tell myself it was to keep him from"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13028",
+  "old": "넘어가려 했지만, 그렇게 말하는 나조차도 이게 맞는지 잘 모르겠다.",
+  "new": "스스로에게 말하고 있지만, 정말 그런지는 잘 모르겠다.",
+  "kind": "오역",
+  "note": "\"정부 명령이라 했지만 난 믿지 않았다\"를 \"내 알 바 아니었다\"로 오역",
+  "en": "causing a full mutiny among the men, but I'm not so sure."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13031",
+  "old": "다시 문을 열어 대령과 이야기해보려 시도했으나, 그는 현실로 ",
+  "new": "다시 문 너머로 대령과 이야기해보려 했으나, 그는 현실 감각을 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복 정리",
+  "en": "I tried again to speak to the colonel through the door,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13032",
+  "old": "돌아올 생각을 아예 하지 않는 것 같았다. 내가 다른 사람들과",
+  "new": "완전히 잃어버린 것 같았다. 나는 몇몇 부하들과 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복 정리",
+  "en": "but he seems to have completely lost touch with reality."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13033",
+  "old": "함께 문을 부수고 들어갔을 때, 대령은 미안하다고 말하고",
+  "new": "함께 문을 부수고 들어갔지만, 대령이 자기 머리를 ",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복 정리",
+  "en": "I broke down the door with several of the men just in"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13034",
+  "old": "총으로 자신의 머리를 쏴버렸다.",
+  "new": "날려버리는 걸 지켜볼 수밖에 없었다.",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복 정리",
+  "en": "time to watch him blow his head off. Right before he"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13035",
+  "old": "방아쇠를 당기며 그는 미안하다고 말했다.",
+  "new": "방아쇠를 당기기 직전, 그는 미안하다고 말했다.",
+  "kind": "오역",
+  "note": "through the door를 \"문을 열어\"로 오역, 중복 정리",
+  "en": "pulled the trigger he said he was sorry."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13038",
+  "old": "책임자들을 죽이면서 내가 이들의 지도자가 된 것을 실감한다.",
+  "new": "그 먹물을 죽이면서 내가 이들의 지도자라는 게 확실해진 것 같다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "By killing the egghead, I seem to have confirmed my"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13039",
+  "old": "사람들은 별다른 의문 없이 나를 따른다. 심문은 언제나 심문자를",
+  "new": "사람들은 이제 아무 의문 없이 나를 따른다. 심문은 언제나",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "position as leader of the men. They follow me without"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13040",
+  "old": "처형하는 것으로 마무리되었다. 그나마 쉘맨이 가장 오래 살아남았",
+  "new": "처형으로 끝났다. 쉘맨이 가장 오래 버텼지만",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "question now. The interrogations invariably end up being"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13041",
+  "old": "으나 최후는 같았다. 그녀가 받은 명령을 아주 자세히 말해주어",
+  "new": "결과는 같았다. 명령에 대한 그녀의 주장은 지어냈다고 보기엔",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "executions. Shellman held out the longest, but the end"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13042",
+  "old": "일의 전말을 완전히 파악할 수 있었다. 이 일의 결말이 어떻게 될",
+  "new": "너무 구체적이었다. 이 모든 일이 어떻게 끝날지 생각하면",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "result was the same. Her arguments about her orders"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13043",
+  "old": "지 알게 되자, 뱃속이 뒤틀리는 느낌이 들었다. 과학자를 죽이면서,",
+  "new": "뱃속이 뒤틀리는 듯한 불길한 느낌이 든다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "were a bit to specific to be completely made up. I'm"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13044",
+  "old": "자기 자신에게 그럴듯한 이유를 만들어 거짓말하는 것도 그만두게",
+  "new": "이제는 과학자들을 처형하는 이유에 대해",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "getting a real bad feeling in my gut about how this is"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13045",
+  "old": "되었다.",
+  "new": "나 자신에게조차",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "all going to end up. I don't even lie to myself anymore"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13046",
+  "old": "내가 과학자들을 처형한 이유에 대해서.",
+  "new": "거짓말하지 않는다.",
+  "kind": "오역",
+  "note": "\"심문자를 처형\", \"명령을 자세히 말해 전말 파악\" 오역, 중복 정리",
+  "en": "about my reasons for executing the scientists."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13051",
+  "old": "궁금하다. 이해할 수 없는 상황이다. 지금 오고 있는 걸지도",
+  "new": "궁금하다. 도무지 이해가 안 된다. 뭐, 이제는 오겠지.",
+  "kind": "오역",
+  "note": "they'll come now 오역",
+  "en": "what was happening when we stopped responding to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13052",
+  "old": "모르지. 나는 일행들 모두에게 연방에서 독립할 거라",
+  "new": "나는 우리가 연방에서 탈퇴했다고",
+  "kind": "오역",
+  "note": "탈퇴 선언 대상 오역",
+  "en": "their transmissions. It doesn't make any sense."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13053",
+  "old": "선언했다. 놈들로 하여금 나는 제퍼슨 데이비스(",
+  "new": "선언했다. 사람들은 제퍼슨 데이비스(남북전쟁 당시",
+  "kind": "오역",
+  "note": "They remember Jefferson Davis 오역(\"놈들로 하여금\")",
+  "en": "Well, they'll come now. I declared ourselves seceded"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13054",
+  "old": "남북전쟁의 남부 대통령)가 생각났는데, 역사는 과연",
+  "new": "남부 연합 대통령)를 기억한다. 역사는 과연",
+  "kind": "오역",
+  "note": "They remember Jefferson Davis 오역",
+  "en": "from the union. They remember Jefferson Davis. What"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13060",
+  "old": "없다. 불길하다.",
+  "new": "없다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "Government's command and what happens? Nothing."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13061",
+  "old": "뭔가 안 좋은 일이 벌어지고 있다.",
+  "new": "뭔가 안 좋은 일이 닥쳐오고 있다.",
+  "kind": "말투",
+  "note": "블록 정리",
+  "en": "Something bad is coming down."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13065",
+  "old": "떨어지길. 그들이 원자폭탄을 발사해버렸다. 통신이 끊겼을 때, ",
+  "new": "떨어지길. 놈들이 결국 원자폭탄을 날렸다. 폰펠든에게서 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "all to hell. They finally let the A-Bombs fly. We were"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13066",
+  "old": "우린 폰펠든이 말한 상황에 처하게 되었다. 생각해 보니까",
+  "new": "진실을 캐내려던 와중에 외부와의 연락이 완전히 끊겼다. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "right in the middle of trying to pry the real story out"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13067",
+  "old": "연구 센터도 공격받았다는 느낌이 든다. 잘은 모르겠지만 ",
+  "new": "연구 센터가 큰 타격을 입었을 거란 느낌이 든다. 이유는 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "of von Felden when we completely lost contact. I have"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13068",
+  "old": "왠지 느낌이 그렇다. 우리가 공격 목표가 되지 않았다는 게 ",
+  "new": "모르겠다. 그냥 직감이다. 우리가 공격 목표가 되지 않았다는 게 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "a feeling the research center was hit hard. I don't know"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13069",
+  "old": "믿어지지 않는다. 중국이 이 기회를 노리고 있겠지. ",
+  "new": "믿어지지 않는다. 중국은 곧 그 실수를 만회하려 하겠지. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "why, just call it a gut feeling. It seems inconceivable"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13070",
+  "old": "다행히도 바로 그저께 우리 가족들을 시설로 들어오게 한 ",
+  "new": "다행히도 바로 그저께 외부에 있던 가족들을 ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "that we were not targeted. I'm sure China will make up"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13071",
+  "old": "상태다. 방사능 낙진이 이곳까지 덮칠지는 잘 모르겠다. ",
+  "new": "시설 안으로 옮겨 두었다. ",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "for that oversight real soon. Luckily, we had moved our"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13072",
+  "old": "그저께 외부에서 시설 안으로 들여보낸 가족들.",
+  "new": "낙진이 이 지역까지",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "families from outside into the facility the day before"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13073",
+  "old": "어제. 우리는 방사능 낙진이 이곳까지",
+  "new": "도달했는지는 아직",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "yesterday. We do not yet know if the fallout has"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13074",
+  "old": "도달했는지 아직 알 수 없다.",
+  "new": "알 수 없다.",
+  "kind": "오역",
+  "note": "\"폰펠든이 말한 상황에 처했다\" 오역, \"어제.\" 조각 등 중복 정리",
+  "en": "reached this area."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13079",
+  "old": "같다. 파워 아머를 입었기 때문에 방사능에 피폭될 위험은 없지만, ",
+  "new": "같다. 파워 아머를 입었기 때문에 방사능에 피폭될 위험은 없었지만, ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복 정리",
+  "en": "radiation has not spread this far. Since he was wearing"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13080",
+  "old": "만약 그가 방사능에 노출된다면 우린 그를 내보내야 한다. 여기엔 ",
+  "new": "만약 그가 방사능에 노출되었다면 ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복 정리",
+  "en": "his Power Armor, there was no threat to him from"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13081",
+  "old": "중독을 치료할 시설이 없다. ",
+  "new": "추방할 수밖에 없었을 것이다. ",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복 정리",
+  "en": "radiation, but if he had been exposed he would have had"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13082",
+  "old": "추방되어야 한다. 이곳엔 적절한 제염",
+  "new": "이곳엔 적절한 오염 제거",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복 정리",
+  "en": "to be exiled. We don't have adequate decontamination"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13083",
+  "old": "시설이 부족하다.",
+  "new": "시설이 없다.",
+  "kind": "말투",
+  "note": "가정법을 현재형으로 오역, 중복 정리",
+  "en": "facilities here."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13087",
+  "old": "나도 잘 모르겠다... 그래야 좀 편해질 것 같았다. 마지막 과학자를",
+  "new": "나도 잘 모르겠다... 아마 양심의 가책을 덜고 싶었던 거겠지. 마지막 과학자가",
+  "kind": "오역",
+  "note": "ease my conscience 의미 왜곡",
+  "en": "I don't know why... perhaps it was to ease my conscience."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13088",
+  "old": "죽일 때부터 난 진실과 마주했다고 믿게 된 것이다. ",
+  "new": "죽어갈 때가 되어서야 비로소 그들의 이야기를 믿기 시작했다. ",
+  "kind": "오역",
+  "note": "\"그들의 이야기를 믿기 시작했다\" 오역",
+  "en": "I finally started to believe their stories when the last"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13089",
+  "old": "세상에, 신이시여, 제가 어찌하면 좋겠습니까? ",
+  "new": "신이시여, 저는 대체 무엇이 되어버린 겁니까? ",
+  "kind": "오역",
+  "note": "what have I become 오역",
+  "en": "one was dying. My God, what have I become?"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13092",
+  "old": "오늘 우리는 이 버림받은 곳을 떠난다. 나는 이들이 로스트 힐에 ",
+  "new": "오늘 우리는 이 버림받은 곳을 떠난다. 나는 로스트 힐에 있는 ",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange 오역, 중복 정리",
+  "en": "We're leaving this godforsaken place today. I'm leading"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13093",
+  "old": "에 있는 옛 벙커로 이주하도록 이끈다. 이 기록은 이 장소가",
+  "new": "옛 정부 벙커로의 이주를 이끈다. 다음 핵 공격으로 이곳이",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange 오역, 중복 정리",
+  "en": "the exodus to the old government bunker at Lost Hills."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13094",
+  "old": "어떤 용도로든 다시 쓰일 때를 대비해 묻어놓는다. 누가",
+  "new": "무너질 때 함께 묻히도록 이 기록을 남겨둔다. 누가",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange 오역, 중복 정리",
+  "en": "I'm leaving this log behind to be buried when this place"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13095",
+  "old": "알겠는가? 언젠가 누군가가 이 기록을 찾아낼 지도.....",
+  "new": "알겠는가? 어쩌면 누군가가",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange 오역, 중복 정리",
+  "en": "goes in the next exchange. Who knows, maybe someone"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "13096",
+  "old": "언젠가는 그것을 찾게 될 것이다...",
+  "new": "언젠가 이 기록을 찾아낼지도...",
+  "kind": "오역",
+  "note": "\"에 에\" 오타, next exchange 오역, 중복 정리",
+  "en": "will find it someday..."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14008",
+  "old": "2075. 새로 개발되는 생물학 무기에 대항하기 위해,",
+  "new": "2075. 새로 개발되는 생물학 무기에 대항할 최선의 방법은,",
+  "kind": "오역",
+  "note": "\"DNA를 만든다\" 오역, 중복 줄 정리",
+  "en": "2075. It became clear that the best way to combat the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14009",
+  "old": "감염되지 않는 DNA를 만들어 더 이상 바이러스 감염에 ",
+  "new": "감염되지 않은 DNA를 변형시켜 더 이상 일반적인 ",
+  "kind": "오역",
+  "note": "\"DNA를 만든다\" 오역, 중복 줄 정리",
+  "en": "newly created biological weapons was to alter "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14010",
+  "old": "영향을 받지 않게 하는 방안이 확실시되고 있다. ",
+  "new": "바이러스 감염에 영향을 받지 않게 하는 것임이 ",
+  "kind": "오역",
+  "note": "\"DNA를 만든다\" 오역, 중복 줄 정리",
+  "en": "uninfected DNA so that it was no longer susceptible "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14011",
+  "old": "표준 바이러스 감염에 대해서도 마찬가지다.",
+  "new": "분명해졌다.",
+  "kind": "오역",
+  "note": "\"DNA를 만든다\" 오역, 중복 줄 정리",
+  "en": "to standard viral infection."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14013",
+  "old": "부작용이 일어났다. 실험 대상 동물둘은 비정상적인 크기와",
+  "new": "2076. 2076년 초, PVP에서 예기치 못한 부작용이 나타나기 시작했다.",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "2076. Unforeseen side effects began surfacing in early"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14014",
+  "old": "두뇌활동의 성장을 보였다. 미 정부는 이 발견해 주목하여, ",
+  "new": "실험 대상 동물들이 비정상적인 성장 속도와 함께 ",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "2076 with the PVP. Animal test subjects began showing"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14015",
+  "old": "국가보안에 관련된 조치로 현지 팀을 숨긴 후 프로젝트를 ",
+  "new": "두뇌 활동 증가를 보이기 시작한 것이다. 미 정부는 이 발견에 ",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "an abnormal growth rate accompanied by increased "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14016",
+  "old": "감독했으며, 프로젝트 이름은 FEV로 ",
+  "new": "주목하여, 국가 안보를 위해 프로젝트를 보호하고 ",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "brain activity. The U.S. government took notice of "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14017",
+  "old": "재정의되었다. ",
+  "new": "감독할 팀을 현장에 파견했다. ",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "these discoveries, and in the interests of national "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14018",
+  "old": "보안팀은 해당 프로젝트를 보호하고 감독하기 위해 현장으로 이동했으며,",
+  "new": "이 프로젝트는 이제",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "security, moved a team on-site to secure and oversee "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14019",
+  "old": "이 프로젝트는 이제 FEV(강제 진화 바이러스)",
+  "new": "FEV(강제 진화 바이러스)",
+  "kind": "누락",
+  "note": "연도 2076 누락, \"현지 팀을 숨긴 후\" 오역, 오타(동물둘), 중복 정리",
+  "en": "the project, which was now dubbed the FEV (Forced "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14022",
+  "old": "2077. FEV가 거의 완성되었다. 연구실 동물들에게 실험한 결과 ",
+  "new": "2077. FEV가 거의 완성되었다. 연구실 동물 실험의 성공률은 ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "2077. FEV nears completion. Test on lab animals are at "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14023",
+  "old": "전부 성공했다. 몸집과 근육 밀도가 약 60%까지 증가하고, ",
+  "new": "100%에 가깝다. 몸집과 근육 밀도가 약 60% 증가하고, ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "a near 100% success rate. Size and muscle density "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14024",
+  "old": "잠재적인 지능지수도 200%로 증가했다. 인간에게 미치는 영향은 ",
+  "new": "잠재적인 지능은 200% 증가한다. 인간에게 미치는 영향은 ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "increase approximately 60%, and the potential "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14025",
+  "old": "아직 모르나, 이론적으로는 긍정적인 결과가 나올 것이다. ",
+  "new": "아직 모르나, 이론적으로는 긍정적인 결과가 기대된다. ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "intelligence increase by 200%. Effects upon human "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14026",
+  "old": "실험을 계속 진행하기 원하는 군 수뇌부에서 캘리포니아 중부에",
+  "new": "실험을 계속 진행하길 원한 군은 캘리포니아 중부의",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "subjects remain unknown; although they are theoretically"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14027",
+  "old": "있는 마리포사 군사 기지에 거대한 시설을 설치했다.이 새로운 ",
+  "new": "마리포사 군사 기지에 대규모 시설을 세운다. ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "promising. The military, wishing to continue further "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14028",
+  "old": "군사 시설에서 군대 내 지원자에 한해 FEV 바이러스 실험을",
+  "new": "이 새로운 시설에서",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "testing, builds a large facility at the Mariposa "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14029",
+  "old": "계속하기로 했다. ",
+  "new": "군 출신 자원자들을 대상으로 ",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "military installation in central California. At this "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14030",
+  "old": "새로운 시설에서, 군 출신 자원자들을 대상으로",
+  "new": "FEV 바이러스 실험이",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "new facility, testing of the FEV virus continues on "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "14031",
+  "old": "FEV 바이러스 테스트가 계속되고 있다.",
+  "new": "계속되고 있다.",
+  "kind": "오역",
+  "note": "성공률 \"거의 100%\"를 \"전부 성공\", \"200% 증가\"를 \"200%로\"로 오역, 중복 정리",
+  "en": "volunteer subjects from the military."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15000",
+  "old": "T-51b 보병용 파워 아머는 민간용과 군사적 목적을 둘 다",
+  "new": "T-51b 보병용 파워 아머는 민간 소요와 군사 분쟁 모두에",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "The T-51b Powered Infantry Armor is designed with the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15001",
+  "old": "염두에 두고 만들어진 최첨단의 보호복입니다. 등 뒤에",
+  "new": "대비한 최신 수동 방어 기능을 갖추고 있습니다. 등 뒤에",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "latest passive defense features for both civilian and"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15002",
+  "old": "고정된 TX-28 마이크로 퓨전 팩은 60,000 와트의 전력을",
+  "new": "장착된 TX-28 마이크로 퓨전 팩은 60,000와트의 전력을",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "military disturbances. The back-mounted TX-28"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15003",
+  "old": "자체 생산하며, Hiflo 유압식 장치를 이용하여 아머가 떨어지거나",
+  "new": "생산하여 아머 프레임에 내장된 HiFlo 유압 시스템을",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "MicroFusion Pack generates 60,000 Watts to power the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15004",
+  "old": "이물질이 들어오지 않게 단단히 막아줍니다. 최첨단의 다중 합판",
+  "new": "구동합니다. 최신 다중 적층 복합 소재로",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "HiFlo hydraulic systems built into the frame of the suit."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15005",
+  "old": "섬유로 만들어진 T-51b 파워 아머는 무게는 가벼우면서도",
+  "new": "만들어진 T-51b의 외피는 가벼우면서도",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "Made of the latest poly-laminate composite, the T-51b"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15006",
+  "old": "2,500 J까지의 힘과 압력을 견딜 수 있습니다. 또한",
+  "new": "2,500J 이상의 운동 충격을 흡수할 수 있습니다. 또한",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "shell is lightweight and capable of absorbing over 2500"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15007",
+  "old": "10μ(미크론) 두께의 은 코팅이 레이저와 누출된 방사능을",
+  "new": "10μ(미크론) 두께의 은 융제 코팅이 레이저와 방사선을",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "Joules of kinetic impact. The 10 micron silver ablative"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "15008",
+  "old": "착용자와 아머 모두 아무런 손실없이 견뎌낼 수 있게",
+  "new": "반사하여 복합 소재 하층부가 손상되지 않도록",
+  "kind": "오역",
+  "note": "유압 시스템 구동을 \"이물질 차단\"으로, 반사를 \"견딤\"으로 오역",
+  "en": "coating can reflect laser and radiation emissions without"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17003",
+  "old": "여러분을 환영합니다. 부디 이 팜플랫을 읽으시고 볼트라는",
+  "new": "여러분을 환영합니다. 부디 이 팸플릿을 읽으시고 볼트라는",
+  "kind": "오타",
+  "note": "팜플랫 오타",
+  "en": "United States Vault Location Pamphlet. We hope you"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17009",
+  "old": "베이커스 필드에서",
+  "new": "광활한 대도시 베이커스 필드의 지하에는",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "Under the sprawling metropolis of Bakersfield, lies the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17010",
+  "old": "지하로 내려가면 볼트 12의 웅장한 문이 나타납니다. 볼트",
+  "new": "기술의 정수, 볼트 12가 자리하고 있습니다. 예비 볼트",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "technological magnificence of Vault 12. Built with every"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17011",
+  "old": "거주자들을 위한 생활 편의시설은 물론이고, 멋진 유니폼",
+  "new": "거주자를 위한 모든 편의시설을 염두에 두고 지어진 볼트 12는,",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "amenity in mind for the prospective Vault Dweller,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17012",
+  "old": "도 준비되어 있습니다. 지하 깊은 곳에 묻혀있기 때문에,",
+  "new": "철저한 대비 태세를 인정받아 '빳빳한 볼트 슈트' 상을",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "Vault 12 was given the \"Pressed Vault Suit\""
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17013",
+  "old": "볼트로 대피하신 분들은 지상의 어떤 재앙으로부터도",
+  "new": "수상했습니다. 지하 깊은 곳에 묻혀 있어, 볼트 거주자들은",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "award for attention to preparedness. Buried far"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17014",
+  "old": "완벽하게 보호를 받으실 수 있습니다. 특히 다른 볼트들과",
+  "new": "전례 없는 보호를 받게 될 것입니다. 다른 모든 볼트와",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "underground, the protection that Vault Dwellers will"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17015",
+  "old": "다르게, 볼트 12는 가장 최신의 모델을 사용한 수질 정화",
+  "new": "마찬가지로, 볼트 12에도 최신형 볼트 수질 정화",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "receive will be unprecedented. Much like all other"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17016",
+  "old": "시스템을 사용하고 있습니다. 베이커스 필드의 모든 하수구가",
+  "new": "시스템이 설치되어 있습니다. 베이커스 필드 하수구의",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "Vaults, Vault 12 has been fitted with the newest in"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17017",
+  "old": "쓰레기로 가득찼다 해도, 이 정화 시스템을 통해 매일",
+  "new": "오물마저도 정화할 수 있는 이 시스템은 매일",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "Vault Water Purification Systems. Able to take even"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17018",
+  "old": "15,000 갤런의 신선하고 깨끗한 물을 드실 수 있습니다.",
+  "new": "15,000갤런 이상의 깨끗하고",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "the waste located in the sewers of Bakersfield, this"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17019",
+  "old": "이 시스템은 매일 15,000갤런 이상의 깨끗하고",
+  "new": "상쾌한 식수를",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "system is able to deliver over 15000 gallons of pure,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17020",
+  "old": "상쾌한 식수를 공급할 수 있습니다.",
+  "new": "공급할 수 있습니다.",
+  "kind": "오역",
+  "note": "수상 내역을 \"유니폼 준비\"로, \"다른 볼트와 마찬가지로\"를 \"다르게\"로 반대 오역, 중복 정리",
+  "en": "refreshing drinking water every day."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17024",
+  "old": "볼트 12의 북동쪽에 위치한 이 볼트는 경치 좋은 산",
+  "new": "볼트 12의 북서쪽, 경치 좋은 산악 지대에 위치한 이 볼트는",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "Located in a scenic mountainous region northwest of"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17025",
+  "old": "아래에 숨어있습니다. 이 볼트는 거주자들은 물 오염에",
+  "new": "거주자들에게 깨끗한 물을 끝없이 공급합니다. 핵전쟁이",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "Vault 12, this Vault offers an endless supply of pure"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17026",
+  "old": "대한 걱정 없이 깨끗한 물을 마실 수 있습니다. 핵전쟁이",
+  "new": "일어나면 이 지역의 지하수가 쉽게 오염될 수 있다는 소문은",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "water to the inhabitants. The rumors that the water"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17027",
+  "old": "일어나면 지구상의 모든 물이 오염된다는 루머는 근거가",
+  "new": "수도전력국의 조사 결과 전혀 근거 없는 것으로",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "table in the area could easily be contaminated in the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17028",
+  "old": "없는 허황된 말이지요. 설령 지역의 물이 오염되거나",
+  "new": "밝혀졌습니다. 가능성은 희박하지만 만에 하나 이 지역의",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "event of a Nuclear War have been found by the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17029",
+  "old": "말라버리더라도, 볼트 13에는 정부가 제공하는 볼트 전용",
+  "new": "물이 오염되더라도, 볼트 13에는 정부가 승인한 볼트",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "Department of Water and Power to be completely"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17030",
+  "old": "수질 정화 시스템이 있습니다. 적어도 250,000 시간동안은",
+  "new": "수질 정화 시스템이 설치되어 있습니다. 이 시스템은",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "unfounded. In the event that the water in the area"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17031",
+  "old": "큰 손실 없이 물을 공급할 수 있으며, 볼트에 계시는 동안",
+  "new": "출력이 크게 떨어지지 않고 250,000시간 이상",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "were to become tainted, remote even though it may be,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17032",
+  "old": "아무것도 걱정할 필요가 없습니다.",
+  "new": "작동하도록 설계되었습니다.",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "Vault 13 has been fitted with the government approved"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17033",
+  "old": "볼트 정수 시스템. 출력 저하 없이 250,000시간 이상",
+  "new": "그러니 미래의 볼트 거주자 여러분은",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "Vault Water Purification System. Rated to work without"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17034",
+  "old": "작동하도록 설계되었으므로,",
+  "new": "아무것도",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "significant loss of output for over 250,000 hours,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17035",
+  "old": "미래의 볼트 거주자들은 걱정할 필요가 없습니다.",
+  "new": "걱정하실 필요가 없습니다.",
+  "kind": "오역",
+  "note": "northwest를 북동쪽으로 오역, 수도전력국 누락, 중복 정리",
+  "en": "prospective Vault Dwellers should  have nothing to fear."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17040",
+  "old": "끝났습니다. 이 볼트의 벽은 지하 3층까지 모두 강력한",
+  "new": "끝났습니다. 특히 이 볼트의 지하 3층 벽을 보강하는 데 많은",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "gone extremely smoothly. Much work was done to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17041",
+  "old": "지진이 와도 견딜 수 있고 컴퓨터마저 고장나지 않을 정도로",
+  "new": "공을 들였는데, 큰 지진이 일어나더라도 볼트의 관리 컴퓨터가",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "reinforce the walls of the third level of this Vault, to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17042",
+  "old": "튼튼하기 때문에 그 어떤 경우에도 볼트 거주자들을 안심시켜",
+  "new": "계속 작동할 것이라는 사실에 미래의 볼트 거주자들이",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "make all the future Vault Dwellers more secure in the"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17043",
+  "old": "드릴 겁니다. 최근 지어진 볼트를 살펴보는 자리에서, 많은",
+  "new": "더욱 안심하실 수 있도록 하기 위함입니다.",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "knowledge that in the event of even a major earthquake,"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17044",
+  "old": "분들이 향상된 볼트 15의 모습에 깊은 인상을 받고 돌아가셨습니다.",
+  "new": "최근 새로 완공된 볼트 견학을 통해,",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "the regulatory computers of the Vault would continue"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17045",
+  "old": "작동합니다. 최근 완공된 볼트 견학을 통해,",
+  "new": "많은 예비 거주자들이 이미 인상적이었던 이 볼트가",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "to function. Recent tours of the newly constructed"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17046",
+  "old": "많은 예비 거주자들이 이미 인상적이었던 볼트가",
+  "new": "더욱 개선된 모습에",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "Vault, have had many a potential Vault Dweller walking"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "17047",
+  "old": "더욱 개선된 모습에 경외감을 느끼며",
+  "new": "새삼 경외감을 느끼며",
+  "kind": "오역",
+  "note": "3층 벽 보강을 \"3층까지 모든 벽\"으로 오역, 중복 정리",
+  "en": "away with a newfound awe of the improvements done to"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18002",
+  "old": "메시지 송신: 레귤레이터 정찰대 지금 기지로 향하는 중.",
+  "new": "메시지 송신: 레귤레이터 정찰대가 레귤레이터 기지에 알린다.",
+  "kind": "오역",
+  "note": "\"기지로 향하는 중\" 오역",
+  "en": "Message sent: Regulator patrol to Regulator base come"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18003",
+  "old": "응답 바란다. 이상.",
+  "new": "수신되는가? 이상.",
+  "kind": "오역",
+  "note": "Do you copy 반영",
+  "en": "in. Do you copy? Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18005",
+  "old": "메시지 수신: 여기는 기지. 케일럽 대장이다. 보고 내용 있는가? 이상.",
+  "new": "메시지 수신: 여기는 레귤레이터 기지, 수석 레귤레이터",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "Message received: This is Regulator base, Principle"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18006",
+  "old": "레귤레이터 케일럽 응답한다. 보고하라. 오버.",
+  "new": "케일럽이다. 보고하라. 이상.",
+  "kind": "말투",
+  "note": "중복 줄 정리, 오버/이상 통일",
+  "en": "Regulator Caleb responding. Report? Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18008",
+  "old": "메시지 송신: 그렇습니다, 대장님. 병장 카보타 보고드립니다.",
+  "new": "메시지 송신: 예, 대장님! 2등 레귤레이터 카보타 보고드립니다.",
+  "kind": "오역",
+  "note": "Regulator Second Class를 병장으로 표기",
+  "en": "Message sent: Sir, yes sir! Regulator Second Class"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18009",
+  "old": "또 기지에 침입하려는 짐머만의 아들을 생포했습니다.",
+  "new": "짐머만의 아들이 또 기지 경계에 침입하려는 것을",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "Cravotta reporting. We've apprehended the Zimmerman"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18010",
+  "old": "명령을 내려주십시오. 이상.",
+  "new": "붙잡았습니다.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "boy trying to infiltrate our perimeter again, sir."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18011",
+  "old": "명령은? 오버.",
+  "new": "명령을 내려주십시오. 이상.",
+  "kind": "말투",
+  "note": "중복 줄 정리",
+  "en": "Orders? Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18014",
+  "old": "것이다. 그를 제거하고 블레이드가 저지른 것처럼 꾸며라.",
+  "new": "것이다. 그놈을 제거하고 블레이드가 저지른 것처럼",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "that's going to happen. Eliminate him and make it look"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18015",
+  "old": "알겠나? 이상.",
+  "new": "꾸며라.",
+  "kind": "말투",
+  "note": "중복 정리",
+  "en": "like the Blades did it."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18016",
+  "old": "알겠나? 오버.",
+  "new": "알겠나? 이상.",
+  "kind": "말투",
+  "note": "오버/이상 통일",
+  "en": "Understand? Over."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18021",
+  "old": "메시지 수신: 그렇네, 제군. 최대한 잔인하게 죽였으면 좋겠네. ",
+  "new": "메시지 수신: 그렇다, 레귤레이터. 그리고 최대한 처참하게 해라. ",
+  "kind": "말투",
+  "note": "케일럽이 갑자기 하게체(그렇네, 제군)로 바뀜, 중복 정리",
+  "en": "Message received: : That's affirmative, Regulator."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18022",
+  "old": "찔러서 경비초소 입구 쪽에 놓도록. 오, 그의 혀도 잘라놓도록 해.",
+  "new": "정문 앞 경비 초소에 꿰어 걸어 둬. 오, 혀도 잘라 놔라.",
+  "kind": "말투",
+  "note": "케일럽이 갑자기 하게체(그렇네, 제군)로 바뀜, 중복 정리",
+  "en": "And I want it messy. Impale him on the guard posts"
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18023",
+  "old": "우리가 그를 '구해야 하는' 상황이 와도 말을 함부로 지껄이지 못하도록",
+  "new": "우리가 그 한심한 놈을 '구하려고 애쓰는' 동안",
+  "kind": "말투",
+  "note": "케일럽이 갑자기 하게체(그렇네, 제군)로 바뀜, 중복 정리",
+  "en": "out front- oh, and cut out his tongue so he "
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18024",
+  "old": "말이야. 알겠나? 이상.",
+  "new": "아무 말도 못 하도록 말이야.",
+  "kind": "말투",
+  "note": "케일럽이 갑자기 하게체(그렇네, 제군)로 바뀜, 중복 정리",
+  "en": "can't talk while we 'attempt' to save his sorry ass."
+ },
+ {
+  "file": "game/pipboy.msg",
+  "id": "18025",
+  "old": "오버?",
+  "new": "이상?",
+  "kind": "말투",
+  "note": "케일럽이 갑자기 하게체(그렇네, 제군)로 바뀜, 중복 정리",
+  "en": "Over?"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "200",
+  "old": "나가떨어졌습니다.",
+  "new": "의식을 잃었습니다.",
+  "kind": "오역",
+  "note": "knocked out(기절)과 knocked down(넘어짐)이 뒤바뀜",
+  "en": "knocked out"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "201",
+  "old": "의식불명입니다.",
+  "new": "넘어졌습니다.",
+  "kind": "오역",
+  "note": "knocked down을 \"의식불명\"으로 오역(knocked out과 뒤바뀜)",
+  "en": "knocked down"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "210",
+  "old": "발사",
+  "new": "불이 붙었습니다.",
+  "kind": "오역",
+  "note": "on fire를 \"발사\"로 오역",
+  "en": "on fire"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "216",
+  "old": "공격합니다.",
+  "new": "자신을 맞혔습니다.",
+  "kind": "오역",
+  "note": "hit yourself/himself/herself를 \"공격합니다\"로 오역",
+  "en": "hit yourself"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "218",
+  "old": "잘못 쐈습니다.",
+  "new": "불발탄을 쐈습니다.",
+  "kind": "오역",
+  "note": "dud shot(불발)을 \"잘못 쐈다\"로 오역",
+  "en": "fired a dud shot"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "222",
+  "old": "조각이 되었습니다.",
+  "new": "파편 세례를 받았습니다.",
+  "kind": "오역",
+  "note": "peppered with fragments를 \"조각이 되었다\"로 오역",
+  "en": "peppered with fragments"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "300",
+  "old": "나가떨어졌습니다.",
+  "new": "의식을 잃었습니다.",
+  "kind": "오역",
+  "note": "knocked out(기절)과 knocked down(넘어짐)이 뒤바뀜",
+  "en": "knocked out"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "301",
+  "old": "의식불명입니다.",
+  "new": "넘어졌습니다.",
+  "kind": "오역",
+  "note": "knocked down을 \"의식불명\"으로 오역(knocked out과 뒤바뀜)",
+  "en": "knocked down"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "310",
+  "old": "발사",
+  "new": "불이 붙었습니다.",
+  "kind": "오역",
+  "note": "on fire를 \"발사\"로 오역",
+  "en": "on fire"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "316",
+  "old": "공격합니다.",
+  "new": "자신을 맞혔습니다.",
+  "kind": "오역",
+  "note": "hit yourself/himself/herself를 \"공격합니다\"로 오역",
+  "en": "hit himself"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "318",
+  "old": "잘못 쐈습니다.",
+  "new": "불발탄을 쐈습니다.",
+  "kind": "오역",
+  "note": "dud shot(불발)을 \"잘못 쐈다\"로 오역",
+  "en": "fired a dud shot"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "322",
+  "old": "조각이 되었습니다.",
+  "new": "파편 세례를 받았습니다.",
+  "kind": "오역",
+  "note": "peppered with fragments를 \"조각이 되었다\"로 오역",
+  "en": "peppered with fragments"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "400",
+  "old": "나가떨어졌습니다.",
+  "new": "의식을 잃었습니다.",
+  "kind": "오역",
+  "note": "knocked out(기절)과 knocked down(넘어짐)이 뒤바뀜",
+  "en": "knocked out"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "401",
+  "old": "의식불명입니다.",
+  "new": "넘어졌습니다.",
+  "kind": "오역",
+  "note": "knocked down을 \"의식불명\"으로 오역(knocked out과 뒤바뀜)",
+  "en": "knocked down"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "410",
+  "old": "발사",
+  "new": "불이 붙었습니다.",
+  "kind": "오역",
+  "note": "on fire를 \"발사\"로 오역",
+  "en": "on fire"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "416",
+  "old": "공격합니다.",
+  "new": "자신을 맞혔습니다.",
+  "kind": "오역",
+  "note": "hit yourself/himself/herself를 \"공격합니다\"로 오역",
+  "en": "hit herself"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "418",
+  "old": "잘못 쐈습니다.",
+  "new": "불발탄을 쐈습니다.",
+  "kind": "오역",
+  "note": "dud shot(불발)을 \"잘못 쐈다\"로 오역",
+  "en": "fired a dud shot"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "422",
+  "old": "조각이 되었습니다.",
+  "new": "파편 세례를 받았습니다.",
+  "kind": "오역",
+  "note": "peppered with fragments를 \"조각이 되었다\"로 오역",
+  "en": "peppered with fragments"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "415",
+  "old": "그는 다음턴을 놓쳤습니다.",
+  "new": "그녀는 다음 턴을 놓쳤습니다.",
+  "kind": "오역",
+  "note": "her를 \"그는\"으로 표기",
+  "en": "lost her next turn"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "514",
+  "old": "%s(은)는 제대로 빗맞혔습니다.",
+  "new": "%s(은)는 치명적인 실수를 했습니다.",
+  "kind": "직역",
+  "note": "\"제대로 빗맞혔습니다\" 어색, critical miss",
+  "en": "%s critically missed"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "520",
+  "old": "%s(은)는 체력 치명타를 맞고 %d의 피해를 입었습니다.",
+  "new": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+  "kind": "직역",
+  "note": "\"체력 치명타\" 어색",
+  "en": "%s were critically hit for %d hit points"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "533",
+  "old": "%s(은)는 실수를 하고 1의 피해를 입었습니다.",
+  "new": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+  "kind": "누락",
+  "note": "critically 누락",
+  "en": "%s critically missed and took 1 hit point"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "614",
+  "old": "%s(은)는 제대로 빗맞혔습니다.",
+  "new": "%s(은)는 치명적인 실수를 했습니다.",
+  "kind": "직역",
+  "note": "\"제대로 빗맞혔습니다\" 어색, critical miss",
+  "en": "%s critically missed"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "620",
+  "old": "%s(은)는 체력 치명타를 맞고 %d의 피해를 입었습니다.",
+  "new": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+  "kind": "직역",
+  "note": "\"체력 치명타\" 어색",
+  "en": "%s was critically hit for %d hit points"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "633",
+  "old": "%s(은)는 실수를 하고 1의 피해를 입었습니다.",
+  "new": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+  "kind": "누락",
+  "note": "critically 누락",
+  "en": "%s critically missed and took 1 hit point"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "714",
+  "old": "%s(은)는 제대로 빗맞혔습니다.",
+  "new": "%s(은)는 치명적인 실수를 했습니다.",
+  "kind": "직역",
+  "note": "\"제대로 빗맞혔습니다\" 어색, critical miss",
+  "en": "%s critically missed"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "720",
+  "old": "%s(은)는 체력 치명타를 맞고 %d의 피해를 입었습니다.",
+  "new": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+  "kind": "직역",
+  "note": "\"체력 치명타\" 어색",
+  "en": "%s was critically hit for %d hit points"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "733",
+  "old": "%s(은)는 실수를 하고 1의 피해를 입었습니다.",
+  "new": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+  "kind": "누락",
+  "note": "critically 누락",
+  "en": "%s critically missed and took 1 hit point"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5000",
+  "old": "정말 아픕니다.",
+  "new": " 정말 아픕니다.",
+  "kind": "오타",
+  "note": "앞 공백 누락(앞 문장과 붙음)",
+  "en": " and really hurts"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5100",
+  "old": "정말 아픕니다.",
+  "new": " 정말 아픕니다.",
+  "kind": "오타",
+  "note": "앞 공백 누락(앞 문장과 붙음)",
+  "en": " and really hurts"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5005",
+  "old": ". 머리로 가해진 충격은 그를 넘어뜨렸습니다.",
+  "new": ". 머리에 가해진 강한 충격에 그는 기절했습니다.",
+  "kind": "오역",
+  "note": "knocks out(기절)을 \"넘어뜨림\"으로 오역",
+  "en": ". The strong blow to the head knocks him out"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5105",
+  "old": ". 머리로 가해진 충격은 그녀를 넘어뜨렸습니다.",
+  "new": ". 머리에 가해진 강한 충격에 그녀는 기절했습니다.",
+  "kind": "오역",
+  "note": "knocks out(기절)을 \"넘어뜨림\"으로 오역",
+  "en": ". The strong blow to the head knocks her out"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5008",
+  "old": ", 이 는 팔꿈치에 엄청난 고통을 가져왔습니다.",
+  "new": ", 이는 팔꿈치에 엄청난 고통을 가져왔습니다.",
+  "kind": "오타",
+  "note": "\"이 는\" 띄어쓰기 오류",
+  "en": ", causing severe tennis elbow"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5108",
+  "old": ", 이 는 팔꿈치에 엄청난 고통을 가져왔습니다.",
+  "new": ", 이는 팔꿈치에 엄청난 고통을 가져왔습니다.",
+  "kind": "오타",
+  "note": "\"이 는\" 띄어쓰기 오류",
+  "en": ", causing severe tennis elbow"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5017",
+  "old": " 갑옷을 뚫고 폭발합니다",
+  "new": " 갑옷을 뚫고 들어갑니다",
+  "kind": "오역",
+  "note": "blowing through(관통)를 \"폭발\"로 오역",
+  "en": " blowing through the armor"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5020",
+  "old": " 공중을 때리고, 그는 넘어졌습니다.",
+  "new": " 숨이 턱 막힌 그는 바닥에 쓰러져 싸울 수 없게 되었습니다.",
+  "kind": "오역",
+  "note": "knocking the air out(숨이 막힘)을 \"공중을 때리고\"로 오역",
+  "en": " knocking the air out, he slumps to the ground out of the fight"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5120",
+  "old": "  공중을 때리고, 그녀는 넘어졌습니다.",
+  "new": "  숨이 턱 막힌 그녀는 바닥에 쓰러졌습니다.",
+  "kind": "오역",
+  "note": "knocking the air out을 \"공중을 때리고\"로 오역",
+  "en": " knocking the air out, she slumps to the ground"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5021",
+  "old": ". 불행하게도, 우리는 그녀의 내장들을 볼 수 있습니다.",
+  "new": ". 불행하게도, 이제 그의 척추가 앞에서도 훤히 보입니다.",
+  "kind": "오역",
+  "note": "his spine을 \"그녀의 내장\"으로 오역",
+  "en": ". Unfortunately, his spine is now clearly visible from the front"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5023",
+  "old": ", 그 는 볼링리그의 핀처럼 땅으로 쓰러졌습니다.",
+  "new": ", 그는 리그 경기의 볼링 핀처럼 땅으로 쓰러졌습니다.",
+  "kind": "오타",
+  "note": "\"그 는\" 띄어쓰기",
+  "en": ", knocking him to the ground like a bowling pin in a league game"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5026",
+  "old": ". 다리를 제거하는 고통은 그의 모험을 때려치게 만듭니다.",
+  "new": ". 다리가 떨어져 나가는 극심한 고통에 그는 싸움을 포기합니다.",
+  "kind": "직역",
+  "note": "\"다리를 제거하는 고통은 모험을 때려치게\" 비문",
+  "en": ". The intense pain of having a leg removed causes him to quit"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5031",
+  "old": ". 그에게 눈을 잃은 것은 너무나 큰 충격이여서, 그는 땅에 주저앉고 맙니다.",
+  "new": ". 그에게 눈을 잃은 것은 너무나 큰 충격이어서, 그는 땅에 주저앉고 맙니다.",
+  "kind": "오타",
+  "note": "충격이여서 → 충격이어서",
+  "en": ". The loss of an eye is too much for him, and he falls to the ground"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5037",
+  "old": ". 그는 죽어가며 \"어머니\" 를 중얼거렸습니다",
+  "new": ". 그는 눈을 까뒤집으며 \"어머니\"를 중얼거렸습니다",
+  "kind": "오역",
+  "note": "eyes roll into back of head를 \"죽어가며\"로 바꿈",
+  "en": ". He mumbles \"Mother\", as his eyes roll into the back of his head"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5112",
+  "old": ", 왼팔은 지금 겨우 어깨에 붙어있습니다.",
+  "new": ". 왼팔은 이제 겨우 어깨에 붙어 있습니다.",
+  "kind": "오타",
+  "note": "원문은 마침표로 시작(쉼표로 잘못 시작)",
+  "en": ". The left arm is barely attached to her shoulder"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5115",
+  "old": ". 그 충격에 의해 그녀의 팔은 햄버거 고기처럼 변해 버렸습니다.",
+  "new": ". 그 충격에 그녀의 오른팔은 햄버거 고기처럼 변해 버렸습니다.",
+  "kind": "누락",
+  "note": "right arm의 \"오른\" 누락",
+  "en": ". Her right arm is turned into hamburger by the blow"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5123",
+  "old": ", 마치 못생긴 남자와 선을 본 것처럼 주저 않고 맙니다",
+  "new": ", 마치 못생긴 남자와 선을 본 것처럼 주저앉고 맙니다",
+  "kind": "오타",
+  "note": "\"주저 않고\" 오타",
+  "en": ", knocking her over like a bad blind date"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5128",
+  "old": " 눈이 멀게합니다",
+  "new": " 눈이 멀게 합니다. 그녀는 얼굴을 찡그립니다",
+  "kind": "누락",
+  "note": "She grimaces 누락",
+  "en": " causing blindness. She grimaces"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5130",
+  "old": ". 엄청난 충격은 그의 눈을 안보이게 했습니다",
+  "new": ". 그 상처로 그녀는 심각하게 실명했습니다. 가벼운 실명이 따로 있는 것도 아니지만요",
+  "kind": "오역",
+  "note": "대상 \"그의\"(여성용 문장), 원문 농담 누락",
+  "en": ". The wound causes severe blindness, as if there is any other kind"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5131",
+  "old": ". 그녀는 눈을 어지럽히는 공격에 실신했습니다.",
+  "new": ". 그녀는 눈을 멀게 한 공격에 실신했습니다.",
+  "kind": "오역",
+  "note": "blinding attack을 \"눈을 어지럽히는\"으로 오역",
+  "en": ". She faints from the blinding attack"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5135",
+  "old": ". 그녀는 임신을 했었지만, 이젠 다 끝장이 나고 말았습니다",
+  "new": ". 축 늘어진 채 쓰러진 그녀가 앞으로 아이를 낳을 수 있을지 걱정입니다",
+  "kind": "오역",
+  "note": "\"임신했었지만 끝장\" 의미 오역",
+  "en": ". Her childbearing days are in trouble as she collapses in a limp heap"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5218",
+  "old": ". 꼬마가 넘어져서 울기 시작합니다",
+  "new": ". 꼬마가 위를 올려다보며 울기 시작합니다",
+  "kind": "오역",
+  "note": "looks up을 \"넘어져서\"로 오역",
+  "en": ". The young child looks up and starts to cry"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5222",
+  "old": ", 터지는 포도처럼 눈이 뜨이고, 꼬마는 어리둥절해 합니다.",
+  "new": ", 눈이 포도알처럼 터져 버리고, 꼬마는 어리둥절해 합니다.",
+  "kind": "오역",
+  "note": "opens an eye(눈이 터짐)를 \"눈이 뜨이고\"로 오역",
+  "en": ", which opens an eye like an exploding grape. The child looks bewildered"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5310",
+  "old": ", 그리고 뮤턴트는 버틀거리다가 나무가 쓰러지듯 맥없이 쓰러졌습니다",
+  "new": ", 그리고 뮤턴트는 비틀거리다가 나무가 쓰러지듯 맥없이 쓰러졌습니다",
+  "kind": "오타",
+  "note": "버틀거리다가 오타",
+  "en": ", causing the giant to stumble for a moment and then collapse like a felled tree"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5313",
+  "old": ". 뮤턴트는 흔들리다가 넘어질 뻔 합니다, 그의 다리는 겨우 그를 지탱하고 있습니다.",
+  "new": ". 뮤턴트는 비틀거리다 넘어집니다. 다리가 그를 거의 지탱하지 못합니다.",
+  "kind": "오역",
+  "note": "falls(넘어짐)를 \"넘어질 뻔\"으로 오역",
+  "en": ". The mutant stumbles and falls, his leg barely able to support him"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5314",
+  "old": ", 중요한 부분을 공격 받고, 뮤턴트는 땅으로 꼬꾸라집니다",
+  "new": ", 중요한 부분을 강타당한 뮤턴트는 부러진 다리 때문에 땅으로 고꾸라집니다",
+  "kind": "누락",
+  "note": "broken leg 누락",
+  "en": ", striking a vital location. The mutant crumples under a broken leg"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5321",
+  "old": ". 뮤턴트위 눈이 잠깐 반짝이더니, 그 빛은 영원히 사라졌습니다.",
+  "new": ". 뮤턴트의 눈이 잠깐 반짝이더니, 그 빛은 영원히 사라졌습니다.",
+  "kind": "오타",
+  "note": "뮤턴트위 오타",
+  "en": ". The eyes of the mutant glow for a moment, and then the light fades - permanent"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5401",
+  "old": ". 이 충격은 구울을 뒤덮었습니다.",
+  "new": ". 이 일격으로 구울은 무덤에 들어갑니다.",
+  "kind": "오역",
+  "note": "buries(무덤에 묻음)를 \"뒤덮었다\"로 오역",
+  "en": ". This blow buries this ghoul"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5402",
+  "old": ". 기절한 구울의 손이 날아갑니다.",
+  "new": ". 충격을 받은 구울의 손이 저절로 펴집니다.",
+  "kind": "오역",
+  "note": "hand flies open(손이 펴짐)을 \"손이 날아갑니다\"로 오역",
+  "en": ". The stunned ghoul's hand flies open"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5404",
+  "old": ", 몰래 그의 갑옷을 은밀히 뚫고 들어와 팔을 뱁니다.",
+  "new": ", 그의 갑옷 틈으로 파고들어 팔을 잘라냅니다.",
+  "kind": "오타",
+  "note": "\"몰래...은밀히\" 중복, 뱁니다 오타",
+  "en": ", sneaking through his armor and lopping the arm off"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5502",
+  "old": ". 브라민는 큰소리로 웁니다.",
+  "new": ". 브라민은 깜짝 놀라 큰소리로 웁니다.",
+  "kind": "오타",
+  "note": "\"브라민는\" 조사 오류, startled 누락",
+  "en": ". The mutant cow gives a loud, startled cry"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5505",
+  "old": ", 브라민의 두꺼운 등을 뚫어버립니다.",
+  "new": ", 거대한 짐승의 두꺼운 가죽을 손쉽게 뚫어버립니다.",
+  "kind": "오역",
+  "note": "hide(가죽)를 \"등\"으로 오역",
+  "en": ", easily penetrating the thick hide of the giant beast"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5506",
+  "old": ", 브라민의 양쪽 심장을 일직선으로 뚧니다.",
+  "new": ", 브라민의 양쪽 심장을 일직선으로 꿰뚫습니다.",
+  "kind": "오타",
+  "note": "뚧니다 오타",
+  "en": ", penetrating straight through both hearts of the mutant cow"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5601",
+  "old": ", 등딱지에서 머리를 분해시킵니다.",
+  "new": ", 등딱지에서 머리를 떼어 냅니다.",
+  "kind": "직역",
+  "note": "\"분해시킵니다\" 어색",
+  "en": ", separating the head from the carapace"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5611",
+  "old": ", 거의 뇌까지 꿰둟렸습니다. 곤충은 이렇게 박살내는 것 입니다.",
+  "new": ", 거의 뇌까지 꿰뚫렸습니다. 곤충은 이렇게 박살내는 것 입니다.",
+  "kind": "오타",
+  "note": "꿰둟렸습니다 오타",
+  "en": ", penetrating almost to the brain. Talk about squashing a bug"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5702",
+  "old": ", 그리고 왼발은 작은 평판처럼 보입니다.",
+  "new": ", 그리고 왼발은 조금 납작해 보입니다.",
+  "kind": "오역",
+  "note": "looks a little flat을 \"작은 평판처럼\"으로 오역",
+  "en": ", and the left paw now looks a little flat"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5708",
+  "old": ", 쥐를 땅바닥에 눕혀버립니다.",
+  "new": ", 쥐를 바닥에 흩뿌려 버립니다.",
+  "kind": "오역",
+  "note": "splattering을 \"눕혀버립니다\"로 오역",
+  "en": ", splattering the rat across the floor"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5802",
+  "old": ", 생물체의 존재에 심각한 장애물을 만듦니다.",
+  "new": ", 생물체의 존재에 심각한 장애물을 만듭니다.",
+  "kind": "오타",
+  "note": "만듦니다 오타",
+  "en": ", with serious consequences to the creatures continued existance"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5803",
+  "old": ", 사악한 생물체가 기절시킵니다.",
+  "new": ", 사악한 생물체를 기절시킵니다.",
+  "kind": "오타",
+  "note": "조사 오류(생물체가)",
+  "en": ", stunning the foul creature"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5805",
+  "old": ". 충격은 플로터를 덜덜 떨게 만듭니다.",
+  "new": ". 충격에 플로터가 진홍색 피를 뿜으며 격렬하게 몸을 떱니다.",
+  "kind": "누락",
+  "note": "in a spray of crimson 누락",
+  "en": ". The blow causes the floater to shudder violently in a spray of crimson"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5902",
+  "old": ", 신경쇠약으로 만들었습니다.",
+  "new": ", 대규모 신경계 기능 장애를 일으켰습니다.",
+  "kind": "오역",
+  "note": "neurological failure를 \"신경쇠약\"으로 오역",
+  "en": ", causing a massive neurological failure"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5904",
+  "old": ", 팔을 못 쓰게 됬습니다.",
+  "new": ", 팔을 못 쓰게 됐습니다.",
+  "kind": "오타",
+  "note": "됬습니다 오타",
+  "en": ", crippling the arm"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5909",
+  "old": ", 공격은 켄타우로스를 놀래키는데 충분했고. 갑자기 넘어지게 만들었습니다.",
+  "new": ", 켄타우로스는 깜짝 놀랐습니다. 잠시 앞을 못 보고 비틀거립니다.",
+  "kind": "오역",
+  "note": "blindly stumbles를 \"넘어지게\"로 오역, 문장부호 오류",
+  "en": ", surprising the centaur. It blindly stumbles for a moment"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5910",
+  "old": ", 공격은 켄타우로스를 놀래키는데 충분했고. 엉덩방아를 찧었습니다.",
+  "new": ", 켄타우로스는 깜짝 놀랐습니다. 그대로 털썩 무너져 내립니다.",
+  "kind": "직역",
+  "note": "\"충분했고.\" 문장부호 오류",
+  "en": ", surprising the centaur. It collapses in a heap"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "5911",
+  "old": ", 공격은 켄타우로스를 놀래키는데 충분했고. 녹아버렸습니다.",
+  "new": ", 켄타우로스는 깜짝 놀랐습니다. 끈적한 덩어리가 되어 무너져 내립니다.",
+  "kind": "직역",
+  "note": "\"충분했고.\" 문장부호 오류",
+  "en": ", surprising the centaur. It collapses in a pile of goo"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6003",
+  "old": ", 약점이 명중해 다량의 부작동을 야기 시켰습니다.",
+  "new": ", 약점이 명중해 대규모 오작동을 일으켰습니다.",
+  "kind": "직역",
+  "note": "\"다량의 부작동을 야기 시켰습니다\" 비문",
+  "en": ", hitting a critical component and causing a massive malfunction"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6005",
+  "old": ". 로봇이 보정에 저항합니다.",
+  "new": ". 로봇이 보정하려고 안간힘을 씁니다.",
+  "kind": "오역",
+  "note": "strains to compensate를 \"보정에 저항\"으로 오역",
+  "en": ". The robot strains to compensate"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6204",
+  "old": ", 사마귀는 상처를 핥습니다. 사마귀는 수족을 겨우 매달고 있습니다.",
+  "new": ", 사마귀는 상처를 핥습니다. 수족을 이상한 자세로 들고 있습니다.",
+  "kind": "오역",
+  "note": "holds the limb oddly를 \"겨우 매달고 있다\"로 오역",
+  "en": ", causing the Manti to lick it's wounds. It holds the limb oddly"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6301",
+  "old": ", 그 발톱들 사이로 충격이 가해지자, 데스클로는 그르릉거리면 떱니다.",
+  "new": ", 그 발톱들 사이로 충격이 가해지자, 데스클로는 그르렁거리며 몸을 떱니다.",
+  "kind": "오타",
+  "note": "\"그르릉거리면 떱니다\" 오타",
+  "en": ", slipping past the huge claws to strike the monster. The Deathclaw shakes and g"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6503",
+  "old": ", 갑옷을 뚫고. 충격은 당신을 쓰러지게 만듭니다.",
+  "new": ", 갑옷을 뚫고 들어옵니다. 충격에 당신은 쓰러집니다.",
+  "kind": "직역",
+  "note": "\"뚫고.\" 비문",
+  "en": ", bypassing your armor. The blow knocks you off your feet"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6505",
+  "old": ". 당신은 당신의 머리가 떨어지는 동안 당신의 몸을 보게 되었습니다.",
+  "new": ". 머리가 공중으로 날아가는 동안 당신은 자기 몸을 멋지게 감상하게 됩니다.",
+  "kind": "오역",
+  "note": "sails through the air(날아감)를 \"떨어지는\"으로",
+  "en": ". You get a nice view of your body as your head sails through the air"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6513",
+  "old": ", 당신의 내부 장기가 박살나자, 당신이 할 수 있는 일은 피를 쏟아내는 것 뿐이였습니다.",
+  "new": ", 당신의 내부 장기가 박살나자, 당신이 할 수 있는 일은 피를 쏟아내는 것 뿐이었습니다.",
+  "kind": "오타",
+  "note": "뿐이였습니다 오타",
+  "en": ", crushing your internal organs. All you can do is gurgle blood"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6516",
+  "old": ", 충격은 당신을 쓰러뜨리고, 무릎에 심각한 상처를 입힙니다.",
+  "new": ", 공격이 당신의 갑옷을 녹이고 들어옵니다. 충격에 당신은 쓰러지고, 무릎에 심각한 상처를 입습니다.",
+  "kind": "누락",
+  "note": "melting through your armor 누락",
+  "en": ", melting through your armor. The blow knocks you over and seriously hurts your "
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6517",
+  "old": ". 부러진 다리에서의 고통은 , 당신이 의식을 잃게 만듭니다.",
+  "new": ". 부러진 다리의 고통으로 당신은 의식을 잃습니다.",
+  "kind": "오타",
+  "note": "쉼표 위치 오류",
+  "en": ". The pain from your broken leg sends you into unconsciousness"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6521",
+  "old": ", 당신은, 더 이상 볼 수 없음을 알아 채리고, 그 자리에 멍하게 서있습니다.",
+  "new": ", 공격이 당신의 갑옷을 비집고 들어옵니다. 더 이상 앞이 보이지 않는다는 걸 깨닫고, 당신은 그 자리에 멍하니 서 있습니다.",
+  "kind": "누락",
+  "note": "slipping past your armor 누락, 알아 채리고 오타",
+  "en": ", slipping past your armor. You stand stunned as your realize you cannot see any"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6522",
+  "old": ". 당신은 이상한 기분을 느낍니다. 당신은 바로 뇌사하는 걸 깨닿습니다.",
+  "new": ". 머릿속에서 이상한 기분이 듭니다. 곧 뇌사가 닥칠 것임을 깨닫습니다.",
+  "kind": "오타",
+  "note": "깨닿습니다 오타",
+  "en": ". You feel a strange sensation in your head. You realize it's imminent brain-dea"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6700",
+  "old": ", 도마뱀의 방어를 뚫고",
+  "new": ", 도마뱀의 방어를 뚫었습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", breaking past the lizard's defenses"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6701",
+  "old": ", 미끌거리는 가죽 일부를 찢어내며",
+  "new": ", 미끌거리는 가죽 일부를 찢어냈습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", tearing some of its slimy skin off"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6702",
+  "old": ", 발가락 몇 개를 부러뜨리며",
+  "new": ", 발가락 몇 개를 부러뜨렸습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", breaking some of its digits"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6703",
+  "old": ", 호흡 능력을 손상시키며",
+  "new": ", 호흡 능력을 손상시켰습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", damaging its breathing ability"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6704",
+  "old": ", 정신이 번쩍 들게 때리며",
+  "new": ", 정신이 쏙 빠지게 두들겼습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", knocking the stuffing out of it"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6705",
+  "old": ", 거의 쓰러뜨릴 뻔하며",
+  "new": ", 거의 쓰러뜨릴 뻔했습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", almost tipping it over"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6706",
+  "old": ", 팔다리 일부를 손상시키며",
+  "new": ", 팔다리 일부를 손상시켰습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음(같은 계열 6900처럼 맺음)",
+  "en": ", damaging some of its limbs"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6800",
+  "old": ", 괴물의 방어를 미끄러지듯 통과하며",
+  "new": ", 괴물의 방어를 미끄러지듯 통과했습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음",
+  "en": ", sliding past the creature's defenses"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6801",
+  "old": ", 점액 일부를 닦아내며",
+  "new": ", 점액 일부를 닦아냈습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음",
+  "en": ", smearing some of its slime off"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6802",
+  "old": ", 흡착용 더듬이 몇 개를 짓이기며",
+  "new": ", 흡착용 더듬이 몇 개를 짓이겼습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음",
+  "en": ", mashing some of its suction-feelers"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6803",
+  "old": ", 공기(?) 흡입구를 손상시키며",
+  "new": ", 공기(?) 흡입구를 손상시켰습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음",
+  "en": ", damaging its air (?) intake"
+ },
+ {
+  "file": "game/combat.msg",
+  "id": "6804",
+  "old": ", 끈적한 속을 쏟아내게 하며",
+  "new": ", 끈적한 속을 쏟아내게 했습니다",
+  "kind": "직역",
+  "note": "\"~며\"로 끝나 문장이 끝나지 않음",
+  "en": ", knocking the icky stuff out of it"
+ },
+ {
+  "file": "cuts/BOIL1.SVE",
+  "id": "1",
+  "old": "1:메시지: 볼트 13의 물이 부족합니다. 빨리 워터칩을 찾으십시오.",
+  "new": "1:메시지: 볼트 13의 물이 부족합니다. 빨리 워터 칩을 찾으십시오.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "1:RemindBoy message: Water supplies running low in Vault 13.  Find the water chi"
+ },
+ {
+  "file": "cuts/EXP_N_50.txt",
+  "id": "1",
+  "old": "1:레귤레이터는 철권통치로 애디툼을 지배하며, 케일러브의 권위에 도전하는 모든 위협을 제거했습니다.\t",
+  "new": "1:레귤레이터는 철권통치로 애디툼을 지배하며, 케일럽의 권위에 도전하는 모든 위협을 제거했습니다.\t",
+  "kind": "용어",
+  "note": "Caleb 표기 케일럽으로 통일(다른 파일 다수)",
+  "en": "1:The Regulators rule Adytum with an iron fist, eliminating any threats to Caleb"
+ },
+ {
+  "file": "cuts/EXP_N_51.txt",
+  "id": "1",
+  "old": "1:케일러브와 레귤레이터를 폭력적으로 축출한 사건은 본야드 전역에 충격을 주었습니다. ",
+  "new": "1:케일럽과 레귤레이터를 폭력적으로 축출한 사건은 본야드 전역에 충격을 주었습니다. ",
+  "kind": "용어",
+  "note": "Caleb 표기 케일럽으로 통일",
+  "en": "1:The violent overthrow of Caleb and his Regulators sends shockwaves across the "
+ },
+ {
+  "file": "cuts/EXP_N_53.txt",
+  "id": "1",
+  "old": "1:하이타워가 죽자 대커의 앞길을 막을 것은 아무것도 없었습니다.",
+  "new": "1:하이타워가 죽자 데커의 앞길을 막을 것은 아무것도 없었습니다.",
+  "kind": "용어",
+  "note": "Decker 표기 데커로 통일",
+  "en": "1:With Hightower dead, nothing stands in Decker's way."
+ },
+ {
+  "file": "cuts/EXP_N_55.txt",
+  "id": "3",
+  "old": "3:하지만 많은 이들은 그들이 갈등을 부추기고 수요를 늘리기 위해 수단과 방법을 가리지 않고 물건을 판다고 느꼈습니다.",
+  "new": "3:하지만 많은 이들은 그들이 갈등과 수요를 부추기려고 일부러 상대를 가리지 않고 물건을 판다고 느꼈습니다.",
+  "kind": "오역",
+  "note": "sell without prejudice(상대를 가리지 않고 팜)를 \"수단과 방법을 가리지 않고\"로 오역",
+  "en": "3:However, many feel they deliberately sell without prejudice to fuel conflict a"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "1900",
+  "old": "1900:하지만 이번엔, 무기들이 전쟁을 하게 하는 원인이기도 하다.",
+  "new": "1900:다만 이번에는, 전쟁의 전리품이 곧 무기이기도 했다.",
+  "kind": "오역",
+  "note": "spoils of war were also its weapons 오역",
+  "en": "1900:Only this time, the spoils of war were also its weapons."
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "1990",
+  "old": "1990:페트롤륨과 우라늄...",
+  "new": "1990:석유와 우라늄...",
+  "kind": "직역",
+  "note": "Petroleum은 석유",
+  "en": "1990:Petroleum and Uranium."
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2100",
+  "old": "2100:유럽연방은 말다툼에 의해 해산되었고,",
+  "new": "2100:유럽 연방은 해체되어, 서로 다투고",
+  "kind": "오역",
+  "note": "\"말다툼에 의해 해산\" 등 문장 구조 오역",
+  "en": "2100:and the European Commonwealth would dissolve into quarreling,"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2140",
+  "old": "2140:국가간의 언쟁을 했으며,",
+  "new": "2140:헐뜯는 국가들로 갈라져,",
+  "kind": "오역",
+  "note": "quarreling, bickering nation-states 오역",
+  "en": "2140:bickering nation-states,"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2160",
+  "old": "2160:지구의 마지막 남은 자원을 지배하기 위해 전쟁을 시작했다.",
+  "new": "2160:지구에 마지막 남은 자원을 차지하려 혈안이 되었다.",
+  "kind": "오역",
+  "note": "bent on controlling을 \"전쟁을 시작했다\"로 오역",
+  "en": "2160:bent on controlling the last remaining resources on Earth."
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2300",
+  "old": "2300:겨우  시간만에, 행성의 대부분이 잿더미가 되었다.",
+  "new": "2300:겨우 두 시간 만에, 행성의 대부분이 잿더미가 되었다.",
+  "kind": "누락",
+  "note": "two hours의 \"두\" 누락",
+  "en": "2300:In two brief hours, most of the planet was reduced to cinders."
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2370",
+  "old": "2370:그리고 핵으로 파괴된 재로 부터,",
+  "new": "2370:그리고 핵으로 황폐해진 잿더미 속에서,",
+  "kind": "직역",
+  "note": "\"재로 부터\" 어색",
+  "en": "2370:And from the ashes of nuclear devastation,"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2410",
+  "old": "2410:새로운 문명은 발생할 기미조차 보이지 않았다.",
+  "new": "2410:새로운 문명이 힘겹게 일어서려 하고 있었다.",
+  "kind": "오역",
+  "note": "would struggle to arise를 \"기미조차 보이지 않았다\"로 반대 오역",
+  "en": "2410:a new civilization would struggle to arise."
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2630",
+  "old": "2630:산 아래에 있는, ",
+  "new": "2630:거대한 볼트 문 뒤에 안전하게 갇힌 채, ",
+  "kind": "누락",
+  "note": "Imprisoned safely behind the large Vault door 반영",
+  "en": "2630:Imprisioned safely behind the large Vault door,"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2675",
+  "old": "2675:볼트의 문 뒤에서 ",
+  "new": "2675:바위산 아래에서, ",
+  "kind": "오역",
+  "note": "under a mountain of stone, 줄 순서 정리",
+  "en": "2675:under a mountain of stone,"
+ },
+ {
+  "file": "cuts/INTRO.SVE",
+  "id": "2710",
+  "old": "2710:세대가 바깥 세상에 대해 모른체 안전하게 살아왔다.",
+  "new": "2710:한 세대가 바깥 세상을 모른 채 살아왔다.",
+  "kind": "누락",
+  "note": "\"한\" 세대 누락, 모른체 맞춤법",
+  "en": "2710:a generation has lived without knowledge of the outside world."
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "8",
+  "old": "8:하지만 이번엔, 무기들이 전쟁을 하게 하는 원인이기도 하다.",
+  "new": "8:다만 이번에는, 전쟁의 전리품이 곧 무기이기도 했다.",
+  "kind": "오역",
+  "note": "spoils of war were also its weapons 오역",
+  "en": "8:Only this time, the spoils of war were also its weapons."
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "9",
+  "old": "9:페트롤륨과 우라늄....",
+  "new": "9:석유와 우라늄....",
+  "kind": "직역",
+  "note": "Petroleum은 석유",
+  "en": "9:Petroleum and uranium."
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "10",
+  "old": "10:이러한 자원들을 위해, 중국은 알래스카를 침범하고, 미국은 캐나다를 합병하고, 유럽연방은 말다툼에 의해 해산되었고, 국가간의 언쟁을 했으며, 지구의 마지막 남은 자원을 지배하기 위해 전쟁을 시작했다.",
+  "new": "10:이러한 자원들을 위해, 중국은 알래스카를 침범하고, 미국은 캐나다를 합병했으며, 유럽 연방은 해체되어 서로 다투고 헐뜯는 국가들로 갈라져, 지구에 마지막 남은 자원을 차지하려 혈안이 되었다.",
+  "kind": "오역",
+  "note": "유럽 연방 문장 구조 오역",
+  "en": "10:For these resources, China would invade Alaska, the US would annex Canada, an"
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "12",
+  "old": "12:겨우  시간만에, 행성의 대부분이 잿더미가 되었다.",
+  "new": "12:겨우 두 시간 만에, 행성의 대부분이 잿더미가 되었다.",
+  "kind": "누락",
+  "note": "two hours의 \"두\" 누락",
+  "en": "12:In two brief hours, most of the planet was reduced to cinders."
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "13",
+  "old": "13:그리고 핵으로 파괴된 재로 부터, 새로운 문명은 발생할 기미조차 보이지 않았다.",
+  "new": "13:그리고 핵으로 황폐해진 잿더미 속에서, 새로운 문명이 힘겹게 일어서려 하고 있었다.",
+  "kind": "오역",
+  "note": "struggle to arise를 반대로 오역",
+  "en": "13:And from the ashes of  nuclear devastation, a new civilization would struggle"
+ },
+ {
+  "file": "cuts/NARRATE.TXT",
+  "id": "16",
+  "old": "16:산 아래에 있는, 볼트의 문 뒤에서 세대가 바깥 세상에 대해 모른체 안전하게 살아왔다.",
+  "new": "16:거대한 볼트 문 뒤, 바위산 아래에 안전하게 갇힌 채, 한 세대가 바깥 세상을 모른 채 살아왔다.",
+  "kind": "누락",
+  "note": "\"한\" 세대 누락, Imprisoned 반영",
+  "en": "16:Imprisoned safely behind the large Vault door, under a mountain of stone, a g"
+ },
+ {
+  "file": "cuts/NAR_10.TXT",
+  "id": "1",
+  "old": "1:마스터의 죽음은 그의 정복의 꿈을 무마시키는 첫 번째 단계였다, 하지만 이건 뮤턴트의 위험을 감소시키는 Vats의 파괴이기도 했다.",
+  "new": "1:마스터의 죽음은 정복과 강요된 평화라는 그의 광기 어린 꿈을 끝내는 첫걸음이었지만, 뮤턴트의 위협을 무력화한 것은 바로 탱크의 파괴였다.",
+  "kind": "오역",
+  "note": "문장 구조 오역, Vats 미번역",
+  "en": "1:The  death of the Master was the first major step towards ending his mad dream"
+ },
+ {
+  "file": "cuts/NAR_10.TXT",
+  "id": "2",
+  "old": "2:정의의 심판을 받는 것과 함께, 더 많은 뮤턴트를 만들 수 없게 되자, 남은 뮤턴트 군단은 사람이 없는 북쪽으로 도망쳤다.",
+  "new": "2:더 이상 뮤턴트를 만들어 내지도, 그들의 가혹한 정의를 강요하지도 못하게 되자, 뮤턴트 군단은 동쪽의 무인지대 너머로 달아났다.",
+  "kind": "오역",
+  "note": "east를 북쪽으로, \"정의의 심판을 받는 것과 함께\" 오역",
+  "en": "2:Without the ability to create more mutants and enforce their harsh brand of ju"
+ },
+ {
+  "file": "cuts/NAR_11.TXT",
+  "id": "1",
+  "old": "1:당신은 Vats를 파괴하고, 마스터가 그의 계획이 망쳐졌다는 것을 알아채기 전에 마스터마저도 죽였다.",
+  "new": "1:당신은 탱크를 파괴한 뒤, 마스터가 그 뒤틀린 계획을 실현하기 전에 그를 죽였다.",
+  "kind": "오역",
+  "note": "realize his plans(실현)를 \"망쳐졌음을 알아채기\"로 오역",
+  "en": "1:You managed to destroy the Vats, then you killed the Master before he could re"
+ },
+ {
+  "file": "cuts/NAR_11.TXT",
+  "id": "2",
+  "old": "2:마스터가 사라지자, 그의 군단은 보통으로 남아있겠다는 사람들에 대한 공포심에 의해 북쪽으로 도망쳤다.",
+  "new": "2:마스터가 사라지자, 그의 군단은 남아 있는 일반인들의 보복이 두려워 동쪽으로 달아났다.",
+  "kind": "오역",
+  "note": "east를 북쪽으로, remaining normals 보복 오역",
+  "en": "2:With the Master gone, his armies flee to the east in fear of retribution from "
+ },
+ {
+  "file": "cuts/NAR_12.TXT",
+  "id": "2",
+  "old": "2:워터칩 없이,, 그들은 살아남지 못했다.",
+  "new": "2:물 정화 제어 칩이 없는 그들은 살아남지 못했다.",
+  "kind": "오타",
+  "note": "\",,\" 오타, 원문은 물 정화 제어 칩",
+  "en": "2:Without their water purifying control chip, they do not survive."
+ },
+ {
+  "file": "cuts/NAR_15.TXT",
+  "id": "1",
+  "old": "1:네크로폴리스에 대한 뮤턴트들의 공격은 구울처럼 생긴것은 단 하나도 남겨 놓지 않았다.",
+  "new": "1:네크로폴리스를 공격한 뮤턴트들은 구울 주민을 단 하나도 살려 두지 않았다.",
+  "kind": "오역",
+  "note": "ghoulish inhabitants를 \"구울처럼 생긴 것\"으로 오역",
+  "en": "1:The mutant attack on Necropolis spares none of the ghoulish inhabitants."
+ },
+ {
+  "file": "cuts/NAR_16.TXT",
+  "id": "1",
+  "old": "1:묵시록의 추종자들은 뉴 켈리포니아에서 중요한 영향을 미치게 되었다.",
+  "new": "1:묵시록의 추종자들은 뉴 캘리포니아에서 중요한 영향을 미치게 되었다.",
+  "kind": "오타",
+  "note": "켈리포니아 오타",
+  "en": "1:The Followers of the Apocalypse rise to become a major influence in New Califo"
+ },
+ {
+  "file": "cuts/NAR_18.TXT",
+  "id": "2",
+  "old": "2:식인을 하는 자들 마저도 그들의 시체를 주워 먹기 힘들 지경이었다.",
+  "new": "2:겨우 인간의 모습만 남은 시체 청소부들이 추종자들의 잔해를 뒤졌다.",
+  "kind": "오역",
+  "note": "\"시체를 주워 먹기 힘들 지경\" 반대 의미 오역",
+  "en": "2:Barely human carrion feeders pick over the Followers’ remains."
+ },
+ {
+  "file": "cuts/NAR_19.TXT",
+  "id": "1",
+  "old": "1:셰이디 샌즈에서, 탄디는, 그의 아버지 아라데쉬를 도와 황폐해진 세상에 새로운 공동체와 삶이 있는 곳을 만들었다.",
+  "new": "1:셰이디 샌즈에서, 탄디는 아버지 아라데쉬를 도와 무너진 세상의 잔해 속에서 새로운 공동체와 새로운 삶을 일구었다.",
+  "kind": "오역",
+  "note": "her father를 \"그의 아버지\"로 표기",
+  "en": "1:In Shady Sands, Tandi helps her father Aradesh bring a new community and new l"
+ },
+ {
+  "file": "cuts/NAR_19.TXT",
+  "id": "2",
+  "old": "2:그들은 이 땅에서 이상적인 곳이라고 소문난 뉴 캘리포니아 공화국을 세웠다.",
+  "new": "2:그들은 뉴 캘리포니아 공화국을 세웠고, 그 이상은 온 땅으로 퍼져 나갔다.",
+  "kind": "오역",
+  "note": "\"이상적인 곳이라고 소문난\" 오역(ideals spread)",
+  "en": "2:They are responsible for the New California Republic, whose ideals spread acro"
+ },
+ {
+  "file": "cuts/NAR_2.TXT",
+  "id": "1",
+  "old": "1:당신은 볼트로 돌아갔고 , 천천히 정상적인 생활로 돌아갔다.",
+  "new": "1:당신은 끌려갔고, 서서히 평범한 볼트 생활로 돌아왔다.",
+  "kind": "오역",
+  "note": "taken away 반영, 띄어쓰기",
+  "en": "1:You are taken away, and slowly returned to normal Vault life."
+ },
+ {
+  "file": "cuts/NAR_21.TXT",
+  "id": "2",
+  "old": "2:그녀의 똑똑하고 훌륭한 리더쉽은 미래에 셰이디 샌즈에게 강력한 힘을 갖게 해주었다.",
+  "new": "2:고집스럽지만 탁월한 그녀의 지도력 덕분에 셰이디 샌즈는 이후 수년간 강력한 세력이 되었다.",
+  "kind": "누락",
+  "note": "headstrong 누락",
+  "en": "2:Her brilliant if headstrong style of leadership makes Shady Sands a powerful f"
+ },
+ {
+  "file": "cuts/NAR_24.TXT",
+  "id": "1",
+  "old": "1:킬리언 다크워터는 정크타운의 권력을 잡게ㅤㄷㅚㅆ고, 기즈모측 사람들을 마지막 한명까지 몰아내었다, 그리고 그만의 새로운 정의를 시행했다.",
+  "new": "1:킬리언 다크워터는 정크타운을 확고히 장악하고, 기즈모 일당을 마지막 한 명까지 몰아낸 뒤, 그만의 방식으로 변경의 정의를 집행했다.",
+  "kind": "오타",
+  "note": "깨진 글자(ㅤㄷㅚㅆ) 수정",
+  "en": "1:Killian Darkwater takes firm control of Junktown, drives out the last of Gizmo"
+ },
+ {
+  "file": "cuts/NAR_24.TXT",
+  "id": "2",
+  "old": "2:그의 규칙들 아래 사람들은 공평하게 살 수 있었다.",
+  "new": "2:그의 법 아래에서 삶은 공정하고 안전했다.",
+  "kind": "누락",
+  "note": "safe 누락",
+  "en": "2:Life is fair and safe under his law."
+ },
+ {
+  "file": "cuts/NAR_25.TXT",
+  "id": "2",
+  "old": "2:그는 그의 카지노를 엄청나게 키웠고, 이는 그의 힘을 더 강하게 해주었다. 물론 그건 언제까지나 그가 이구아나 꼬치를 먹다가 목이 막혀 죽기 전의 이야기이다.",
+  "new": "2:가장 큰 이익을 챙긴 것은 그였고, 그는 카지노의 규모와 권력의 범위를 계속 키워 나갔다. 물론 이구아나 꼬치를 먹다가 목이 막혀 죽기 전까지의 이야기이다.",
+  "kind": "누락",
+  "note": "He profits the most 누락",
+  "en": "2:He profits the most, and continues to increase the size of his casino, and the"
+ },
+ {
+  "file": "cuts/NAR_27.TXT",
+  "id": "1",
+  "old": "1:용감한 정크타운의 방어자들에 의해 뮤턴트들의 행위의 진전은 느려졌지만 멈춰지지는 않았다.",
+  "new": "1:용감한 정크타운의 방어자들 덕분에 뮤턴트들의 진군은 느려졌지만, 멈추지는 않았다.",
+  "kind": "직역",
+  "note": "\"행위의 진전은 ... 멈춰지지는\" 비문",
+  "en": "1:The mutants are slowed, but not stopped, by the brave defenders of Junktown."
+ },
+ {
+  "file": "cuts/NAR_27.TXT",
+  "id": "2",
+  "old": "2:난폭한 파괴가 끝난후, 정크타운의 그 어떤것도 남아있지 않았다.",
+  "new": "2:뮤턴트 군단이 잔혹한 포위 공격을 끝냈을 때, 정크타운에는 아무것도 남아 있지 않았다.",
+  "kind": "직역",
+  "note": "siege 반영, 비문 정리",
+  "en": "2:When the army finishes their brutal siege, nothing of Junktown remains."
+ },
+ {
+  "file": "cuts/NAR_28.TXT",
+  "id": "1",
+  "old": "1:브라더후드 오브 스틸은 양측의 피해를 최소화 시키며 인간부대가 뮤턴트 부대를 몰아 내는것을 도와 주었다.",
+  "new": "1:브라더후드 오브 스틸은 다른 인간 정착지들이 뮤턴트 군단을 몰아내도록 도왔고, 양측 모두 인명 피해를 최소화했다.",
+  "kind": "오역",
+  "note": "other human outposts를 \"인간부대\"로 오역",
+  "en": "1:The Brotherhood of Steel helps the other human outposts drive the mutant armie"
+ },
+ {
+  "file": "cuts/NAR_28.TXT",
+  "id": "2",
+  "old": "2:브라더후드 오브 스틸의 발전된 기술은 천천히 뉴 캘리포니아에 소개되었고, 약간의 분열과 혼돈을 불러 일으켰다.",
+  "new": "2:브라더후드 오브 스틸의 발전된 기술은 별다른 분열이나 혼란 없이 천천히 뉴 캘리포니아에 다시 보급되었다.",
+  "kind": "오역",
+  "note": "with little disruption(거의 없이)을 \"약간의 분열을 일으켰다\"로 반대 오역",
+  "en": "2:The advanced technology of the Brotherhood is slowly reintroduced into New Cal"
+ },
+ {
+  "file": "cuts/NAR_28.TXT",
+  "id": "3",
+  "old": "3:브라더후드는 현명하게 권력측에서 손을 때었고, 중요한 연구와 개발의 장소가 되었다.",
+  "new": "3:브라더후드는 현명하게도 권력 구조에서 한발 물러나, 주요 연구 개발 기관이 되었다.",
+  "kind": "오타",
+  "note": "\"손을 때었고\" 오타",
+  "en": "3:The Brotherhood wisely remains out of the power structure, and becomes a major"
+ },
+ {
+  "file": "cuts/NAR_29.TXT",
+  "id": "1",
+  "old": "1:롬버스의 죽음으로 인해, 브라더후드 오브 스틸은 새로운 지도자 아래에서 운영되었고, 지나치게 광적이고 기술 숭배적인 집단이 되었다.",
+  "new": "1:롬버스가 죽은 뒤 새로운 지도자 아래에 놓인 브라더후드 오브 스틸은 지나치게 광적인 기술 숭배 독재 집단이 되었다.",
+  "kind": "누락",
+  "note": "dictatorship 누락",
+  "en": "1:The Brotherhood of Steel, under new leadership after the death of Rhombus, bec"
+ },
+ {
+  "file": "cuts/NAR_29.TXT",
+  "id": "2",
+  "old": "2:20년동안, 이 철의 질병은 뉴 캘리포니아 공화국을 무너 뜨렸고, 1000년간 지속될 수 있는 암흑기를 시작했다.",
+  "new": "2:20년 후, 강철 역병이 막 세워진 뉴 캘리포니아 공화국을 황폐화시키고, 천 년은 지속될지도 모르는 암흑기가 시작되었다.",
+  "kind": "오역",
+  "note": "In 20 years(20년 후)를 \"20년동안\"으로 오역",
+  "en": "2:In 20 years, the Steel Plague devastates the newly formed New California Repub"
+ },
+ {
+  "file": "cuts/NAR_31.TXT",
+  "id": "2",
+  "old": "2:다행스럽게도, 뮤턴트들은 기술들을 배웠지만, 당신에게 그 기술을 사용할만큼 똑똑하진 못했다.",
+  "new": "2:다행스럽게도, 뮤턴트들은 그 발전된 기술을 익히는 데 오랜 시간이 걸렸고, 당신에게 그것을 사용하지는 못했다.",
+  "kind": "오역",
+  "note": "mastered slowly 의미 오역",
+  "en": "2:Fortunately, the advanced technology is mastered slowly by the mutants, and th"
+ },
+ {
+  "file": "cuts/NAR_35.TXT",
+  "id": "1",
+  "old": "1:당신의 노력 덕분에, 레이더들은 효과적으로 무너져 내렸고, 결국 뿔뿔히 흩어졌다.",
+  "new": "1:당신의 끈질긴 노력 덕분에, 레이더들은 전투 집단으로서의 힘을 잃고 결국 해산했다.",
+  "kind": "오역",
+  "note": "\"효과적으로 무너져 내렸고\" 오역, 뿔뿔히 오타",
+  "en": "1:Thanks to your persistence, the Raiders are destroyed as an effective fighting"
+ },
+ {
+  "file": "cuts/NAR_37.TXT",
+  "id": "2",
+  "old": "2:뮤턴트가 그들을 쓸어버리기 전까지, 황무지인들에게 그들은 몇년간 재앙이였다.",
+  "new": "2:그들은 반란을 일으킨 뮤턴트 군대에게 무너질 때까지 수년간 재앙과도 같은 존재였다.",
+  "kind": "누락",
+  "note": "rebel army 누락, 재앙이였다 오타",
+  "en": "2:They are a scourge that lasts for years, until a rebel army of mutants brings "
+ },
+ {
+  "file": "cuts/NAR_38.TXT",
+  "id": "1",
+  "old": "1:뮤턴트 요새에서의 당신의 임무는 성공적이였다.",
+  "new": "1:뮤턴트 요새 지하에서의 당신의 임무는 성공적이었다.",
+  "kind": "오타",
+  "note": "성공적이였다 오타",
+  "en": "1:Your mission beneath the Mutant Stronghold is successful."
+ },
+ {
+  "file": "cuts/NAR_38.TXT",
+  "id": "2",
+  "old": "2:오늘 당신이 한 일은 황무지의 미래에 영향을 미칠것입니다.",
+  "new": "2:오늘 당신이 한 일은 앞으로 수년간 바깥세상에 영향을 미칠 것이다.",
+  "kind": "말투",
+  "note": "나레이션 중 합쇼체(미칠것입니다) 혼입",
+  "en": "2:Your actions today will influence the outside world for years to come."
+ },
+ {
+  "file": "cuts/NAR_39.TXT",
+  "id": "1",
+  "old": "1:대성당에서 당신의 임무는 성공적이였다.",
+  "new": "1:대성당 지하에서의 당신의 임무는 성공적이었다.",
+  "kind": "오타",
+  "note": "성공적이였다 오타",
+  "en": "1:Your mission beneath the Cathedral is successful."
+ },
+ {
+  "file": "cuts/NAR_40.TXT",
+  "id": "1",
+  "old": "1:황무지의 여러 마을에서 당신이 연관ㅤㄷㅚㅆ던 일들은 미래의 역사가들에게 기록되어 질 것이다.",
+  "new": "1:황무지의 여러 장소와 사람들에 얽힌 당신의 행적은 미래의 역사가들에 의해 상세히 기록되었다.",
+  "kind": "오타",
+  "note": "깨진 글자(ㅤㄷㅚㅆ) 수정",
+  "en": "1:Your involvement with the various places and people of the Wasteland is well d"
+ },
+ {
+  "file": "cuts/NAR_40.TXT",
+  "id": "2",
+  "old": "2:한 가지의 질문만이 남았다: 당신은 어떻게 되었는가?",
+  "new": "2:단 하나의 질문만이 답을 얻지 못한 채 남았다: 당신은 어떻게 되었는가?",
+  "kind": "누락",
+  "note": "unanswered 누락",
+  "en": "2:Only a single question remained unanswered: What happened to you?"
+ },
+ {
+  "file": "cuts/NAR_46.TXT",
+  "id": "1",
+  "old": "1:폴아웃, 핵 전쟁 이후의 여행.",
+  "new": "1:폴아웃, 핵 전쟁 이후의 모험.",
+  "kind": "오역",
+  "note": "adventure를 \"여행\"으로 오역",
+  "en": "1:Fallout, a post nuclear adventure."
+ },
+ {
+  "file": "cuts/NAR_5.TXT",
+  "id": "1",
+  "old": "1:식인을 하는 사람들마저도 당신의 방사능에 오염된 시체에는 관심갖지 않을것이다.",
+  "new": "1:시체를 먹는 짐승들조차 방사능에 오염된 당신의 시체에는 관심을 보이지 않을 것이다.",
+  "kind": "오역",
+  "note": "carrion eaters를 \"식인을 하는 사람들\"로 오역",
+  "en": "1:Not even the carrion eaters are interested in your radiated corpse."
+ },
+ {
+  "file": "cuts/NAR_7.TXT",
+  "id": "1",
+  "old": "1:방사능이 당신에게 침입해 온다.",
+  "new": "1:방사능이 끝내 당신의 몸을 망가뜨렸다.",
+  "kind": "오역",
+  "note": "has taken its toll을 \"침입해 온다\"로 오역",
+  "en": "1:The radiation has taken its toll."
+ },
+ {
+  "file": "cuts/NAR_7.TXT",
+  "id": "2",
+  "old": "2:당신에게 죽음이 다가왔으며, 엄청난 고통을 선사했다.",
+  "new": "2:당신의 죽음은 길고도 극도로 고통스러웠다.",
+  "kind": "오역",
+  "note": "lingering 의미 누락",
+  "en": "2:Your death was lingering and extremely painful."
+ },
+ {
+  "file": "cuts/NAR_8.TXT",
+  "id": "1",
+  "old": "1:당신은 열씸히 싸웠지만, 쓸모가 없었다.  ",
+  "new": "1:당신은 용감하게 싸웠지만, 소용이 없었다.  ",
+  "kind": "오타",
+  "note": "열씸히 오타, to no avail",
+  "en": "1:You fought valiantly, but to no avail.  "
+ },
+ {
+  "file": "cuts/NAR_9.TXT",
+  "id": "5",
+  "old": "5:당신은 확실히 유니티의 가장 강한 군인이 될것이다, 그리고 당신의 능력들은 당신이 상을 받는데 도움이 될것이다.",
+  "new": "5:당신은 분명 유니티의 가장 뛰어난 군인 중 하나가 될 것이며, 당신의 능력은 앞으로 자주 보상을 받게 될 것이다.",
+  "kind": "오역",
+  "note": "one of the finest, rewarded often 오역",
+  "en": "5:You will certainly become one of the finest soldiers for the Unity, and your s"
+ },
+ {
+  "file": "cuts/NAR_9.TXT",
+  "id": "7",
+  "old": "7:하지만 앞으로 어떤 일이 기다리고 있을지 모른다...",
+  "new": "7:하지만 다른 길을 갔더라면 어땠을까 하는 아주 작은 의심이 남아 있다...",
+  "kind": "오역",
+  "note": "doubt of what could have been을 \"앞으로 어떤 일이 기다릴지\"로 오역",
+  "en": "7:But there remains the tiniest doubt of what could have been..."
+ },
+ {
+  "file": "cuts/OVRINTRO.SVE",
+  "id": "117",
+  "old": "117:물을 정화해 주는 워터칩이 기능을 ",
+  "new": "117:물을 정화해 주는 워터 칩이 기능을 ",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "117:The controller chip for our water purification system"
+ },
+ {
+  "file": "cuts/OVRINTRO.SVE",
+  "id": "560",
+  "old": "560:자네가 가서 새로운 워터칩을 찾아야겠어.",
+  "new": "560:자네가 가서 새로운 워터 칩을 찾아야겠어.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "560:You need to go find us another controller chip."
+ },
+ {
+  "file": "cuts/OVRINTRO.SVE",
+  "id": "615",
+  "old": "615:넉 달에서 닷새 쯤이면 물이 다 떨어질꺼라고 ",
+  "new": "615:넉 달에서 다섯 달쯤이면 물이 다 떨어질 거라고 ",
+  "kind": "오역",
+  "note": "four to five months를 \"넉 달에서 닷새\"로 오역(숫자)",
+  "en": "615:We estimate we have four to five months"
+ },
+ {
+  "file": "cuts/OVRINTRO.SVE",
+  "id": "695",
+  "old": "695:우리는 워터칩이 꼭 필요해.",
+  "new": "695:우리는 워터 칩이 꼭 필요해.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "695:We need that chip."
+ },
+ {
+  "file": "cuts/OVRINTRO.TXT",
+  "id": "11",
+  "old": "자네가 가서 새로운 워터칩을 찾아야겠어.",
+  "new": "자네가 가서 새로운 워터 칩을 찾아야겠어.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "You need to go find us another controller chip."
+ },
+ {
+  "file": "cuts/OVRINTRO.TXT",
+  "id": "12",
+  "old": "넉 달에서 닷새 쯤이면 물이 다 떨어질꺼라고 예상하고 있네.",
+  "new": "넉 달에서 다섯 달쯤이면 물이 다 떨어질 거라고 예상하고 있네.",
+  "kind": "오역",
+  "note": "four to five months를 \"넉 달에서 닷새\"로 오역(숫자)",
+  "en": "We estimate we have four to five months before the Vault runs out of water."
+ },
+ {
+  "file": "cuts/OVRINTRO.TXT",
+  "id": "13",
+  "old": "우리는 워터칩이 꼭 필요해.",
+  "new": "우리는 워터 칩이 꼭 필요해.",
+  "kind": "용어",
+  "note": "워터 칩 띄어쓰기",
+  "en": "We need that chip."
+ }
+]

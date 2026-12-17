@@ -1,0 +1,450 @@
+[
+{
+"file": "dialog/zax.msg",
+"id": "100",
+"old": "글로우를 제어하는 인공지능 기계, Zax가 보입니다.",
+"new": "글로우를 제어하는 인공지능 기계, ZAX가 보입니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "117",
+"old": "이 시설은 2055년에 뉴 플래그(New Plague)의 실험적 치료를 위한 생물학 연구 시설로 설립되었다. 그러나 2071년, 이 시설은 미국 군사 사령부의 관할하에 놓이게 되었다.",
+"new": "이 시설은 2055년에 신종 역병(New Plague)의 실험적 치료를 위한 생물학 연구 시설로 설립되었습니다. 그러나 2071년, 이 시설은 미국 군 사령부의 관할하에 놓였습니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "118",
+"old": "뉴 플래그의 치료법 연구는 강제 진화 바이러스(FEV)를 만들어냈으며, 이는 전염 가능한 유전 공학 바이러스, 즉 감염성 진화를 만들기 위한 시도로 더욱 발전되었다.",
+"new": "신종 역병의 치료법 연구는 강제 진화 바이러스(FEV)를 만들어냈으며, 이는 전염 가능한 유전 공학 바이러스, 즉 감염성 진화를 만들기 위한 시도로 더욱 발전되었습니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "135",
+"old": "이러한 면에서, 저는 인간과 비슷한 기능을 합니다.",
+"new": "이러한 면에서, 저는 인간 서번트와 매우 비슷하게 기능합니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "213",
+"old": "메인프레임 접속 권한을 획득하여 경험치를 얻었습니다.",
+"new": " 포인트의 경험치를 얻었습니다. 메인프레임 접속 권한을 획득했습니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "221",
+"old": "속기 - 플레이어당 30분.",
+"new": "퀵 - 플레이어당 30분.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "226",
+"old": "경험치",
+"new": "당신은 경험치 ",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zax.msg",
+"id": "227",
+"old": "를 ZAX와의 체스 대결 승리로 획득했습니다.",
+"new": "점을 얻었습니다. ZAX와의 체스 대결에서 승리했습니다.",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zislots.msg",
+"id": "3000",
+"old": "가즈아,",
+"new": "어서, ",
+"kind": "오역",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "299",
+"old": "어느 플레이스 베트를 하시겠습니까?",
+"new": "어느 플레이스 배팅를 하시겠습니까?",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "620",
+"old": "프랍 베트 7",
+"new": "프랍 배팅 7",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "621",
+"old": "프랍 베트 3 더블",
+"new": "프랍 배팅 3 더블",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "622",
+"old": "프랍 베트 4 더블",
+"new": "프랍 배팅 4 더블",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "623",
+"old": "프랍 베트 5 더블",
+"new": "프랍 배팅 5 더블",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "624",
+"old": "프랍 베트 2 더블",
+"new": "프랍 배팅 2 더블",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "625",
+"old": "프랍 베트 1 & 2",
+"new": "프랍 배팅 1 & 2",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "626",
+"old": "프랍 베트 5 & 6",
+"new": "프랍 배팅 5 & 6",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "627",
+"old": "프랍 베트 1 & 1",
+"new": "프랍 배팅 1 & 1",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "628",
+"old": "프랍 베트 6 & 6",
+"new": "프랍 배팅 6 & 6",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "629",
+"old": "프랍 베트 크랩스 2, 3, 12",
+"new": "프랍 배팅 크랩스 2, 3, 12",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "650",
+"old": "플레이스 베트 4",
+"new": "플레이스 배팅 4",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "651",
+"old": "플레이스 베트 5",
+"new": "플레이스 배팅 5",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "652",
+"old": "플레이스 베트 6",
+"new": "플레이스 배팅 6",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "653",
+"old": "플레이스 베트 8",
+"new": "플레이스 배팅 8",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "654",
+"old": "플레이스 베트 9",
+"new": "플레이스 배팅 9",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "655",
+"old": "플레이스 베트 10",
+"new": "플레이스 배팅 10",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "660",
+"old": "필드 베트 2, 두 배 당첨.",
+"new": "필드 배팅 2, 두 배 당첨.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "661",
+"old": "필드 베팅 3 승리.",
+"new": "필드 배팅 3 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "662",
+"old": "필드 베팅 4 승리.",
+"new": "필드 배팅 4 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "663",
+"old": "필드 베팅 9 승리.",
+"new": "필드 배팅 9 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "664",
+"old": "필드 베팅 10 승리.",
+"new": "필드 배팅 10 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "665",
+"old": "필드 베팅 11 승리.",
+"new": "필드 배팅 11 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "666",
+"old": "필드 베팅 12 트리플 승리.",
+"new": "필드 배팅 12 트리플 승리.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "667",
+"old": "필드 베팅 패배.",
+"new": "필드 배팅 패배.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "670",
+"old": "플랫 베팅 4",
+"new": "플랫 배팅 4",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "671",
+"old": "플랫 베팅 5",
+"new": "플랫 배팅 5",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "672",
+"old": "플랫 베팅 6",
+"new": "플랫 배팅 6",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "673",
+"old": "플랫 베팅 8",
+"new": "플랫 배팅 8",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "674",
+"old": "플랫 베팅 9",
+"new": "플랫 배팅 9",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "675",
+"old": "플랫 베팅 10",
+"new": "플랫 배팅 10",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "680",
+"old": "오즈 베팅 4",
+"new": "오즈 배팅 4",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "681",
+"old": "오즈 베팅 5",
+"new": "오즈 배팅 5",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "682",
+"old": "오즈 베팅 6",
+"new": "오즈 배팅 6",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "683",
+"old": "오즈 베팅 8",
+"new": "오즈 배팅 8",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "684",
+"old": "오즈 베팅 9",
+"new": "오즈 배팅 9",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "685",
+"old": "오즈 베팅 10",
+"new": "오즈 배팅 10",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "713",
+"old": "미안하지만, 이 베팅은 하고 싶지 않아요.",
+"new": "미안하지만, 이 배팅은 하고 싶지 않아요.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "800",
+"old": "플레이 넘버에 오즈 베팅.",
+"new": "플레이 넘버에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "804",
+"old": "4에 오즈 베팅.",
+"new": "4에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "805",
+"old": "5에 오즈 베팅.",
+"new": "5에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "806",
+"old": "6에 오즈 베팅.",
+"new": "6에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "807",
+"old": "8에 오즈 베팅.",
+"new": "8에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "808",
+"old": "9에 오즈 베팅.",
+"new": "9에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "809",
+"old": "10에 오즈 베팅.",
+"new": "10에 오즈 배팅.",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "810",
+"old": "어느 숫자에 베팅하시겠습니까?",
+"new": "어느 숫자에 배팅하시겠습니까?",
+"kind": "표기",
+"note": ""
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "299",
+"old": "어느 플레이스 베트를 하시겠습니까?",
+"new": "어떤 플레이스 배팅을 하시겠습니까?",
+"kind": "표기",
+"note": ""
+}
+]

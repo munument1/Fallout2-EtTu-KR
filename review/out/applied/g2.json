@@ -1,0 +1,2891 @@
+[
+ {
+  "file": "game/pro_wall.msg",
+  "id": "9600",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "9700",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10000",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10100",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "11200",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13300",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13400",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13600",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13700",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13800",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "13900",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "14000",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "15300",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "15400",
+  "old": "주석 벽",
+  "new": "양철 벽",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Wall"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10400",
+  "old": "주석으로 된 출입구",
+  "new": "양철 출입구",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10500",
+  "old": "주석으로 된 출입구",
+  "new": "양철 출입구",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10600",
+  "old": "주석으로 된 출입구",
+  "new": "양철 출입구",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "10700",
+  "old": "주석으로 된 출입구",
+  "new": "양철 출입구",
+  "kind": "오역",
+  "note": "Tin(양철)을 금속 원소 주석으로 옮김",
+  "en": "Tin Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "15600",
+  "old": "돌로만든 출입구",
+  "new": "돌로 만든 출입구",
+  "kind": "오타",
+  "note": "띄어쓰기",
+  "en": "Stone Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "15700",
+  "old": "돌로만든 출입구",
+  "new": "돌로 만든 출입구",
+  "kind": "오타",
+  "note": "띄어쓰기",
+  "en": "Stone Doorway"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "113500",
+  "old": "포스필드 이미터",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "113600",
+  "old": "포스필드 이미터",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "113700",
+  "old": "포스필드 이미터",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "113800",
+  "old": "포스필드 이미터",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "155300",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "155700",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "157500",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "157800",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "157900",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "158000",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "158300",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_wall.msg",
+  "id": "158400",
+  "old": "역장 발생기",
+  "new": "역장 방출기",
+  "kind": "용어",
+  "note": "같은 사물 표기 통일(SCRNAME 역장 방출기)",
+  "en": "Forcefield Emitter"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "1600",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "1700",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "1800",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "1900",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "2000",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "2100",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "2200",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "2300",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3100",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3200",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3300",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3400",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3500",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3600",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3700",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3800",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3900",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4000",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4100",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4200",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4300",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4400",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4500",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "4600",
+  "old": "그리드 종료",
+  "new": "출구 그리드",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid"
+ },
+ {
+  "file": "game/pro_misc.msg",
+  "id": "3000",
+  "old": "화염병 칵테일",
+  "new": "몰로토브 칵테일",
+  "kind": "용어",
+  "note": "PRO_ITEM 아이템명과 통일, 화염병 칵테일 중복 표현",
+  "en": "Molotov Cocktail"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "901",
+  "old": "볼트 컴퓨터 단말기입니다. 메인 볼트 컴퓨터에 연결되어 있습니다.",
+  "new": "메인프레임 컴퓨터에 연결된 컴퓨터 단말기입니다.",
+  "kind": "오역",
+  "note": "원문에 없는 볼트 추가, 여러 장소에서 쓰임",
+  "en": "A computer terminal, hooked into a mainframe computer."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1101",
+  "old": "볼트 컴퓨터 단말기입니다. 메인 볼트 컴퓨터에 연결되어 있습니다.",
+  "new": "메인프레임 컴퓨터에 연결된 컴퓨터 단말기입니다.",
+  "kind": "오역",
+  "note": "원문에 없는 볼트 추가, 여러 장소에서 쓰임",
+  "en": "A computer terminal, hooked into a mainframe computer."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1201",
+  "old": "볼트 컴퓨터 단말기입니다. 메인 볼트 컴퓨터에 연결되어 있습니다.",
+  "new": "메인프레임 컴퓨터에 연결된 컴퓨터 단말기입니다.",
+  "kind": "오역",
+  "note": "원문에 없는 볼트 추가, 여러 장소에서 쓰임",
+  "en": "A computer terminal, hooked into a mainframe computer."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1301",
+  "old": "다양한 테이터를 보여주는 그린 스크린 모니터 입니다. 때때로 새로운 데이터들이 나타납니다.",
+  "new": "다양한 데이터를 보여주는 그린 스크린 모니터입니다. 때때로 새로운 데이터가 나타납니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A green-screen display monitor, showing various bits of data. A few bytes occasi"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1401",
+  "old": "다양한 테이터를 보여주는 그린 스크린 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 그린 스크린 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A green-screen display monitor, showing various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1501",
+  "old": "대용량의 THT산업의 테이프 재생기 입니다. 80년 동안 새로운 영화가 만들어지지 않았습니다.",
+  "new": "대형 THT 엔터테인먼트 테이프 재생기입니다. 80년 동안 새로운 영화는 만들어지지 않았습니다.",
+  "kind": "오역",
+  "note": "THT산업·대용량 오역",
+  "en": "A large-scale THT entertainment tape player. No new movies have been made in 80 "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1601",
+  "old": "3화면 연결 모니터 입니다. 다양한 테이터를 보여줍니다.",
+  "new": "3화면 연결 모니터입니다. 다양한 데이터를 보여줍니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A series of three display monitors, showing various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "1701",
+  "old": "3화면 연결 모니터 입니다. 볼트 주변의 다양한 테이터를 보여줍니다.",
+  "new": "3화면 연결 모니터입니다. 볼트 곳곳의 다양한 데이터를 보여줍니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A set of three display monitors, showing various bits of data from around the Va"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "2401",
+  "old": "수압 승강기 입니다. 전력과 통신 회선은 오버시어의 플랫폼으로 연결되고 있습니다.",
+  "new": "유압식 승강기입니다. 플랫폼을 지탱하고 전력과 통신 회선을 공급하도록 설계되었습니다.",
+  "kind": "오역",
+  "note": "hydraulic=유압, 지탱 기능 누락",
+  "en": "A hydraulic lift, designed to help provide support, power and communication line"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "2601",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4301",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4401",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4501",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4601",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4701",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4801",
+  "old": "다양한 테이터를 보여주는 컴퓨터 모니터 입니다.",
+  "new": "다양한 데이터를 보여주는 컴퓨터 모니터입니다.",
+  "kind": "오타",
+  "note": "테이터→데이터",
+  "en": "A computer monitor, displaying various bits of data."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "3401",
+  "old": "침대입니다. 잠잘때 무슨 짓을 하더라도 매우 편안해 보입니다.",
+  "new": "침대입니다. 그동안 당신이 자 온 곳에 비하면 꽤 편안해 보입니다.",
+  "kind": "오역",
+  "note": "원문 뜻과 다름",
+  "en": "A bed, it looks pretty comfortable after what you have been sleeping on."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "3901",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4001",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4101",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4201",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "5101",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "5201",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "5301",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "5401",
+  "old": "의자입니다. 앉아서 쉬기에는 불편할 것 같습니다.",
+  "new": "의자입니다. 앉아서 쉴 시간이 없다는 게 아쉽습니다.",
+  "kind": "오역",
+  "note": "시간이 없어 아쉽다는 뜻을 불편하다로 오역",
+  "en": "It's a chair. Too bad you don't have time to sit down and relax."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4900",
+  "old": "그리드 지도 마커를 종료",
+  "new": "출구 그리드 지도 마커",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid Map Marker"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "4901",
+  "old": "그리드 지도 마커를 종료",
+  "new": "출구 그리드 지도 마커",
+  "kind": "오역",
+  "note": "Exit을 동사(종료)로 오역",
+  "en": "Exit Grid Map Marker"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "6101",
+  "old": "테이블입니다. 테이블 앞에서 사람들은 바닥에 물건을 올려놔야합니다.",
+  "new": "테이블입니다. 테이블이 생기기 전에는 사람들이 물건을 바닥에 둬야 했습니다.",
+  "kind": "오역",
+  "note": "Before를 앞에서로 오역",
+  "en": "It's a table. Before tables, people had to keep their stuff on the floor."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "6301",
+  "old": "회전초입니다. 당연하게도, 당신은 지금까지 살아있는 회전초를 본적이 없습니다. 당신은 그것에 눈을 떼지 못합니다.",
+  "new": "회전초입니다. 물론, 당신은 살아 있는 진짜 회전초를 본 적이 없습니다. 눈을 떼지 않는 게 좋겠습니다.",
+  "kind": "오역",
+  "note": "충고문을 서술로 바꿈",
+  "en": "It's a tumbleweed. Of course, you've never seen a real live tumbleweed before. Y"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "7101",
+  "old": "색다를 것이 없는 핏자국입니다. 당연하지만, 무언가 여기에 죽어있는것 빼고는 말이죠.",
+  "new": "별다를 것 없는 핏자국입니다. 물론, 누군가 혹은 무언가가 여기서 죽었다는 점만 빼면요.",
+  "kind": "오역",
+  "note": "죽었다는 의미 왜곡",
+  "en": "There is nothing out of the ordinary with this bloody stain. Except, of course, "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "7601",
+  "old": "거리가 멀어짐",
+  "new": "제거됨",
+  "kind": "오역",
+  "note": "REMOVED를 거리가 멀어짐으로 오역",
+  "en": "REMOVED"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "9001",
+  "old": "매우 큰 바위더미 입니다. 앉기엔 위험해 보입니다.",
+  "new": "매우 큰 바위 더미입니다. 그냥 놓여 있기만 해도 위험해 보입니다.",
+  "kind": "오역",
+  "note": "sitting there를 앉기로 오역",
+  "en": "A very large pile of rocks. They look dangerous just sitting there."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "44401",
+  "old": "매우 큰 바위더미 입니다. 앉기엔 위험해 보입니다.",
+  "new": "매우 큰 바위 더미입니다. 그냥 놓여 있기만 해도 위험해 보입니다.",
+  "kind": "오역",
+  "note": "sitting there를 앉기로 오역",
+  "en": "A very large pile of rocks. They look dangerous just sitting there."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "9101",
+  "old": "큰 바위더미 입니다. 가까이 보니, 바위의 옆면에서 약간 늙은 사람의 얼굴을 볼 수 있습니다.",
+  "new": "큰 바위 더미입니다. 가까이 들여다보면, 돌 옆면에서 자그마한 노인들의 얼굴이 보입니다.",
+  "kind": "오역",
+  "note": "little old men을 약간 늙은 사람으로 오역",
+  "en": "A large pile of rocks. If you look closely, you can see the faces of little old "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "44101",
+  "old": "큰 바위더미 입니다. 가까이 보니, 바위의 옆면에서 약간 늙은 사람의 얼굴을 볼 수 있습니다.",
+  "new": "큰 바위 더미입니다. 가까이 들여다보면, 돌 옆면에서 자그마한 노인들의 얼굴이 보입니다.",
+  "kind": "오역",
+  "note": "little old men을 약간 늙은 사람으로 오역",
+  "en": "A large pile of rocks. If you look closely, you can see the faces of little old "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "9701",
+  "old": "썩어가고 냄새나는 오래된 의자입니다. 정말 불편해 보입니다.",
+  "new": "벽돌을 괴어 받쳐 놓은, 썩어가고 냄새나는 오래된 의자입니다. 정말 불편해 보입니다.",
+  "kind": "누락",
+  "note": "벽돌로 받친 내용 누락",
+  "en": "A rotting, smelly old chair sitting on bricks for support. Looks pretty uncomfor"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "9801",
+  "old": "썩어가고 냄새나는 오래된 의자입니다. 정말 불편해 보입니다.",
+  "new": "벽돌을 괴어 받쳐 놓은, 썩어가고 냄새나는 오래된 의자입니다. 정말 불편해 보입니다.",
+  "kind": "누락",
+  "note": "벽돌로 받친 내용 누락",
+  "en": "A rotting, smelly old chair sitting on bricks for support. Looks pretty uncomfor"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "10601",
+  "old": "이 먼지 쌓인 자동차는 먼지 쌓인 금속통에 기대어있습니다. 먼지가 그윽하게 쌓여있습니다.",
+  "new": "녹슨 자동차 문이 녹슨 금속 통에 기대어 있습니다. 온통 녹투성이입니다.",
+  "kind": "오역",
+  "note": "rust를 먼지로, 차 문을 차로 오역",
+  "en": "It's a rusted car door leaning on a rusted metal barrel. A whole lot of rust is "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "10701",
+  "old": "부서진 변기 입니다. 모래에 반쯤 뭍혀 있습니다. 삶이 고통스럽습니까, 그럼 죽으세요.",
+  "new": "부서진 변기입니다. 모래에 반쯤 묻혀 있습니다. 인생은 엿 같고, 그러다 죽는 거죠.",
+  "kind": "오역",
+  "note": "농담 오역(죽으세요), 뭍혀 오타",
+  "en": "A broken toilet, half-buried in the sand. Life's a pisser, then you die."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "10901",
+  "old": "자동차 타이어가 모래에 뭍혀 있습니다. 그 주변에 나무조각들이 쌓여 있습니다.",
+  "new": "자동차 타이어가 모래에 묻혀 있습니다. 그 주변에 나무 조각들이 쌓여 있습니다.",
+  "kind": "오타",
+  "note": "뭍혀→묻혀",
+  "en": "A car tire, buried in the sand. Some small pieces of wood are piled up around it"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "13501",
+  "old": "어휴 냄새. 역겨운 냄새가 하수구에서 납니다. 한 몇달정도 계속 맡으면 이 냄새도 그리 나쁘진 않겠군요.",
+  "new": "하수구 배수로에서 지독하고 역겨운 냄새가 납니다. 잠시 있으니 그렇게 심하게 느껴지지는 않습니다.",
+  "kind": "오역",
+  "note": "a few moments를 몇 달로 오역",
+  "en": "There is some sort of rank, disgusting smell coming from this sewer drain. After"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14001",
+  "old": "아마 배수로는 여기를 통해 시작되는듯하군요.",
+  "new": "하수도로 들어가는 출입 구멍 같습니다.",
+  "kind": "오역",
+  "note": "access hole 뜻 왜곡",
+  "en": "It looks like an access hole for the sewer system."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14100",
+  "old": "형상 광원",
+  "new": "광원",
+  "kind": "오타",
+  "note": "형상 광원은 뜻 불명",
+  "en": "Light Source"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14401",
+  "old": "두꺼운 맨홀 뚜껑입니다. 잘 만들어 졌습니다. 그리고 최근에 옮겨진 것 같습니다.",
+  "new": "두꺼운 맨홀 뚜껑입니다. 상태가 좋아 보이고, 최근에 옮겨진 것 같습니다.",
+  "kind": "오역",
+  "note": "in good shape를 잘 만들어졌다로 오역",
+  "en": "A heavy man-hole cover. It looks like it is in good shape, and that it was recen"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14501",
+  "old": "이 문을 통해 큰 구멍이 뚫렸습니다.",
+  "new": "이 문에는 폭파로 뚫린 큰 구멍이 나 있습니다.",
+  "kind": "직역",
+  "note": "문을 통해 구멍이 뚫렸다는 비문, blasted 누락",
+  "en": "A large hole has been blasted through this door."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14601",
+  "old": "이 문을 통해 큰 구멍이 뚫렸습니다.",
+  "new": "이 문에는 폭파로 뚫린 큰 구멍이 나 있습니다.",
+  "kind": "직역",
+  "note": "문을 통해 구멍이 뚫렸다는 비문, blasted 누락",
+  "en": "A large hole has been blasted through this door."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14701",
+  "old": "절대 깨지지 않는 유리입니다. 시도조차 할 수 없습니다.",
+  "new": "절대 깨지지 않는 유리입니다. 시도할 생각도 하지 마세요.",
+  "kind": "오역",
+  "note": "Don't even try 명령문 오역",
+  "en": "Completely unbreakable glass. Don't even try."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14801",
+  "old": "절대 깨지지 않는 유리입니다. 시도조차 할 수 없습니다.",
+  "new": "절대 깨지지 않는 유리입니다. 시도할 생각도 하지 마세요.",
+  "kind": "오역",
+  "note": "Don't even try 명령문 오역",
+  "en": "Completely unbreakable glass. Don't even try."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "14901",
+  "old": "절대 깨지지 않는 유리입니다. 시도조차 할 수 없습니다.",
+  "new": "절대 깨지지 않는 유리입니다. 시도할 생각도 하지 마세요.",
+  "kind": "오역",
+  "note": "Don't even try 명령문 오역",
+  "en": "Completely unbreakable glass. Don't even try."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "15001",
+  "old": "절대 깨지지 않는 유리입니다. 시도조차 할 수 없습니다.",
+  "new": "절대 깨지지 않는 유리입니다. 시도할 생각도 하지 마세요.",
+  "kind": "오역",
+  "note": "Don't even try 명령문 오역",
+  "en": "Completely unbreakable glass. Don't even try."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "16001",
+  "old": "컴퓨터 메모리 데이터 은행입니다. 이것은 분명히 브라더후드의 기술입니다.",
+  "new": "컴퓨터 메모리 데이터뱅크입니다. 분명히 브라더후드의 기술입니다.",
+  "kind": "직역",
+  "note": "데이터 은행 직역",
+  "en": "This is a computer memory databank. It is obviously Brotherhood technology."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "16101",
+  "old": "컴퓨터 메모리 데이터 은행입니다. 이것은 분명히 브라더후드의 기술입니다.",
+  "new": "컴퓨터 메모리 데이터뱅크입니다. 분명히 브라더후드의 기술입니다.",
+  "kind": "직역",
+  "note": "데이터 은행 직역",
+  "en": "This is a computer memory databank. It is obviously Brotherhood technology."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "17600",
+  "old": "화살표 아래",
+  "new": "아래쪽 화살표",
+  "kind": "직역",
+  "note": "어순",
+  "en": "Down Arrow"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "17700",
+  "old": "화살표 위",
+  "new": "위쪽 화살표",
+  "kind": "직역",
+  "note": "어순",
+  "en": "Up Arrow"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18401",
+  "old": "브라더후드의 심볼입니다. 기어는 그들의 엔지니어링 지식을 표현한 것이고, 검은 그들 자신을 지키는 것를 묘사한 것이며 날개는 희망의 정신을 표현한 것입니다.",
+  "new": "브라더후드의 심볼입니다. 기어는 그들의 엔지니어링 지식을, 검은 스스로를 지키려는 의지를, 날개는 고양되는 희망을 표현한 것입니다.",
+  "kind": "오역",
+  "note": "will(의지) 누락, 지키는 것를 오타",
+  "en": "The symbol of the Brotherhood. The gears represent their engineering knowledge, "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18501",
+  "old": "브라더후드의 심볼입니다. 기어는 그들의 엔지니어링 지식을 표현한 것이고, 검은 그들 자신을 지키는 것를 묘사한 것이며 날개는 희망의 정신을 표현한 것입니다.",
+  "new": "브라더후드의 심볼입니다. 기어는 그들의 엔지니어링 지식을, 검은 스스로를 지키려는 의지를, 날개는 고양되는 희망을 표현한 것입니다.",
+  "kind": "오역",
+  "note": "will(의지) 누락, 지키는 것를 오타",
+  "en": "The symbol of the Brotherhood. The gears represent their engineering knowledge, "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18601",
+  "old": "브라더후드의 한 구역을 의미하는 표시입니다.",
+  "new": "이곳이 브라더후드의 레벨 1이라는 뜻인 것 같습니다.",
+  "kind": "누락",
+  "note": "층 정보가 빠지고 넷 모두 같은 문장",
+  "en": "You think this could mean that you are on level one of the Brotherhood."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18701",
+  "old": "브라더후드의 한 구역을 의미하는 표시입니다.",
+  "new": "당신은 브라더후드의 레벨 2에 있습니다.",
+  "kind": "누락",
+  "note": "층 정보 누락",
+  "en": "You are on level two of the Brotherhood."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18801",
+  "old": "브라더후드의 한 구역을 의미하는 표시입니다.",
+  "new": "이곳이 브라더후드의 레벨 3이라는 뜻이 분명합니다.",
+  "kind": "누락",
+  "note": "층 정보 누락",
+  "en": "This must mean that you are on level three of the Brotherhood."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "18901",
+  "old": "브라더후드의 한 구역을 의미하는 표시입니다.",
+  "new": "당신은 브라더후드의 레벨 4에 있는 것이 분명합니다.",
+  "kind": "누락",
+  "note": "층 정보 누락",
+  "en": "You must be on level four of the Brotherhood."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "19001",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "19101",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "19201",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "56101",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "56201",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "56301",
+  "old": "군대 스타일 침상입니다. 매우 불편해 보입니다.",
+  "new": "군대식 침상입니다. 매우 불편해 보입니다. 시트가 어찌나 팽팽한지 동전을 떨어뜨리면 튀어 오를 것 같습니다.",
+  "kind": "누락",
+  "note": "동전 튕기기 문장 누락",
+  "en": "A military-style bunk bed. Looks very uncomfortable. Also looks like you could b"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "21101",
+  "old": "자세히 살펴본 후, 당신은 그 시트가 매우 오랜시간동안 변하지 않았다는 것을 알아냈습니다.",
+  "new": "자세히 살펴보니, 시트를 아주 오랫동안 갈지 않았다는 것을 알 수 있습니다.",
+  "kind": "오역",
+  "note": "changed(교체)를 변하다로 오역",
+  "en": "On closer examination, you determine that the sheets have not been changed in a "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "22201",
+  "old": "이 썩은 쓰레기를 오랫동안 쳐다봅니다.",
+  "new": "이 썩은 잡동사니를 자세히 들여다볼 정도면, 시간이 정말 남아도나 봅니다.",
+  "kind": "오역",
+  "note": "농담의 뜻 누락",
+  "en": "You have a lot of time on your hands to be looking closely at this rotten junk."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "23301",
+  "old": "누군가 당신에게 많은 돈을 주고, 쇠로된 바지를 입고나서도, 그 의자에 앉고 싶지 않습니다.",
+  "new": "누군가 돈을 아주 많이 준다면, 그리고 강철 바지라도 입는다면, 이 의자에 앉는 걸 고려해 볼 수도 있겠습니다.",
+  "kind": "오역",
+  "note": "조건문을 반대로 옮김",
+  "en": "If someone paid you a lot of money, and you could use steel britches, you might "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "23401",
+  "old": "오랜시간이 지났음에도 이 모든 것들은 좋은 모양새를 하고 있는 사무실처럼 보입니다.",
+  "new": "오래된 사무용 의자 같습니다. 오랜 세월이 지났는데도 상태가 꽤 좋습니다.",
+  "kind": "오역",
+  "note": "의자를 사무실로 오역",
+  "en": "This looks like an old office chair, still in pretty good shape after all these "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "23701",
+  "old": "이건 장의사의 사무실에서나 볼듯한 의자입니다.",
+  "new": "장의사 사무실에서나 볼 법한 의자입니다. 죽은 듯이 생기가 없습니다.",
+  "kind": "누락",
+  "note": "dead 농담 누락",
+  "en": "This looks like a chair you would see in a mortician's office - dead."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "24301",
+  "old": "소화전 입니다. 볼트 천장의 스프링 쿨러가 없더라도, 불을 끄기위해 이런게 하나 필요할 것 같습니다.",
+  "new": "소화전입니다. 볼트처럼 천장 스프링클러가 없으니, 불을 끄려면 이런 게 필요할지도 모릅니다.",
+  "kind": "오역",
+  "note": "Without 조건 오역",
+  "en": "This is a fire hydrant. Without Vault ceiling sprinklers, you might need one of "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "24401",
+  "old": "이 가로등은 아직도 작동하는 것 같습니다. 이게 작동되는 모습을 생각해보세요.",
+  "new": "이 가로등은 아직 작동하는 것 같습니다. 세상에, 이런 곳에 작동하는 물건이 있다니요.",
+  "kind": "오역",
+  "note": "Imagine that 감탄 오역",
+  "en": "This lamp post looks like it is still in working condition. Imagine that, someth"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "24601",
+  "old": "작동하는 가로등 입니다. 밤에 당신에게 아무 쓸모없는 약하고 부드러운 불빛을 낼 것입니다.",
+  "new": "작동하는 가로등입니다. 밤이면 아무것도 떠올리게 하지 않는 창백하고 은은한 빛을 비춥니다.",
+  "kind": "오역",
+  "note": "reminds you of nothing을 쓸모없는으로 오역",
+  "en": "This is a working lamp post. At night, it casts a pale, gentle light that remind"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "25001",
+  "old": "이것은 실용적인 가로등 입니다.",
+  "new": "작동하는 가로등입니다.",
+  "kind": "오역",
+  "note": "functional은 작동한다는 뜻",
+  "en": "This is a functional lamp post."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "26301",
+  "old": "이 좌석은방치되어왔습니다, 사용의 흔적과 찢겨나간 흔적이 보입니다.",
+  "new": "이 좌석은 방치되어 왔습니다. 닳고 해진 흔적이 보입니다.",
+  "kind": "오타",
+  "note": "띄어쓰기·찢겨나간 직역",
+  "en": "This pew has been neglected, and is showing signs of wear and tear."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "27201",
+  "old": "2인용 침구는 분명 지금보다 더 좋은 날들을 보냈겠지요.",
+  "new": "1인용 침대 매트리스입니다. 분명 지금보다 좋은 날들을 훨씬 많이 보냈겠지요.",
+  "kind": "오역",
+  "note": "twin bed는 1인용, 2인용으로 오역",
+  "en": "A twin bed mattress that has seen many better days than this one."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "27501",
+  "old": "오래된 종이상자 박스더미 입니다. 이게 이렇게 오랫동안 살아있다니, 놀랍군요.",
+  "new": "오래된 종이 상자 더미입니다. 이게 이렇게 오래 버텨왔다니, 믿기지 않습니다.",
+  "kind": "직역",
+  "note": "상자가 살아있다는 직역",
+  "en": "A pile of old, cardboard boxes. You cannot believe that they have survived for t"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "28701",
+  "old": "대형 블록 문자로 STOP이라 써있는 붉은 표지판 입니다. 큰 총알 구멍이 나 있습니다.",
+  "new": "대형 블록 문자로 STOP이라 써 있는 붉은 표지판입니다. 큰 총알 구멍은 제조된 뒤에 생긴 것입니다.",
+  "kind": "누락",
+  "note": "after manufacturing 농담 누락",
+  "en": "A red sign with the word STOP written in large block letters. The large bullet h"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "28800",
+  "old": "정지 신호",
+  "new": "신호등",
+  "kind": "오역",
+  "note": "Stop Light는 신호등",
+  "en": "Stop Light"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "28900",
+  "old": "정지 신호",
+  "new": "신호등",
+  "kind": "오역",
+  "note": "Stop Light는 신호등",
+  "en": "Stop Light"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "29000",
+  "old": "정지 신호",
+  "new": "신호등",
+  "kind": "오역",
+  "note": "Stop Light는 신호등",
+  "en": "Stop Light"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "30501",
+  "old": "낡은 커피 테이블인 것 같습니다. 뮤턴트들이 쓰기엔 너무 낮은 것 같습니다.",
+  "new": "낡은 커피 테이블 같습니다. 키가 정말 작은 뮤턴트들을 위해 바닥에 낮게 만들어졌습니다.",
+  "kind": "오역",
+  "note": "작은 뮤턴트용이라는 뜻을 반대로 옮김",
+  "en": "This looks like an old coffee table, low to the ground for those really short mu"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "30601",
+  "old": "낡은 커피 테이블인 것 같습니다. 뮤턴트들이 쓰기엔 너무 낮은 것 같습니다.",
+  "new": "낡은 커피 테이블 같습니다. 키가 정말 작은 뮤턴트들을 위해 바닥에 낮게 만들어졌습니다.",
+  "kind": "오역",
+  "note": "작은 뮤턴트용이라는 뜻을 반대로 옮김",
+  "en": "This looks like an old coffee table, low to the ground for those really short mu"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "31101",
+  "old": "부서진 파이프들이 반쯤 땅에 묻혀 있습니다. 중요한게 없습니다. 움직입시다.",
+  "new": "부서진 파이프들이 반쯤 땅에 묻혀 있습니다. 볼 만한 건 없습니다. 그냥 지나가세요.",
+  "kind": "직역",
+  "note": "Move along 직역",
+  "en": "Some busted pipes half-buried in the dirt. Nothing important to see here. Move a"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "31701",
+  "old": "나무 그루터기입니다. 남아있는 게 없습니다. 뭐 사실은 처음 보는 물건이라 조금 신나긴 하지만요.",
+  "new": "나무 그루터기입니다. 정말 아무 재미도 없습니다. 사실, 지금껏 본 것 중에 가장 재미없는 물건일지도 모릅니다.",
+  "kind": "오역",
+  "note": "뒷문장 뜻이 반대",
+  "en": "A stump. Nothing really exciting. In fact, this might be the least exciting thin"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "32401",
+  "old": "이 디젤 트럭은 도움이 필요없을 정도입니다. 고칠 방법이 없습니다.",
+  "new": "이 디젤 트럭은 손쓸 도리가 없습니다. 완전히 가망이 없습니다.",
+  "kind": "오역",
+  "note": "beyond help를 도움이 필요없다로 오역",
+  "en": "This diesel truck is beyond help. Way beyond help."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "34301",
+  "old": "표식이 흐렸해졌지만, '양보'라는 글자는 알아볼 수 있습니다.",
+  "new": "표식이 흐려졌지만, '양보'라는 글자는 알아볼 수 있습니다.",
+  "kind": "오타",
+  "note": "흐렸해졌지만",
+  "en": "The sign is faded, but you can make out the world YIELD."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "34701",
+  "old": "이 시트는 거대한 콘크리트 벽돌이 지탱되어지고 있습니다.",
+  "new": "이 좌석은 커다란 콘크리트 벽돌이 받치고 있습니다. 중요한 건 아니지만, 살펴본 건 당신입니다.",
+  "kind": "누락",
+  "note": "뒷문장 누락, 비문",
+  "en": "This seat is supported by large concrete bricks. That's not important, but you'r"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "35701",
+  "old": "성당의 외부 입니다.",
+  "new": "대성당의 외부입니다.",
+  "kind": "용어",
+  "note": "Cathedral→대성당",
+  "en": "You are looking at the outside of the Cathedral."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "35801",
+  "old": "성당의 외부 입니다.",
+  "new": "대성당의 외부입니다.",
+  "kind": "용어",
+  "note": "Cathedral→대성당",
+  "en": "You are looking at the outside of the Cathedral."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "35901",
+  "old": "성당의 외부 입니다.",
+  "new": "대성당의 외부입니다.",
+  "kind": "용어",
+  "note": "Cathedral→대성당",
+  "en": "You are looking at the outside of the Cathedral."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "36001",
+  "old": "성당의 외부 입니다.",
+  "new": "대성당의 외부입니다.",
+  "kind": "용어",
+  "note": "Cathedral→대성당",
+  "en": "You are looking at the outside of the Cathedral."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "36101",
+  "old": "이 커튼은 분명 원시인이 만든게 틀림 없습니다. 하지만 확실히 쓸모는 있어보입니다.",
+  "new": "원시적인 방법으로 만든 커튼 같지만, 제 역할은 충분히 합니다.",
+  "kind": "오역",
+  "note": "primitive means를 원시인으로 오역",
+  "en": "This curtain looks like it was created by primitive means, but it is very functi"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "36201",
+  "old": "이 커튼은 분명 원시인이 만든게 틀림 없습니다. 하지만 확실히 쓸모는 있어보입니다.",
+  "new": "원시적인 방법으로 만든 커튼 같지만, 제 역할은 충분히 합니다.",
+  "kind": "오역",
+  "note": "primitive means를 원시인으로 오역",
+  "en": "This curtain looks like it was created by primitive means, but it is very functi"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "41201",
+  "old": "이 쓰레기는 적어도 깨끗하긴 하군요.",
+  "new": "이 잡동사니는 거의 다 쓸려 나갔습니다.",
+  "kind": "오역",
+  "note": "washed away를 깨끗하다로 오역",
+  "en": "This junk has almost washed away."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "44501",
+  "old": "거대한 돌무더기 입니다. 한층 옮기기는 쉬울 것 같습니다.",
+  "new": "엄청난 양의 바위입니다. 쉽게 옮길 수 있는 양이 아닙니다.",
+  "kind": "오역",
+  "note": "쉽게 옮길 수 있다고 반대로 옮김",
+  "en": "A large amount of rock, far more than could ever be moved easily."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "44801",
+  "old": "보안문 입니다. 중무장 된 것으로 보입니다.",
+  "new": "보안문입니다. 두꺼운 장갑을 두른 것 같습니다.",
+  "kind": "직역",
+  "note": "armored를 중무장으로 옮김",
+  "en": "A security door. Looks heavily armored."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "45001",
+  "old": "열심히 해보십시요. 그래봤자 볼트로 옮길 방법은 없습니다.",
+  "new": "아무리 애를 써도, 이 우물을 볼트로 옮길 방법은 떠오르지 않습니다.",
+  "kind": "오역",
+  "note": "명령조 오역, 우물 누락",
+  "en": "As much as you try, you cannot think of a way of moving this well to the vault."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "47101",
+  "old": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다..",
+  "new": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다.",
+  "kind": "오타",
+  "note": "마침표 중복",
+  "en": "Instead of glass, this window is using wax paper."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "47201",
+  "old": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다..",
+  "new": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다.",
+  "kind": "오타",
+  "note": "마침표 중복",
+  "en": "Instead of glass, this window is using wax paper."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "47301",
+  "old": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다..",
+  "new": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다.",
+  "kind": "오타",
+  "note": "마침표 중복",
+  "en": "Instead of glass, this window is using wax paper."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "47401",
+  "old": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다..",
+  "new": "유리 대신에, 이 창문은 밀랍 종이를 사용하고 있습니다.",
+  "kind": "오타",
+  "note": "마침표 중복",
+  "en": "Instead of glass, this window is using wax paper."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "47701",
+  "old": "이 큰 금속제 롤 도어는 먹통이 되어 안쪽에서 잠긴 것 같습니다.",
+  "new": "이 큰 금속제 롤 도어는 먹통이 되어 안쪽에서 잠긴 것 같습니다. '하역 전용'이라고 적혀 있습니다.",
+  "kind": "누락",
+  "note": "LOADING ONLY 문구 누락",
+  "en": "This large metal roll-door has been jammed shut from the inside. It reads LOADIN"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "48001",
+  "old": "이 큰 금속제 롤 도어는 먹통이 되어 안쪽에서 잠긴 것 같습니다.",
+  "new": "이 큰 금속제 롤 도어는 먹통이 되어 안쪽에서 잠긴 것 같습니다. '하역 전용'이라고 적혀 있습니다.",
+  "kind": "누락",
+  "note": "LOADING ONLY 문구 누락",
+  "en": "This large metal roll-door has been jammed shut from the inside. It reads LOADIN"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "48101",
+  "old": "이 문은 당신이 창고에서 찾은 문처럼 의심스럽게 비슷합니다.",
+  "new": "이 문은 수상할 정도로 창고에서나 볼 법한 문과 닮았습니다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "This door looks suspiciously like the door you would find in a warehouse."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "48201",
+  "old": "이 문은 당신이 창고에서 찾은 문처럼 의심스럽게 비슷합니다.",
+  "new": "이 문은 수상할 정도로 창고에서나 볼 법한 문과 닮았습니다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "This door looks suspiciously like the door you would find in a warehouse."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "48500",
+  "old": "지휘대",
+  "new": "단상",
+  "kind": "오역",
+  "note": "연설용 podium, 지휘대는 오역",
+  "en": "Podium"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "52600",
+  "old": "지휘대",
+  "new": "단상",
+  "kind": "오역",
+  "note": "연설용 podium, 지휘대는 오역",
+  "en": "Podium"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "48501",
+  "old": "대중 연설용 일반 교단입니다.",
+  "new": "대중 연설용 평범한 단상입니다.",
+  "kind": "오역",
+  "note": "교단/지휘대 혼용",
+  "en": "This is a normal podium for public speaking."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "52601",
+  "old": "나무로 만든 지휘대입니다. 내부에 연설자에게 보이는 대사 표시기가 보입니다.",
+  "new": "멋진 나무 단상입니다. 연설자 쪽을 향한 프롬프터 화면이 내장되어 있습니다.",
+  "kind": "오역",
+  "note": "지휘대 오역, 문장 다듬음",
+  "en": "A nice wooden podium. There is a tele-prompter screen built into it, facing the "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "53701",
+  "old": "이것은 독재자산업의 샌드백 입니다.",
+  "new": "스트롱맨(tm) 샌드백입니다.",
+  "kind": "오역",
+  "note": "StrongMan 상표를 독재자산업으로 오역",
+  "en": "This is a StrongMan(tm) punching bag."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "55501",
+  "old": "의료 또는 실험용 기기의 일종입니다. 마치 사람 또는 더 큰 크기의 시체를 담을 수 있어 보입니다.",
+  "new": "의료용 또는 실험용 기기의 일종입니다. 사람이나 그보다 더 큰 몸이 들어갈 수 있을 것 같습니다.",
+  "kind": "오역",
+  "note": "body를 시체로 단정",
+  "en": "Some sort of medical or experimental apparatus, it looks as if it could contain "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "55801",
+  "old": "이 플랫폼은 거대한 슈퍼 컴퓨터를 지탱하고 있습니다.",
+  "new": "이 플랫폼은 냉각 탱크 위로 거대한 슈퍼 컴퓨터를 받치고 있습니다.",
+  "kind": "누락",
+  "note": "냉각 탱크 위 누락",
+  "en": "This platform supports the large super computer over the cooling tanks."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "56701",
+  "old": "이 기둥은 크레이터 너머로 배치되어있습니다.",
+  "new": "이 튼튼한 기둥은 크레이터 구멍 위에 걸쳐 놓여 있습니다.",
+  "kind": "오역",
+  "note": "over를 너머로 오역",
+  "en": "This strong beam is stationed over the crater hole."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "57601",
+  "old": "이런 곳에서 본야드를 보니 풍경이 꽤나 좋군요. 높은 곳에 서니 기분이 좋습니다.",
+  "new": "이 탑 층에서 보는 본야드 풍경이 꽤 좋습니다. 하늘 높이 올라와 있다는 게 실감 납니다.",
+  "kind": "오역",
+  "note": "높이 실감을 기분 좋다로 오역",
+  "en": "A nice view of the Boneyards from this tower level. You get a good feeling of ju"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "58101",
+  "old": "이젠 집 같아 보이는 감방문입니다.",
+  "new": "감방에 딱 어울리는 문입니다.",
+  "kind": "오역",
+  "note": "at home을 집으로 오역",
+  "en": "A door that looks perfectly at home in a cell."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "58201",
+  "old": "이 간판은 이 상점이 다크워터의 것이라고 적혀있습니다.",
+  "new": "간판에는 이 상점의 이름이 다크워터라고 적혀 있습니다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "This sign says this store is called Darkwater's."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "59301",
+  "old": "이 금속 테이블은 바이오매스의 일종으로 덮혀 있습니다.",
+  "new": "이 금속 테이블은 바이오매스의 일종으로 덮여 있습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "The metal table is covered by some kind of biomass."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "59401",
+  "old": "이 금속 테이블은 바이오매스의 일종으로 덮혀 있습니다.",
+  "new": "이 금속 테이블은 바이오매스의 일종으로 덮여 있습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "The metal table is covered by some kind of biomass."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "59501",
+  "old": "이 금속 테이블은 바이오매스의 일종으로 덮혀 있습니다.",
+  "new": "이 금속 테이블은 바이오매스의 일종으로 덮여 있습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "The metal table is covered by some kind of biomass."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "61401",
+  "old": "당신은 당신의 모습에 한동안 거울을 응시합니다.",
+  "new": "거울에 비친 자신의 모습을 한동안 바라봅니다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "You stare at your image in the mirror for a while."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62101",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62201",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62301",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62401",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62501",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62601",
+  "old": "군대식 샤워기 입니다. 일반인은 사용할 수 없습니다.",
+  "new": "군대식 샤워기입니다. 부끄럼이 많은 사람에게는 맞지 않습니다.",
+  "kind": "오역",
+  "note": "modest를 일반인으로 오역",
+  "en": "A military-style shower. Not to be used by modest people."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "62901",
+  "old": "구조적으로 향상된 침대입니다.",
+  "new": "구조를 보강한 2층 침대입니다.",
+  "kind": "직역",
+  "note": "구조적으로 향상된 직역, bunk 누락",
+  "en": "A structurally-enhanced bunk bed."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "63001",
+  "old": "구조적으로 향상된 침대입니다.",
+  "new": "구조를 보강한 2층 침대입니다.",
+  "kind": "직역",
+  "note": "구조적으로 향상된 직역, bunk 누락",
+  "en": "A structurally-enhanced bunk bed."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "63101",
+  "old": "구조적으로 향상된 침대입니다.",
+  "new": "구조를 보강한 2층 침대입니다.",
+  "kind": "직역",
+  "note": "구조적으로 향상된 직역, bunk 누락",
+  "en": "A structurally-enhanced bunk bed."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "64801",
+  "old": "이 지게차는 수리가 안됩니다.",
+  "new": "이 지게차는 작동하지 않습니다.",
+  "kind": "오역",
+  "note": "inoperable=작동 불가",
+  "en": "The forklift is inoperable."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "64901",
+  "old": "이 지게차는 수리가 안됩니다.",
+  "new": "이 지게차는 작동하지 않습니다.",
+  "kind": "오역",
+  "note": "inoperable=작동 불가",
+  "en": "The forklift is inoperable."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "65301",
+  "old": "이것은 게이트 상승과 하강을 할 수 있습니다.",
+  "new": "이 게이트에는 오르내리는 차단봉이 달려 있습니다.",
+  "kind": "직역",
+  "note": "비문, bar 누락",
+  "en": "This gate has a bar that raises and lowers."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "65601",
+  "old": "와츠 전자장비사의 발전기입니다. 전쟁 이전의 평범한 비상 발전기와 비슷하게 생겼습니다.",
+  "new": "와츠 일렉트로박스 발전기입니다. 전쟁 전에 비상 발전기로 흔히 쓰이던 것입니다.",
+  "kind": "오역",
+  "note": "제품명 오역, 뒷문장 뜻 왜곡",
+  "en": "A Wattz ElectroBox power generator. Fairly standard as back-up generators before"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "65701",
+  "old": "거대한 물 탱크 입니다. 상태는 좋아보입니다.",
+  "new": "거대한 물 탱크입니다. 관리가 잘된 것 같은데, 아마 좋은 일일 겁니다.",
+  "kind": "누락",
+  "note": "뒷부분 누락",
+  "en": "A large water-tank. Looks well-maintained, which is probably a good thing."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "65800",
+  "old": "파출소",
+  "new": "폴리스 박스",
+  "kind": "오역",
+  "note": "Police Box를 파출소로 오역",
+  "en": "Police Box"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "65801",
+  "old": "1960년 경의 영국에서 온 야외 전화기입니다.",
+  "new": "1960년경 영국의 폴리스 박스입니다.",
+  "kind": "오역",
+  "note": "야외 전화기 오역",
+  "en": "A police box from the UK, circa 1960."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "69701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "69801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "69901",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70001",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70101",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70201",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70301",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70401",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70501",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70601",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "70901",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71001",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71101",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71201",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71301",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71401",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71501",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71601",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "71901",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72001",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72101",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72201",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72301",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72401",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72501",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72601",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "72901",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73001",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73101",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73201",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73301",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73401",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73501",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73601",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "73901",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74001",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74101",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74201",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74301",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74401",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74501",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74601",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74701",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74801",
+  "old": "이상하고 유해해 보이는 생채점액입니다.",
+  "new": "이상하고 유해해 보이는 생체 점액입니다.",
+  "kind": "오타",
+  "note": "생채→생체",
+  "en": "You see some strange noxious biological goo."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "74901",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75001",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75101",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75201",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75301",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75401",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75501",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75601",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75701",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75801",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "75901",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76001",
+  "old": "컴퓨터가 많은 양의 점액으로 뒤덮혀 있어 접근하기가 어렵습니다.",
+  "new": "컴퓨터가 많은 양의 점액으로 뒤덮여 있어 접근하기가 어렵습니다.",
+  "kind": "오타",
+  "note": "뒤덮혀→뒤덮여",
+  "en": "The amount of goo on this computer makes it very difficult to access."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76101",
+  "old": "모니터에 점액이 덮혀 있어 아무것도 볼 수 없습니다.",
+  "new": "모니터에 점액이 덮여 있어 아무것도 볼 수 없습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "You cannot read anything on the monitor due to the amount of goo splashed across"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76201",
+  "old": "모니터에 점액이 덮혀 있어 아무것도 볼 수 없습니다.",
+  "new": "모니터에 점액이 덮여 있어 아무것도 볼 수 없습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "You cannot read anything on the monitor due to the amount of goo splashed across"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76301",
+  "old": "모니터에 점액이 덮혀 있어 아무것도 볼 수 없습니다.",
+  "new": "모니터에 점액이 덮여 있어 아무것도 볼 수 없습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "You cannot read anything on the monitor due to the amount of goo splashed across"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76401",
+  "old": "모니터에 점액이 덮혀 있어 아무것도 볼 수 없습니다.",
+  "new": "모니터에 점액이 덮여 있어 아무것도 볼 수 없습니다.",
+  "kind": "오타",
+  "note": "덮혀→덮여",
+  "en": "You cannot read anything on the monitor due to the amount of goo splashed across"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76501",
+  "old": "바닥 아래에 확실히 뭔가가 움직이고 있는 것 같습니다.",
+  "new": "바닥에서 분명히 뭔가가 움직이고 있는 것 같습니다.",
+  "kind": "오역",
+  "note": "on the floor를 바닥 아래로 오역",
+  "en": "You would swear that there is something moving on the floor."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "76901",
+  "old": "이 기지는 핵폭탄을 품고 있습니다.",
+  "new": "이 받침대가 위에 놓인 핵폭탄을 받치고 있습니다.",
+  "kind": "오역",
+  "note": "base를 기지로 오역",
+  "en": "This base cradles the nuclear bomb that is sitting on it."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "77001",
+  "old": "이것은 핵 폭탄 허가 컴퓨터입니다. 아주 보안이 철통같아 보입니다. 이상하게 생긴 키가 꽂힐만한 구멍이 많이 존재합니다.",
+  "new": "핵무기 접근 제어 컴퓨터입니다. 보안이 철통같아 보입니다. 이상하게 생긴 열쇠를 꽂는 구멍이 하나 있습니다.",
+  "kind": "오역",
+  "note": "slot 하나를 많이로 오역",
+  "en": "This is a nuclear access computer. The computer looks very secure. There is a sl"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "78501",
+  "old": "이 침대의 상태는 매우 않좋습니다.",
+  "new": "이 침대의 상태는 매우 안 좋습니다.",
+  "kind": "오타",
+  "note": "않좋습니다",
+  "en": "This bed is in very poor condition."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "86901",
+  "old": "간판에는 \"총. 당연히 총을 파는 곳.\"이라고 적혀있습니다.",
+  "new": "간판에는 '총'이라고 적혀 있습니다. 아마 총을 파는 곳인가 봅니다.",
+  "kind": "오역",
+  "note": "추측 문장을 간판 내용으로 옮김",
+  "en": "It says: GUNS. They might sell guns there."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "87601",
+  "old": "간판을 힘들게 읽어보이니 \"밥의 중고 차 상점\"이라고 적혀있습니다.",
+  "new": "의외의 간판입니다. '밥의 중고차 매장'이라고 적혀 있습니다.",
+  "kind": "오역",
+  "note": "힘들게 읽어보이니 오역·오타",
+  "en": "This very unlikely sign reads: Bob's Pre-Owned Car Mart."
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "88801",
+  "old": "이 테이블 플렌터는 배설물로 가득 차있고, 버섯은 잘 자라는 것 같습니다.",
+  "new": "이 테이블 화분은 배설물로 가득 차 있고, 버섯이 그 안에서 신나게 자라고 있습니다.",
+  "kind": "오타",
+  "note": "플렌터, 문장 다듬음",
+  "en": "This table planter has been filled with dung, and mushrooms are happily growing "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "88901",
+  "old": "이 테이블 플렌터는 배설물로 가득 차있고, 버섯은 잘 자라는 것 같습니다.",
+  "new": "이 테이블 화분은 배설물로 가득 차 있고, 버섯이 그 안에서 신나게 자라고 있습니다.",
+  "kind": "오타",
+  "note": "플렌터, 문장 다듬음",
+  "en": "This table planter has been filled with dung, and mushrooms are happily growing "
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "99901",
+  "old": "이 발판 함정이 작동되었다. 이런!",
+  "new": "이 발판 함정이 작동되었습니다. 이런!",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "This floor plate trap has been triggered. Opps!"
+ },
+ {
+  "file": "game/pro_scen.msg",
+  "id": "100800",
+  "old": "브라민 옆면",
+  "new": "브라민 고기 덩어리",
+  "kind": "오역",
+  "note": "Side of Brahmin은 고기 덩어리",
+  "en": "Side of Brahmin"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "201",
+  "old": "가죽 보호구를 입은 남성",
+  "new": "가죽 보호복을 입은 남성입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "Human male dressed in protective leather clothing"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "301",
+  "old": "대형 강철 갑옷을 입은 남성",
+  "new": "무거운 강철 갑옷을 입은 남성입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체, heavy",
+  "en": "Human male wearing heavy steel armor."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "401",
+  "old": "비참한 실패자",
+  "new": "한심한 실패자입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "A pathetic loser."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "1000",
+  "old": "큰 두더지",
+  "new": "큰 두더지쥐",
+  "kind": "오역",
+  "note": "Mole Rat은 두더지쥐(SCRNAME 표기)",
+  "en": "Greater Mole Rat"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "16200",
+  "old": "작은 두더지",
+  "new": "작은 두더지쥐",
+  "kind": "오역",
+  "note": "Mole Rat은 두더지쥐(SCRNAME 표기)",
+  "en": "Lesser Mole Rat"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "1500",
+  "old": "여성용 전투 갑옷",
+  "new": "전투 갑옷을 입은 여성",
+  "kind": "오역",
+  "note": "생물 이름을 갑옷 아이템처럼 옮김",
+  "en": "Combat Armor Female"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "1700",
+  "old": "남성용 가죽 재킷",
+  "new": "가죽 재킷을 입은 남성",
+  "kind": "오역",
+  "note": "생물 이름을 재킷 아이템처럼 옮김",
+  "en": "Leather Jacket Man"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "1900",
+  "old": "여성용 가죽 재킷",
+  "new": "가죽 재킷을 입은 여성",
+  "kind": "오역",
+  "note": "생물 이름을 재킷 아이템처럼 옮김",
+  "en": "Leather Jacket Woman"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "2100",
+  "old": "남성용 전투 갑옷",
+  "new": "전투 갑옷을 입은 남성",
+  "kind": "오역",
+  "note": "생물 이름을 갑옷 아이템처럼 옮김",
+  "en": "Male Combat Armor"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "2201",
+  "old": "아름다운 강철 갑옷을 입은 여성",
+  "new": "매력적인 강철 갑옷을 입은 여성입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "Human female wearing attractive steel armor."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "2401",
+  "old": "가죽 보호구를을 입은 여성",
+  "new": "가죽 보호 갑옷을 입은 여성입니다.",
+  "kind": "오타",
+  "note": "보호구를을, 합쇼체",
+  "en": "Human female wearing protective leather armor."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "2800",
+  "old": "브라만",
+  "new": "브라민",
+  "kind": "용어",
+  "note": "용어표 브라민",
+  "en": "Brahma"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "2801",
+  "old": "쌍두 돌연변이 소",
+  "new": "머리가 둘 달린 돌연변이 소입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "A two headed, mutant cow."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "16400",
+  "old": "큰 브라만",
+  "new": "큰 브라민",
+  "kind": "용어",
+  "note": "용어표 브라민",
+  "en": "Large Brahma"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "3601",
+  "old": "잡종견",
+  "new": "잡종으로 보이는 개입니다.",
+  "kind": "말투",
+  "note": "설명문 합쇼체",
+  "en": "A canine, probably of a mixed breed."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "10100",
+  "old": "대성당의 후예들",
+  "new": "대성당의 후예",
+  "kind": "오역",
+  "note": "개체 이름인데 복수형",
+  "en": "Child of the Cathedral"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "11200",
+  "old": "주지사 그린",
+  "new": "그린 보안관",
+  "kind": "오역",
+  "note": "Sheriff를 주지사로 오역",
+  "en": "Sheriff Greene"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "14001",
+  "old": "그의 손은 이상한 에너지로 타오르고 있습니다.",
+  "new": "그의 손이 이상한 에너지로 빛나고 있습니다.",
+  "kind": "오역",
+  "note": "glowing을 타오르다로 오역",
+  "en": "His hands are glowing with a strange energy."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "14201",
+  "old": "그녀의 머리는 이상한 힘에 의해 달아오릅니다.",
+  "new": "그녀의 머리가 이상한 에너지로 빛나고 있습니다.",
+  "kind": "오역",
+  "note": "glows를 달아오르다로 오역",
+  "en": "Her head glows with a strange energy."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "18300",
+  "old": "화가난 글로잉 원",
+  "new": "미친 글로잉 원",
+  "kind": "오역",
+  "note": "Mad=미친(18800과 통일), 띄어쓰기",
+  "en": "Mad Glowing One"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "18700",
+  "old": "하찮은 슈퍼 뮤턴트",
+  "new": "사나운 슈퍼 뮤턴트",
+  "kind": "오역",
+  "note": "Mean을 하찮은으로 오역",
+  "en": "Mean Super Mutant"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "27400",
+  "old": "최연소 팔라딘",
+  "new": "하급 팔라딘",
+  "kind": "오역",
+  "note": "Junior를 최연소로 오역",
+  "en": "Junior Paladin"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "27700",
+  "old": "최연소 팔라딘",
+  "new": "하급 팔라딘",
+  "kind": "오역",
+  "note": "Junior를 최연소로 오역",
+  "en": "Junior Paladin"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "29000",
+  "old": "문인",
+  "new": "로브를 입은 남자",
+  "kind": "오역",
+  "note": "Robed를 문인으로 오역",
+  "en": "Robed Man"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "29300",
+  "old": "문인",
+  "new": "로브를 입은 여자",
+  "kind": "오역",
+  "note": "Robed를 문인으로 오역",
+  "en": "Robed Woman"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "30301",
+  "old": "당신은 주인을 기다리는 시베리안 허스키를 보고 있습니다",
+  "new": "당신은 주인을 참을성 있게 기다리는 시베리안 허스키를 보고 있습니다.",
+  "kind": "누락",
+  "note": "patiently, 마침표 누락",
+  "en": "You see a Siberian Husky waiting patiently for her master."
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "30500",
+  "old": "어리석은 구울",
+  "new": "정신 나간 구울",
+  "kind": "오역",
+  "note": "Mindless를 어리석은으로 옮김",
+  "en": "Mindless Ghoul"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "30600",
+  "old": "Mk 2, 눈알",
+  "new": "눈알, Mk II",
+  "kind": "직역",
+  "note": "이름 어순 뒤바뀜",
+  "en": "Eyeball, Mk II"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "30900",
+  "old": "데스클로 여왕",
+  "new": "어미 데스클로",
+  "kind": "용어",
+  "note": "SCRNAME 표기와 통일",
+  "en": "Mother Deathclaw"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "32200",
+  "old": "카티야 - 1단계",
+  "new": "카차 - 1단계",
+  "kind": "용어",
+  "note": "Katja 표기 통일(카차)",
+  "en": "Katja - Stage 1"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "32300",
+  "old": "카티야 - 2단계",
+  "new": "카차 - 2단계",
+  "kind": "용어",
+  "note": "Katja 표기 통일(카차)",
+  "en": "Katja - Stage 2"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "32400",
+  "old": "카티야 - 3단계",
+  "new": "카차 - 3단계",
+  "kind": "용어",
+  "note": "Katja 표기 통일(카차)",
+  "en": "Katja - Stage 3"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "32500",
+  "old": "카티야 - 4단계",
+  "new": "카차 - 4단계",
+  "kind": "용어",
+  "note": "Katja 표기 통일(카차)",
+  "en": "Katja - Stage 4"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "33200",
+  "old": "라드스콜피온",
+  "new": "방사능 전갈",
+  "kind": "용어",
+  "note": "파일 내 표기 통일",
+  "en": "Radscorpion"
+ },
+ {
+  "file": "game/pro_crit.msg",
+  "id": "33201",
+  "old": "작게 변이된 전갈입니다.",
+  "new": "변이된 작은 전갈입니다.",
+  "kind": "직역",
+  "note": "작게 변이된 직역",
+  "en": "A small mutated scorpion."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "205",
+  "old": "포괄적인 경치",
+  "new": "일반 배경물",
+  "kind": "직역",
+  "note": "포괄적인 경치 직역",
+  "en": "Generic Scenery"
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "477",
+  "old": "당신이 여행중 얼마나 많은 수 의 사마귀와 변형된 곤충을 죽였는지 보여줍니다.",
+  "new": "당신이 지금까지 짓뭉갠 사마귀, 즉 사마귀를 닮은 거대 변이 곤충의 총수를 보여줍니다.",
+  "kind": "오역",
+  "note": "변형된 곤충을 별개로 옮김, 띄어쓰기",
+  "en": "This line shows the total number of dead Manti, or large mutated mantis-like ins"
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "478",
+  "old": "당신이 여행중 얼마나 많은 수 의 데스클로와 알을 제거했는지 보여줍니다.",
+  "new": "당신이 죽인 데스클로와 그 새끼들의 수를 보여줍니다.",
+  "kind": "오역",
+  "note": "spawn을 알로 오역, 띄어쓰기",
+  "en": "This line shows that you have slain the Deathclaw, and any of his spawn."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "545",
+  "old": "야.",
+  "new": ".",
+  "kind": "오역",
+  "note": "원문은 마침표, 야.는 의미 없는 글자(엔진 사용처 확인 권장)",
+  "en": "."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "547",
+  "old": "그리고 %s을(를) 장착하고 있다. 장전: %d/%d발 (%s).",
+  "new": "그리고 %s을(를) 장착하고 있습니다. 장전: %d/%d발 (%s).",
+  "kind": "말투",
+  "note": "합쇼체로 통일(546과 맞춤)",
+  "en": " and is wielding a %s with %d/%d shots of %s."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "581",
+  "old": "당시은 %s에게 %s를 사용했습니다.",
+  "new": "당신은 %s을(를) %s에게 사용했습니다.",
+  "kind": "오역",
+  "note": "서식 순서가 뒤바뀌어 아이템과 대상이 바뀜, 당시은 오타",
+  "en": "You use the %s on %s."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "582",
+  "old": "아무일 도 일어나지 않습니다.",
+  "new": "아무 일도 일어나지 않습니다.",
+  "kind": "오타",
+  "note": "띄어쓰기 오류",
+  "en": "That does nothing."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "583",
+  "old": "놀랍게도, 당신은 그 것이 벌써 죽어있다는 것을 알아 차렸습니다.",
+  "new": "실망스럽게도, 이미 죽어 있다는 것을 알아차렸습니다.",
+  "kind": "오역",
+  "note": "To your dismay를 놀랍게도로 오역",
+  "en": "To your dismay, you realize that it is already dead."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "584",
+  "old": "당신은 그 것이 죽었다는 것을 알아 차렸습니다.",
+  "new": "손을 뻗어 보니, 이미 죽어 있다는 것을 알아차렸습니다.",
+  "kind": "누락",
+  "note": "As you reach down 누락",
+  "en": "As you reach down, you realize that it is already dead."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "586",
+  "old": "그 것은 죽은 것에게 아무런 효과도 나타나게 하지 않을겁니다.",
+  "new": "죽은 대상에게는 효과가 없습니다.",
+  "kind": "직역",
+  "note": "비문",
+  "en": "That won't work on the dead."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "587",
+  "old": "당신은 플레어를 사용합니다.",
+  "new": "플레어에 불을 붙였습니다.",
+  "kind": "오역",
+  "note": "light를 사용으로 옮김",
+  "en": "You light the flare."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "620",
+  "old": "당신은 %s를 죽이고 %d의 경험치를 얻었습니다.",
+  "new": "%d의 경험치를 얻었습니다. (처치: %s)",
+  "kind": "오역",
+  "note": "서식 순서(%d,%s)가 원문과 뒤바뀌어 있음",
+  "en": "You gain %d experience points for killing: %s."
+ },
+ {
+  "file": "game/proto.msg",
+  "id": "1475",
+  "old": "모험 중에 죽인 변이된 라드스콜피온의 수입니다.",
+  "new": "모험 중에 죽인 변이된 방사능 전갈의 수입니다.",
+  "kind": "용어",
+  "note": "방사능 전갈로 통일",
+  "en": "The number of mutated Radscorpions that you have put to death during your advent"
+ }
+]
