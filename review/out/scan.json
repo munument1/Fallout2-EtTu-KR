@@ -4,259 +4,241 @@
 "dialog/boxguard.msg",
 "107",
 "Boxing matches at 2:00 every third day.",
-"º¹½Ì °æ±â´Â 3ÀÏ °£°İÀ¸·Î 2½Ã¿¡ ÁøÇàµÅ."
+"ë³µì‹± ê²½ê¸°ëŠ” 3ì¼ ê°„ê²©ìœ¼ë¡œ 2ì‹œì— ì§„í–‰ë¼."
 ],
 [
 "dialog/cheater.msg",
 "235",
 "10 thousand",
-"1¸¸"
+"1ë§Œ"
 ],
 [
 "dialog/cheater.msg",
 "236",
 "50 thousand",
-"5¸¸"
+"5ë§Œ"
 ],
 [
 "dialog/cheater.msg",
 "237",
 "210 thousand",
-"21¸¸"
+"21ë§Œ"
 ],
 [
 "dialog/darrel.msg",
 "168",
 "Well? To start it's a good 10 days' travel to the southeast from here.",
-"±Û½ê? ÀÏ´Ü ¿©±â¼­ ³²µ¿ÂÊÀ¸·Î Á·È÷ ¿­ÈêÀº °¡¾ß ÇØ. °Ô´Ù°¡ ¹æ»ç´ÉÀÌ ÀÖÁö. ¿ì¸® Áß ´©±¸µµ '°í´ë ¼öµµÈ¸'¿¡ °¡ º» ÀûÀÌ ¾ø"
+"ê¸€ì„? ì¼ë‹¨ ì—¬ê¸°ì„œ ë‚¨ë™ìª½ìœ¼ë¡œ ì¡±íˆ ì—´í˜ì€ ê°€ì•¼ í•´. ê²Œë‹¤ê°€ ë°©ì‚¬ëŠ¥ì´ ìˆì§€. ìš°ë¦¬ ì¤‘ ëˆ„êµ¬ë„ 'ê³ ëŒ€ ìˆ˜ë„íšŒ'ì— ê°€ ë³¸ ì ì´ ì—†"
 ],
 [
 "dialog/gustofer.msg",
 "144",
 "Would you like to wait here until the fight starts at 2:00?",
-"´ÙÀ½ ½ÃÇÕÀº 2½Ã¾ß. ±â´Ù¸®°Ú¾î?"
-],
-[
-"dialog/justin.msg",
-"123",
-"Great! Here's the first part of your payment. [The Sheriff hands you 3",
-"ÈÇ¸¢ÇÏ±º! ÀÚ³×°¡ ÁØºñµÇ´Â´ë·Î ¶°³ªÀÚ±¸."
-],
-[
-"dialog/justin.msg",
-"130",
-"Great! Here's the first part of your payment. [The Sheriff gives you 3",
-"ÈÇ¸¢ÇÏ±º! ÁØºñ°¡ µÇ¸é ¸»ÇØÁà. ±â´Ù¸®µµ·Ï ÇÏÁö. ÇÏÁö¸¸ ³Ê¹« ¿À·¡ ²øÁö´Â ¸»¾ÆÁà."
-],
-[
-"dialog/libcomp.msg",
-"104",
-"You spend 6 hours on the interwebs doing nothing of importance.",
-"´ç½ÅÀº ÀÎÆ®¶ó À¥¿¡¼­ ½Ã°£¸¸ ±î¸Ô¾ú½À´Ï´Ù"
+"ë‹¤ìŒ ì‹œí•©ì€ 2ì‹œì•¼. ê¸°ë‹¤ë¦¬ê² ì–´?"
 ],
 [
 "dialog/theresa.msg",
 "176",
 "If you're interested, we hold meetings at 5:00 p.m.",
-"°ü½É ÀÖÀ¸¸é ¿ÀÈÄ 5½Ã¿¡ ¸ğÀÓÀÌ ÀÖ¾î."
+"ê´€ì‹¬ ìˆìœ¼ë©´ ì˜¤í›„ 5ì‹œì— ëª¨ì„ì´ ìˆì–´."
 ],
 [
 "dialog/tycho.msg",
 "1142",
 "Certainly there are some strange things out there. I've seen mutated s",
-"È®½ÇÈ÷ ¹Û¿¡´Â ÀÌ»óÇÑ °ÍµéÀÌ Á» ÀÖ½À´Ï´Ù. µ¹¿¬º¯ÀÌ Àü°¥ÀÌ³ª ¸Ó¸® µÎ °³ ´Ş¸° ¼Òµµ ºÃ°í, ³×Å©·ÎÆú¸®½º¿¡´Â ÀÎ°£ °°À¸¸é¼­µµ Àü"
+"í™•ì‹¤íˆ ë°–ì—ëŠ” ì´ìƒí•œ ê²ƒë“¤ì´ ì¢€ ìˆìŠµë‹ˆë‹¤. ëŒì—°ë³€ì´ ì „ê°ˆì´ë‚˜ ë¨¸ë¦¬ ë‘ ê°œ ë‹¬ë¦° ì†Œë„ ë´¤ê³ , ë„¤í¬ë¡œí´ë¦¬ìŠ¤ì—ëŠ” ì¸ê°„ ê°™ìœ¼ë©´ì„œë„ ì „"
 ],
 [
 "game/perk.msg",
 "1180",
 "With this Perk, you gain +1 to your Strength when you drop below 1/2 o",
-"ÀÌ ÆÜÀ» ¾òÀ¸¸é Ã¼·ÂÀÌ ÃÖ´ë Ã¼·ÂÀÇ Àı¹İ ¾Æ·¡·Î ¶³¾îÁú ¶§ ÈûÀÌ +1 µË´Ï´Ù."
+"ì´ í½ì„ ì–»ìœ¼ë©´ ì²´ë ¥ì´ ìµœëŒ€ ì²´ë ¥ì˜ ì ˆë°˜ ì•„ë˜ë¡œ ë–¨ì–´ì§ˆ ë•Œ í˜ì´ +1 ë©ë‹ˆë‹¤."
 ],
 [
 "game/pipboy.msg",
 "1019",
 "28%, and 39 separate viral contagions were resisted",
-"¼­·Î ´Ù¸¥ 39Á¾ÀÇ ¹ÙÀÌ·¯½º °¨¿°¿¡ ´ëÇÑ ÀúÇ×·ÂÀ»"
+"ì„œë¡œ ë‹¤ë¥¸ 39ì¢…ì˜ ë°”ì´ëŸ¬ìŠ¤ ê°ì—¼ì— ëŒ€í•œ ì €í•­ë ¥ì„"
 ],
 [
 "game/pipboy.msg",
 "1046",
 "brain was noted in 3.2 seconds (on average) after",
-"±×¸®°í ÀÌÀü°ú ¸¶Âù°¡Áö·Î, °³Ã¼µéÀÇ Æò±Õ Å©±â ¶ÇÇÑ"
+"ê·¸ë¦¬ê³  ì´ì „ê³¼ ë§ˆì°¬ê°€ì§€ë¡œ, ê°œì²´ë“¤ì˜ í‰ê·  í¬ê¸° ë˜í•œ"
 ],
 [
 "game/pipboy.msg",
 "1060",
 "dexterity by 19 points on the Schuler-Kapp index. ",
-"À¯°¨½º·´°Ôµµ, ¸î¸î ½ÇÇèÃ¼µéÀÌ ÅëÁ¦ ±¸¿ªÀ» ¹ş¾î³ª Å»Ãâ"
+"ìœ ê°ìŠ¤ëŸ½ê²Œë„, ëª‡ëª‡ ì‹¤í—˜ì²´ë“¤ì´ í†µì œ êµ¬ì—­ì„ ë²—ì–´ë‚˜ íƒˆì¶œ"
 ],
 [
 "game/pipboy.msg",
 "1069",
 "batch 11-101a, we infected 23 dogs of both pure and ",
-"½ÇÇè¿¡¼­ 23¸¶¸®ÀÇ ¼øÁ¾°ß ¹× ÀâÁ¾°ß¿¡ ½ÇÇèÃ¼¸¦ ÁÖ»ç"
+"ì‹¤í—˜ì—ì„œ 23ë§ˆë¦¬ì˜ ìˆœì¢…ê²¬ ë° ì¡ì¢…ê²¬ì— ì‹¤í—˜ì²´ë¥¼ ì£¼ì‚¬"
 ],
 [
 "game/pipboy.msg",
 "1074",
 "crossover of 92 allele pairs with batch 11-011. All",
-"½ÇÇè °³Ã¼µéÀº ¸ğµÎ"
+"ì‹¤í—˜ ê°œì²´ë“¤ì€ ëª¨ë‘"
 ],
 [
 "game/pipboy.msg",
 "1078",
 "The crossover has been completed and 15 chimpanzees",
-"À¯ÀüÀÚ Á¶ÇÕ ½ÇÇèÀÌ ³¡³ª°í »õ·Î ¹ß°ßÇÑ ½ÇÇèÃ¼ 11-111·Î"
+"ìœ ì „ì ì¡°í•© ì‹¤í—˜ì´ ëë‚˜ê³  ìƒˆë¡œ ë°œê²¬í•œ ì‹¤í—˜ì²´ 11-111ë¡œ"
 ],
 [
 "game/pipboy.msg",
 "1079",
 "were infected with batch 11-111. Growth and immunity",
-"15¸¶¸®ÀÇ Ä§ÆÒÁö¸¦ °¨¿°½ÃÄ×´Ù. ¼ºÀå ¼Óµµ¿Í ¸é¿ª·ÂÀÌ ¹ÏÀ»"
+"15ë§ˆë¦¬ì˜ ì¹¨íŒ¬ì§€ë¥¼ ê°ì—¼ì‹œì¼°ë‹¤. ì„±ì¥ ì†ë„ì™€ ë©´ì—­ë ¥ì´ ë¯¿ì„"
 ],
 [
 "game/pipboy.msg",
 "3006",
 "20 days of hell. But that was the easy part. The",
-"¿¡ µµÂøÇß´Ù. ÇÏÁö¸¸ ±× ¿©ÇàÀÌ Â÷¶ó¸® ´õ ³ªÀº ÆíÀÌ¾ú"
+"ì— ë„ì°©í–ˆë‹¤. í•˜ì§€ë§Œ ê·¸ ì—¬í–‰ì´ ì°¨ë¼ë¦¬ ë” ë‚˜ì€ í¸ì´ì—ˆ"
 ],
 [
 "game/pipboy.msg",
 "4020",
 "mitotic cycle lasts approximately 2 hours, although",
-"»õ·Î¿î ±¸Á¶ÀÇ Ç¥ÇöÇüÀÌ"
+"ìƒˆë¡œìš´ êµ¬ì¡°ì˜ í‘œí˜„í˜•ì´"
 ],
 [
 "game/pipboy.msg",
 "6031",
 "    Mitosis occurs at a rate 15% quicker than that of ",
-"    À¯»çºĞ¿­ ¼Óµµ°¡ Á¤»óÀûÀÎ ÀÎ°£¿¡ ºñÇØ"
+"    ìœ ì‚¬ë¶„ì—´ ì†ë„ê°€ ì •ìƒì ì¸ ì¸ê°„ì— ë¹„í•´"
 ],
 [
 "game/pipboy.msg",
 "6099",
 "the epidermis. The life expectancy is increased by 10%.",
-"¹İ¸é ÀÌ º¯Á¾À¸·Î ÀÎÇØ"
+"ë°˜ë©´ ì´ ë³€ì¢…ìœ¼ë¡œ ì¸í•´"
 ],
 [
 "game/pipboy.msg",
 "8022",
 "at 0600 hours tomorrow morning. Over.",
-"ÀÌ»ó."
+"ì´ìƒ."
 ],
 [
 "game/pipboy.msg",
 "11013",
 "families, are to vacate the base by 0800, 25 Oct 2077.",
-"08½Ã±îÁö ±âÁö¸¦ ºñ¿ö¾ß ÇÑ´Ù. "
+"08ì‹œê¹Œì§€ ê¸°ì§€ë¥¼ ë¹„ì›Œì•¼ í•œë‹¤. "
 ],
 [
 "game/pipboy.msg",
 "14006",
 "formed September 15, 2073. ",
-"15ÀÏ Á¤½Ä Ãâ¹üµÇ¾ú´Ù. "
+"15ì¼ ì •ì‹ ì¶œë²”ë˜ì—ˆë‹¤. "
 ],
 [
 "game/pipboy.msg",
 "14014",
 "2076 with the PVP. Animal test subjects began showing",
-"½ÇÇè ´ë»ó µ¿¹°µéÀÌ ºñÁ¤»óÀûÀÎ ¼ºÀå ¼Óµµ¿Í ÇÔ²² "
+"ì‹¤í—˜ ëŒ€ìƒ ë™ë¬¼ë“¤ì´ ë¹„ì •ìƒì ì¸ ì„±ì¥ ì†ë„ì™€ í•¨ê»˜ "
 ],
 [
 "game/pipboy.msg",
 "14024",
 "increase approximately 60%, and the potential ",
-"ÀáÀçÀûÀÎ Áö´ÉÀº 200% Áõ°¡ÇÑ´Ù. ÀÎ°£¿¡°Ô ¹ÌÄ¡´Â ¿µÇâÀº "
+"ì ì¬ì ì¸ ì§€ëŠ¥ì€ 200% ì¦ê°€í•œë‹¤. ì¸ê°„ì—ê²Œ ë¯¸ì¹˜ëŠ” ì˜í–¥ì€ "
 ],
 [
 "game/pipboy.msg",
 "14025",
 "intelligence increase by 200%. Effects upon human ",
-"¾ÆÁ÷ ¸ğ¸£³ª, ÀÌ·ĞÀûÀ¸·Î´Â ±àÁ¤ÀûÀÎ °á°ú°¡ ±â´ëµÈ´Ù. "
+"ì•„ì§ ëª¨ë¥´ë‚˜, ì´ë¡ ì ìœ¼ë¡œëŠ” ê¸ì •ì ì¸ ê²°ê³¼ê°€ ê¸°ëŒ€ëœë‹¤. "
 ],
 [
 "game/pipboy.msg",
 "15003",
 "MicroFusion Pack generates 60,000 Watts to power the",
-"»ı»êÇÏ¿© ¾Æ¸Ó ÇÁ·¹ÀÓ¿¡ ³»ÀåµÈ HiFlo À¯¾Ğ ½Ã½ºÅÛÀ»"
+"ìƒì‚°í•˜ì—¬ ì•„ë¨¸ í”„ë ˆì„ì— ë‚´ì¥ëœ HiFlo ìœ ì•• ì‹œìŠ¤í…œì„"
 ],
 [
 "game/pipboy.msg",
 "15006",
 "shell is lightweight and capable of absorbing over 2500",
-"2,500J ÀÌ»óÀÇ ¿îµ¿ Ãæ°İÀ» Èí¼öÇÒ ¼ö ÀÖ½À´Ï´Ù. ¶ÇÇÑ"
+"2,500J ì´ìƒì˜ ìš´ë™ ì¶©ê²©ì„ í¡ìˆ˜í•  ìˆ˜ ìˆìŠµë‹ˆë‹¤. ë˜í•œ"
 ],
 [
 "game/pipboy.msg",
 "17012",
 "Vault 12 was given the \"Pressed Vault Suit\"",
-"Ã¶ÀúÇÑ ´ëºñ ÅÂ¼¼¸¦ ÀÎÁ¤¹Ş¾Æ '»¥»¥ÇÑ º¼Æ® ½´Æ®' »óÀ»"
+"ì² ì €í•œ ëŒ€ë¹„ íƒœì„¸ë¥¼ ì¸ì •ë°›ì•„ 'ë¹³ë¹³í•œ ë³¼íŠ¸ ìŠˆíŠ¸' ìƒì„"
 ],
 [
 "game/pipboy.msg",
 "17016",
 "Vaults, Vault 12 has been fitted with the newest in",
-"½Ã½ºÅÛÀÌ ¼³Ä¡µÇ¾î ÀÖ½À´Ï´Ù. º£ÀÌÄ¿½º ÇÊµå ÇÏ¼ö±¸ÀÇ"
+"ì‹œìŠ¤í…œì´ ì„¤ì¹˜ë˜ì–´ ìˆìŠµë‹ˆë‹¤. ë² ì´ì»¤ìŠ¤ í•„ë“œ í•˜ìˆ˜êµ¬ì˜"
 ],
 [
 "game/pipboy.msg",
 "17019",
 "system is able to deliver over 15000 gallons of pure,",
-"»óÄèÇÑ ½Ä¼ö¸¦"
+"ìƒì¾Œí•œ ì‹ìˆ˜ë¥¼"
 ],
 [
 "game/pipboy.msg",
 "17025",
 "Vault 12, this Vault offers an endless supply of pure",
-"°ÅÁÖÀÚµé¿¡°Ô ±ú²ıÇÑ ¹°À» ³¡¾øÀÌ °ø±ŞÇÕ´Ï´Ù. ÇÙÀüÀïÀÌ"
+"ê±°ì£¼ìë“¤ì—ê²Œ ê¹¨ë—í•œ ë¬¼ì„ ëì—†ì´ ê³µê¸‰í•©ë‹ˆë‹¤. í•µì „ìŸì´"
 ],
 [
 "game/pipboy.msg",
 "17032",
 "Vault 13 has been fitted with the government approved",
-"ÀÛµ¿ÇÏµµ·Ï ¼³°èµÇ¾ú½À´Ï´Ù."
+"ì‘ë™í•˜ë„ë¡ ì„¤ê³„ë˜ì—ˆìŠµë‹ˆë‹¤."
 ],
 [
 "game/pipboy.msg",
 "17034",
 "significant loss of output for over 250,000 hours,",
-"¾Æ¹«°Íµµ"
+"ì•„ë¬´ê²ƒë„"
 ],
 [
 "game/pro_item.msg",
 "9501",
 "Shotgun ammunition. This particular ammo is marked: \"12-gauge shells, ",
-"¼¦°Ç Åº¾à. °æ°í¹®ÀÌ ½áÁ® ÀÖ½À´Ï´Ù : \"12 °ÔÀÌÁö ¼¦°Ç ½©, ¼¼ »ì ¹Ì¸¸ÀÇ ¾î¸°ÀÌ´Â »ç¿ë±İÁö.\""
+"ìƒ·ê±´ íƒ„ì•½. ê²½ê³ ë¬¸ì´ ì¨ì ¸ ìˆìŠµë‹ˆë‹¤ : \"12 ê²Œì´ì§€ ìƒ·ê±´ ì‰˜, ì„¸ ì‚´ ë¯¸ë§Œì˜ ì–´ë¦°ì´ëŠ” ì‚¬ìš©ê¸ˆì§€.\""
 ],
 [
 "game/pro_item.msg",
 "21501",
 "A holotape containing information relating to the Brotherhood of Steel",
-"ºê¶ó´õÈÄµå ¿Àºê ½ºÆ¿°ú °ü·ÃµÈ È¦·Î Å×ÀÙÀÔ´Ï´Ù. ÇÌº¸ÀÌ¿¡ ´Ù¿î·Îµå ÇÒ ¼ö ÀÖ½À´Ï´Ù."
+"ë¸Œë¼ë”í›„ë“œ ì˜¤ë¸Œ ìŠ¤í‹¸ê³¼ ê´€ë ¨ëœ í™€ë¡œ í…Œìì…ë‹ˆë‹¤. í•ë³´ì´ì— ë‹¤ìš´ë¡œë“œ í•  ìˆ˜ ìˆìŠµë‹ˆë‹¤."
 ],
 [
 "game/pro_item.msg",
 "39501",
 "The German Rheinmetal AG company created the ultimate minigun. The Vin",
-"µ¶ÀÏÀÇ ¶óÀÎ¸ŞÅ» AG »ç´Â ±Ã±ØÀÇ ¹Ì´Ï°ÇÀ» ¸¸µé¾î³Â½À´Ï´Ù. ºóµğÄÉÀÌÅÍ´Â 6°³ÀÇ Åº¼Ò Æú¸®¸Ó ÃÑ¿­À» ÅëÇØ ºĞ´ç 9¸¸ ¹ß ÀÌ»óÀÇ "
+"ë…ì¼ì˜ ë¼ì¸ë©”íƒˆ AG ì‚¬ëŠ” ê¶ê·¹ì˜ ë¯¸ë‹ˆê±´ì„ ë§Œë“¤ì–´ëƒˆìŠµë‹ˆë‹¤. ë¹ˆë””ì¼€ì´í„°ëŠ” 6ê°œì˜ íƒ„ì†Œ í´ë¦¬ë¨¸ ì´ì—´ì„ í†µí•´ ë¶„ë‹¹ 9ë§Œ ë°œ ì´ìƒì˜ "
 ],
 [
 "game/pro_wall.msg",
 "3400",
 "Steel 4-Way Wall",
-"+ÀÚÇü °­Ã¶º®"
+"+ìí˜• ê°•ì² ë²½"
 ],
 [
 "game/scrnset.msg",
 "518",
 "40 000 path search nodes. Note: requires 3200000 bytes (3125 KB) of me",
-"40,000 °æ·Î Å½»ö ³ëµå. Âü°í: 3,200,000 ¹ÙÀÌÆ®(3125 KB)ÀÇ ¸Ş¸ğ¸®°¡ ÇÊ¿äÇÕ´Ï´Ù."
+"40,000 ê²½ë¡œ íƒìƒ‰ ë…¸ë“œ. ì°¸ê³ : 3,200,000 ë°”ì´íŠ¸(3125 KB)ì˜ ë©”ëª¨ë¦¬ê°€ í•„ìš”í•©ë‹ˆë‹¤."
 ],
 [
 "game/stat.msg",
 "214",
 "At the end of each day, your character will heal 1 HP for each point o",
-"ÇÏ·ç°¡ Áö³¯¶§ ¸¶´Ù È¸º¹·ÂÀÇ ¼öÄ¡·Î Ã¼·ÂÀ» È¸º¹ÇÕ´Ï´Ù.  ÈŞ½ÄÀ» ÃëÇÏ¸é 3½Ã°£¸¶´Ù È¸º¹µË´Ï´Ù."
+"í•˜ë£¨ê°€ ì§€ë‚ ë•Œ ë§ˆë‹¤ íšŒë³µë ¥ì˜ ìˆ˜ì¹˜ë¡œ ì²´ë ¥ì„ íšŒë³µí•©ë‹ˆë‹¤.  íœ´ì‹ì„ ì·¨í•˜ë©´ 3ì‹œê°„ë§ˆë‹¤ íšŒë³µë©ë‹ˆë‹¤."
 ]
 ],
 "untrans": [
@@ -1163,82 +1145,22 @@
 ],
 "fmt": [
 [
-"dialog/hicraps.msg",
-"100",
-"You see the high-stakes Craps table. It costs 40 c",
-"Å©·¦½º °ÔÀÓ Å×ÀÌºíÀÔ´Ï´Ù. ÇÑÆÇ¿¡ $40 À» ÁöºÒÇØ¾ß ÇÕ´Ï´Ù."
-],
-[
-"dialog/jtraider.msg",
-"163",
-"Here's 100 caps. Have a good day.",
-"ÀÚ ¿©±â $100. Àß Áö³»¶ó±¸."
-],
-[
-"dialog/jtraider.msg",
-"165",
-"I want my money. I want 200 caps.",
-"³» µ· µ¹·ÁÁÖ½ÃÁö, $200 ¸»ÀÌ¾ß."
-],
-[
-"dialog/lowcraps.msg",
-"100",
-"You see the low-stakes Craps table. It costs 20 ca",
-"´ç½ÅÀº ÆÇµ·À» ³»¸®±â Àü¿¡ Å©·¦½º Å×ÀÌºí(µµ¹Ú°ÔÀÓ)À» º¾´Ï´Ù. ÇÑÆÇ¿¡ $20ÀÔ´Ï´Ù."
-],
-[
-"dialog/marcelle.msg",
-"138",
-"Here's 50 caps; tell me what you know.",
-"¿©±â $50 ÀÔ´Ï´Ù, ¾Æ´Â´ë·Î ¸»ÇØÁÖ¼¼¿ä."
-],
-[
-"dialog/marcelle.msg",
-"150",
-"You know the drill. One day is 25 caps. One week i",
-"¸» ¾ÈÇØÁàµµ ¾Æ½Ã°ÚÁö¸¸, ÇÏ·ç¿¡ $25. ÀÏÁÖÀÏ¿¡ $150 ÀÔ´Ï´Ù."
-],
-[
-"dialog/marcelle.msg",
-"154",
-"Sure. It's 25 caps a day, or 150 for the entire we",
-"¹°·ĞÀÌÁÒ. ÇÏ·ç¿¡ $25, ÀÏÁÖÀÏ¿¡ $150 ÀÔ´Ï´Ù."
-],
-[
-"dialog/marcelle.msg",
-"166",
-"Okay. One night. 100 caps.",
-"±×·³ ¾î¶§¿ä. ÇÏ·ç¿¡ $100."
-],
-[
-"dialog/razlo.msg",
-"177",
-"Ouch, that does look a little painful. That will b",
-"ÀÌÅ©, ÀÌ°Å Á» ¾ÆÆÄº¸ÀÌ´Â °É. Ä¡·áºñ¿ëÀº $25 ³×."
-],
-[
-"dialog/sinthia.msg",
-"152",
-"I've got 40 caps, if you got ten minutes.",
-"Áö±İ ³» ¼öÁß¿¡ 40$°¡ ÀÖ´Âµ¥, ÀÌ°É·Î ³× 10ºĞÀ» »ç°í ½Í±º."
-],
-[
 "dialog/zswsign.msg",
 "102",
 "Wanted Dead or Alive for Child Killing and being a",
-"¾Æµ¿ »ìÇØ ¹× ºñ¿­ÇÑ Áã»õ³¢ °°Àº ÇàÀ§·Î »ı»ç ºÒ¹® ¼ö¹è. Çö»ó±İ: »ç»ì ½Ã 10,000$"
+"ì•„ë™ ì‚´í•´ ë° ë¹„ì—´í•œ ì¥ìƒˆë¼ ê°™ì€ í–‰ìœ„ë¡œ ìƒì‚¬ ë¶ˆë¬¸ ìˆ˜ë°°. í˜„ìƒê¸ˆ: ì‚¬ì‚´ ì‹œ 10,000ìº¡"
 ],
 [
 "dialog/zswsign.msg",
 "103",
 "Wanted Dead or Alive for Child Killing. Reward $10",
-"¾Æµ¿ »ìÇØ·Î ÀÎÇØ »ı»ç ºÒ¹® ¼ö¹è. Çö»ó±İ: »ç»ì ½Ã 10,000$, »ıÆ÷ ½Ã 5,000$"
+"ì•„ë™ ì‚´í•´ë¡œ ì¸í•´ ìƒì‚¬ ë¶ˆë¬¸ ìˆ˜ë°°. í˜„ìƒê¸ˆ: ì‚¬ì‚´ ì‹œ 10,000ìº¡, ìƒí¬ ì‹œ 5,000ìº¡"
 ],
 [
 "dialog/zswsign.msg",
 "104",
 "Wanted Dead or Alive for Being a Rat Bastard. Rewa",
-"ºñ¿­ÇÑ Áã»õ³¢ °°Àº ÇàÀ§·Î ÀÎÇØ »ı»ç ºÒ¹® ¼ö¹è. Çö»ó±İ: »ç»ì ½Ã 10,000$, »ıÆ÷ "
+"ë¹„ì—´í•œ ì¥ìƒˆë¼ ê°™ì€ í–‰ìœ„ë¡œ ì¸í•´ ìƒì‚¬ ë¶ˆë¬¸ ìˆ˜ë°°. í˜„ìƒê¸ˆ: ì‚¬ì‚´ ì‹œ 10,000ìº¡, ìƒí¬ "
 ]
 ]
 }
