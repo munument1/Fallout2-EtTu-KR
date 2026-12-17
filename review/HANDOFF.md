@@ -12,6 +12,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 |---|---|
 | `6e11a1b` | 1묶음: game/cuts 전체(g1~g4) 1,791줄 + 홀로디스크 마커 140곳 복구, 56개 파일 |
 | `a79f65d` | 대사 시험 묶음: abel, adytownr, agatha, agathbed, airgrd, alan, alldogs, allnone, alya, amber, andrew 93줄 (airlock, alex는 고칠 것 없음) |
+| d02 | cally~demolex 68개 파일 전체, 약 430줄. `review/out/applied/d02_*.json` |
 | d01 나머지 | aradesh~caleb 전부(butch, cabbot 포함) 196줄. 적용 목록은 `review/out/applied/d01_*.json` |
 
 - **홀로디스크 마커**: 엔진(fallout2-ce `src/pipboy.cc`)이 `**END-PAR**`, `**END-DISK**`를 글자 그대로 비교합니다. 한국어판이 "단락 끝", "디스크 끝" 등으로 번역해 디스크가 제대로 끝나지 않았기 때문에 140곳을 영어로 되돌렸습니다. **이 두 마커는 절대 번역하지 마세요.**
@@ -20,7 +21,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 
 ## 이어서 할 곳
 
-1. **대사(dialog) 검수**: d01(abel→caleb)은 끝났습니다. `review/groups.json`의 **d02부터** 이어서 합니다(d01~d12가 알파벳순 묶음).
+1. **대사(dialog) 검수**: d01, d02는 끝났습니다. `review/groups.json`의 **d03부터** 이어서 합니다(d01~d12가 알파벳순 묶음).
    - `review/out/unapplied/d03_draft.json`(127건)은 중간에 끊긴 작업이 남긴 초안입니다. **검증 안 됨, 적용 안 됨.** d03을 할 때 참고만 하세요.
 2. **용어 일괄 정리** (아직 안 함, 조사 처리 필요):
    - 성당의 후예 / 대성당의 후예 (~152곳) → **대성당의 아이들** (pro_item은 이미 바꿈)
