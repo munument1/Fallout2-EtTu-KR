@@ -1,0 +1,274 @@
+[
+{
+"file": "dialog/BUTCH.msg",
+"id": "1026",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/HUNTER.msg",
+"id": "1000",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/HUNTER.msg",
+"id": "1004",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/NICOLE.msg",
+"id": "1009",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "8216",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "17800",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "17804",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "17815",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18000",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18004",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18015",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18200",
+"old": "아디텀|아디타운|애디툼",
+"new": "아디텀|애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18400",
+"old": "아디텀|아디타운|애디툼",
+"new": "아디텀|애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18600",
+"old": "아디텀|아디타운|애디툼",
+"new": "아디텀|애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18800",
+"old": "아디텀|아디타운|애디툼",
+"new": "아디텀|애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18804",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "18914",
+"old": "스캐브들은 본야드에서 가치 있는 장비를 찾는 일을 합니다. 새뮤얼이 그들을 이끌고 있죠.",
+"new": "스캐브들은 본야드에서 가치 있는 장비를 찾는 일을 합니다. 섬머이 그들을 이끌고 있죠.",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "25610",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "25620",
+"old": "애디텀|애디타운|애디툼",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27400",
+"old": "애디텀|애디타운|애디툼",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27404",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27412",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27415",
+"old": "본야드|LA|로스앤젤레스|에인절스 본야드",
+"new": "본야드|LA|로스앤젤레스|엔젤스 본야드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27518",
+"old": "이 근처엔 묵시록의 추종자들과 건 러너들이 있어. 남쪽으로 가면 어데텀이 나올 거야.",
+"new": "이 근처엔 묵시록의 추종자들과 건 러너들이 있어. 남쪽으로 가면 애디툼이 나올 거야.",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27600",
+"old": "어데텀",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27607",
+"old": "벙크타운",
+"new": "정크타운",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27718",
+"old": "어데텀은 여기서 남쪽에 있어. 큰길을 따라 서쪽으로 갔다가 북쪽으로 꺾으면 추종자들을 찾을 수 있을 거야.",
+"new": "애디툼은 여기서 남쪽에 있어. 큰길을 따라 서쪽으로 갔다가 북쪽으로 꺾으면 추종자들을 찾을 수 있을 거야.",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27800",
+"old": "어데텀",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27807",
+"old": "벙크타운",
+"new": "정크타운",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "27914",
+"old": "스캐브들은 본야드에서 가치 있는 장비를 찾는 일을 해. 새뮤얼이 그들을 이끌고 있지.",
+"new": "스캐브들은 본야드에서 가치 있는 장비를 찾는 일을 해. 섬머이 그들을 이끌고 있지.",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "28604",
+"old": "블레이즈|블레이드",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "28804",
+"old": "블레이즈|블레이드",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "29000",
+"old": "애디툼|아디타운",
+"new": "애디툼",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "29004",
+"old": "블레이드|블레이즈",
+"new": "블레이드",
+"kind": "용어",
+"note": ""
+}
+]

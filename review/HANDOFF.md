@@ -16,7 +16,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 | d05 | hgencvan~kalnor 59개 파일 전체. `review/out/applied/d05_*.json` |
 | d06 | kane~lenny 25개 파일 전체. `review/out/applied/d06_*.json` |
 | d07 | lenore~michael 40개 파일 전체. `review/out/applied/d07_*.json` |
-| d08 | michelle~nif2hint 전체(obj_dude는 앞 2000줄까지, 뒤쪽 키워드/NPC 정보 답변은 훑기만 함). `review/out/applied/d08_*.json` |
+| d08 | michelle~nif2hint 전체(obj_dude는 끝까지 확인함). `review/out/applied/d08_*.json` |
 | d09 | oddwall~rutger 전체. `review/out/applied/d09_*.json` |
 | d10 | sally~tandi 전체. `review/out/applied/d10_*.json` |
 | d11 | taylor~zark 전체. `review/out/applied/d11_*.json` |
