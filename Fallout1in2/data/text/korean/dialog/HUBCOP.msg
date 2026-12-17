@@ -60,5 +60,5 @@
 {125}{}{데커가 죽었대!}
 # Decker is Male
 
-{126}{}{데커가 없다면 이 마을은 훨씬 안전한 마을이 될거야.}
+{126}{}{데커가 없다면 이 마을은 훨씬 안전한 마을이 될 거야.}
 # == "This town would be safer with Decker dead."

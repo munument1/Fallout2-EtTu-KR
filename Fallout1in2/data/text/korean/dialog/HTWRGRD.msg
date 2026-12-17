@@ -11,7 +11,7 @@
 # "You are not permitted to enter the house."
 
 {107}{}{이건 뭔...?! 당장 잡아!}
-{108}{}{젠장 너 지금 실수한거야!}
+{108}{}{젠장 너 지금 실수한 거야!}
 {109}{}{여기서 뭐 하는 거야? 넌 이제 죽었어.}
 # "You're dead meat" == "i'm going to kill you"
 
@@ -30,7 +30,7 @@
 # referring to dinner
 
 {115}{}{배고프군.}
-{116}{}{저녁준비가 다 된건가?}
+{116}{}{저녁준비가 다 된 건가?}
 # referring to dinner.
 
 {117}{}{기절할 것 같아!}

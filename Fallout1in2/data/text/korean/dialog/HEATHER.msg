@@ -56,7 +56,7 @@
 # consider Male.
 
 {128}{}{알았어. 알아보지}
-{129}{}{나의 주의를 돌리려고 하는건가? 소용없어!}
+{129}{}{나의 주의를 돌리려고 하는 건가? 소용없어!}
 {130}{}{그렇게 생각한다니 정말 유감이군. 내가 스파이라고 의심받는 건 참을 수 없어. 널 해임하겠어.}
 # Spy is female. "I will remove you from service" == "i am going to have to kill you now"
 
@@ -66,7 +66,7 @@
 # consider Male.
 
 {132}{}{알았어. 알아보지}
-{133}{}{나의 주의를 돌리려고 하는건가? 소용없어!}
+{133}{}{나의 주의를 돌리려고 하는 건가? 소용없어!}
 {134}{}{누군지는 확실히 몰라. 경비병이든 학자든 둘 중 하나 같아. 밤마다 아이들의 대성당에 계속 숨어들더라고.}
 # Guard is considered male. Scholar is considered female.
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
@@ -76,7 +76,7 @@
 {135}{}{그것외에 신경쓰이는 부분 있어?}
 # == is there any other information that you can think of?
 
-{136}{}{하지만 대성당의 아이들과 직접 만나는건 정찰대라는 말을 들었는데?}
+{136}{}{하지만 대성당의 아이들과 직접 만나는 건 정찰대라는 말을 들었는데?}
 # scouts is male
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -105,14 +105,14 @@
 #us referres to the scouts
 
 {145}{}{정찰대가 전멸하면 습격도 없어질테니깐}
-{146}{}{모르겠어. 왜 그런거지?}
+{146}{}{모르겠어. 왜 그런 거지?}
 {147}{}{아니야. 그냥 이상해서.}
 {148}{}{좋은 생각이야. 피터가 습격 때 공격을 거의 안 받는다는 걸 눈치챘거든. 그 사람일 수도 있겠어.}
 # Peter is male. She thinks that Peter may be the male spy.
 
 {149}{}{알았어. 알아보지.}
-{150}{}{나의 주의를 돌리려고 하는건가? 소용없어!}
-{151}{}{설마 나라고 생각하는건가?}
+{150}{}{나의 주의를 돌리려고 하는 건가? 소용없어!}
+{151}{}{설마 나라고 생각하는 건가?}
 # it referring to the female spy.
 
 {152}{}{미안해. 어쩌다보니깐 그렇게됐네.}
@@ -148,7 +148,7 @@
 {168}{}{필요해}
 {169}{}{필요없어}
 {170}{}{대성당의 아이들 요새 남단쪽에 습격이 있을 거야. 이제 그만 가줘}
-{171}{}{날 속인거야? 개새끼!}
+{171}{}{날 속인 거야? 개새끼!}
 {172}{}{유감이군. 그럼 잘 있으라구.}
 {173}{}{나도 먹고살아야지. 그래서, 살 거야 말 거야?}
 # do you want me to give you the information?
