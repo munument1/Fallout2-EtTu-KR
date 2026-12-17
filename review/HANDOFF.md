@@ -15,6 +15,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 | d04 | genpala~heather 67개 파일 전체. `review/out/applied/d04_*.json` |
 | d05 | hgencvan~kalnor 59개 파일 전체. `review/out/applied/d05_*.json` |
 | d06 | kane~lenny 25개 파일 전체. `review/out/applied/d06_*.json` |
+| d07 | lenore~michael 40개 파일 전체. `review/out/applied/d07_*.json` |
 | d03 | demopeas~genmutan 86개 파일 전체. `review/out/applied/d03_*.json` |
 | d02 | cally~demolex 68개 파일 전체, 375줄. `review/out/applied/d02_*.json` |
 | d01 나머지 | aradesh~caleb 전부(butch, cabbot 포함) 196줄. 적용 목록은 `review/out/applied/d01_*.json` |
@@ -25,7 +26,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 
 ## 이어서 할 곳
 
-1. **대사(dialog) 검수**: d01~d06은 끝났습니다. `review/groups.json`의 **d07부터** 이어서 합니다(d01~d12가 알파벳순 묶음).
+1. **대사(dialog) 검수**: d01~d07은 끝났습니다. `review/groups.json`의 **d08부터** 이어서 합니다(d01~d12가 알파벳순 묶음).
    - `review/out/unapplied/d03_draft.json`(127건)은 중간에 끊긴 작업이 남긴 초안입니다. **검증 안 됨, 적용 안 됨.** d03을 할 때 참고만 하세요.
 2. **용어 일괄 정리** (아직 안 함, 조사 처리 필요):
    - (완료, 저장소 주인 확정) **대성당의 아이들**, **라드스콜피온**으로 전체 통일. 이전에 적힌 '방사능 전갈'은 폐기
