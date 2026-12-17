@@ -76,7 +76,7 @@
 {135}{}{그것외에 신경쓰이는 부분 있어?}
 # == is there any other information that you can think of?
 
-{136}{}{하지만 성당의 후예들과 직접 만나는건 정찰대라는 말을 들었는데?}
+{136}{}{하지만 대성당의 아이들과 직접 만나는건 정찰대라는 말을 들었는데?}
 # scouts is male
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -147,7 +147,7 @@
 {167}{}{300 캡만 내면 정보는 너의 꺼야.}
 {168}{}{필요해}
 {169}{}{필요없어}
-{170}{}{성당의 후예들 요새 남단쪽에 습격이 있을꺼야. 이제 그만 가줘}
+{170}{}{대성당의 아이들 요새 남단쪽에 습격이 있을꺼야. 이제 그만 가줘}
 {171}{}{날 속인거야? 개새끼!}
 {172}{}{유감이군. 그럼 잘 있으라구.}
 {173}{}{나도 먹고살아야지. 그래서, 살 거야 말 거야?}

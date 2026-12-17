@@ -1,0 +1,1244 @@
+{
+"num": [
+[
+"dialog/boxguard.msg",
+"107",
+"Boxing matches at 2:00 every third day.",
+"복싱 경기는 3일 간격으로 2시에 진행돼."
+],
+[
+"dialog/cheater.msg",
+"235",
+"10 thousand",
+"1만"
+],
+[
+"dialog/cheater.msg",
+"236",
+"50 thousand",
+"5만"
+],
+[
+"dialog/cheater.msg",
+"237",
+"210 thousand",
+"21만"
+],
+[
+"dialog/darrel.msg",
+"168",
+"Well? To start it's a good 10 days' travel to the southeast from here.",
+"글쎄? 일단 여기서 남동쪽으로 족히 열흘은 가야 해. 게다가 방사능이 있지. 우리 중 누구도 '고대 수도회'에 가 본 적이 없"
+],
+[
+"dialog/gustofer.msg",
+"144",
+"Would you like to wait here until the fight starts at 2:00?",
+"다음 시합은 2시야. 기다리겠어?"
+],
+[
+"dialog/justin.msg",
+"123",
+"Great! Here's the first part of your payment. [The Sheriff hands you 3",
+"훌륭하군! 자네가 준비되는대로 떠나자구."
+],
+[
+"dialog/justin.msg",
+"130",
+"Great! Here's the first part of your payment. [The Sheriff gives you 3",
+"훌륭하군! 준비가 되면 말해줘. 기다리도록 하지. 하지만 너무 오래 끌지는 말아줘."
+],
+[
+"dialog/libcomp.msg",
+"104",
+"You spend 6 hours on the interwebs doing nothing of importance.",
+"당신은 인트라 웹에서 시간만 까먹었습니다"
+],
+[
+"dialog/theresa.msg",
+"176",
+"If you're interested, we hold meetings at 5:00 p.m.",
+"관심 있으면 오후 5시에 모임이 있어."
+],
+[
+"dialog/tycho.msg",
+"1142",
+"Certainly there are some strange things out there. I've seen mutated s",
+"확실히 밖에는 이상한 것들이 좀 있습니다. 돌연변이 전갈이나 머리 두 개 달린 소도 봤고, 네크로폴리스에는 인간 같으면서도 전"
+],
+[
+"game/perk.msg",
+"1180",
+"With this Perk, you gain +1 to your Strength when you drop below 1/2 o",
+"이 퍽을 얻으면 체력이 최대 체력의 절반 아래로 떨어질 때 힘이 +1 됩니다."
+],
+[
+"game/pipboy.msg",
+"1019",
+"28%, and 39 separate viral contagions were resisted",
+"서로 다른 39종의 바이러스 감염에 대한 저항력을"
+],
+[
+"game/pipboy.msg",
+"1046",
+"brain was noted in 3.2 seconds (on average) after",
+"그리고 이전과 마찬가지로, 개체들의 평균 크기 또한"
+],
+[
+"game/pipboy.msg",
+"1060",
+"dexterity by 19 points on the Schuler-Kapp index. ",
+"유감스럽게도, 몇몇 실험체들이 통제 구역을 벗어나 탈출"
+],
+[
+"game/pipboy.msg",
+"1069",
+"batch 11-101a, we infected 23 dogs of both pure and ",
+"실험에서 23마리의 순종견 및 잡종견에 실험체를 주사"
+],
+[
+"game/pipboy.msg",
+"1074",
+"crossover of 92 allele pairs with batch 11-011. All",
+"실험 개체들은 모두"
+],
+[
+"game/pipboy.msg",
+"1078",
+"The crossover has been completed and 15 chimpanzees",
+"유전자 조합 실험이 끝나고 새로 발견한 실험체 11-111로"
+],
+[
+"game/pipboy.msg",
+"1079",
+"were infected with batch 11-111. Growth and immunity",
+"15마리의 침팬지를 감염시켰다. 성장 속도와 면역력이 믿을"
+],
+[
+"game/pipboy.msg",
+"3006",
+"20 days of hell. But that was the easy part. The",
+"에 도착했다. 하지만 그 여행이 차라리 더 나은 편이었"
+],
+[
+"game/pipboy.msg",
+"4020",
+"mitotic cycle lasts approximately 2 hours, although",
+"새로운 구조의 표현형이"
+],
+[
+"game/pipboy.msg",
+"6031",
+"    Mitosis occurs at a rate 15% quicker than that of ",
+"    유사분열 속도가 정상적인 인간에 비해"
+],
+[
+"game/pipboy.msg",
+"6099",
+"the epidermis. The life expectancy is increased by 10%.",
+"반면 이 변종으로 인해"
+],
+[
+"game/pipboy.msg",
+"8022",
+"at 0600 hours tomorrow morning. Over.",
+"이상."
+],
+[
+"game/pipboy.msg",
+"11013",
+"families, are to vacate the base by 0800, 25 Oct 2077.",
+"08시까지 기지를 비워야 한다. "
+],
+[
+"game/pipboy.msg",
+"14006",
+"formed September 15, 2073. ",
+"15일 정식 출범되었다. "
+],
+[
+"game/pipboy.msg",
+"14014",
+"2076 with the PVP. Animal test subjects began showing",
+"실험 대상 동물들이 비정상적인 성장 속도와 함께 "
+],
+[
+"game/pipboy.msg",
+"14024",
+"increase approximately 60%, and the potential ",
+"잠재적인 지능은 200% 증가한다. 인간에게 미치는 영향은 "
+],
+[
+"game/pipboy.msg",
+"14025",
+"intelligence increase by 200%. Effects upon human ",
+"아직 모르나, 이론적으로는 긍정적인 결과가 기대된다. "
+],
+[
+"game/pipboy.msg",
+"15003",
+"MicroFusion Pack generates 60,000 Watts to power the",
+"생산하여 아머 프레임에 내장된 HiFlo 유압 시스템을"
+],
+[
+"game/pipboy.msg",
+"15006",
+"shell is lightweight and capable of absorbing over 2500",
+"2,500J 이상의 운동 충격을 흡수할 수 있습니다. 또한"
+],
+[
+"game/pipboy.msg",
+"17012",
+"Vault 12 was given the \"Pressed Vault Suit\"",
+"철저한 대비 태세를 인정받아 '빳빳한 볼트 슈트' 상을"
+],
+[
+"game/pipboy.msg",
+"17016",
+"Vaults, Vault 12 has been fitted with the newest in",
+"시스템이 설치되어 있습니다. 베이커스 필드 하수구의"
+],
+[
+"game/pipboy.msg",
+"17019",
+"system is able to deliver over 15000 gallons of pure,",
+"상쾌한 식수를"
+],
+[
+"game/pipboy.msg",
+"17025",
+"Vault 12, this Vault offers an endless supply of pure",
+"거주자들에게 깨끗한 물을 끝없이 공급합니다. 핵전쟁이"
+],
+[
+"game/pipboy.msg",
+"17032",
+"Vault 13 has been fitted with the government approved",
+"작동하도록 설계되었습니다."
+],
+[
+"game/pipboy.msg",
+"17034",
+"significant loss of output for over 250,000 hours,",
+"아무것도"
+],
+[
+"game/pro_item.msg",
+"9501",
+"Shotgun ammunition. This particular ammo is marked: \"12-gauge shells, ",
+"샷건 탄약. 경고문이 써져 있습니다 : \"12 게이지 샷건 쉘, 세 살 미만의 어린이는 사용금지.\""
+],
+[
+"game/pro_item.msg",
+"21501",
+"A holotape containing information relating to the Brotherhood of Steel",
+"브라더후드 오브 스틸과 관련된 홀로 테잎입니다. 핍보이에 다운로드 할 수 있습니다."
+],
+[
+"game/pro_item.msg",
+"39501",
+"The German Rheinmetal AG company created the ultimate minigun. The Vin",
+"독일의 라인메탈 AG 사는 궁극의 미니건을 만들어냈습니다. 빈디케이터는 6개의 탄소 폴리머 총열을 통해 분당 9만 발 이상의 "
+],
+[
+"game/pro_wall.msg",
+"3400",
+"Steel 4-Way Wall",
+"+자형 강철벽"
+],
+[
+"game/scrnset.msg",
+"518",
+"40 000 path search nodes. Note: requires 3200000 bytes (3125 KB) of me",
+"40,000 경로 탐색 노드. 참고: 3,200,000 바이트(3125 KB)의 메모리가 필요합니다."
+],
+[
+"game/stat.msg",
+"214",
+"At the end of each day, your character will heal 1 HP for each point o",
+"하루가 지날때 마다 회복력의 수치로 체력을 회복합니다.  휴식을 취하면 3시간마다 회복됩니다."
+]
+],
+"untrans": [
+[
+"dialog/cheater.msg",
+"300",
+"DESERT1.MAP"
+],
+[
+"dialog/cheater.msg",
+"301",
+"DESERT2.MAP"
+],
+[
+"dialog/cheater.msg",
+"302",
+"DESERT3.MAP"
+],
+[
+"dialog/cheater.msg",
+"310",
+"JUNKENT.MAP"
+],
+[
+"dialog/cheater.msg",
+"311",
+"JUNKCSNO.MAP"
+],
+[
+"dialog/cheater.msg",
+"312",
+"JUNKKILL.MAP"
+],
+[
+"dialog/cheater.msg",
+"313",
+"BROHDENT.MAP"
+],
+[
+"dialog/cheater.msg",
+"314",
+"BROHD12.MAP"
+],
+[
+"dialog/cheater.msg",
+"315",
+"BROHD34.MAP"
+],
+[
+"dialog/cheater.msg",
+"317",
+"CHILDRN1.MAP"
+],
+[
+"dialog/cheater.msg",
+"318",
+"CHILDRN2.MAP"
+],
+[
+"dialog/cheater.msg",
+"319",
+"CITY1.MAP"
+],
+[
+"dialog/cheater.msg",
+"320",
+"COAST1.MAP"
+],
+[
+"dialog/cheater.msg",
+"321",
+"COAST2.MAP"
+],
+[
+"dialog/cheater.msg",
+"322",
+"COLATRUK.MAP"
+],
+[
+"dialog/cheater.msg",
+"323",
+"FSAUSER.MAP"
+],
+[
+"dialog/cheater.msg",
+"324",
+"RAIDERS.MAP"
+],
+[
+"dialog/cheater.msg",
+"325",
+"SHADYE.MAP"
+],
+[
+"dialog/cheater.msg",
+"326",
+"SHADYW.MAP"
+],
+[
+"dialog/cheater.msg",
+"327",
+"GLOWENT.MAP"
+],
+[
+"dialog/cheater.msg",
+"329",
+"LAFOLLWR.MAP"
+],
+[
+"dialog/cheater.msg",
+"330",
+"MBENT.MAP"
+],
+[
+"dialog/cheater.msg",
+"333",
+"MSTRLR12.MAP"
+],
+[
+"dialog/cheater.msg",
+"334",
+"MSTRLR34.MAP"
+],
+[
+"dialog/cheater.msg",
+"336",
+"HUBENT.MAP"
+],
+[
+"dialog/cheater.msg",
+"338",
+"HUBDWNTN.MAP"
+],
+[
+"dialog/cheater.msg",
+"339",
+"HUBHEIGT.MAP"
+],
+[
+"dialog/cheater.msg",
+"340",
+"HUBOLDTN.MAP"
+],
+[
+"dialog/cheater.msg",
+"341",
+"HUBWATER.MAP"
+],
+[
+"dialog/cheater.msg",
+"342",
+"GLOW1.MAP"
+],
+[
+"dialog/cheater.msg",
+"343",
+"GLOW2.MAP"
+],
+[
+"dialog/cheater.msg",
+"344",
+"LABLADES.MAP"
+],
+[
+"dialog/cheater.msg",
+"345",
+"LARIPPER.MAP"
+],
+[
+"dialog/cheater.msg",
+"346",
+"LAGUNRUN.MAP"
+],
+[
+"dialog/cheater.msg",
+"347",
+"CHILDEAD.MAP"
+],
+[
+"dialog/cheater.msg",
+"348",
+"MBDEAD.MAP"
+],
+[
+"dialog/cheater.msg",
+"349",
+"MOUNTN1.MAP"
+],
+[
+"dialog/cheater.msg",
+"350",
+"MOUNTN2.MAP"
+],
+[
+"dialog/cheater.msg",
+"351",
+"FOOT.MAP"
+],
+[
+"dialog/cheater.msg",
+"352",
+"TARDIS.MAP"
+],
+[
+"dialog/cheater.msg",
+"353",
+"TALKCOW.MAP"
+],
+[
+"dialog/cheater.msg",
+"354",
+"USEDCAR.MAP"
+],
+[
+"dialog/cheater.msg",
+"356",
+"DESCRVN1.MAP"
+],
+[
+"dialog/cheater.msg",
+"357",
+"DESCRVN2.MAP"
+],
+[
+"dialog/cheater.msg",
+"358",
+"MNTCRVN1.MAP"
+],
+[
+"dialog/cheater.msg",
+"359",
+"MNTCRVN2.MAP"
+],
+[
+"dialog/cheater.msg",
+"361",
+"DESCRVN3.MAP"
+],
+[
+"dialog/cheater.msg",
+"362",
+"MNTCRVN3.MAP"
+],
+[
+"dialog/cheater.msg",
+"363",
+"DESCRVN4.MAP"
+],
+[
+"dialog/cheater.msg",
+"364",
+"MNTCRVN4.MAP"
+],
+[
+"dialog/deadcomp.msg",
+"105",
+"Macro$oft (tm) Wyndoze 99 (c) booting up...   Done.\r\n       "
+],
+[
+"dialog/deadcomp.msg",
+"108",
+"FALLOUT    <DIR>          10-20-99   1:04p\r\n                "
+],
+[
+"dialog/deadcomp.msg",
+"109",
+"CD FALLOUT"
+],
+[
+"dialog/deadcomp.msg",
+"113",
+"FALLOUTW.EXE"
+],
+[
+"dialog/deadcomp.msg",
+"114",
+"U:\\Fallout\\ >"
+],
+[
+"dialog/deadcomp.msg",
+"115",
+"FALLOUTW.EXE     1384432   10-20-99   1:04p\r\n               "
+],
+[
+"dialog/deadcomp.msg",
+"120",
+"U:\\Fallout\\ >"
+],
+[
+"dialog/deadcomp.msg",
+"126",
+"FALLDEMO.EXE"
+],
+[
+"dialog/democomp.msg",
+"105",
+"Wyndoze 99 booting up.\r\n                                    "
+],
+[
+"dialog/democomp.msg",
+"107",
+"exit"
+],
+[
+"dialog/democomp.msg",
+"108",
+"FALLOUT    <DIR>          10-20-99   1:04p\r\n                "
+],
+[
+"dialog/democomp.msg",
+"109",
+"cd fallout"
+],
+[
+"dialog/democomp.msg",
+"110",
+"exit"
+],
+[
+"dialog/democomp.msg",
+"113",
+"fallout.exe"
+],
+[
+"dialog/democomp.msg",
+"114",
+"exit"
+],
+[
+"dialog/democomp.msg",
+"115",
+".          <DIR>               10-20-99   1:04p\r\n           "
+],
+[
+"dialog/diskd.msg",
+"106",
+"**BEGIN-DISK**"
+],
+[
+"dialog/diskd.msg",
+"107",
+"**END-DISK**"
+],
+[
+"dialog/duc.msg",
+"112",
+"SHADYW.MAP"
+],
+[
+"dialog/secdisk.msg",
+"106",
+"**BEGIN-DISK**"
+],
+[
+"dialog/secdisk.msg",
+"107",
+"**END-DISK**"
+],
+[
+"dialog/zccrpdel.msg",
+"145",
+"Odds 4:"
+],
+[
+"dialog/zccrpdel.msg",
+"146",
+"Odds 5:"
+],
+[
+"dialog/zccrpdel.msg",
+"147",
+"Odds 6:"
+],
+[
+"dialog/zccrpdel.msg",
+"148",
+"Odds 8:"
+],
+[
+"dialog/zccrpdel.msg",
+"149",
+"Odds 9:"
+],
+[
+"dialog/zccrpdel.msg",
+"150",
+"Odds 10:"
+],
+[
+"game/editor.msg",
+"618",
+"BLANK.GCD"
+],
+[
+"game/editor.msg",
+"1012",
+"THIS GOES WITH THE TEMPORARY ONE FOR DESCRIPTIONS #1112: DON"
+],
+[
+"game/map.msg",
+"0",
+"DESERT1.MAP"
+],
+[
+"game/map.msg",
+"1",
+"DESERT2.MAP"
+],
+[
+"game/map.msg",
+"2",
+"DESERT3.MAP"
+],
+[
+"game/map.msg",
+"3",
+"HALLDED.MAP"
+],
+[
+"game/map.msg",
+"4",
+"HOTEL.MAP"
+],
+[
+"game/map.msg",
+"5",
+"WATRSHD.MAP"
+],
+[
+"game/map.msg",
+"6",
+"VAULT13.MAP"
+],
+[
+"game/map.msg",
+"7",
+"VAULTENT.MAP"
+],
+[
+"game/map.msg",
+"8",
+"VAULTBUR.MAP"
+],
+[
+"game/map.msg",
+"9",
+"VAULTNEC.MAP"
+],
+[
+"game/map.msg",
+"10",
+"JUNKENT.MAP"
+],
+[
+"game/map.msg",
+"11",
+"JUNKCSNO.MAP"
+],
+[
+"game/map.msg",
+"12",
+"JUNKKILL.MAP"
+],
+[
+"game/map.msg",
+"13",
+"BROHDENT.MAP"
+],
+[
+"game/map.msg",
+"14",
+"BROHD12.MAP"
+],
+[
+"game/map.msg",
+"15",
+"BROHD34.MAP"
+],
+[
+"game/map.msg",
+"16",
+"CAVES.MAP"
+],
+[
+"game/map.msg",
+"17",
+"CHILDRN1.MAP"
+],
+[
+"game/map.msg",
+"18",
+"CHILDRN2.MAP"
+],
+[
+"game/map.msg",
+"19",
+"CITY1.MAP"
+],
+[
+"game/map.msg",
+"20",
+"COAST1.MAP"
+],
+[
+"game/map.msg",
+"21",
+"COAST2.MAP"
+],
+[
+"game/map.msg",
+"22",
+"COLATRUK.MAP"
+],
+[
+"game/map.msg",
+"23",
+"FSAUSER.MAP"
+],
+[
+"game/map.msg",
+"24",
+"RAIDERS.MAP"
+],
+[
+"game/map.msg",
+"25",
+"SHADYE.MAP"
+],
+[
+"game/map.msg",
+"26",
+"SHADYW.MAP"
+],
+[
+"game/map.msg",
+"27",
+"GLOWENT.MAP"
+],
+[
+"game/map.msg",
+"28",
+"LAADYTUM.MAP"
+],
+[
+"game/map.msg",
+"29",
+"LAFOLLWR.MAP"
+],
+[
+"game/map.msg",
+"30",
+"MBENT.MAP"
+],
+[
+"game/map.msg",
+"31",
+"MBSTRG12.MAP"
+],
+[
+"game/map.msg",
+"32",
+"MBVATS12.MAP"
+],
+[
+"game/map.msg",
+"33",
+"MSTRLR12.MAP"
+],
+[
+"game/map.msg",
+"34",
+"MSTRLR34.MAP"
+],
+[
+"game/map.msg",
+"36",
+"HUBENT.MAP"
+],
+[
+"game/map.msg",
+"37",
+"DETHCLAW.MAP"
+],
+[
+"game/map.msg",
+"38",
+"HUBDWNTN.MAP"
+],
+[
+"game/map.msg",
+"39",
+"HUBHEIGT.MAP"
+],
+[
+"game/map.msg",
+"40",
+"HUBOLDTN.MAP"
+],
+[
+"game/map.msg",
+"41",
+"HUBWATER.MAP"
+],
+[
+"game/map.msg",
+"42",
+"GLOW1.MAP"
+],
+[
+"game/map.msg",
+"43",
+"GLOW2.MAP"
+],
+[
+"game/map.msg",
+"44",
+"LABLADES.MAP"
+],
+[
+"game/map.msg",
+"45",
+"LARIPPER.MAP"
+],
+[
+"game/map.msg",
+"46",
+"LAGUNRUN.MAP"
+],
+[
+"game/map.msg",
+"47",
+"CHILDEAD.MAP"
+],
+[
+"game/map.msg",
+"48",
+"MBDEAD.MAP"
+],
+[
+"game/map.msg",
+"49",
+"MOUNTN1.MAP"
+],
+[
+"game/map.msg",
+"50",
+"MOUNTN2.MAP"
+],
+[
+"game/map.msg",
+"51",
+"FOOT.MAP"
+],
+[
+"game/map.msg",
+"52",
+"TARDIS.MAP"
+],
+[
+"game/map.msg",
+"53",
+"TALKCOW.MAP"
+],
+[
+"game/map.msg",
+"54",
+"USEDCAR.MAP"
+],
+[
+"game/map.msg",
+"55",
+"BRODEAD.MAP"
+],
+[
+"game/map.msg",
+"56",
+"DESCRVN1.MAP"
+],
+[
+"game/map.msg",
+"57",
+"DESCRVN2.MAP"
+],
+[
+"game/map.msg",
+"58",
+"MNTCRVN1.MAP"
+],
+[
+"game/map.msg",
+"59",
+"MNTCRVN2.MAP"
+],
+[
+"game/map.msg",
+"60",
+"VIPERS.MAP"
+],
+[
+"game/map.msg",
+"61",
+"DESCRVN3.MAP"
+],
+[
+"game/map.msg",
+"62",
+"MNTCRVN3.MAP"
+],
+[
+"game/map.msg",
+"63",
+"DESCRVN4.MAP"
+],
+[
+"game/map.msg",
+"64",
+"MNTCRVN4.MAP"
+],
+[
+"game/map.msg",
+"65",
+"HUBMIS1.MAP"
+],
+[
+"game/map.msg",
+"1512",
+"unused"
+],
+[
+"game/map.msg",
+"1513",
+"unused"
+],
+[
+"game/misc.msg",
+"20",
+"Copyright(c) 1997 Interplay Productions. All rights reserved"
+],
+[
+"game/perk.msg",
+"134",
+"ERROR -- DISABLED"
+],
+[
+"game/perk.msg",
+"135",
+"ERROR -- DISABLED"
+],
+[
+"game/perk.msg",
+"137",
+"ERROR -- UNIMPED"
+],
+[
+"game/perk.msg",
+"204",
+"ERROR -- DISABLED"
+],
+[
+"game/pipboy.msg",
+"1094",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"2001",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"3049",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"4040",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"5009",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"6110",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"7033",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"8027",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"9100",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"10040",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"11037",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"12116",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"13097",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"14032",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"15010",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"16039",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"17049",
+"**END-DISK**"
+],
+[
+"game/pipboy.msg",
+"18030",
+"**END-DISK**"
+],
+[
+"game/scrname.msg",
+"721",
+"QA Cheat"
+],
+[
+"game/scrname.msg",
+"734",
+"Modify Reaction"
+],
+[
+"game/scrname.msg",
+"753",
+"Animate Forever"
+],
+[
+"game/scrname.msg",
+"866",
+"Commonly Said Things"
+],
+[
+"game/scrname.msg",
+"867",
+"Temporary Place"
+],
+[
+"game/scrname.msg",
+"868",
+"Temporary Place"
+],
+[
+"game/scrname.msg",
+"869",
+"Temporary Place"
+],
+[
+"game/scrname.msg",
+"1060",
+"Test"
+],
+[
+"game/scrnset.msg",
+"144",
+"DirectDraw 7"
+],
+[
+"game/scrnset.msg",
+"147",
+"Direct3D 9"
+],
+[
+"game/scrnset.msg",
+"200",
+"Sfall"
+]
+],
+"fmt": [
+[
+"dialog/hicraps.msg",
+"100",
+"You see the high-stakes Craps table. It costs 40 c",
+"크랩스 게임 테이블입니다. 한판에 $40 을 지불해야 합니다."
+],
+[
+"dialog/jtraider.msg",
+"163",
+"Here's 100 caps. Have a good day.",
+"자 여기 $100. 잘 지내라구."
+],
+[
+"dialog/jtraider.msg",
+"165",
+"I want my money. I want 200 caps.",
+"내 돈 돌려주시지, $200 말이야."
+],
+[
+"dialog/lowcraps.msg",
+"100",
+"You see the low-stakes Craps table. It costs 20 ca",
+"당신은 판돈을 내리기 전에 크랩스 테이블(도박게임)을 봅니다. 한판에 $20입니다."
+],
+[
+"dialog/marcelle.msg",
+"138",
+"Here's 50 caps; tell me what you know.",
+"여기 $50 입니다, 아는대로 말해주세요."
+],
+[
+"dialog/marcelle.msg",
+"150",
+"You know the drill. One day is 25 caps. One week i",
+"말 안해줘도 아시겠지만, 하루에 $25. 일주일에 $150 입니다."
+],
+[
+"dialog/marcelle.msg",
+"154",
+"Sure. It's 25 caps a day, or 150 for the entire we",
+"물론이죠. 하루에 $25, 일주일에 $150 입니다."
+],
+[
+"dialog/marcelle.msg",
+"166",
+"Okay. One night. 100 caps.",
+"그럼 어때요. 하루에 $100."
+],
+[
+"dialog/razlo.msg",
+"177",
+"Ouch, that does look a little painful. That will b",
+"이크, 이거 좀 아파보이는 걸. 치료비용은 $25 네."
+],
+[
+"dialog/sinthia.msg",
+"152",
+"I've got 40 caps, if you got ten minutes.",
+"지금 내 수중에 40$가 있는데, 이걸로 네 10분을 사고 싶군."
+],
+[
+"dialog/zswsign.msg",
+"102",
+"Wanted Dead or Alive for Child Killing and being a",
+"아동 살해 및 비열한 쥐새끼 같은 행위로 생사 불문 수배. 현상금: 사살 시 10,000$"
+],
+[
+"dialog/zswsign.msg",
+"103",
+"Wanted Dead or Alive for Child Killing. Reward $10",
+"아동 살해로 인해 생사 불문 수배. 현상금: 사살 시 10,000$, 생포 시 5,000$"
+],
+[
+"dialog/zswsign.msg",
+"104",
+"Wanted Dead or Alive for Being a Rat Bastard. Rewa",
+"비열한 쥐새끼 같은 행위로 인해 생사 불문 수배. 현상금: 사살 시 10,000$, 생포 "
+]
+]
+}
