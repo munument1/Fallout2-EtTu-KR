@@ -12,6 +12,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 |---|---|
 | `6e11a1b` | 1묶음: game/cuts 전체(g1~g4) 1,791줄 + 홀로디스크 마커 140곳 복구, 56개 파일 |
 | `a79f65d` | 대사 시험 묶음: abel, adytownr, agatha, agathbed, airgrd, alan, alldogs, allnone, alya, amber, andrew 93줄 (airlock, alex는 고칠 것 없음) |
+| d01 나머지 | aradesh~caleb 전부(butch, cabbot 포함) 196줄. 적용 목록은 `review/out/applied/d01_*.json` |
 
 - **홀로디스크 마커**: 엔진(fallout2-ce `src/pipboy.cc`)이 `**END-PAR**`, `**END-DISK**`를 글자 그대로 비교합니다. 한국어판이 "단락 끝", "디스크 끝" 등으로 번역해 디스크가 제대로 끝나지 않았기 때문에 140곳을 영어로 되돌렸습니다. **이 두 마커는 절대 번역하지 마세요.**
 - 눈에 띄는 수정 예: stat 214 6→3시간, pipboy 310 0600→0800, combat 200/201 기절/넘어짐이 뒤바뀜, pro_scen 44501 뜻 반대, proto 581 아이템과 대상 뒤바뀜, proto 620 `%d,%s` 순서에 맞게 어순 변경.
@@ -19,7 +20,7 @@ Claude Code 새 세션이 이 문서만 보고 이어갈 수 있게 정리한 �
 
 ## 이어서 할 곳
 
-1. **대사(dialog) 검수**: `dialog/aradesh.msg`부터 시작합니다. `review/groups.json`의 d01~d12가 알파벳순 묶음이며 d01(abel→caleb) 중 andrew까지 끝났습니다.
+1. **대사(dialog) 검수**: d01(abel→caleb)은 끝났습니다. `review/groups.json`의 **d02부터** 이어서 합니다(d01~d12가 알파벳순 묶음).
    - `review/out/unapplied/d03_draft.json`(127건)은 중간에 끊긴 작업이 남긴 초안입니다. **검증 안 됨, 적용 안 됨.** d03을 할 때 참고만 하세요.
 2. **용어 일괄 정리** (아직 안 함, 조사 처리 필요):
    - 성당의 후예 / 대성당의 후예 (~152곳) → **대성당의 아이들** (pro_item은 이미 바꿈)
