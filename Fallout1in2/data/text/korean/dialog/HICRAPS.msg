@@ -1,5 +1,5 @@
 {100}{}{크랩스 게임 테이블입니다. 한 판에 40캡을 내야 합니다.}
-{101}{}{7이 나왔습니다. 이거 할 수 있겠는데..!!}
+{101}{}{7이 나왔습니다. 이거 할 수 있겠는데...!!}
 #TRANSLATION NOTE: "Snake Eyes" in English means each of the dice rolled a 1.
 {102}{}{스네이크 아이즈(주사위 눈 1이 2개)가 나왔습니다. 졌습니다.}
 #TRANSLATION NOTE: Extra space at end of 103 is intentional, DO NOT remove it.
