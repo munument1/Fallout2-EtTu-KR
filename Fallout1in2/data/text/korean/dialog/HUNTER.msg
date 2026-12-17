@@ -13,7 +13,7 @@
 # Alternate for "Buzz off" could be "Get lost" or "Get out of here"
 
 {107}{}{그 농담은 처음 들었을 때도 안 웃겼어. 이제 네놈은 내가 왜 황무지에서 가장 무서운 현상금 사냥꾼 중 한 명인지 깨닫게 될 거다. 보수도 못 받는 일이지만 말이야.}
-{108}{}{니 알바 아냐.}
+{108}{}{네 알바 아냐.}
 {109}{}{쳇, 가서 다른 놈이나 귀찮게 하라구.}
 # Alternate for "poke around" could be "Look around"
 
