@@ -1,0 +1,138 @@
+[
+{
+"file": "dialog/BUTCH.msg",
+"id": "1010",
+"old": "거래소|파고 트레이더|파고|파고 상인|파고 거래소|허브|파고 상인들|상인단",
+"new": "거래소|파 고 트레이더|파고|파고 상인|파고 거래소|허브|파고 상인들|상인단",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/CABBOT.msg",
+"id": "1001",
+"old": "브리|수석 스크라이브",
+"new": "브리|수석 서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/IAN.msg",
+"id": "1024",
+"old": "파고 트레이더|파고 상인|파고|파고 상인단",
+"new": "파 고 트레이더|파고 상인|파고|파고 상인단",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/IAN.msg",
+"id": "1034",
+"old": "스크라이브",
+"new": "서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/KATJA.msg",
+"id": "1033",
+"old": "스크라이브",
+"new": "서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "8810",
+"old": "스크라이브",
+"new": "서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "8811",
+"old": "나이트",
+"new": "기사",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "8817",
+"old": "브리|수석 스크라이브",
+"new": "브리|수석 서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "22603",
+"old": "파고 트레이더스|파고|파고 상인",
+"new": "파 고 트레이더스|파고|파고 상인",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "23803",
+"old": "파고 트레이더|파고|파고 상인|파고 상단",
+"new": "파 고 트레이더|파고|파고 상인|파 고 상단",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "24411",
+"old": "워터 타워",
+"new": "급수탑",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "25003",
+"old": "파 고 트레이더|파고|파고 트레이더|파 고|파-고",
+"new": "파 고 트레이더|파고|파 고|파-고",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "25603",
+"old": "파고 상단|파고|파고 상인|파고 상단원|파고-상단|파고",
+"new": "파 고 상단|파고|파고 상인|파 고 상단원|파고-상단",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/OBJ_DUDE.msg",
+"id": "25611",
+"old": "워터 타워|물탱크|급수탑",
+"new": "급수탑|물탱크",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/TYCHO.msg",
+"id": "1033",
+"old": "스크라이브",
+"new": "서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/VREE.msg",
+"id": "1014",
+"old": "스크라이브|서기",
+"new": "서기",
+"kind": "용어",
+"note": ""
+},
+{
+"file": "dialog/VREE.msg",
+"id": "1015",
+"old": "나이트|기사",
+"new": "기사",
+"kind": "용어",
+"note": ""
+}
+]
