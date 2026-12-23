@@ -1,0 +1,191 @@
+[
+{
+"file": "dialog/butch.msg",
+"id": "1008",
+"old": "크림슨|크림슨 캐러밴|크림슨 상단",
+"new": "크림슨|크림슨 캐러밴|크림슨 캐러밴",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Crimson|Crimson Caravan|Crimson Caravans"
+},
+{
+"file": "dialog/rutger.msg",
+"id": "167",
+"old": "보수는 500캡이다. 최근 실종된 상단들에게 정확히 무슨 일이 일어났는지 부치에게 알려주면 지급하지. 그러니 증거가 될 만한 건 뭐든 수집해 오라고. 개인적으로는 그 빌어먹을 물 상인들이나 브라더후드 오브 스틸의 총잡이 놈들이 배후라고 생각하지만. 부치는 무슨 데스클론지 뭔지 하는 놈들 소행이라고 믿고 있더군. 베스에게 물어봐, 그녀라면 더 자세히 알고 있을 거야.",
+"new": "보수는 500캡이다. 최근 실종된 캐러밴들에게 정확히 무슨 일이 일어났는지 부치에게 알려주면 지급하지. 그러니 증거가 될 만한 건 뭐든 수집해 오라고. 개인적으로는 그 빌어먹을 물 상인들이나 브라더후드 오브 스틸의 총잡이 놈들이 배후라고 생각하지만. 부치는 무슨 데스클론지 뭔지 하는 놈들 소행이라고 믿고 있더군. 베스에게 물어봐, 그녀라면 더 자세히 알고 있을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The job pays 500 caps when you can tell Butch exactly what has been happening to"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1032",
+"old": "무기|무기 상점|총기",
+"new": "무기|무기점|총기",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Weapon|Weapons|Store|guns"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1112",
+"old": "어, 베스는 무기 상점 매니저야. 그런 방면에 관심이 있다면 걔가 소문을 많이 알고 있을 거다.",
+"new": "어, 베스는 무기점 매니저야. 그런 방면에 관심이 있다면 걔가 소문을 많이 알고 있을 거다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Uh, Beth's the manager of the Weapon Store. She hears lots of rumors, if you're "
+},
+{
+"file": "dialog/butch.msg",
+"id": "308",
+"old": "음, 남쪽에 있는 거대한 폐허 도시야. 대성당 아이들, 추종자들, 그리고 애디툼이 거기 있고, 온갖 갱단도 득실거리지.",
+"new": "음, 남쪽에 있는 거대한 폐허 도시야. 대성당의 아이들, 추종자들, 그리고 애디툼이 거기 있고, 온갖 갱단도 득실거리지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, it's a big ruined city to the south. The Children, the Followers and Adytu"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1108",
+"old": "다운타운 북서쪽 끝에서 찾을 수 있어. 대성당 아이들이 들어오기 전엔 그놈들이 병원을 장악했었지. 이상한 놈들을 내쫓으니 더 묘한 놈들이 들어온 셈이야.",
+"new": "다운타운 북서쪽 끝에서 찾을 수 있어. 대성당의 아이들이 들어오기 전엔 그놈들이 병원을 장악했었지. 이상한 놈들을 내쫓으니 더 묘한 놈들이 들어온 셈이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You can find them over on the northwest edge of Downtown. They controlled the ho"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1125",
+"old": "음, 남쪽에 있는 거대한 폐허 도시야. 대성당 아이들, 추종자들, 그리고 애디툼이 거기 있고, 온갖 갱단도 득실거리지.",
+"new": "음, 남쪽에 있는 거대한 폐허 도시야. 대성당의 아이들, 추종자들, 그리고 애디툼이 거기 있고, 온갖 갱단도 득실거리지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, it's a big ruined city to the south. The Children, the Followers and Adytu"
+},
+{
+"file": "dialog/ghrefuge.msg",
+"id": "114",
+"old": "슈퍼 뮤턴트들이 공격해 왔어. 우린 학살당했지. 총이랑 폭탄도 있었고 스팀 트럭까지 끌고 왔다고. 친구들이 죽었어. 뮤턴트들은 우릴 도살했어, 지금 네가 나한테 하려는 것처럼 말이야.",
+"new": "슈퍼 뮤턴트들이 공격해 왔어. 우린 학살당했지. 총이랑 폭탄도 있었고 증기 트럭까지 끌고 왔다고. 친구들이 죽었어. 뮤턴트들은 우릴 도살했어, 지금 네가 나한테 하려는 것처럼 말이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The Super Mutants attacked. We were slaughtered. They had guns and bombs, even s"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2247",
+"old": "*아이에에에에! 바로 그거야, 달링! 오 세상에, 좋아! 좋아! 좋아, 한 번 더! 더 빨리! 더 세게! 뭘 기다려?! 한 번 더!*",
+"new": "*아이에에에에! 바로 그거야, 자기! 오 세상에, 좋아! 좋아! 좋아, 한 번 더! 더 빨리! 더 세게! 뭘 기다려?! 한 번 더!*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Aieeeeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! Wha"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2248",
+"old": "*그거야, 달링... 계속 손잡이를 당겨줘... 더 빨리, 더 세게, 더 빨리... 자, 어서...*",
+"new": "*그거야, 자기... 계속 손잡이를 당겨줘... 더 빨리, 더 세게, 더 빨리... 자, 어서...*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*That's it, sugah� keep pulling the handle� faster, harder, faster� come on now�"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2249",
+"old": "*자, 달링... 누구에게나 한 번쯤 있는 일이야... 다시 해봐... 제발...*",
+"new": "*자, 자기... 누구에게나 한 번쯤 있는 일이야... 다시 해봐... 제발...*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Come on, sugar� it happens to everyone at least once� try again꿶lease�*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2251",
+"old": "*자, 얘야... 다시 해봐... 손잡이를 잡아... 꽉 쥐어보라고... 어서...*",
+"new": "*자, 자기야... 다시 해봐... 손잡이를 잡아... 꽉 쥐어보라고... 어서...*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Come on, sweetheart� try it again� grab the handle� grip it firmly� come on now"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2252",
+"old": "*그거야, 얘야... 계속 손잡이를 당겨줘... 더 빨리, 더 세게, 더 빨리... 자, 어서...*",
+"new": "*그거야, 자기야... 계속 손잡이를 당겨줘... 더 빨리, 더 세게, 더 빨리... 자, 어서...*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*That's it, sweetheart� keep pulling the handle� faster, harder, faster� come on"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2253",
+"old": "*으으음! 그거야, 얘야! 누가 네 주인님이지?! 누가 네 주인님이냐고!! 다시 해! 이번엔 더 세게 당겨! 더 세게!*",
+"new": "*으으음! 그거야, 자기야! 누가 네 주인님이지?! 누가 네 주인님이냐고!! 다시 해! 이번엔 더 세게 당겨! 더 세게!*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Ennnnghhhh! That's it, sweetheart! Who's your Daddy?! Who's your Daddy?!! Do it"
+},
+{
+"file": "dialog/master2.msg",
+"id": "106",
+"old": "이 곳은 세상에 남겨진 당신의 흔적입니다. (작은 잿더미)",
+"new": "이 곳은 세상에 남겨진 당신의 흔적입니다. [작은 잿더미]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is where you make your mark on the world. [A small pile of ash]"
+},
+{
+"file": "dialog/master2.msg",
+"id": "110",
+"old": "이 곳은 세상에 남겨진 당신의 흔적입니다. (작은 잿더미)",
+"new": "이 곳은 세상에 남겨진 당신의 흔적입니다. [작은 잿더미]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is where you make your mark on the world. [A small pile of ash]"
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "129",
+"old": "(항복한다)",
+"new": "[항복한다]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[Surrender]"
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "130",
+"old": "(공격한다)",
+"new": "[공격한다]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[Attack]"
+},
+{
+"file": "game/combatai.msg",
+"id": "2837",
+"old": "(으르렁!)",
+"new": "[으르렁!]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[Grunt!]"
+},
+{
+"file": "game/combatai.msg",
+"id": "2940",
+"old": "(웃는다)",
+"new": "[웃는다]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[Smiles]"
+},
+{
+"file": "game/combatai.msg",
+"id": "2946",
+"old": "하하! 시도는 좋았어... (고통스러워함)",
+"new": "하하! 시도는 좋았어... [고통스러워함]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Haha! What a feeble attempt... [groan]"
+}
+]

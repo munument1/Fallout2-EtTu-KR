@@ -1,0 +1,236 @@
+[
+{
+"file": "dialog/eyebot.msg",
+"id": "200",
+"old": "[클릭] 시스템 오류. [삐] 장치가 마지막 활성 작업을 처리할 수 없습니다. 작업 관리자가 응답하지 않습니다. 명령을 내리시겠습니까?",
+"new": "[딸깍] 시스템 오류. [삐] 장치가 마지막 활성 작업을 처리할 수 없습니다. 작업 관리자가 응답하지 않습니다. 명령을 내리시겠습니까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] SYSTEM ERROR. [Beep] Unit unable to process the last active task. Task m"
+},
+{
+"file": "dialog/eyebot.msg",
+"id": "212",
+"old": "[클릭] 시스템 온라인... 메모리 로드 39%... 모든 시스템 정상. 명령을 내리시겠습니까?",
+"new": "[딸깍] 시스템 온라인... 메모리 로드 39%... 모든 시스템 정상. 명령을 내리시겠습니까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] SYSTEM ONLINE ... MEMORY LOAD 39% ... All systems nominal. Orders?"
+},
+{
+"file": "dialog/eyebot.msg",
+"id": "1010",
+"old": "[클릭] 이 장치는 자동 경계 구역 및/또는 VIP 보안 프로토콜을 따르도록 프로그래밍되어 있습니다. 또한 초기 위협 인식을 위한 장거리 스캐너 시스템이 내장되어 있습니다.",
+"new": "[딸깍] 이 장치는 자동 경계 구역 및/또는 VIP 보안 프로토콜을 따르도록 프로그래밍되어 있습니다. 또한 초기 위협 인식을 위한 장거리 스캐너 시스템이 내장되어 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] This unit is programmed to follow an automated parameter and / or VIP se"
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "111",
+"old": "[딸각] 알겠습니다! 작업을 재시작합니다.",
+"new": "[딸깍] 알겠습니다! 작업을 재시작합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Okey-dokey! Restarting task."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "151",
+"old": "462호 유닛, 대기 중입니다.",
+"new": "유닛 #462, 대기 중입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462, at your service."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "900",
+"old": "462호 유닛은 현재 더 이상 수리할 수 없습니다.",
+"new": "유닛 #462는 현재 더 이상 수리할 수 없습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462 can't be repaired anymore at this time."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "901",
+"old": "462호 유닛이 어느 정도 수리되었습니다.",
+"new": "유닛 #462가 어느 정도 수리되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462 has been repaired some."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "902",
+"old": "462호 유닛이 완전히 수리되었습니다.",
+"new": "유닛 #462가 완전히 수리되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462 is all fixed now."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1007",
+"old": "462호 유닛, 대기 중입니다.",
+"new": "유닛 #462, 대기 중입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462, at your service."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1008",
+"old": "462호 유닛, 대기 중입니다.",
+"new": "유닛 #462, 대기 중입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unit #462, at your service."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1009",
+"old": "[클릭] 확인되었습니다.",
+"new": "[딸깍] 확인되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1011",
+"old": "[삐-] 462호 유닛은 에너지 무기와 미니건을 사용하도록 프로그래밍되어 있습니다.",
+"new": "[삐익] 유닛 #462는 에너지 무기와 미니건을 사용하도록 프로그래밍되어 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Beep] Unit #462 is programmed to use energy weapons and miniguns."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1100",
+"old": "[클릭] 462호 유닛이 완전히 수리되어 가동 준비가 되었습니다.",
+"new": "[딸깍] 유닛 #462가 완전히 수리되어 가동 준비가 되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Unit #462 is fully repaired and ready to go."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1200",
+"old": "[클릭] 유지보수 상태: 양호. 462호 유닛 가동 준비 완료.",
+"new": "[딸깍] 유지보수 상태: 양호. 유닛 #462 가동 준비 완료.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Maintenance status: Good. Unit #462 is ready to go."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1300",
+"old": "[클릭] 유지보수 상태: 손상됨. 빠른 시일 내에 추가 수리를 권장합니다.",
+"new": "[딸깍] 유지보수 상태: 손상됨. 빠른 시일 내에 추가 수리를 권장합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Maintenance status: Damaged. Suggesting additional repairs in the near f"
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1400",
+"old": "[클릭] 유지보수 상태: 불량. 빠른 시일 내에 추가 수리를 권장합니다.",
+"new": "[딸깍] 유지보수 상태: 불량. 빠른 시일 내에 추가 수리를 권장합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Maintenance status: Bad. Suggesting additional repairs in the near futur"
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1501",
+"old": "[클릭] 확인되었습니다. 462호 유닛은 대기 상태를 유지합니다.",
+"new": "[딸깍] 확인되었습니다. 유닛 #462는 대기 상태를 유지합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed. Unit #462 remains in standby."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1600",
+"old": "[클릭] 확인되었습니다.",
+"new": "[딸깍] 확인되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1700",
+"old": "[클릭] 확인되었습니다. 근거리 대형 모드를 시작합니다.",
+"new": "[딸깍] 확인되었습니다. 근거리 대형 모드를 시작합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed. Starting close range formation mode."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1800",
+"old": "[클릭] 확인되었습니다. 중거리 대형 모드를 시작합니다.",
+"new": "[딸깍] 확인되었습니다. 중거리 대형 모드를 시작합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed. Starting medium range formation mode."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1900",
+"old": "[클릭] 확인되었습니다. 원거리 대형 모드를 시작합니다.",
+"new": "[딸깍] 확인되었습니다. 원거리 대형 모드를 시작합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Confirmed. Starting long range formation mode."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "2000",
+"old": "거부합니다. [클릭] 효과적인 그룹 관리 능력이 초과되었습니다. [클릭] 대기 상태를 유지합니다.",
+"new": "거부합니다. [딸깍] 효과적인 그룹 관리 능력이 초과되었습니다. [딸깍] 대기 상태를 유지합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Negative. [Click] Capacity for effective group management has been exceeded. [Cl"
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "2001",
+"old": "새 작업... [클릭] 확인되었습니다. 462호 유닛이 대기 상태에서 복귀합니다.",
+"new": "새 작업... [딸깍] 확인되었습니다. 유닛 #462가 대기 상태에서 복귀합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "New task... [Click] Confirmed. Unit #462 returning from standby."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "2002",
+"old": "[클릭] 알겠습니다! 재귀 작업이 생성되었습니다. 입력을 종료합니다.",
+"new": "[딸깍] 알겠습니다! 재귀 작업이 생성되었습니다. 입력을 종료합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Okey-dokey! Recursive task created. Terminating input."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "3500",
+"old": "[클릭] 유지보수 상태: 손상됨. 추가 수리가 필요합니다.",
+"new": "[딸깍] 유지보수 상태: 손상됨. 추가 수리가 필요합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Maintenance status: Damaged. Additional repairs required."
+},
+{
+"file": "dialog/robot.msg",
+"id": "100",
+"old": "[클릭] 당신에게 평화를. [삐!]",
+"new": "[딸깍] 당신에게 평화를. [삐!]",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[Click] Peace to you. [Beep!]"
+}
+]

@@ -1,0 +1,848 @@
+[
+{
+"file": "dialog/barry.msg",
+"id": "1002",
+"old": "세트",
+"new": "셋",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Set"
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "138",
+"old": "난 묵시록의 추종자야. 모두 어디간 거지?",
+"new": "난 묵시록의 추종자야. 모두 어디 간 거지?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm a Follower. Where did everyone go?"
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "139",
+"old": "난 네편이야, 어서 통과시켜줘.",
+"new": "난 네 편이야. 어서 통과시켜 줘.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm one of you. Now let me pass."
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "158",
+"old": ". 들어본적은 있는 것 같나?",
+"new": ". 들어 본 적은 있는 것 같나?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": ". Ring a bell yet?"
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "163",
+"old": "그래, 이 빠가새끼야.",
+"new": "그래, 이 멍청아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yes, you moron."
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "165",
+"old": "멍청이 아니다. 데스스토커다!!",
+"new": "아니야, 멍청아. 데스스토커라고!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "No, stupid. It's Deathstalker!"
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "187",
+"old": "아직 널 살려두고 있지. 널 데려가서 그런 파괴적인 생각을 정화하는 게 좋겠군.",
+"new": "그래도 살려는 두고 있지. 널 데려가서 그런 파괴적인 생각을 정화하는 게 좋겠군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I still let you live. I think I better take you in to have you cleansed of these"
+},
+{
+"file": "dialog/chdguard.msg",
+"id": "191",
+"old": "죽어라 ,이 쓰레기 자식!",
+"new": "죽어라, 이 쓰레기 자식!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Die, scum!"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "101",
+"old": "거기 누구냐??",
+"new": "거기 누구냐?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Who goes there?"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "103",
+"old": "거기 누구냐??",
+"new": "누가 어딜 간다고?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Who goes where?"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "104",
+"old": "내가 한다!",
+"new": "내가!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I do!"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "106",
+"old": "진정해 난 같은 편 이니까.",
+"new": "진정해. 난 친구야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Be at peace. I am a friend."
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "108",
+"old": "허! 난 여기 남는다!",
+"new": "어? 나 남는다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Huh? Me stay!"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "112",
+"old": "간다. 밤 밤!!",
+"new": "자라! 코 자라!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Go night-night!"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "122",
+"old": "넘넘.",
+"new": "냠냠.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Numnum."
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "134",
+"old": "해봐, 한번... 하지만 네가 얼마나 멀리 갈지는 모르겠군... 행운을 빌어...",
+"new": "시도는 해 봐. 별로 잘될 것 같진 않지만. 행운을 빌지.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You can try. I'm not sure you will get very far, though. Good luck to you."
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "142",
+"old": "그럴 필요는 없다고 보는데?.",
+"new": "그럴 필요는 없다고 보는데.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I don't have to."
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "151",
+"old": "야. 어떻게 나를 잊을 수 가 있냐?",
+"new": "야. 어떻게 나를 잊을 수가 있냐?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": ". How could you forget about me?"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "154",
+"old": "미안하지만, 여전히 당신이 누군지 기억이 안 나는군. 다른 사람이라면 기억할지도 모르지.",
+"new": "미안하지만, 여전히 네가 누군지 기억이 안 나는군. 다른 사람이라면 기억할지도 모르지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm sorry, I still don't remember you. Maybe someone else will remember who you "
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "191",
+"old": "죽어라, 씨발새끼!",
+"new": "죽어라, 이 쓰레기야!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Die, scum!"
+},
+{
+"file": "dialog/chdscout.msg",
+"id": "192",
+"old": "그 루저 새끼들은 더 이상 없는 거 같아.",
+"new": "그 패배자 놈들은 이제 더는 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Those losers are now no more."
+},
+{
+"file": "dialog/cheater.msg",
+"id": "200",
+"old": "오늘은 어떻게 속여드릴까요?",
+"new": "오늘은 어떤 치트를 써 드릴까요?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How may I Cheat you today?"
+},
+{
+"file": "dialog/chidgab.msg",
+"id": "112",
+"old": "네 이름이 썅이라고 한 게 아니다 멍청한 놈아.",
+"new": "적어도 네놈은 절대 아니지, 애송아.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "It sure as hell ain't you, punk."
+},
+{
+"file": "dialog/chidinit.msg",
+"id": "112",
+"old": "이 검색이 끝나면 서기나 학자가 되고 싶군.",
+"new": "이 수색이 끝나면 서기나 학자가 되고 싶군.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "By the end of this search, I hope to be a Scribe or a Scholar."
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "104",
+"old": "당신 등 위에 솟은 혹이 아주 멋지다고 칭찬해 주고 싶군요. 하지만 입 냄새는 좀 어떻게 해야겠어요...",
+"new": "네 등 위에 솟은 혹이 아주 멋지다고 칭찬해 주고 싶군. 하지만 입 냄새는 좀 어떻게 해야겠어...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I just wanted to compliment you on the great looking hump on your back. Your bre"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "108",
+"old": "알겠어, 떠나지.",
+"new": "알겠다. 나 떠난다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Okay. Me leave."
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "109",
+"old": "나이트킨과 내기를 한다는 건 별로 현명한 선택이 아니야. 당장 꺼져!",
+"new": "나이트킨을 상대로 장난치는 건 별로 현명한 선택이 아니야. 당장 꺼져!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "It is unwise to play games with the Nightkin. Get out of here!"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "118",
+"old": "정말 현명하지 않은게 뭔지 보여줘? 그런 건방진 소리를 해대는 게 현명치 않은 거지. 씹새끼야!",
+"new": "정말 현명하지 않은 게 뭔지 보여줘? 나한테 건방지게 주둥이 놀리는 게 바로 그거야, 개자식아!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You wanna see unwise? It's unwise to give me lip, asshole!"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "121",
+"old": "물론 그렇겠지. 그게 무슨 대수라고...",
+"new": "아무렴 그러시겠지! 대단하기도 하셔라...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sure it is! Big deal..."
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "122",
+"old": "난 정말 책임자와 이야기 해야만 해!",
+"new": "난 정말 책임자와 이야기해야만 해!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I REALLY need to speak with the guy in charge!"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "124",
+"old": "네가 한 실수가 뭔지알아? 바로 경고했다는 거지. 난 그런 거 안 해. 죽어랏!",
+"new": "네가 한 실수가 뭔지 알아? 바로 경고했다는 거지. 난 그런 거 안 해. 죽어랏!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You know what your mistake is? You give warnings. I don't. Die!"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "113",
+"old": "당장 너와 얘기해야해! 아주 급한 거야!",
+"new": "너와 얘기해야 해! 아주 급한 일이야!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I must talk with you. It's urgent!"
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "103",
+"old": "대성당의 아이들 학자 에킨오프가 보입니다.",
+"new": "대성당의 아이들 학자 아이켄코프가 보입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You see: Scholar Eikenkoff, of the Children of the Cathedral."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "104",
+"old": "대성당의 아이들 학자 스팍에버가 보입니다.",
+"new": "대성당의 아이들 학자 스피카바가 보입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You see: Scholar Spikavar, of the Children of the Cathedral."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "105",
+"old": "대성당의 아이들 학자 배러론이 보입니다.",
+"new": "대성당의 아이들 학자 바랄론이 보입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You see: Scholar Varalone, of the Children of the Cathedral."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "106",
+"old": "대성당의 아이들 학자 퀴너논이 보입니다.",
+"new": "대성당의 아이들 학자 퀴노노스가 보입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You see: Scholar Quinonos, of the Children of the Cathedral."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "107",
+"old": "대성당의 아이들 학자 지그랩프가 보입니다.",
+"new": "대성당의 아이들 학자 지글리프가 보입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You see: Scholar Ziegliff, of the Children of the Cathedral."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "113",
+"old": "네가 이 멍청한 추종자 놈들 꼴 나지 않으려면 돌아가는 게 좋을 거야.",
+"new": "썩 꺼져라. 그 멍청한 추종자 놈들 꼴이 나고 싶지 않다면.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Be gone, lest you end up like those foolish Followers."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "114",
+"old": "아무도 황무지 청소를 방해할 수 없어.",
+"new": "아무도 황무지의 정화를 방해할 수 없어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "None shall hinder the cleansing of the wastelands."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "115",
+"old": "우리는 평화를 제안하지. 놈들은 전쟁을 갈구하고.",
+"new": "우리는 평화를 제안했지. 놈들은 전쟁을 원했고.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "We offered them peace. They sought war."
+},
+{
+"file": "dialog/chidscol.msg",
+"id": "116",
+"old": "그 멍청한 구울 놈들은 어디서 온 거지?",
+"new": "그 멍청한 구울 놈은 어디서 온 거지?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Where did that foolish ghoul come from?"
+},
+{
+"file": "dialog/child.msg",
+"id": "1100",
+"old": "워! 악몽 괴물.",
+"new": "으앙! 악몽 같은 괴물이에요!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Wah! Nightmare monster!"
+},
+{
+"file": "dialog/child.msg",
+"id": "1101",
+"old": "큰 미니스!",
+"new": "아주 못된 놈들이에요!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Big meanies!"
+},
+{
+"file": "dialog/child.msg",
+"id": "1103",
+"old": "큰 스팅키.",
+"new": "냄새나는 커다란 것들이에요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Big stinkies."
+},
+{
+"file": "dialog/child.msg",
+"id": "1104",
+"old": "엄마에게 물어.",
+"new": "엄마한테 물어보세요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Ask mommy."
+},
+{
+"file": "dialog/child.msg",
+"id": "1105",
+"old": "웃긴 바다의 노래.",
+"new": "웃긴 바다 노래예요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Funny sea songs."
+},
+{
+"file": "dialog/child.msg",
+"id": "1107",
+"old": "나쁜 남자.",
+"new": "나쁜 사람이에요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Bad man."
+},
+{
+"file": "dialog/child.msg",
+"id": "1109",
+"old": "대도시.",
+"new": "큰 도시예요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Big city."
+},
+{
+"file": "dialog/child.msg",
+"id": "1111",
+"old": "아니, 말 안 해줄 거야.",
+"new": "싫어요, 말 안 해 줄 거예요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Nope, not gonna tell ya."
+},
+{
+"file": "dialog/child.msg",
+"id": "1113",
+"old": "아빠는 그게 웃기대요.",
+"new": "아빠는 그 사람이 웃기대요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Daddy thinks he's funny."
+},
+{
+"file": "dialog/child.msg",
+"id": "107",
+"old": "이봐요, 누군가 죽일 거예요?",
+"new": "저기, 누구 죽일 거예요?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hey, are you gonna kill someone?"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "123",
+"old": "감사합니다 형제여. 그럼 치료를 시작하도록 하겠습니다.",
+"new": "감사합니다, 형제여. 당신의 치유를 위해 함께 기도합시다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "Thank you, my son. Let us pray for your healing."
+},
+{
+"file": "dialog/childmem.msg",
+"id": "124",
+"old": "감사합니다 자매여. 그럼 치료를 시작하도록 하겠습니다.",
+"new": "감사합니다, 자매여. 당신의 치유를 위해 함께 기도합시다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "Thank you, my daughter. Let us pray for your healing."
+},
+{
+"file": "dialog/childmem.msg",
+"id": "132",
+"old": "기부할 돈은 충분히 있으시군요. 셈 공부를 좀 하셔야겠어요, 얘야.",
+"new": "기부할 돈은 충분히 있으시군요. 셈 공부를 좀 하셔야겠습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You have more than enough to make the donation. You need schooling in math, my c"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "142",
+"old": "대화할 시간이 없구나. 우린 떠날 거란다. 이곳은 우리에게 위험해.",
+"new": "대화할 시간이 없습니다. 저희는 떠납니다. 이곳은 저희에게 위험합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "We have no time to talk. We are leaving. This place is dangerous for us."
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1111",
+"old": "우리는 모두 유니티의 일원입니다. 인간이든 변이체든 상관없이 동포들에게 전하는 사랑과 평화죠.",
+"new": "우리는 모두 단결의 일원입니다. 인간이든 뮤턴트든 상관없이 동포들에게 전하는 사랑과 평화죠.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "We are all part of the Unity. It is the love and peace which we pass on to our f"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1116",
+"old": "아이여, 더 갈 곳이 없느냐?",
+"new": "여기 말고 또 갈 곳이 어디 있겠습니까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "My child, there is nowhere else to go?"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1117",
+"old": "그런 악한 생각을 해서는 안 된다, 얘야.",
+"new": "그런 악한 생각을 하셔서는 안 됩니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You should not think of such evil, my child."
+},
+{
+"file": "dialog/choctech.msg",
+"id": "107",
+"old": "하..항복!",
+"new": "항복하겠습니다!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I surrender!"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "109",
+"old": "히이.",
+"new": "히잉.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hne."
+},
+{
+"file": "dialog/choctech.msg",
+"id": "111",
+"old": "이 멍청한 개새끼가! 이제 넌 지겨워!",
+"new": "이 역겨운 개새끼들! 네놈이 살아 있는 것도 이젠 지겨워!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You sick dogs! I tire of your life!"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "125",
+"old": "네가 신의 오른팔을 죽였다. 마스터께서 매우 노하실 게야. 자, 이제 우리가 성스러운 불꽃에 합류할 시간이다!",
+"new": "네가 신의 오른팔을 죽였다. 마스터께서 매우 노하실 것이다. 자, 이제 우리가 거룩한 불꽃에 합류할 시간이다!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You killed the Right Hand of god. The Master will be most upset. Now, it has com"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "126",
+"old": "네가 마스터를 죽였다. 유니티의 종말은 네 탓이야. 인류를 멸망시킨 건 바로 너다. 참 기분 좋겠군 그래.",
+"new": "네가 마스터를 죽였다. 단결의 종말은 네 탓이다. 인류를 멸망시킨 건 바로 너다. 참 기분 좋겠군그래.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You killed the Master. The death of the Unity is your fault. You have caused the"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "128",
+"old": "거짓말은 하지 않아. 그래, 만족하고 있어.",
+"new": "사실, 아주 좋아.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "As a matter of fact, I do."
+},
+{
+"file": "dialog/choctech.msg",
+"id": "130",
+"old": "나도 곧 그를 따라갈 거야. 거룩한 불꽃을 통해서!",
+"new": "나도 이제 그분을 따라가겠다. 거룩한 불꽃 속으로!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I go to join him now, in the Holy Flames!"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "102",
+"old": "나이트킨, 이 멍청한 죄수를 데려가세요. 마스터께서 기뻐하실 겁니다.",
+"new": "나이트킨, 이 멍청이를 포로로 잡으세요. 마스터께서 기뻐하실 겁니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Nightkin, take this fool prisoner. Our Master will be pleased."
+},
+{
+"file": "dialog/choctech.msg",
+"id": "103",
+"old": "우리 편이 되어라. 너와 싸우고 싶지 않다.",
+"new": "우리와 싸우지 말고, 우리 편이 되어라.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Join us, don't fight us."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "100",
+"old": "화려한 스카프와 작은 액세서리로 치장한 검정 피부의 남성이 보입니다.",
+"new": "화려한 스카프와 작은 장신구로 치장한 피부가 검은 남성이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a dark-skinned man adorned with bright scarves and trinkets."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "107",
+"old": "음. 걱정하지 말게. 친구여, 네 앞에는 굉장한 일이 기다리고 있다네.",
+"new": "음. 걱정하지 마, 순박한 친구. 네 앞에는 굉장한 일들이 기다리고 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hmm. Don't worry, my simple friend, you have great things ahead."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "111",
+"old": "적대적인 상황을 고려했을 때 제대로 했군 그래.",
+"new": "험난한 환경을 생각하면 정말 잘해 왔군그래.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You've done remarkably well, considering the hostile circumstances."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "112",
+"old": "척이라고 하오. 애디툼에 오신 걸 환영하오. 다만 여기 사람들 대부분이 낯선 이에게 그리 친절하진 않아서 말이오.",
+"new": "난 척이라고 해. 애디툼에 온 걸 환영해. 다만 여기 사람들 대부분은 낯선 사람에게 그리 살갑지 않아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm called Chuck. Welcome to Adytum. I'm afraid that most of the people here are"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "119",
+"old": "네가 말하니 말인데, 조언을 좀 해줬으면 해.",
+"new": "그러고 보니, 조언을 좀 해줬으면 해.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Now that you mention it, perhaps you can give me some advice."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "131",
+"old": "만약 그렇게 느낀다면, 나로선 아무런 해줄 말이 없다네.",
+"new": "그렇게 느낀다면, 우리가 더 나눌 이야기는 없을 것 같군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "If that is how you feel, then I suppose we have nothing more to discuss."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "132",
+"old": "그렇지. 네 우주는 네 믿음으로, 내 우주는 내 생각으로 만들어지는 거야. 믿는 바는 달라도 네 우주에 행운이 있기를 비네.",
+"new": "그렇지. 네 우주는 네 믿음으로, 내 우주는 내 생각으로 만들어지는 거야. 믿는 바는 달라도 네 우주에 행운이 있기를 빌게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Indeed, we do. And your universe is shaped by your beliefs, while my universe is"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "133",
+"old": "그건 집이야.",
+"new": "내 집이지.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "It is home."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "136",
+"old": "무슨 의미인진 알겠어. 고통받는 것들은 많이 봐왔으니깐.",
+"new": "무슨 뜻인지 알아. 나도 고통받는 사람을 많이 봤거든.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I know what you mean. I've seen a lot of suffering."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "143",
+"old": "레귤레이터들은 그들의 관심사를 보호해. 그리고 난 그걸 존중해야만 하지.",
+"new": "레귤레이터들은 자기네 이익을 지키는 거고, 난 그걸 존중해야만 해.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "The Regulators protect their own interests, and I must respect that."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "145",
+"old": "그래 동의 하진 않지만, 그래도 이해는 해줄 수 있어.",
+"new": "꼭 동의하는 건 아니지만, 이해는 할 수 있어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I don't necessarily agree with that view, but can understand it."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "154",
+"old": "데스클로에게 무슨 일이라도 당한 건가?",
+"new": "데스클로들이 무슨 문제라도 일으키는 건가?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "What is going on with the Deathclaws?"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "163",
+"old": "내 생각은 다르오. 여행 중에 수많은 갱단과 레이더를 만났지만, 그들은 그저 좀도둑이나 살인마가 되었을 뿐이오. 우리 모두 결국엔 그렇게 될 위험을 안고 있다고 생각하오.",
+"new": "내 생각은 달라. 여행 중에 수많은 갱단과 레이더를 만났지만, 그들은 그저 좀도둑이나 살인마가 되었을 뿐이야. 우리 모두 결국엔 그렇게 될 위험을 안고 있다고 생각해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I don't agree. I have come across many gangs and raiders in my travels. They've "
+},
+{
+"file": "dialog/chuck.msg",
+"id": "173",
+"old": "아 그래 안녕. 잘 지내는 것 처럼 보이네.",
+"new": "그래, 안녕. 잘 지내고 있길 바라.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello, then. I hope you're doing well."
+},
+{
+"file": "dialog/chuck.msg",
+"id": "120",
+"old": "[척이 타로카드를 꺼냅니다.] 어디한번 카드로 점을 쳐볼까. [척이 카드를 섞기 시작합니다.]",
+"new": "(척이 타로 카드를 꺼냅니다.) 어디 한번 카드에 물어볼까. (척이 카드를 섞습니다.)",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "(Chuck pulls out a set of Tarot cards.) Let me consult the cards. (He shuffles t"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "121",
+"old": "(척이 한 손에는 컴퓨터를 든 실험 가운 차림의 남자 카드와, 파워 아머를 입은 남자 카드를 꺼낸다.) 남동쪽의 교황과 완드의 왕자... 남동쪽 어딘가에서 위대한 지혜와 고귀함이 기다리고 있구려.",
+"new": "(척이 한 손에 컴퓨터를 든 실험 가운 차림의 남자 카드와, 파워 아머를 입은 남자 카드를 꺼냅니다.) 남동쪽의 교황과 완드의 왕자... 남동쪽 어딘가에서 위대한 지혜와 고귀함이 기다리고 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "(Chuck pulls out a card with a picture of a man in a lab coat with a computer in"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "122",
+"old": "(척이 진동 칼과 깃발을 든 남자 카드를 꺼낸다.) 북서쪽의 검의 왕자... 먼 북서쪽에서 강력한 적과 맞서야 할 것이오.",
+"new": "(척이 진동 칼과 깃발을 든 남자 카드를 꺼냅니다.) 북서쪽의 검의 왕자... 먼 북서쪽에서 강력한 적과 맞서야 할 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "(Chuck pulls out a card with a picture of a man with a vibro-knife and a flag.) "
+},
+{
+"file": "dialog/chuck.msg",
+"id": "123",
+"old": "(척이 라디오 타워 카드와 홀을 든 정장 차림의 남자 카드를 꺼낸다.) 탑과 황제... 강력한 지도자의 손에 의해 거대한 변화가 기다리고 있소. 그 변화가 죽음일지는 알 수 없구려.",
+"new": "(척이 라디오 타워 카드와 홀을 든 정장 차림의 남자 카드를 꺼냅니다.) 탑과 황제... 강력한 지도자의 손에 의한 거대한 변화가 기다리고 있어. 그 변화가 죽음일지는 나도 알 수 없군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "(Chuck pulls out a card with a picture of a radio tower, and another card with a"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "124",
+"old": "(척이 핵탄두 위에서 춤추는 남자 카드를 꺼낸다.) 바보 카드군. 내가 도와줄 수 있는 건 없소. 세상 속에서 스스로 길을 찾아야 할 것이오.",
+"new": "(척이 핵탄두 위에서 춤추는 남자 카드를 꺼냅니다.) 바보 카드군. 내가 도와줄 수 있는 건 없어. 세상 속에서 스스로 길을 찾아야 할 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "(Chuck pulls out a card with a picture of a man dancing on a nuclear warhead.) T"
+},
+{
+"file": "dialog/citizen.msg",
+"id": "112",
+"old": "잘지내나?",
+"new": "잘 지내나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How are you?"
+},
+{
+"file": "dialog/citizen.msg",
+"id": "113",
+"old": "반가워.",
+"new": "만나서 반갑네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Nice to see you."
+},
+{
+"file": "dialog/cindy.msg",
+"id": "114",
+"old": "그런 짓을 누가할까?",
+"new": "누가 그런 짓을 하겠어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Who would do such a thing?"
+},
+{
+"file": "dialog/cleo.msg",
+"id": "104",
+"old": "원하는 게 뭐지??",
+"new": "원하는 게 뭐지?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "What do you want?"
+},
+{
+"file": "dialog/cleo.msg",
+"id": "121",
+"old": "그는 나의 보스야. 또 알고 싶은게 뭐지?",
+"new": "우리 보스야. 더 알아야 할 게 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "He's the boss. What else is there to know?"
+},
+{
+"file": "dialog/codedisk.msg",
+"id": "100",
+"old": "이것은 브라더후드의 행동 규범이 담긴 디스크입니다.",
+"new": "브라더후드 오브 스틸의 행동 규범이 자세히 담긴 홀로디스크입니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "This is a holodisk detailing The Brotherhood of Steel's Code of Conduct."
+},
+{
+"file": "dialog/coke.msg",
+"id": "100",
+"old": "고장 났네. 아쉽구만.",
+"new": "고장 났습니다. 아쉽군요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's broken. What a bummer."
+},
+{
+"file": "dialog/command.msg",
+"id": "113",
+"old": "짜증과 함께 컴퓨터를 쳐다봅니다.",
+"new": "넌더리를 내며 컴퓨터를 쳐다봅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You look at the computer in disgust."
+}
+]

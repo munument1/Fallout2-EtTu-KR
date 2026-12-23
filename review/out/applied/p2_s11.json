@@ -1,0 +1,281 @@
+[
+{
+"file": "dialog/abel.msg",
+"id": "112",
+"old": "어떻게 그럴 수 있지? 포스필드는?",
+"new": "어떻게 그럴 수 있지? 역장는?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "How can you do that? What about the force field?"
+},
+{
+"file": "dialog/abel.msg",
+"id": "116",
+"old": "이 포스필드를 지나가야 해. 좀 꺼 줘.",
+"new": "이 역장를 지나가야 해. 좀 꺼 줘.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I have to get through this force field. Please lower it."
+},
+{
+"file": "dialog/armor.msg",
+"id": "100",
+"old": "손상된 파워아머가 보입니다.",
+"new": "손상된 파워 아머가 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see: Damaged Power Armor."
+},
+{
+"file": "dialog/armor.msg",
+"id": "101",
+"old": "파워아머가 손상되었습니다. 수리하기 전에는 사용할 수 없습니다.",
+"new": "파워 아머가 손상되었습니다. 수리하기 전에는 사용할 수 없습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Power Armor is damaged. You cannot use this until it is repaired."
+},
+{
+"file": "dialog/armor.msg",
+"id": "107",
+"old": "당신은 파워아머를 수리함으로써 경험치 ",
+"new": "당신은 파워 아머를 수리함으로써 경험치 ",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You earn"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1013",
+"old": "럿거|조수",
+"new": "룻거|조수",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Rutger|Assistant"
+},
+{
+"file": "dialog/cardrvr.msg",
+"id": "102",
+"old": "럿거가 기뻐하겠어. 사상자 없이 도착했으니까. 우리랑 같이 돌아갈 텐가? 이제 곧 출발할 거야. 보수는 똑같이 400캡이지.",
+"new": "룻거가 기뻐하겠어. 사상자 없이 도착했으니까. 우리랑 같이 돌아갈 텐가? 이제 곧 출발할 거야. 보수는 똑같이 400캡이지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Rutger should be pleased; we made it without any casualties. Did you want to com"
+},
+{
+"file": "dialog/cardrvr.msg",
+"id": "105",
+"old": "사람을 잃는 건 언제나 안타까운 일이지. 럿거가 이 일을 좋게 보진 않겠지만, 돌아가는 길엔 자네의 도움이 필요해. 관심 있나? 보수는 여전히 400캡이야.",
+"new": "사람을 잃는 건 언제나 안타까운 일이지. 룻거가 이 일을 좋게 보진 않겠지만, 돌아가는 길엔 자네의 도움이 필요해. 관심 있나? 보수는 여전히 400캡이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "It's always a shame to lose someone. Rutger isn't going to take this well, but w"
+},
+{
+"file": "dialog/cardrvr.msg",
+"id": "108",
+"old": "정말로 돌아가는 길에 자네 도움이 필요해. 럿거가 날 죽이려 들 텐데, 나 혼자서 해낼 수 있을지 모르겠군. 관심 있다면 보수는 여전히 400캡이야. 그래, 어떻게 하겠나?",
+"new": "정말로 돌아가는 길에 자네 도움이 필요해. 룻거가 날 죽이려 들 텐데, 나 혼자서 해낼 수 있을지 모르겠군. 관심 있다면 보수는 여전히 400캡이야. 그래, 어떻게 하겠나?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I really could use your help getting back. Rutger's going to kill me and I don't"
+},
+{
+"file": "dialog/cargrd.msg",
+"id": "102",
+"old": "운전수를 잃다니 안타깝군. 럿거가 아주 싫어하겠어. 원한다면 허브까지 우리와 함께 돌아가는 대가로 전과 같은 보수를 주겠네.",
+"new": "운전수를 잃다니 안타깝군. 룻거가 아주 싫어하겠어. 원한다면 허브까지 우리와 함께 돌아가는 대가로 전과 같은 보수를 주겠네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "It's a shame we lost the driver; Rutger won't like that one bit. If you want, we"
+},
+{
+"file": "dialog/child.msg",
+"id": "1010",
+"old": "탠디|TANDI|탄디",
+"new": "탄디|TANDI|탄디",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Tandi|TANDI"
+},
+{
+"file": "dialog/genraidr.msg",
+"id": "102",
+"old": "데스-핸드다! 그가 돌아왔어!",
+"new": "데스핸드다! 그가 돌아왔어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "It's the Death-Hand. He's returned!"
+},
+{
+"file": "dialog/genraidr.msg",
+"id": "106",
+"old": "시체가 움직인다! 데스-핸드가 돌아왔어!",
+"new": "시체가 움직인다! 데스핸드가 돌아왔어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The dead walk again! The Death-Hand has returned!"
+},
+{
+"file": "dialog/genraidr.msg",
+"id": "115",
+"old": "데스-핸드 가를은 그의 전사들을 사랑하지. 그거 도로 집어넣고 그에게 가서 말해봐.",
+"new": "데스핸드 가를은 그의 전사들을 사랑하지. 그거 도로 집어넣고 그에게 가서 말해봐.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garl Death-Hand loves his warriors. Put that thing away and go talk to him."
+},
+{
+"file": "dialog/harold.msg",
+"id": "259",
+"old": "오, 그 친구. 도둑 길드을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"new": "오, 그 친구. 도둑 길드를 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oh, him. He leads the Thieves' Circle. Thinks he's Robin Hood. [cough] He's alri"
+},
+{
+"file": "dialog/harold.msg",
+"id": "1103",
+"old": "오, 그 친구. 도둑 길드을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"new": "오, 그 친구. 도둑 길드를 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oh, him. He leads the Thieves' Circle. Thinks he's Robin Hood. [cough] He's alri"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "106",
+"old": "안녕, 젊은이. 캐봇이 자네가 대화하고 싶어 한다더군. 봐, 난 지금... 일이 꽤 쌓여 있어서 말이야, 그러니... 너무 주절주절 떠들지만 않는다면 도와주겠네. 알다시피 외부인들은 항상 수다스럽단 말이지... 헤헤헤. 꼭 나 같군, 안 그래?",
+"new": "안녕, 젊은이. 카봇이 자네가 대화하고 싶어 한다더군. 봐, 난 지금... 일이 꽤 쌓여 있어서 말이야, 그러니... 너무 주절주절 떠들지만 않는다면 도와주겠네. 알다시피 외부인들은 항상 수다스럽단 말이지... 헤헤헤. 꼭 나 같군, 안 그래?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello, youngster. Cabbot said you wanted to talk. Look I'm uh... I'm pretty stac"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1002",
+"old": "캐봇",
+"new": "카봇",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Cabbot"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15401",
+"old": "가를|데스 핸드",
+"new": "가를|데스핸드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garl|Death Hand"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16001",
+"old": "가를|데스 핸드",
+"new": "가를|데스핸드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garl|Death Hand"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16601",
+"old": "가를|데스 핸드",
+"new": "가를|데스핸드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garl|Death Hand"
+},
+{
+"file": "dialog/palguard.msg",
+"id": "108",
+"old": "우리 기사단에 대해 궁금한 게 있다면, 문 옆에 있는 캐봇에게 물어보게.",
+"new": "우리 기사단에 대해 궁금한 게 있다면, 문 옆에 있는 카봇에게 물어보게.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you have any questions about our order, you should talk to Cabbot, over by th"
+},
+{
+"file": "dialog/palguard.msg",
+"id": "109",
+"old": "말을 걸어야 할 사람은 캐봇이네. 문 옆에 있는 젊은 친구지.",
+"new": "말을 걸어야 할 사람은 카봇이네. 문 옆에 있는 젊은 친구지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Cabbot is the one you want to talk to; he's the young lad by the door."
+},
+{
+"file": "dialog/palguard.msg",
+"id": "117",
+"old": "기사단에 대해 질문이 있다면 문 옆에 있는 캐봇과 대화해 보게.",
+"new": "기사단에 대해 질문이 있다면 문 옆에 있는 카봇과 대화해 보게.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you have any questions about the Order, you should talk to Cabbot, by the doo"
+},
+{
+"file": "dialog/paul.msg",
+"id": "153",
+"old": "파워아머 파츠 좀 가지고 있나?",
+"new": "파워 아머 파츠 좀 가지고 있나?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Do you have any Power Armor parts?"
+},
+{
+"file": "dialog/pcargrd.msg",
+"id": "118",
+"old": "우리 기사단에 대해 궁금한 게 있다면 문 옆에 있는 캐봇에게 물어보십시오.",
+"new": "우리 기사단에 대해 궁금한 게 있다면 문 옆에 있는 카봇에게 물어보십시오.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you have any questions about our order you should talk to Cabbot over by the "
+},
+{
+"file": "dialog/rayze.msg",
+"id": "124",
+"old": "풀 녀석들이 우리 공격에 대비하고 있나?",
+"new": "풀즈 녀석들이 우리 공격에 대비하고 있나?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Are the Fools ready for our attack?"
+},
+{
+"file": "dialog/rayze.msg",
+"id": "130",
+"old": "서둘러. 풀 녀석들의 피를 보고 싶군.",
+"new": "서둘러. 풀즈 녀석들의 피를 보고 싶군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hurry.  I wish for the blood of Fools."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1001",
+"old": "갈|데스 핸드",
+"new": "갈|데스핸드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garl|Death Hand"
+},
+{
+"file": "dialog/rnddesrt.msg",
+"id": "250",
+"old": "파워아머를 입은 몇 명의 인간이 다가오고 있습니다.",
+"new": "파워 아머를 입은 몇 명의 인간이 다가오고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Several men in Power Armor are approaching you."
+},
+{
+"file": "dialog/rnddesrt.msg",
+"id": "252",
+"old": "사막 레이더들과 파워아머를 입은 사람들과의 잔혹한 전투가 보입니다.",
+"new": "사막 레이더들과 파워 아머를 입은 사람들과의 잔혹한 전투가 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a vicious battle underway between several desert raiders and a group of "
+}
+]

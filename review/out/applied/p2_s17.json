@@ -1,0 +1,2495 @@
+[
+{
+"file": "dialog/alan.msg",
+"id": "125",
+"old": "음, 정찰병이랑 경비병들뿐이야. 경비병들은 가끔 근처를 잠깐 순찰하고. 나도 경비병이 되고 싶었는데... 음, 맨손 격투 훈련에서 박살이 나서 못 했어. 음, 정찰병들은 훨씬 멀리 가. 가끔은 대성당까지 가는 것 같더라.",
+"new": "음, 정찰병이랑 경비들뿐이야. 경비들은 가끔 근처를 잠깐 순찰하고. 나도 경비가 되고 싶었는데... 음, 맨손 격투 훈련에서 박살이 나서 못 했어. 음, 정찰병들은 훨씬 멀리 가. 가끔은 대성당까지 가는 것 같더라.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, just the scouts and the guards. The guards go and patrol a little bit once"
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "242",
+"old": "당신의 용기와 용맹함에 영원히 빚을 졌소, 방랑자여. 여기 보상이오. [아라데쉬가 당신에게 500 캡을 줍니다]",
+"new": "당신의 용기와 용맹함에 영원히 빚을 졌소, 방랑자여. 여기 보상이오. [아라데쉬가 당신에게 500캡을 줍니다]",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I will be forever in your debt for your courage and bravery, wanderer. Here is y"
+},
+{
+"file": "dialog/billy.msg",
+"id": "138",
+"old": "자 받아, 50 캡이야. 그리고 이놈한테서 떨어져.",
+"new": "자 받아, 50캡이야. 그리고 이놈한테서 떨어져.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Here kid, take 50 caps and get away from this jerk."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "113",
+"old": "좋아, 어떻게 할지는 나중에 결정짓도록하지.",
+"new": "좋아, 어떻게 할지는 나중에 결정짓도록 하지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Fine, I'll decide what to do with you later."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "127",
+"old": "이구아나 통구이는 20 캡이야.",
+"new": "이구아나 통구이는 20캡이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I've got a whole iguana for twenty bucks."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "128",
+"old": "특선 등심은 8 캡이야.",
+"new": "특선 등심은 8캡이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I've got prime cut select for eight bucks."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "141",
+"old": "지금은 특선 등심 밖에 팔지 않아. 맛은 꽤나 괜찮은 편이지. 개당 8 캡이야.",
+"new": "지금은 특선 등심 밖에 팔지 않아. 맛은 꽤나 괜찮은 편이지. 개당 8캡이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "We only have prime cut select. It tastes great, though. Eight bucks each."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "142",
+"old": "이구아나 통구이는 개당 20 캡이고 특선 등심은 개당 8 캡에 팔고 있어.",
+"new": "이구아나 통구이는 개당 20캡이고 특선 등심은 개당 8캡에 팔고 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Sure. We got whole iguana on a stick for twenty bucks, and our prime cut pieces "
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "185",
+"old": "그래, 그렇군 밥. 그럼 이만 실례하도록하지.",
+"new": "그래, 그렇군 밥. 그럼 이만 실례하도록 하지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm sure it is, Bob. Have a nice day..."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "189",
+"old": "그래, 내가 무례했던 것 같군. 그럼 이만 실례하도록하지...",
+"new": "그래, 내가 무례했던 것 같군. 그럼 이만 실례하도록 하지...",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I guess I was rude. Have a nice day..."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "197",
+"old": "지금은 이구아나 통구이밖에 없어. 개당 20 캡이지.",
+"new": "지금은 이구아나 통구이밖에 없어. 개당 20캡이지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "We only have whole iguana on a stick. Twenty bucks."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "198",
+"old": "지금은 특선 등심밖에 없어. 개당 8 캡이지.",
+"new": "지금은 특선 등심밖에 없어. 개당 8캡이지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "We only have prime cut select. Eight bucks."
+},
+{
+"file": "dialog/butch.msg",
+"id": "187",
+"old": "뭐, 올드타운이나 언덕배기가 있긴 하지. 근데 거긴 그냥 집이야. 번화가에 상점이나 잡화 같은 게 무척 많지.",
+"new": "뭐, 올드 타운이나 언덕배기가 있긴 하지. 근데 거긴 그냥 집이야. 번화가에 상점이나 잡화 같은 게 무척 많지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, you got Old Town and the Heights, but that's just houses. Downtown's got a"
+},
+{
+"file": "dialog/butch.msg",
+"id": "286",
+"old": "늙은 해롤드? 그 늙은 돌연변이랑 뭘 하려고? 올드 타운에 있으니 거기 가서 물어봐.",
+"new": "늙은 해롤드? 그 늙은 뮤턴트랑 뭘 하려고? 올드 타운에 있으니 거기 가서 물어봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Harold? What do you want with that old mutant? He's in Old Town. Just ask th"
+},
+{
+"file": "dialog/butch.msg",
+"id": "300",
+"old": "올드타운은 동쪽 부근에 있어. 스캐그들이 거기서 살지.",
+"new": "올드 타운은 동쪽 부근에 있어. 스캐그들이 거기서 살지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town's over on the east side. The skags hang out there."
+},
+{
+"file": "dialog/butch.msg",
+"id": "339",
+"old": "아직은 모르겠지만, 마을 근처 동굴에 있던 커다란 초록색 돌연변이가 '마스터'라는 놈의 임무에 대해 지껄이고 있었어.",
+"new": "아직은 모르겠지만, 마을 근처 동굴에 있던 커다란 초록색 뮤턴트가 '마스터'라는 놈의 임무에 대해 지껄이고 있었어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I don't know yet, but there was a big green mutant in a cave near town, babbling"
+},
+{
+"file": "dialog/butch.msg",
+"id": "340",
+"old": "아직은 모르겠지만, '마스터'에 대해 떠들어대던 커다란 초록색 돌연변이한테서 이 이상한 디스크를 찾아냈어.",
+"new": "아직은 모르겠지만, '마스터'에 대해 떠들어대던 커다란 초록색 뮤턴트한테서 이 이상한 디스크를 찾아냈어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I don't know yet, but I found this weird disk on a big green mutant who said som"
+},
+{
+"file": "dialog/butch.msg",
+"id": "349",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색이야. '마스터'에 대해 떠들어대던 커다란 초록색 돌연변이한테서 이 이상한 디스크를 찾아냈다고.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색이야. '마스터'에 대해 떠들어대던 커다란 초록색 뮤턴트한테서 이 이상한 디스크를 찾아냈다고.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "No, no, no, you pinhead. These mutants are big and green. I found this weird dis"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1105",
+"old": "늙은 해롤드? 그 늙은 돌연변이랑 뭘 하려고? 올드 타운에 있으니 거기 가서 물어봐.",
+"new": "늙은 해롤드? 그 늙은 뮤턴트랑 뭘 하려고? 올드 타운에 있으니 거기 가서 물어봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Harold? What do you want with that old mutant? He's in Old Town. Just ask th"
+},
+{
+"file": "dialog/butch.msg",
+"id": "1119",
+"old": "올드타운은 동쪽 부근에 있어. 스캐그들이 거기서 살지.",
+"new": "올드 타운은 동쪽 부근에 있어. 스캐그들이 거기서 살지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town's over on the east side. The skags hang out there."
+},
+{
+"file": "dialog/bygreg.msg",
+"id": "108",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "107",
+"old": "아무것도 아냐. 신경쓰지 마.",
+"new": "아무것도 아냐. 신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind, thanks."
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "113",
+"old": "아무것도 아냐. 신경쓰지 마.",
+"new": "아무것도 아냐. 신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind, thanks."
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "206",
+"old": "미안하지만 경비병들에게 알려야겠네.",
+"new": "미안하지만 경비들에게 알려야겠네.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm sorry, but I'm going to have to go tell the guards."
+},
+{
+"file": "dialog/caleb.msg",
+"id": "110",
+"old": "짐머만은 어디가면 만날 수 있지?",
+"new": "짐머만은 어디 가면 만날 수 있지?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Where can I find Zimmerman?"
+},
+{
+"file": "dialog/carcust.msg",
+"id": "112",
+"old": "난 노미(일반인)들이 싫어.",
+"new": "난 일반인들이 싫어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I don' like normies."
+},
+{
+"file": "dialog/cargrd.msg",
+"id": "100",
+"old": "캐러밴 경비병이 보입니다.",
+"new": "캐러밴 경비가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a caravan guard."
+},
+{
+"file": "dialog/cargrd.msg",
+"id": "139",
+"old": "만약 함께 돌아가고 싶다면 다른 경비병에게 물어봐.",
+"new": "만약 함께 돌아가고 싶다면 다른 경비에게 물어봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Talk to the other guard if you want to come back with us."
+},
+{
+"file": "dialog/cheater.msg",
+"id": "257",
+"old": "군사 기지 - 배양 탱크",
+"new": "군사 기지 - 배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Military Base - Vats"
+},
+{
+"file": "dialog/chidnite.msg",
+"id": "123",
+"old": "알겠어 알겠어. 미안해. 미안하다구! 잘있으라구.",
+"new": "알겠어 알겠어. 미안해. 미안하다구! 잘 있으라구.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Okay! Okay! I'm sorry! Have a good day."
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1103",
+"old": "L.A. 본야드는 증오의 산실입니다. 묵시록의 추종자들, 갱단인 리퍼, 블레이드, 건러너, 그리고 애디툼이라 불리는 작은 정착지가 있죠.",
+"new": "L.A. 본야드는 증오의 산실입니다. 묵시록의 추종자들, 갱단인 리퍼, 블레이드, 건 러너, 그리고 애디툼이라 불리는 작은 정착지가 있죠.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "L.A. Boneyard is a breeding ground of hatred. There are the Followers of the Apo"
+},
+{
+"file": "dialog/chuck.msg",
+"id": "155",
+"old": "여기서 북동쪽 일대에 득시글거려. 건러너와 거래하러 가던 사람들이 목숨을 잃기도 하지.",
+"new": "여기서 북동쪽 일대에 득시글거려. 건 러너와 거래하러 가던 사람들이 목숨을 잃기도 하지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "They infest an area northeast from here, and can often take the lives of people "
+},
+{
+"file": "dialog/codedisk.msg",
+"id": "105",
+"old": "해독 알고리즘을 실행하기 위해 컴퓨터 터미널에 삽입하도록 만들어진 것 같습니다.",
+"new": "해독 알고리즘을 실행하기 위해 컴퓨터 단말기에 삽입하도록 만들어진 것 같습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This looks like it is meant to be inserted into a computer terminal to run decry"
+},
+{
+"file": "dialog/creddoor.msg",
+"id": "101",
+"old": "이 문은 닫혀있습니다. 하지만 잠겨져 있지는 않습니다.",
+"new": "이 문은 닫혀 있습니다. 하지만 잠겨 있지는 않습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is closed, but it is unlocked."
+},
+{
+"file": "dialog/creddoor.msg",
+"id": "102",
+"old": "문을 열려고 시도해봤지만 실패했습니다. 그리고 문이 잠겨져 있다는 걸 깨달았습니다.",
+"new": "문을 열려고 시도해봤지만 실패했습니다. 그리고 문이 잠겨 있다는 걸 깨달았습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You try to open the door, but fail. You suddenly realize the door is locked."
+},
+{
+"file": "dialog/curtis.msg",
+"id": "116",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/dan.msg",
+"id": "141",
+"old": "경비병! 경찰! 미친놈이 날 죽이려 들어!!",
+"new": "경비! 경찰! 미친놈이 날 죽이려 들어!!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Guards! Police! There's a madman trying to kill me!"
+},
+{
+"file": "dialog/dane.msg",
+"id": "130",
+"old": "놈은 신경쓰지 마, 병신이거든. 널 사랑해. 너도 날 사랑해?",
+"new": "놈은 신경 쓰지 마, 병신이거든. 널 사랑해. 너도 날 사랑해?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Don't mind him, he's an asshole. I love you. Do you love me?"
+},
+{
+"file": "dialog/deadcomp.msg",
+"id": "501",
+"old": "501 마스터를 설득하여 그의 잘못된 야욕을 포기하게 하고 생산 탱크를 파괴한 뒤 집으로 돌아왔지만, 다른 이들이 볼트를 떠나는 것을 막기 위한 본보기로 추방당하고 맙니다. 폴아웃을 플레이해주셔서 감사합니다.",
+"new": "501 마스터를 설득하여 그의 잘못된 야욕을 포기하게 하고 배양액 탱크를 파괴한 뒤 집으로 돌아왔지만, 다른 이들이 볼트를 떠나는 것을 막기 위한 본보기로 추방당하고 맙니다. 폴아웃을 플레이해주셔서 감사합니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "501 After convincing the Master to abandon his ill-conceived domination and dest"
+},
+{
+"file": "dialog/deadcomp.msg",
+"id": "502",
+"old": "502 생산 탱크와 마스터, 그리고 그의 슈퍼 뮤턴트 군단을 섬멸하고 집으로 돌아왔지만 입장을 거부당합니다. 당신은 보복을 가하여 감독관의 산산조각 난 시체를 뒤로한 채 떠납니다. 폴아웃을 플레이해주셔서 감사합니다.",
+"new": "502 배양액 탱크와 마스터, 그리고 그의 슈퍼 뮤턴트 군단을 섬멸하고 집으로 돌아왔지만 입장을 거부당합니다. 당신은 보복을 가하여 감독관의 산산조각 난 시체를 뒤로한 채 떠납니다. 폴아웃을 플레이해주셔서 감사합니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "502 After destroying the Vats, the Master, and his army of Super Mutants, you re"
+},
+{
+"file": "dialog/dealer.msg",
+"id": "124",
+"old": "떠나도록하지.",
+"new": "떠나도록 하지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm leaving now."
+},
+{
+"file": "dialog/door.msg",
+"id": "105",
+"old": "이 문은 열려있습니다.",
+"new": "이 문은 열려 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is open."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "169",
+"old": "슬롯 머신이 보입니다.",
+"new": "슬롯머신이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a slot machine."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "174",
+"old": "5 캡.",
+"new": "5캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "5 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "175",
+"old": "15 캡.",
+"new": "15캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "15 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "176",
+"old": "25 캡.",
+"new": "25캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "25 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "177",
+"old": "50 캡.",
+"new": "50캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "50 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "180",
+"old": "미안하지만, 배팅할 수 없습니다.(게임을 보고 있지만 이유가 확실치 않습니다.)",
+"new": "미안하지만, 베팅할 수 없습니다.(게임을 보고 있지만 이유가 확실치 않습니다.)",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Sorry, but you're in no shape to place any bets. (You look at"
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "190",
+"old": "1 캡.",
+"new": "1캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "1 cap."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "191",
+"old": "2 캡.",
+"new": "2캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "2 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "192",
+"old": "3 캡.",
+"new": "3캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "3 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "193",
+"old": "4 캡.",
+"new": "4캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "4 caps."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "194",
+"old": "5 캡.",
+"new": "5캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "5 caps."
+},
+{
+"file": "dialog/fire.msg",
+"id": "145",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/ganger.msg",
+"id": "113",
+"old": "세트 님은 항상 최소 두 명의 경비병을 주변에 두지만, 필요하다면 열 명도 넘게 부를 수 있어. 그리고 그분이 알현실에 계실 때는 그 열 명의 경비병이 몇 초 거리에 있지.",
+"new": "세트 님은 항상 최소 두 명의 경비를 주변에 두지만, 필요하다면 열 명도 넘게 부를 수 있어. 그리고 그분이 알현실에 계실 때는 그 열 명의 경비가 몇 초 거리에 있지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Set keeps at least two guards around him at all times, but he can call on more t"
+},
+{
+"file": "dialog/ganger.msg",
+"id": "119",
+"old": "'무엇'이 아니라... '누구'냐고 해야지. 우리가 바로 좀비스야. 우리가 잘하면 세트 님이 우릴 경비병으로 삼아 주실 거야. 이제 더는 아무것도 안 가르쳐 줄 거야.",
+"new": "'무엇'이 아니라... '누구'냐고 해야지. 우리가 바로 좀비스야. 우리가 잘하면 세트 님이 우릴 경비로 삼아 주실 거야. 이제 더는 아무것도 안 가르쳐 줄 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Not a what... A WHO. We are the Zombies. If we do good, Set'll make us one of hi"
+},
+{
+"file": "dialog/gdoor.msg",
+"id": "104",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/gdoor.msg",
+"id": "105",
+"old": "이 문은 잠겨있지 않습니다.",
+"new": "이 문은 잠겨 있지 않습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is unlocked."
+},
+{
+"file": "dialog/gencop.msg",
+"id": "149",
+"old": "올드타운은 굉장히 낙후한 곳이지.",
+"new": "올드 타운은 굉장히 낙후한 곳이지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town's really fallen apart."
+},
+{
+"file": "dialog/genraidr.msg",
+"id": "127",
+"old": "그녀의 목에 현상금이 걸려있거든. 그년을 죽여야 돈을 벌 수 있어.",
+"new": "그녀의 목에 현상금이 걸려 있거든. 그년을 죽여야 돈을 벌 수 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "There is a bounty on her head. If I can kill her, I can get some good cash."
+},
+{
+"file": "dialog/gizmo.msg",
+"id": "128",
+"old": "1000 캡. 더도 덜도 말고 딱 그만큼이지.",
+"new": "1000캡. 더도 덜도 말고 딱 그만큼이지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Thousand caps. No more, no less."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "105",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "105",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "135",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "151",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "167",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "183",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "105",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "135",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "151",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "167",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "183",
+"old": "고전압의 보안 시스템이 작동하는 잠겨져있는 문이 보입니다.",
+"new": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glwbox.msg",
+"id": "100",
+"old": "경비병들의 사물함인 것 같습니다.",
+"new": "경비들의 사물함인 것 같습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This looks to be the footlocker of some guards."
+},
+{
+"file": "dialog/gretch.msg",
+"id": "111",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/guardemo.msg",
+"id": "112",
+"old": "얌전히 행동하는 게 좋을 거야. 그게 법이고, 난 법을 집행하니까. 무기를 집어넣고 정당방위가 아니면 꺼내지 마. 그러면 우리 경비병들이랑 문제 생길 일은 없을 거야.",
+"new": "얌전히 행동하는 게 좋을 거야. 그게 법이고, 난 법을 집행하니까. 무기를 집어넣고 정당방위가 아니면 꺼내지 마. 그러면 우리 경비들이랑 문제 생길 일은 없을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You'd better behave, since it's the law, and I enforce the law. Put your weapon "
+},
+{
+"file": "dialog/guardemo.msg",
+"id": "123",
+"old": "당신은 경비병을 살해한 것에 대해 150의 경험치를 획득했습니다.",
+"new": "당신은 경비를 살해한 것에 대해 150의 경험치를 획득했습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You earn 150 experience for killing the guard."
+},
+{
+"file": "dialog/gustofer.msg",
+"id": "152",
+"old": "미안하군. 배팅은 경기당 한 번뿐이야.",
+"new": "미안하군. 베팅은 경기당 한 번뿐이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Sorry, one bet per fight."
+},
+{
+"file": "dialog/hallgrd.msg",
+"id": "100",
+"old": "브라더후드 경비병이 보입니다.",
+"new": "브라더후드 경비가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a Brotherhood guard."
+},
+{
+"file": "dialog/harold.msg",
+"id": "126",
+"old": "갱단 놈들이 가로챘지. 스캐빈저들이 캐러밴을 공격했고. 그리고 뮤턴트들, 빌어먹을, 그놈들이 무슨 임무라도 띤 토끼마냥 불쑥불쑥 튀어나오더라고. [쿨럭] 거래 한 번 하려고 경비병 군단을 데리고 다녀야 했어.",
+"new": "갱단 놈들이 가로챘지. 스캐빈저들이 캐러밴을 공격했고. 그리고 뮤턴트들, 빌어먹을, 그놈들이 무슨 임무라도 띤 토끼마냥 불쑥불쑥 튀어나오더라고. [쿨럭] 거래 한 번 하려고 경비 군단을 데리고 다녀야 했어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Gangers got'em. Scavengers attacking the caravans. And mutants, son of a dog, if"
+},
+{
+"file": "dialog/harold.msg",
+"id": "242",
+"old": "듣기로는 데커의 부하 중 한 명이 올드타운에 브라더후드 오브 스틸쪽 사람을 한 명 잡아놓고 있다더군.",
+"new": "듣기로는 데커의 부하 중 한 명이 올드 타운에 브라더후드 오브 스틸쪽 사람을 한 명 잡아놓고 있다더군.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, heard one of Decker's men has somebody from the Brotherhood of Steel trapp"
+},
+{
+"file": "dialog/hbillie.msg",
+"id": "139",
+"old": "자 받아, 50 캡이야. 그리고 이놈한테서 떨어져.",
+"new": "자 받아, 50캡이야. 그리고 이놈한테서 떨어져.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Here kid, take 50 caps and get away from this jerk."
+},
+{
+"file": "dialog/heather.msg",
+"id": "134",
+"old": "누군지는 확실히 몰라. 경비병이든 학자든 둘 중 하나 같아. 밤마다 아이들의 대성당에 계속 숨어들더라고.",
+"new": "누군지는 확실히 몰라. 경비든 학자든 둘 중 하나 같아. 밤마다 아이들의 대성당에 계속 숨어들더라고.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I am not certain as to whom it is. I think it may either be a guard or a scholar"
+},
+{
+"file": "dialog/heather.msg",
+"id": "138",
+"old": "딱히 없어. 남자이고, 아마 학자나 경비병일 거라는 생각뿐이야.",
+"new": "딱히 없어. 남자이고, 아마 학자나 경비일 거라는 생각뿐이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Not really. Just that I think it is a male and probably a scholar or guard."
+},
+{
+"file": "dialog/hhookera.msg",
+"id": "176",
+"old": "죄송합니다, 잘못된 배팅입니다.",
+"new": "죄송합니다, 잘못된 베팅입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Sorry, that's an invalid bet."
+},
+{
+"file": "dialog/htwrgrge.msg",
+"id": "100",
+"old": "출입구의 경비병 조지가 보입니다.",
+"new": "출입구의 경비 조지가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: George, the door guard."
+},
+{
+"file": "dialog/htwrleon.msg",
+"id": "100",
+"old": "경비병 레온이 보입니다.",
+"new": "경비 레온이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Leon, a guard."
+},
+{
+"file": "dialog/htwrrick.msg",
+"id": "100",
+"old": "경비병 릭이 보입니다.",
+"new": "경비 릭이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Rick, a guard."
+},
+{
+"file": "dialog/htwrrick.msg",
+"id": "105",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/hubcop.msg",
+"id": "112",
+"old": "올드타운은 정말 엉망이 됐군.",
+"new": "올드 타운은 정말 엉망이 됐군.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town's really fallen apart."
+},
+{
+"file": "dialog/jon.msg",
+"id": "116",
+"old": "왜 경비병들한테 놈들을 처리하라고 하지 않는 거지?",
+"new": "왜 경비들한테 놈들을 처리하라고 하지 않는 거지?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Why don't you get your guards to do something about them?"
+},
+{
+"file": "dialog/jon.msg",
+"id": "179",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/jtgengrd.msg",
+"id": "100",
+"old": "경험 많은 경비병처럼 보입니다.",
+"new": "경험 많은 경비처럼 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "He looks like an experienced guardsman."
+},
+{
+"file": "dialog/jtgengrd.msg",
+"id": "118",
+"old": "얌전히 있는 게 좋을 거야. 이게 법이고, 난 그 법을 집행하니까. 무기를 집어넣고 정당방위 상황이 아니면 꺼내지 마라. 그러면 우리 경비병들과 부딪힐 일은 없을 거다. 법을 어기면 저 무법천지 황무지로 돌려보내 주지. 살아서든, 죽어서든.",
+"new": "얌전히 있는 게 좋을 거야. 이게 법이고, 난 그 법을 집행하니까. 무기를 집어넣고 정당방위 상황이 아니면 꺼내지 마라. 그러면 우리 경비들과 부딪힐 일은 없을 거다. 법을 어기면 저 무법천지 황무지로 돌려보내 주지. 살아서든, 죽어서든.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You'd better behave, since it's the law, and I enforce the law. Put your weapon "
+},
+{
+"file": "dialog/jtgengrd.msg",
+"id": "129",
+"old": "경비병이 잠시 당신을 뚫어지게 쳐다봅니다. 그의 얼굴에 알아본 기색이 스치더니, 이내 무기를 뽑아 듭니다.",
+"new": "경비가 잠시 당신을 뚫어지게 쳐다봅니다. 그의 얼굴에 알아본 기색이 스치더니, 이내 무기를 뽑아 듭니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The guard stares at you for a moment. You see a look of recognition on his face,"
+},
+{
+"file": "dialog/junkjail.msg",
+"id": "102",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/justin.msg",
+"id": "117",
+"old": "기꺼이 하도록하지.",
+"new": "기꺼이 하도록 하지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "It'll be a pleasure."
+},
+{
+"file": "dialog/kalnor.msg",
+"id": "100",
+"old": "칼노르가 보입니다. 정크타운 경비병입니다.",
+"new": "칼노르가 보입니다. 정크타운 경비입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Kalnor, a Junktown guard."
+},
+{
+"file": "dialog/kalnor.msg",
+"id": "118",
+"old": "법이니까 얌전히 구는 게 좋을 거다. 난 법을 집행하는 사람이고. 무기를 집어넣어. 정당방위 상황이 아니면 꺼내지 마라. 그러면 우리 경비병들과 부딪힐 일은 없을 거다. 법을 어기면 자네를 무법지대 황무지로 돌려보내 주지. 살아서든, 죽어서든 말이야.",
+"new": "법이니까 얌전히 구는 게 좋을 거다. 난 법을 집행하는 사람이고. 무기를 집어넣어. 정당방위 상황이 아니면 꺼내지 마라. 그러면 우리 경비들과 부딪힐 일은 없을 거다. 법을 어기면 자네를 무법지대 황무지로 돌려보내 주지. 살아서든, 죽어서든 말이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You'd better behave, since it's the law, and I enforce the law. Put your weapon "
+},
+{
+"file": "dialog/kalnor.msg",
+"id": "141",
+"old": "뭐 하는 것처럼 보이나? 난 경비병이고, 자네 같은 외지인들을 감시하고 있지. 그리고 이곳은 정크타운이라고 불려. 이봐, 웃지 마. 난 이 이름이 마음에 든다고. 우린 주로 거래를 해. 가끔은 허브의 그 거만한 놈들과도 거래하지. 이봐, 자네 허브에서 온 건 아니겠지?",
+"new": "뭐 하는 것처럼 보이나? 난 경비고, 자네 같은 외지인들을 감시하고 있지. 그리고 이곳은 정크타운이라고 불려. 이봐, 웃지 마. 난 이 이름이 마음에 든다고. 우린 주로 거래를 해. 가끔은 허브의 그 거만한 놈들과도 거래하지. 이봐, 자네 허브에서 온 건 아니겠지?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "What does it look like? I'm a guard, and I'm keeping an eye out for strangers li"
+},
+{
+"file": "dialog/kane.msg",
+"id": "369",
+"old": "(케인은 경비병 중 한 명을 보며 손가락을 자기 한 쪽 귀에 대고 빙글빙글 돌려 보였습니다.)",
+"new": "(케인은 경비 중 한 명을 보며 손가락을 자기 한 쪽 귀에 대고 빙글빙글 돌려 보였습니다.)",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "[Kane looks at one of the guards and spins a finger around one ear]"
+},
+{
+"file": "dialog/kildoor1.msg",
+"id": "100",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/killian.msg",
+"id": "235",
+"old": "용병 일에 대한 표준 보수인 500 캡을 주겠네.",
+"new": "용병 일에 대한 표준 보수인 500캡을 주겠네.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, I can pay you the standard rate for mercenary work, 500 caps."
+},
+{
+"file": "dialog/killian.msg",
+"id": "283",
+"old": "신경쓰지말게. 고맙소.",
+"new": "신경 쓰지말게. 고맙소.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind. Thanks."
+},
+{
+"file": "dialog/lance.msg",
+"id": "101",
+"old": "셰이디 샌즈의 원거리 순찰대 경비병 랜스가 보입니다.",
+"new": "셰이디 샌즈의 원거리 순찰대 경비 랜스가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Lance, one of the guards from Shady Sands' long-range patrols."
+},
+{
+"file": "dialog/lance.msg",
+"id": "130",
+"old": ". 레이더가 아니라 너라서 정말 다행이군! 어떻게 지냈어? 난 셰이디 샌즈의 경비병인 랜스라고 해. 처음에 마을에 왔을 때 까칠하게 굴어서 미안했어!",
+"new": ". 레이더가 아니라 너라서 정말 다행이군! 어떻게 지냈어? 난 셰이디 샌즈의 경비인 랜스라고 해. 처음에 마을에 왔을 때 까칠하게 굴어서 미안했어!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": ". Am I glad it's you and not some raider! How's it going! I'm Lance, one of the "
+},
+{
+"file": "dialog/lars.msg",
+"id": "104",
+"old": "정크타운 경비병 물건을 훔치려 하다니, 제정신이 아니구나, 애송아!",
+"new": "정크타운 경비 물건을 훔치려 하다니, 제정신이 아니구나, 애송아!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You know, it's not wise to try to steal from the guards here in Junktown, punk!"
+},
+{
+"file": "dialog/lars.msg",
+"id": "162",
+"old": "도와줘서 정말 고맙네. 여기 500 캡 받게나. 정크타운은 언제든 환영이네, 친구.",
+"new": "도와줘서 정말 고맙네. 여기 500캡 받게나. 정크타운은 언제든 환영이네, 친구.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Thanks for all your help. Here's 500 caps. You're always welcome in Junktown, fr"
+},
+{
+"file": "dialog/lorenzo.msg",
+"id": "182",
+"old": "난 그저 점잖은 사업가일 뿐이야. 우리 지오반니 가문은 대참사 이전부터 점잖은 사업가였지... 그게 바로 전통이야!",
+"new": "난 그저 점잖은 사업가일 뿐이야. 우리 지오반니 가문은 대재앙 이전부터 점잖은 사업가였지... 그게 바로 전통이야!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm just a respectable businessman, that's all. We Giovannis have been respectab"
+},
+{
+"file": "dialog/loxley.msg",
+"id": "242",
+"old": "그는 올드타운 북쪽 어귀에 있는 총기류 판매상이야. 정말 위험한 놈이라니까. 무기 중 몇 개는 진짜 살인적이라고.",
+"new": "그는 올드 타운 북쪽 어귀에 있는 총기류 판매상이야. 정말 위험한 놈이라니까. 무기 중 몇 개는 진짜 살인적이라고.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "He's a gun dealer up in the north part of Old Town. Damn dangerous bloke, some o"
+},
+{
+"file": "dialog/loxley.msg",
+"id": "1101",
+"old": "그는 올드타운 북쪽 어귀에 있는 총기류 판매상이야. 정말 위험한 놈이라니까. 무기 중 몇 개는 진짜 살인적이라고.",
+"new": "그는 올드 타운 북쪽 어귀에 있는 총기류 판매상이야. 정말 위험한 놈이라니까. 무기 중 몇 개는 진짜 살인적이라고.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "He's a gun dealer up in the north part of Old Town. Damn dangerous bloke, some o"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "131",
+"old": "됐어. 장로들에게 외부인을 들이는 건 골칫거리가 될 수 있다고 경고했지. [옆을 향해 소리치며] 경비병! 여기 예의라는 걸 배우도록 조용히 명상할 시간이 필요한 입문자가 있다.",
+"new": "됐어. 장로들에게 외부인을 들이는 건 골칫거리가 될 수 있다고 경고했지. [옆을 향해 소리치며] 경비! 여기 예의라는 걸 배우도록 조용히 명상할 시간이 필요한 신병이 있다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That's it. I warned the Elders that bringin' in an Outsider could be trouble. [s"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "229",
+"old": "그래, 아무것도 없으면 어쩔 테냐! 경비병, 이 얼간이를 쫓아내라. 맙소사! 네놈의 빌어먹을 도움 따위 없어도 우리는 브라더후드를 지켜낼 거다.",
+"new": "그래, 아무것도 없으면 어쩔 테냐! 경비, 이 얼간이를 쫓아내라. 맙소사! 네놈의 빌어먹을 도움 따위 없어도 우리는 브라더후드를 지켜낼 거다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, how about nothing! Guards, kick this fool out. By God! We'll defend the Br"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "231",
+"old": "그렇지. 경비병! 이 병신을 없애버려!",
+"new": "그렇지. 경비! 이 병신을 없애버려!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That's it. Guards! Take this idiot away!"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "253",
+"old": "홀로 디스크? 흐음? 요 근래에 그런 것들은 본 적이 없네만.",
+"new": "홀로디스크? 흐음? 요 근래에 그런 것들은 본 적이 없네만.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Holodisks? Hmm... I haven't seen those in a while."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "355",
+"old": "그들이 실력 좋은 정찰병일 수도 아닐 수도 있지만, 내 부하들의 진실성을 의심하지 마라. 우리는 언제든지 네 입문자 자격을 박탈할 수 있어.",
+"new": "그들이 실력 좋은 정찰병일 수도 아닐 수도 있지만, 내 부하들의 진실성을 의심하지 마라. 우리는 언제든지 네 신병 자격을 박탈할 수 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "They may or may not be good scouts, but don't question the truthfulness of my me"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "356",
+"old": "그들이 실력 좋은 정찰병일 수도 아닐 수도 있지만, 내 부하들의 진실성을 의심하지 마라. 우리는 언제든지 네 입문자 자격을 박탈할 수 있어.",
+"new": "그들이 실력 좋은 정찰병일 수도 아닐 수도 있지만, 내 부하들의 진실성을 의심하지 마라. 우리는 언제든지 네 신병 자격을 박탈할 수 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "They may or may not be good scouts, but don't question the truthfulness of my me"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1116",
+"old": "홀로 디스크? 흐음? 요 근래에 그런 것들은 본 적이 없네만.",
+"new": "홀로디스크? 흐음? 요 근래에 그런 것들은 본 적이 없네만.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Holodisks? Hmm... I haven't seen those in a while."
+},
+{
+"file": "dialog/mike.msg",
+"id": "100",
+"old": "올드타운의 경비, 마이크가 보입니다.",
+"new": "올드 타운의 경비, 마이크가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Mike, the Old Town guard."
+},
+{
+"file": "dialog/miles.msg",
+"id": "2000",
+"old": "다른 파워 아머 세트를 가지고 있군. 내가 한번 봐 줄까? 1,000 캡이면 비용은 충당될 거야.",
+"new": "다른 파워 아머 세트를 가지고 있군. 내가 한번 봐 줄까? 1,000캡이면 비용은 충당될 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I see you have another set of powered armor. Do you want me to take a look at it"
+},
+{
+"file": "dialog/morph.msg",
+"id": "116",
+"old": " 분명 경고했을 텐데. 이봐 경비병! ",
+"new": " 분명 경고했을 텐데. 이봐 경비! ",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You were warned. Guards!"
+},
+{
+"file": "dialog/morph.msg",
+"id": "139",
+"old": "난 모욕은 참지 않는다. 경비병!",
+"new": "난 모욕은 참지 않는다. 경비!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I do not tolerate insults. Guards!"
+},
+{
+"file": "dialog/morph.msg",
+"id": "143",
+"old": "네가 상관할 일이 아니야. 하지만 정말 볼트에서 왔다면 마스터께서 알아내시겠지. 경비병! 따라와라.",
+"new": "네가 상관할 일이 아니야. 하지만 정말 볼트에서 왔다면 마스터께서 알아내시겠지. 경비! 따라와라.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That is none of your concern. But if you are truly from a Vault, the Master will"
+},
+{
+"file": "dialog/morph.msg",
+"id": "148",
+"old": "싫어? 그럼 강제로라도 불게 해 주지. 이봐 경비병!",
+"new": "싫어? 그럼 강제로라도 불게 해 주지. 이봐 경비!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "No? Then I will take the information from you. Guards!"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "230",
+"old": "아무것도 아냐, 신경쓰지 마.",
+"new": "아무것도 아냐, 신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Nothing, never mind."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "267",
+"old": "과연, 돈이 필요하다는 거구나. 좋아, 100 캡을 줄게.",
+"new": "과연, 돈이 필요하다는 거구나. 좋아, 100캡을 줄게.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "So you're a mercenary. Fine, I'll give you 100 caps."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4104",
+"old": "경비병들을 조심해. 자기 일을 아주 진지하게 여기는 놈들이니까.",
+"new": "경비들을 조심해. 자기 일을 아주 진지하게 여기는 놈들이니까.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Watch out for the guards. They take their job real serious like."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8901",
+"old": "현재의 세계를 만든 인류 역사의 끔찍한 비극입니다. 우리는 또 다른 대참사를 막기 위해 전쟁 전의 지식을 보존하고 있습니다.",
+"new": "현재의 세계를 만든 인류 역사의 끔찍한 비극입니다. 우리는 또 다른 대재앙을 막기 위해 전쟁 전의 지식을 보존하고 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "A terribly low point in the human history which formed our present world. We pre"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25124",
+"old": "이봐요, 여긴 올드타운입니다. 서쪽으로 가면 다운타운 구역이 나와요. 더 서쪽으로 가면 하이츠고요. 물 상인은 다운타운 구역 남쪽에 있습니다.",
+"new": "이봐요, 여긴 올드 타운입니다. 서쪽으로 가면 다운타운 구역이 나와요. 더 서쪽으로 가면 하이츠고요. 물 상인은 다운타운 구역 남쪽에 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You're in Oldtown, friend. Go west to reach the Downtown district. Go further we"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "27517",
+"old": "바깥 세상은 험난해.",
+"new": "바깥세상은 험난해.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "It's tough out there."
+},
+{
+"file": "dialog/over.msg",
+"id": "206",
+"old": "응, 확실히 해치웠지. 뮤턴트 놈들을 모두 죽이고 생산 탱크도 박살 냈지. 이제 우리 볼트는 더 이상 두려워할 게 없어.",
+"new": "응, 확실히 해치웠지. 뮤턴트 놈들을 모두 죽이고 배양액 탱크도 박살 냈지. 이제 우리 볼트는 더 이상 두려워할 게 없어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Yep, sure did. Killed all the mutants and blew up their production vats. The Vau"
+},
+{
+"file": "dialog/razor.msg",
+"id": "103",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/razor.msg",
+"id": "164",
+"old": "신경쓰지 마.",
+"new": "신경 쓰지 마.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/rutger.msg",
+"id": "167",
+"old": "보수는 500 캡이다. 최근 실종된 상단들에게 정확히 무슨 일이 일어났는지 부치에게 알려주면 지급하지. 그러니 증거가 될 만한 건 뭐든 수집해 오라고. 개인적으로는 그 빌어먹을 물 상인들이나 브라더후드 오브 스틸의 총잡이 놈들이 배후라고 생각하지만. 부치는 무슨 데스클론지 뭔지 하는 놈들 소행이라고 믿고 있더군. 베스에게 물어봐, 그녀라면 더 자세히 알고 있을 거야.",
+"new": "보수는 500캡이다. 최근 실종된 상단들에게 정확히 무슨 일이 일어났는지 부치에게 알려주면 지급하지. 그러니 증거가 될 만한 건 뭐든 수집해 오라고. 개인적으로는 그 빌어먹을 물 상인들이나 브라더후드 오브 스틸의 총잡이 놈들이 배후라고 생각하지만. 부치는 무슨 데스클론지 뭔지 하는 놈들 소행이라고 믿고 있더군. 베스에게 물어봐, 그녀라면 더 자세히 알고 있을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The job pays 500 caps when you can tell Butch exactly what has been happening to"
+},
+{
+"file": "dialog/rutger.msg",
+"id": "218",
+"old": "이봐, 그거 읽는 법은 알고 있어. 부치가 오래전에 브라더후드 정찰병한테서 이런 걸 읽는 장치를 얻었거든. 어디 보자... [룻거가 디스크를 장치에 넣고 재빨리 내용을 읽는다] ...널 믿지 않아서 미안하군. 이건 좋은 소식이 아니야. 자, 여기 500 캡이야. 아니, 800 캡으로 줄게. 정보 고마워! 또 일이 필요하면 언제든 환영이야.",
+"new": "이봐, 그거 읽는 법은 알고 있어. 부치가 오래전에 브라더후드 정찰병한테서 이런 걸 읽는 장치를 얻었거든. 어디 보자... [룻거가 디스크를 장치에 넣고 재빨리 내용을 읽는다] ...널 믿지 않아서 미안하군. 이건 좋은 소식이 아니야. 자, 여기 500캡이야. 아니, 800캡으로 줄게. 정보 고마워! 또 일이 필요하면 언제든 환영이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Hey, I know how to use one of those. Butch got some gizmo from some scout from t"
+},
+{
+"file": "dialog/rutger.msg",
+"id": "268",
+"old": "물론이지. 캐러밴의 경비역을 맡겠어? 수당은 400 캡이 될 거야. 해보겠어?",
+"new": "물론이지. 캐러밴의 경비역을 맡겠어? 수당은 400캡이 될 거야. 해보겠어?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Sure, we could use you in one of our caravans. Do you do guard work? The pay's s"
+},
+{
+"file": "dialog/rutger.msg",
+"id": "277",
+"old": "한번 더 기회를 주지. 수당은 400 캡이 될 거야. 캐러밴 드라이버에게 가서 다음 일정에 대해 알아봐.",
+"new": "한번 더 기회를 주지. 수당은 400캡이 될 거야. 캐러밴 드라이버에게 가서 다음 일정에 대해 알아봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'll give you one more chance. The pay's 400 caps. Go talk to the Caravan Driver"
+},
+{
+"file": "dialog/set.msg",
+"id": "303",
+"old": "경비병! 저 인간 놈을 잡아!",
+"new": "경비! 저 인간 놈을 잡아!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Guards! Seize the norm!"
+},
+{
+"file": "dialog/set.msg",
+"id": "304",
+"old": "경비병! 저 짜증나는 녀석을 끝내버려!",
+"new": "경비! 저 짜증나는 녀석을 끝내버려!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Guards, end this annoyance!"
+},
+{
+"file": "dialog/skumdoor.msg",
+"id": "104",
+"old": "이 문은 잠겨있지 않습니다.",
+"new": "이 문은 잠겨 있지 않습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The door isn't locked."
+},
+{
+"file": "dialog/tandi.msg",
+"id": "302",
+"old": "셰이디 샌즈 사람들에게 빨리 바깥 세상 이야기를 해주고 싶어서 못견디겠네요!",
+"new": "셰이디 샌즈 사람들에게 빨리 바깥세상 이야기를 해주고 싶어서 못견디겠네요!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I can't wait to tell people in Shady Sands about the outside world."
+},
+{
+"file": "dialog/tguard.msg",
+"id": "100",
+"old": "셰이디 샌즈의 경비병이 보입니다.",
+"new": "셰이디 샌즈의 경비가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see one of Shady Sands' guards."
+},
+{
+"file": "dialog/trish.msg",
+"id": "164",
+"old": "누카콜라, 3 캡.",
+"new": "누카콜라, 3캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Nuka-Cola, 3 caps."
+},
+{
+"file": "dialog/trish.msg",
+"id": "165",
+"old": "맥주, 5 캡.",
+"new": "맥주, 5캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Beer, 5 caps."
+},
+{
+"file": "dialog/trish.msg",
+"id": "166",
+"old": "독한 술, 20 캡.",
+"new": "독한 술, 20캡.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The hard stuff, 20 caps."
+},
+{
+"file": "dialog/vconcomp.msg",
+"id": "100",
+"old": "탱크 제어 컴퓨터가 보입니다.",
+"new": "배양액 탱크 제어 컴퓨터가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see the Vats Control computer."
+},
+{
+"file": "dialog/viola.msg",
+"id": "179",
+"old": "그 대참사를 일으킨 인간들을 보세요! 그들은 평화와 단결 또한 믿지 않습니다. 그리고 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"new": "그 대재앙을 일으킨 인간들을 보세요! 그들은 평화와 단결 또한 믿지 않습니다. 그리고 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Look at the people who caused the Apocalypse! They didn't believe in peace and u"
+},
+{
+"file": "dialog/viola.msg",
+"id": "207",
+"old": "세상이 변화가 없진 않을 거예요. 절대요. 만약에 우리 모두가 집단을 형성하길 시작한다면, 결국엔 하나의 집단의 힘이 강력해지고, 대참사는 재발되겠지요. 저희와 함께해서 이런 일이 시작되기 전에 통일 해요! 한번 생각해보세요!",
+"new": "세상이 변화가 없진 않을 거예요. 절대요. 만약에 우리 모두가 집단을 형성하길 시작한다면, 결국엔 하나의 집단의 힘이 강력해지고, 대재앙은 재발되겠지요. 저희와 함께해서 이런 일이 시작되기 전에 통일 해요! 한번 생각해보세요!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The world won't stay like that. It never does. And if all we do is build packs o"
+},
+{
+"file": "dialog/viola.msg",
+"id": "212",
+"old": "대참사 때문이죠. 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"new": "대재앙 때문이죠. 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Because of the Apocalypse! Look what it did to us! Unity is the only way to prev"
+},
+{
+"file": "dialog/viola.msg",
+"id": "288",
+"old": "가능한 크게요. 세상은 혼돈에 빠져있습니다. 저희는 질서가 필요해요, 그렇지 못하면 저흰 살아남을 수 없어요. 우리는 질서를 가져오고, 괴물들로부터 해를 입는 것을 방지합니다. 대참사 때 처럼은 안 되지요. 한번 잘 생각해보세요. 그럼 이만.",
+"new": "가능한 크게요. 세상은 혼돈에 빠져있습니다. 저희는 질서가 필요해요, 그렇지 못하면 저흰 살아남을 수 없어요. 우리는 질서를 가져오고, 괴물들로부터 해를 입는 것을 방지합니다. 대재앙 때 처럼은 안 되지요. 한번 잘 생각해보세요. 그럼 이만.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "As large as possible. The world is in chaos. It needs order, or it will not surv"
+},
+{
+"file": "dialog/viola.msg",
+"id": "289",
+"old": "그들의 이기적인 욕망으로 선량한 인간에게 피해를 준 자들입니다. 대참사는 그런 이기적인 인간에 의해 일어났습니다. 만약 세상이 살아남으려면, 이런 광기가 사람에 의해 정화되지 않으면 안됩니다. 한번 잘 생각해보세요. 그럼 이만.",
+"new": "그들의 이기적인 욕망으로 선량한 인간에게 피해를 준 자들입니다. 대재앙은 그런 이기적인 인간에 의해 일어났습니다. 만약 세상이 살아남으려면, 이런 광기가 사람에 의해 정화되지 않으면 안됩니다. 한번 잘 생각해보세요. 그럼 이만.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Those who would let their selfish desires oppose the better good of humanity. Th"
+},
+{
+"file": "dialog/vree.msg",
+"id": "133",
+"old": "이 터미널을 통해 컴퓨터 조작법의 기초를 배울 수 있을 거야.",
+"new": "이 단말기를 통해 컴퓨터 조작법의 기초를 배울 수 있을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Use this terminal to learn the basics of computer operations."
+},
+{
+"file": "dialog/vree.msg",
+"id": "191",
+"old": "경비병! 경비병!",
+"new": "경비! 경비!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Guards! Guards!"
+},
+{
+"file": "dialog/vree.msg",
+"id": "400",
+"old": "저기 보이는 터미널로 컴퓨터 기술을 올릴 수 있을 거야.",
+"new": "저기 보이는 단말기로 컴퓨터 기술을 올릴 수 있을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You can use this terminal to increase your computer skills."
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "134",
+"old": "미안하지만, 가끔은 유치장에 있는 시간이 사람을 치유하기도 하죠. 경비병! 그녀를 죽이지 '않도록' 해라. 내 경비병들에게 항복하겠나?",
+"new": "미안하지만, 가끔은 유치장에 있는 시간이 사람을 치유하기도 하죠. 경비! 그녀를 죽이지 '않도록' 해라. 내 경비들에게 항복하겠나?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm sorry, but sometimes a little cell time can heal a person. Guards! Try 'not'"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "157",
+"old": "플레이스 배팅에 얼마를 거시겠습니까?",
+"new": "플레이스 베팅에 얼마를 거시겠습니까?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "How much will you bet on your PLACEBET?"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "114",
+"old": "프로포지션 배팅...",
+"new": "프로포지션 베팅...",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Proposition bets..."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "115",
+"old": "플레이스 배팅...",
+"new": "플레이스 베팅...",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bets..."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "116",
+"old": "필드 배팅",
+"new": "필드 베팅",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place Field bet"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "119",
+"old": "패스 라인 배팅액:",
+"new": "패스 라인 베팅액:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pass line bet set at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "120",
+"old": "돈 패스 라인 배팅액:",
+"new": "돈 패스 라인 베팅액:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Don't pass line bet set at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "121",
+"old": "컴 라인 배팅액:",
+"new": "컴 라인 베팅액:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Come line bet set at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "122",
+"old": "돈 컴 라인 배팅액:",
+"new": "돈 컴 라인 베팅액:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Don't come line set at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "151",
+"old": "필드 배팅액:",
+"new": "필드 베팅액:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet set at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "152",
+"old": "어떤 프로포지션 배팅을 하시겠습니까?",
+"new": "어떤 프로포지션 베팅을 하시겠습니까?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Which PROPOSITION BET?"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "154",
+"old": "싱글 롤 배팅...",
+"new": "싱글 롤 베팅...",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Single Roll bets..."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "155",
+"old": "하드웨이 배팅...",
+"new": "하드웨이 베팅...",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Hardway bets..."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "299",
+"old": "어떤 플레이스 배팅을 하시겠습니까?",
+"new": "어떤 플레이스 베팅을 하시겠습니까?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Which PLACE BET?"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "620",
+"old": "프랍 배팅 7",
+"new": "프랍 베팅 7",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet 7"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "621",
+"old": "프랍 배팅 3 더블",
+"new": "프랍 베팅 3 더블",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop beg double 3s"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "622",
+"old": "프랍 배팅 4 더블",
+"new": "프랍 베팅 4 더블",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet double 4s"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "623",
+"old": "프랍 배팅 5 더블",
+"new": "프랍 베팅 5 더블",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet double 5s"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "624",
+"old": "프랍 배팅 2 더블",
+"new": "프랍 베팅 2 더블",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet double 2s"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "625",
+"old": "프랍 배팅 1 & 2",
+"new": "프랍 베팅 1 & 2",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet 1 and 2"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "626",
+"old": "프랍 배팅 5 & 6",
+"new": "프랍 베팅 5 & 6",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet 5 and 6"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "627",
+"old": "프랍 배팅 1 & 1",
+"new": "프랍 베팅 1 & 1",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet 1 and 1"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "628",
+"old": "프랍 배팅 6 & 6",
+"new": "프랍 베팅 6 & 6",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet 6 and 6"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "629",
+"old": "프랍 배팅 크랩스 2, 3, 12",
+"new": "프랍 베팅 크랩스 2, 3, 12",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Prop bet Craps 2,3,12"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "650",
+"old": "플레이스 배팅 4",
+"new": "플레이스 베팅 4",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 4"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "651",
+"old": "플레이스 배팅 5",
+"new": "플레이스 베팅 5",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 5"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "652",
+"old": "플레이스 배팅 6",
+"new": "플레이스 베팅 6",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 6"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "653",
+"old": "플레이스 배팅 8",
+"new": "플레이스 베팅 8",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 8"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "654",
+"old": "플레이스 배팅 9",
+"new": "플레이스 베팅 9",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 9"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "655",
+"old": "플레이스 배팅 10",
+"new": "플레이스 베팅 10",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Place bet 10"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "667",
+"old": "필드 배팅 패배.",
+"new": "필드 베팅 패배.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet loses."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "670",
+"old": "플랫 배팅 4",
+"new": "플랫 베팅 4",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 4"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "671",
+"old": "플랫 배팅 5",
+"new": "플랫 베팅 5",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 5"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "672",
+"old": "플랫 배팅 6",
+"new": "플랫 베팅 6",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 6"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "673",
+"old": "플랫 배팅 8",
+"new": "플랫 베팅 8",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 8"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "674",
+"old": "플랫 배팅 9",
+"new": "플랫 베팅 9",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 9"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "675",
+"old": "플랫 배팅 10",
+"new": "플랫 베팅 10",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Flat bet 10"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "680",
+"old": "오즈 배팅 4",
+"new": "오즈 베팅 4",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 4"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "681",
+"old": "오즈 배팅 5",
+"new": "오즈 베팅 5",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 5"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "682",
+"old": "오즈 배팅 6",
+"new": "오즈 베팅 6",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 6"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "683",
+"old": "오즈 배팅 8",
+"new": "오즈 베팅 8",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 8"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "684",
+"old": "오즈 배팅 9",
+"new": "오즈 베팅 9",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 9"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "685",
+"old": "오즈 배팅 10",
+"new": "오즈 베팅 10",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet 10"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "800",
+"old": "플레이 넘버에 오즈 배팅.",
+"new": "플레이 넘버에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Take Odds on Play Numbers."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "804",
+"old": "4에 오즈 배팅.",
+"new": "4에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 4."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "805",
+"old": "5에 오즈 배팅.",
+"new": "5에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 5."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "806",
+"old": "6에 오즈 배팅.",
+"new": "6에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 6."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "807",
+"old": "8에 오즈 배팅.",
+"new": "8에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 8."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "808",
+"old": "9에 오즈 배팅.",
+"new": "9에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 9."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "809",
+"old": "10에 오즈 배팅.",
+"new": "10에 오즈 베팅.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Odds bet on 10."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "810",
+"old": "어느 숫자에 배팅하시겠습니까?",
+"new": "어느 숫자에 베팅하시겠습니까?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Bet on what number?"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "140",
+"old": "최소 배팅액은",
+"new": "최소 베팅액은",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The minimum bet is"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "165",
+"old": "고액 배팅자용 기계입니다.",
+"new": "고액 베팅자용 기계입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "It's intended for high-rollers."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2205",
+"old": "(슬롯 머신이 당신을 비웃으며 낄낄거립니다.)",
+"new": "(슬롯머신이 당신을 비웃으며 낄낄거립니다.)",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "(The slot machine chuckles at you.)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2281",
+"old": "(슬롯 머신이 보입니다. 튼튼하고 거친 프레임과 황금색 손잡이가 조명 아래서 태양신처럼 빛납니다. 동전 투입구가 유혹적으로 당신을 유인하고, 당신의 허벅지는 기대감으로 달아오릅니다. 쳐다보고 있자니 갑자기 동전 투입구에서 굵직한 남자의 목소리가 속삭입니다.) *여기서 당신 같은 미인은 본 적이 없는데 말이야. 운에 한번 맡겨보겠어?*",
+"new": "(슬롯머신이 보입니다. 튼튼하고 거친 프레임과 황금색 손잡이가 조명 아래서 태양신처럼 빛납니다. 동전 투입구가 유혹적으로 당신을 유인하고, 당신의 허벅지는 기대감으로 달아오릅니다. 쳐다보고 있자니 갑자기 동전 투입구에서 굵직한 남자의 목소리가 속삭입니다.) *여기서 당신 같은 미인은 본 적이 없는데 말이야. 운에 한번 맡겨보겠어?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "(You see a slot machine. Its strong, rugged frame and golden handle gleam like a"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2301",
+"old": "*난 아직 여기 있어, 달링.* (슬롯 머신이 목소리를 낮춥니다.) *정말 멋진 남자네, 알고 있어? 자, 어서... 이 늙은 아가씨한테 동전 좀 넣어주지 않을래?*",
+"new": "*난 아직 여기 있어, 달링.* (슬롯머신이 목소리를 낮춥니다.) *정말 멋진 남자네, 알고 있어? 자, 어서... 이 늙은 아가씨한테 동전 좀 넣어주지 않을래?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Ah'm still here, sugah.* (The slot machine lowers its voice.) *You're one fine "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2341",
+"old": "*물론이지, 달링, 물론이고말고.* (슬롯 머신이 동정 어린 표정을 짓습니다.) *무슨 고민이 있어, 잘생긴 친구?*",
+"new": "*물론이지, 달링, 물론이고말고.* (슬롯머신이 동정 어린 표정을 짓습니다.) *무슨 고민이 있어, 잘생긴 친구?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Course we can, sugah, course we can.* (The slot machine looks sympathetic.) *Wh"
+},
+{
+"file": "game/combatai.msg",
+"id": "1617",
+"old": "돌연변이 자식!",
+"new": "뮤턴트 자식!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You mutant freak!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2015",
+"old": "돌연변이 자식!",
+"new": "뮤턴트 자식!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You mutant freak!"
+},
+{
+"file": "game/combatai.msg",
+"id": "6015",
+"old": "돌연변이 자식!",
+"new": "뮤턴트 자식!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You mutant freak!"
+},
+{
+"file": "game/combatai.msg",
+"id": "8014",
+"old": "돌연변이 루저자식!",
+"new": "뮤턴트 루저자식!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Mutant loser!"
+},
+{
+"file": "game/map.msg",
+"id": "296",
+"old": "배양 탱크 1 층",
+"new": "배양액 탱크 1층",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "297",
+"old": "배양 탱크 2 층",
+"new": "배양액 탱크 2층",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats Level 2"
+},
+{
+"file": "game/pipboy.msg",
+"id": "503",
+"old": "탱크 파괴",
+"new": "배양액 탱크 파괴",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vat Destruction"
+},
+{
+"file": "game/pipboy.msg",
+"id": "505",
+"old": "강화 탱크 투입",
+"new": "배양액 탱크 투입",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Dipped in the Vats"
+},
+{
+"file": "game/pipboy.msg",
+"id": "707",
+"old": "도서관 터미널에서 바깥 세상에 대해 배우십시오.",
+"new": "도서관 단말기에서 바깥세상에 대해 배우십시오.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Learn about the outside world at the library terminals."
+},
+{
+"file": "game/pro_crit.msg",
+"id": "11500",
+"old": "드미트리",
+"new": "데메트르",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Demetre"
+},
+{
+"file": "game/pro_item.msg",
+"id": "5801",
+"old": "왓츠 전자장비 홀로 디스크 테잎입니다. 이 테잎의 상태는 매우 안좋아 보입니다.",
+"new": "왓츠 전자장비 홀로디스크 테잎입니다. 이 테잎의 상태는 매우 안좋아 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "A Wattz Electronics Holodisc tape. This particular tape looks to be into very po"
+},
+{
+"file": "game/pro_item.msg",
+"id": "15801",
+"old": "이 공구걸이에는 작업대에서 자주 쓰이는 공구들이 걸려있습니다.",
+"new": "이 공구걸이에는 작업대에서 자주 쓰이는 공구들이 걸려 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This board holds a variety of tools above the popular workbench."
+},
+{
+"file": "game/pro_item.msg",
+"id": "16401",
+"old": "브라더후드 오브 스틸에 관한 홀로 디스크입니다.",
+"new": "브라더후드 오브 스틸에 관한 홀로디스크입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "A holodisc from regarding the Brotherhood of Steel."
+},
+{
+"file": "game/pro_item.msg",
+"id": "19001",
+"old": "의약 정보가 담긴 홀로 디스크. 핍보이에 다운로드 할 수 있습니다.",
+"new": "의약 정보가 담긴 홀로디스크. 핍보이에 다운로드 할 수 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "A holotape containing medical information. Can be used to enter information into"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "801",
+"old": "이 문은 매우 안전해 보입니다. 이 문은 바깥 세상의 여러 요소와 위험한 생물로부터 보호해 줍니다.",
+"new": "이 문은 매우 안전해 보입니다. 이 문은 바깥세상의 여러 요소와 위험한 생물로부터 보호해 줍니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This door looks very secure. It provides protection from the outside world eleme"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "17301",
+"old": "이 큰 문은 볼트와 바깥 세상을 연결시켜 주고 있습니다.",
+"new": "이 큰 문은 볼트와 바깥세상을 연결시켜 주고 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This large door is the link between the vault and the outside world."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "17401",
+"old": "이 큰 문은 볼트와 바깥 세상을 연결시켜 주고 있습니다.",
+"new": "이 큰 문은 볼트와 바깥세상을 연결시켜 주고 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "This large door is the link between the vault and the outside world."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "25101",
+"old": "이 게이트에 걸린 잠금은 굳게 닫혀있고 빗장이 아주 견고해 보입니다.",
+"new": "이 게이트에 걸린 잠금은 굳게 닫혀 있고 빗장이 아주 견고해 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The lock on this gate has been jammed shut and the bars look very sturdy."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "46500",
+"old": "슬롯 머신",
+"new": "슬롯머신",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Slot Machine"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "46600",
+"old": "슬롯 머신",
+"new": "슬롯머신",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Slot Machine"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185200",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185300",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185400",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185500",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185600",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185700",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185800",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "185900",
+"old": "탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/quests.msg",
+"id": "905",
+"old": "배양 탱크를 파괴하십시오.",
+"new": "배양액 탱크를 파괴하십시오.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Destroy the Vats."
+},
+{
+"file": "game/scrname.msg",
+"id": "542",
+"old": "배양 탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "game/scrname.msg",
+"id": "666",
+"old": "드미트리",
+"new": "데메트르",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Demetre"
+},
+{
+"file": "game/scrname.msg",
+"id": "698",
+"old": "대상인",
+"new": "마스터 상인",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Master Merchant"
+},
+{
+"file": "game/worldmap.msg",
+"id": "282",
+"old": "배양 탱크",
+"new": "배양액 탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vats"
+},
+{
+"file": "dialog/artifact.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재함!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/artifact.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/barry.msg",
+"id": "1007",
+"old": "노몰스",
+"new": "일반인|노멀",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Normals"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1004",
+"old": "추종자들|아포칼립스|아포칼립스의 추종자들|FoA",
+"new": "추종자들|묵시록|묵시록의 추종자들|아포칼립스|FoA",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Followers|Apocalypse|Followers of the Apocalypse|FoA"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1022",
+"old": "건러너",
+"new": "건 러너|건러너",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Gun Runners|Gunrunners|Gun Runner|Gunrunner"
+},
+{
+"file": "dialog/codedisk.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재합니다!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/codedisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/diska.msg",
+"id": "101",
+"old": "핍보이 2000 화면: \"다운로드 중... 중단됨, 이미 데이터가 존재합니다!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/diska.msg",
+"id": "102",
+"old": "핍보이 2000 화면: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/diskd.msg",
+"id": "101",
+"old": "핍보이 2000 화면: \"다운로드 중... 중단됨, 이미 데이터가 존재합니다!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/diskd.msg",
+"id": "102",
+"old": "핍보이 2000 화면: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/fevdisk.msg",
+"id": "101",
+"old": "핍보이 2000 화면: \"다운로드 중 ... 중단됨, 데이터가 이미 존재합니다!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/fevdisk.msg",
+"id": "102",
+"old": "핍보이 2000 화면: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/gary.msg",
+"id": "1007",
+"old": "노몰스",
+"new": "일반인|노멀",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Normals"
+},
+{
+"file": "dialog/katja.msg",
+"id": "1041",
+"old": "아포칼립스",
+"new": "묵시록|아포칼립스",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Apocalypse"
+},
+{
+"file": "dialog/laura.msg",
+"id": "1000",
+"old": "추종자|아포칼립스|아포칼립스의 추종자|FoA",
+"new": "추종자|추종자들|묵시록의 추종자|FoA",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Followers|Apocalypse|Followers of the Apocalypse|FoA"
+},
+{
+"file": "dialog/laura.msg",
+"id": "1011",
+"old": "아포칼립스",
+"new": "묵시록|아포칼립스",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Apocalypse"
+},
+{
+"file": "dialog/maxdisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1008",
+"old": "입문자들",
+"new": "신병|신병들",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Initiates"
+},
+{
+"file": "dialog/merch1.msg",
+"id": "122",
+"old": "상인 우두머리를 찾아? 바로 저기 있어.",
+"new": "마스터 상인을 찾아? 바로 저기 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Looking for the master merchant? She's right over there."
+},
+{
+"file": "dialog/merchrd1.msg",
+"id": "122",
+"old": "상인의 우두머리를 찾으시오? 저기 있는 저 여성이라오.",
+"new": "마스터 상인을 찾으시오? 저기 있는 저 여성이라오.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Looking for the master merchant? She's right over there."
+},
+{
+"file": "dialog/mutdisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "27401",
+"old": "추종자들|아포칼립스|아포칼립스의 추종자들|FoA",
+"new": "추종자들|묵시록|묵시록의 추종자들|아포칼립스|FoA",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Followers|Apocalypse|Followers of the Apocalypse|FoA"
+},
+{
+"file": "dialog/regdisk.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재함!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/regdisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/secdisk.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재함!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/secdisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/sopdisk.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재합니다!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/sopdisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "dialog/terry.msg",
+"id": "1007",
+"old": "노몰스",
+"new": "일반인|노멀",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Normals"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "1041",
+"old": "아포칼립스",
+"new": "묵시록|아포칼립스",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Apocalypse"
+},
+{
+"file": "dialog/vreedisk.msg",
+"id": "101",
+"old": "핍보이 2000 표시: \"다운로드 중 ... 중단됨, 데이터가 이미 존재함!\"",
+"new": "핍보이 2000 표시: \"다운로드 중... 중단. 데이터가 이미 존재합니다!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading ... Aborting, data already exists!\""
+},
+{
+"file": "dialog/vreedisk.msg",
+"id": "102",
+"old": "핍보이 2000 표시: \"데이터 다운로드 중 ... ... ... 완료. 좋은 하루 되십시오!\"",
+"new": "핍보이 2000 표시: \"데이터 다운로드 중... ... ... 완료. 좋은 하루 되십시오!\"",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Pip-Boy 2000 displays: \"Downloading data ... ... ... Done. Have a nice day!\""
+},
+{
+"file": "game/skill.msg",
+"id": "510",
+"old": " skill_use: 적합하지 않은 기술 사용.",
+"new": "\\nskill_use: 적합하지 않은 기술 사용.",
+"kind": "복구",
+"note": "2차 다듬기",
+"en": "\\nskill_use: invalid skill used."
+}
+]

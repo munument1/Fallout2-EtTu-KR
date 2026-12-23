@@ -270,7 +270,7 @@
 {370}{}{마니}                                         #  Marney
 {371}{}{닐}                                           #  Neil
 {372}{}{앰버}                                          #  Amber
-{373}{}{우던}                                         #  Uthern
+{373}{}{어던}                                         #  Uthern
 {374}{}{탈리우스}                                         #  Talius
 {375}{}{대성당의 아이들 경비}                #  ChdGuard
 {376}{}{대성당의 아이들 정찰병}                #  ChdScout
@@ -411,7 +411,7 @@
 {511}{}{렉스}                                            #  Lex.int
 {512}{}{레이즈}                                          #  Rayze.int
 {513}{}{스키피}                                         #  Skippy.int
-{514}{}{베이카}                                           #  Baka.int
+{514}{}{바카}                                           #  Baka.int
 {515}{}{크립트 정찰}                               #  scoutc.int
 {516}{}{풀 정찰}                                #  scoutf.int
 {517}{}{묵시록의 추종자}                     #  FollMap.int
@@ -439,7 +439,7 @@
 {539}{}{레이더}                                         #  GenRaid2
 {540}{}{자비스}                                         #  Jarvis
 {541}{}{요새}                                     #  MBStrong
-{542}{}{배양 탱크}                                           #  MBVats
+{542}{}{배양액 탱크}                                           #  MBVats
 {543}{}{군사 기지 입구}                         #  MBEnt
 {544}{}{대성당의 아이들}                      #  Childrn1.int
 {545}{}{대성당의 아이들}                      #  Childrn2.int
@@ -477,10 +477,10 @@
 {577}{}{글로우}                                       #  Glowent.int
 {578}{}{글로우}                                       #  GlowMap1.int
 {579}{}{글로우}                                       #  GlowMap2.int
-{580}{}{LA 본야드}                                  #  LAAdytum.int
-{581}{}{LA 본야드}                                  #  LABlades.int
-{582}{}{LA 본야드}                                  #  LAGunRun.int
-{583}{}{LA 본야드}                                  #  LARipper.int
+{580}{}{L.A. 본야드}                                  #  LAAdytum.int
+{581}{}{L.A. 본야드}                                  #  LABlades.int
+{582}{}{L.A. 본야드}                                  #  LAGunRun.int
+{583}{}{L.A. 본야드}                                  #  LARipper.int
 {584}{}{허브}                                        #  HubEnt.int
 {585}{}{허브}                                        #  HubDwnTn.int
 {586}{}{허브}                                        #  HubHeigt.int
@@ -558,12 +558,12 @@
 {658}{}{표지판}                                           #  bobsign.int
 {659}{}{로렌조의 경호원}                                #  cally.int
 {660}{}{클레오}                                           #  cleo.int
-{661}{}{캐러밴 마부}                                 #  crvndrvr.int
+{661}{}{캐러밴 몰이꾼}                                 #  crvndrvr.int
 {662}{}{댄}                                            #  dan.int
 {663}{}{댄의 아내}                                     #  danwife.int
 {664}{}{허브 주민}                                        #  deadguy.int
 {665}{}{데커의 경호원}                                 #  deckgrd.int
-{666}{}{드미트리}                                        #  demetre.int
+{666}{}{데메트르}                                        #  demetre.int
 {667}{}{프라이 부보안관}                                     #  fry.int
 {668}{}{문}                                           #  jondoor.int    ; Adytum - Door to Jon Zimmerman's room
 {669}{}{매우 튼튼한 보안 문}                               #  elecdoor.int
@@ -595,7 +595,7 @@
 {695}{}{케리}                                           #  keri.int
 {696}{}{로렌조의 경호원}                                #  leon.int
 {697}{}{로렌조}                                        #  lorenzo.int
-{698}{}{대상인}                                #  mstmerch.int
+{698}{}{마스터 상인}                                #  mstmerch.int
 {699}{}{리치}                                         #  richie.int
 {700}{}{루퍼스}                                          #  rufus.int
 {701}{}{하수도의 왕}                                     #  nkingrat.int
@@ -814,7 +814,7 @@
 {914}{}{컴퓨터}                                       #  MstrComp.int
 {915}{}{문}                                           #  Childoor.int
 {916}{}{훌리오}                                          #  HWMHost.int
-{917}{}{캐러밴 마부}                               #  CarvLead.int
+{917}{}{캐러밴 몰이꾼}                               #  CarvLead.int
 {918}{}{책장}                                       #  GenBCase.int
 {919}{}{정예 돌격 팔라딘}                          #  BroInvad.int
 {920}{}{추종자 정찰병}                                 #  FolInvad.int

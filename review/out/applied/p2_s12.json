@@ -1,0 +1,56 @@
+[
+{
+"file": "dialog/morbid.msg",
+"id": "101",
+"old": "난 닥터 모비드야. 뭘 도와줄까?",
+"new": "난 모비드 박사야. 뭘 도와줄까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm Doc Morbid, can I help you?"
+},
+{
+"file": "dialog/morbid.msg",
+"id": "228",
+"old": "닥터 모비드가 수술 도구를 들어 올리더니, 당신이 반응하기도 전에 눈 한쪽을 적출해 버립니다. 엄청난 고통이 밀려옵니다.",
+"new": "모비드 박사가 수술 도구를 들어 올리더니, 당신이 반응하기도 전에 눈 한쪽을 적출해 버립니다. 엄청난 고통이 밀려옵니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Doc Morbid reaches up with a surgical tool, and, before you can react, removes o"
+},
+{
+"file": "dialog/morbid.msg",
+"id": "970",
+"old": "난 닥터 모비드야. 뭘 도와줄까?",
+"new": "난 모비드 박사야. 뭘 도와줄까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm Doc Morbid, can I help you?"
+},
+{
+"file": "dialog/morbid.msg",
+"id": "1009",
+"old": "의사|닥터|도움|치료|상처|부상|모비드|닥터 모비드",
+"new": "의사|닥터|도움|치료|상처|부상|모비드|모비드 박사",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Medic|Doc|Doctor|Help|Healing|Hurt|Wounded|Injured|Morbid|Doc Morbid"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8209",
+"old": "의사|박사|도움|치료|부상|모비드|닥터 모비드",
+"new": "의사|박사|도움|치료|부상|모비드|모비드 박사",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Medic|Doc|Doctor|Help|Healing|Hurt|Wounded|Injured|Morbid|Doc Morbid"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8309",
+"old": "다쳤다면 닥터 모비드가 분명 도와줄 수 있을 걸세. 그의 진료소는 여기서 남쪽에 있다네.",
+"new": "다쳤다면 모비드 박사가 분명 도와줄 수 있을 걸세. 그의 진료소는 여기서 남쪽에 있다네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you're hurt, Doc Morbid can surely help you. His clinic is south of here."
+}
+]

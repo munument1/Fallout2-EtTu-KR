@@ -1,0 +1,146 @@
+[
+{
+"file": "dialog/pez.msg",
+"id": "122",
+"old": "저 갱단들 멋대로 놔두면\\n 스크랩힙은 사막 바람에 날아가 버릴 거예요.",
+"new": "저 갱단들 멋대로 놔두면 스크랩힙은 사막 바람에 날아가 버릴 거예요.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Scrapheap is going to blow away into the desert wind, if those\n gangs have their"
+},
+{
+"file": "dialog/rayze.msg",
+"id": "114",
+"old": "좋아. 그럼 한번 시험해 보지. 작은 임무를 하나 주겠다. 북쪽에 있는 풀즈 놈들을 정찰하고\\n 돌아와서 나한테 보고해.",
+"new": "좋아. 그럼 한번 시험해 보지. 작은 임무를 하나 주겠다. 북쪽에 있는 풀즈 놈들을 정찰하고 돌아와서 나한테 보고해.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Well, then.  Let's try you out.  We're gonna send you on a little mission.  Go s"
+},
+{
+"file": "dialog/rock.msg",
+"id": "102",
+"old": "그 총은 넣어 두는 게 좋을 걸세, 젊은이.\\n 크립트는 사람들이 그렇게 무기를 내보이는 걸 싫어하거든.",
+"new": "그 총은 넣어 두는 게 좋을 걸세, 젊은이. 크립트는 사람들이 그렇게 무기를 내보이는 걸 싫어하거든.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You might want to think about putting that gun away, son.\n The Crypts don't like"
+},
+{
+"file": "dialog/rock.msg",
+"id": "110",
+"old": "크립트? 이 근방에서 가장 크고 가장 지독한 패거리지.\\n 스크랩힙에서 온전한 몸으로 나가고 싶으면 건드리지 말게.",
+"new": "크립트? 이 근방에서 가장 크고 가장 지독한 패거리지. 스크랩힙에서 온전한 몸으로 나가고 싶으면 건드리지 말게.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The Crypts?  They are the biggest, baddest crew around.\n Don't mess with them, i"
+},
+{
+"file": "dialog/rock.msg",
+"id": "112",
+"old": "정문 바로 안쪽의 큰 건물에 있네.\\n 안정적인 일거리를 찾나? 그 총을 쓸 만한 데라도?",
+"new": "정문 바로 안쪽의 큰 건물에 있네. 안정적인 일거리를 찾나? 그 총을 쓸 만한 데라도?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "They are in the big building just inside the gate.\n You looking for some steady "
+},
+{
+"file": "dialog/rock.msg",
+"id": "115",
+"old": "그럼 당장 돌아서서 떠나는 걸 권하네.\\n 스크랩힙은 크립트 편이 아닌 사람이 있을 곳이 못 되거든.\\n 들어가고 싶으면 들어가도 되지만, 자네 목숨일세.",
+"new": "그럼 당장 돌아서서 떠나는 걸 권하네. 스크랩힙은 크립트 편이 아닌 사람이 있을 곳이 못 되거든. 들어가고 싶으면 들어가도 되지만, 자네 목숨일세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Then I suggest you turn right back around and leave.\n Scrapheap is no place for "
+},
+{
+"file": "dialog/rock.msg",
+"id": "119",
+"old": "스크랩힙에서 옳은 편에 섰다니 다행이군.\\n 패거리에 온 걸 환영하네.",
+"new": "스크랩힙에서 옳은 편에 섰다니 다행이군. 패거리에 온 걸 환영하네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Glad to hear that you are on the good side in Scrapheap.\n Welcome to the gang."
+},
+{
+"file": "dialog/rock.msg",
+"id": "125",
+"old": "스크랩힙은 사막의 겨드랑이지.\\n 내 생각엔 애들 키우기에 이만한 데도 없어.\\n [낄낄 웃는다] 여기에 비하면 정크타운은 고대인의 살아 있는 도시 같다네.",
+"new": "스크랩힙은 사막의 겨드랑이지. 내 생각엔 애들 키우기에 이만한 데도 없어. [낄낄 웃는다] 여기에 비하면 정크타운은 고대인의 살아 있는 도시 같다네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Scrapheap is the armpit of the desert.\n No better place to raise children, in my"
+},
+{
+"file": "dialog/rock.msg",
+"id": "127",
+"old": "음, 렉스가 이끄는 공동체가 있기는 하네.\\n 하지만 진짜 권력은 늘 왕좌 뒤에 있는 법이지.\\n 여기서 건드리면 안 되는 상대는 크립트일세.",
+"new": "음, 렉스가 이끄는 공동체가 있기는 하네. 하지만 진짜 권력은 늘 왕좌 뒤에 있는 법이지. 여기서 건드리면 안 되는 상대는 크립트일세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Well, there is a commune, run by Lex.  But the real power\n is always behind the "
+},
+{
+"file": "dialog/skippy.msg",
+"id": "115",
+"old": "이건 내 것이고, 네 것이 될 일은 없다. 게다가 이 절단기는 돌아가신 불쌍한 우리 아버지의 유품이야.\\n 아버지는 돌아가시기 전에 여기에 좀 휘말리셨다고 할 수 있지! [스키피가 웃습니다.]",
+"new": "이건 내 것이고, 네 것이 될 일은 없다. 게다가 이 절단기는 돌아가신 불쌍한 우리 아버지의 유품이야. 아버지는 돌아가시기 전에 여기에 좀 휘말리셨다고 할 수 있지! [스키피가 웃습니다.]",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "What they are is mine, what they will not be is yours. Beyond that,\n these cutte"
+},
+{
+"file": "dialog/smitty.msg",
+"id": "110",
+"old": "정문 한쪽 옆에 있는 타인의 가게에 가 보게. 여기선 사실 아무것도 안 파네.\\n물건은 타인이나 허브 상인들한테 넘기고 필요한 걸로 바꾸지.",
+"new": "정문 한쪽 옆에 있는 타인의 가게에 가 보게. 여기선 사실 아무것도 안 파네. 물건은 타인이나 허브 상인들한테 넘기고 필요한 걸로 바꾸지.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'd recommend that you check out Tine's store, just to one side of the gates. I\n"
+},
+{
+"file": "dialog/sprtrp0.msg",
+"id": "100",
+"old": "바닥에서 솟은 판이 보입니다. 함정의\\n 일부로 보입니다.",
+"new": "바닥에서 솟은 판이 보입니다. 함정의 일부로 보입니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You see a raised plate. It looks to be part of a\n trap."
+},
+{
+"file": "dialog/sprtrp0.msg",
+"id": "101",
+"old": " 이(가) 바닥에서 솟은 판을 발견했습니다. 함정의\\n 일부로 보입니다.",
+"new": " 이(가) 바닥에서 솟은 판을 발견했습니다. 함정의 일부로 보입니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "sees a raised plate. It looks to be part of a\n trap."
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "195",
+"old": "안 하면 그냥 다른 사람한테 줄 거니까 걱정하지 마. 캐러밴이랑 떠나기 전까지는...\\n꼭 해야 하는 건 아니잖아, 그렇지?",
+"new": "안 하면 그냥 다른 사람한테 줄 거니까 걱정하지 마. 캐러밴이랑 떠나기 전까지는... 꼭 해야 하는 건 아니잖아, 그렇지?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Otherwise I'll just give it to someone else, don't worry about it. You're not ob"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "5001",
+"old": "기계가 멈춘 듯하더니, 희미하게 우르릉 소리가 나며 동전이 배출구에서\\n 폭포처럼 쏟아지기 시작합니다.",
+"new": "기계가 멈춘 듯하더니, 희미하게 우르릉 소리가 나며 동전이 배출구에서 폭포처럼 쏟아지기 시작합니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The machine appears to freeze and then you hear a faint rumble as an avalanche o"
+},
+{
+"file": "game/skill.msg",
+"id": "510",
+"old": "\\nskill_use: 적합하지 않은 기술 사용.",
+"new": " skill_use: 적합하지 않은 기술 사용.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "\\nskill_use: invalid skill used."
+}
+]

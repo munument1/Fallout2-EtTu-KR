@@ -1,0 +1,1460 @@
+[
+{
+"file": "dialog/alldogs.msg",
+"id": "114",
+"old": "경험치를 얻었습니다. 필의 개 문제를 해결해 준 보상입니다.",
+"new": "점을 얻었습니다. 필의 개 문제를 해결해 주었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping Phil solve his canine conundrum."
+},
+{
+"file": "dialog/alldogs.msg",
+"id": "116",
+"old": "경험치를 얻었습니다. 필의 개 문제를 해결해 준 보상입니다.",
+"new": "점을 얻었습니다. 필의 개 문제를 해결해 주었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping Phil solve his canine conundrum."
+},
+{
+"file": "dialog/billy.msg",
+"id": "200",
+"old": "경험치를 얻었습니다. 빌리를 응원해 준 보상입니다.",
+"new": "점을 얻었습니다. 빌리를 응원해 주었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for supporting Billy."
+},
+{
+"file": "dialog/billy.msg",
+"id": "201",
+"old": "경험치를 얻었습니다. 빌리를 쫓아낸 보상입니다.",
+"new": "점을 얻었습니다. 빌리를 쫓아냈습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for making Billy run away."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "250",
+"old": "경험치를 밥을 협박해 입막음 비용을 받아낸 보상으로 획득했습니다.",
+"new": "점을 얻었습니다. 밥을 협박해 입막음 돈을 받아 냈습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for blackmailing Bob into paying for your silence."
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "133",
+"old": "그건 간단하지만 회복 기간이 길어요. 비용은",
+"new": "그건 간단하지만 회복 기간이 길어요. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "That's easy to do, but there's a long recovery time. It only costs"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "134",
+"old": "전",
+"new": "전 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "137",
+"old": "그건 어려운 수술이에요. 비용은",
+"new": "그건 어려운 수술이에요. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Now that's a difficult operation. It costs"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "138",
+"old": "만나서 반가워요, 형제",
+"new": "만나서 반가워요, 형제 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "It's a pleasure to meet you, Brother"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "139",
+"old": "이건 그렇게 어렵지 않아요. 일주일 정도 걸리고 비용은",
+"new": "이건 그렇게 어렵지 않아요. 일주일 정도 걸리고 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This one's not that difficult. It takes about a week and will cost"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "141",
+"old": "이건 가장 복잡하고 위험해요! 3주일이 걸리고 비용은",
+"new": "이건 가장 복잡하고 위험해요! 3주일이 걸리고 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This is the most complex and dangerous! It'll take 3 weeks and costs"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "143",
+"old": "이건 수술 자체가 아주 어렵진 않지만 비용과 시간이 많이 들어요. 3주일이 걸리고 비용은",
+"new": "이건 수술 자체가 아주 어렵진 않지만 비용과 시간이 많이 들어요. 3주일이 걸리고 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This isn't that tough of an operation but it is very costly and time consuming. "
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "145",
+"old": "이 수술은 난이도가 중간 정도이고 회복 기간이 길어요. 비용은",
+"new": "이 수술은 난이도가 중간 정도이고 회복 기간이 길어요. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This operation is moderately difficult with a long recovery time. It will cost"
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "151",
+"old": "전",
+"new": "전 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm"
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "232",
+"old": " 점의 경험치를 얻었습니다. 브라더후드 오브 스틸의 신병이 되었습니다.",
+"new": "점을 얻었습니다. 브라더후드 오브 스틸의 신병이 되었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for becoming an Initiate of the Brotherhood of Steel."
+},
+{
+"file": "dialog/carvlead.msg",
+"id": "600",
+"old": "자, 도착했어. 캐러밴 물자를 좀 잃어버려서 정상 보수는 못 줘. 손실은 메꿔야 하니까 말이야. 여기 네 보수",
+"new": "자, 도착했어. 캐러밴 물자를 좀 잃어버려서 정상 보수는 못 줘. 손실은 메꿔야 하니까 말이야. 여기 네 보수 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Well, here we are. I can't pay you the normal rate, since we lost some of the ca"
+},
+{
+"file": "dialog/carvlead.msg",
+"id": "601",
+"old": "캡이야. (그가 낡고 해진 주머니를 꺼내 캡을 건네줍니다) 다음에는",
+"new": "캡이야. (그가 낡고 해진 주머니를 꺼내 캡을 건네줍니다) 다음에는 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "caps. (He pulls out an old, dog-eared bag and gives you the caps) You'll get ano"
+},
+{
+"file": "dialog/carvlead.msg",
+"id": "508",
+"old": "캐러밴 짐을 내릴 일손이 필요해. 보수는",
+"new": "캐러밴 짐을 내릴 일손이 필요해. 보수는 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "We need muscles to unload the caravan. I'll pay you"
+},
+{
+"file": "dialog/cheater.msg",
+"id": "213",
+"old": "변경 전:",
+"new": "변경 전: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "before:"
+},
+{
+"file": "dialog/cheater.msg",
+"id": "214",
+"old": "변경 후:",
+"new": "변경 후: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "after:"
+},
+{
+"file": "dialog/cheater.msg",
+"id": "227",
+"old": "실명시키기",
+"new": "실명시키기 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Blind Me"
+},
+{
+"file": "dialog/command.msg",
+"id": "116",
+"old": " 경험치를 획득했습니다. 특이한 해킹 방식이군요. 블랙잭!",
+"new": "점을 얻었습니다. 특이한 해킹 방식이군요. 블랙잭!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for your unusual hacking procedures. Blackjack!"
+},
+{
+"file": "dialog/curtis.msg",
+"id": "200",
+"old": " 경험치를 획득했습니다. 셰이디 샌즈의 농업 발전에 기여한 보상입니다.",
+"new": "점을 얻었습니다. 셰이디 샌즈의 농업 발전을 도왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping to improve the agriculture of Shady Sands."
+},
+{
+"file": "dialog/deadcomp.msg",
+"id": "119",
+"old": "폴아웃을 플레이하여 얻은 경험치.",
+"new": "점을 얻었습니다. 폴아웃을 플레이했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for playing Fallout."
+},
+{
+"file": "dialog/deadcomp.msg",
+"id": "155",
+"old": "폴아웃 인터랙티브 데모를 플레이하여 얻은 경험치.",
+"new": "점을 얻었습니다. 폴아웃 인터랙티브 데모를 플레이했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for playing the Fallout Interactive Demo."
+},
+{
+"file": "dialog/door.msg",
+"id": "111",
+"old": "이 자물쇠는",
+"new": "이 자물쇠는 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The lock is beyond"
+},
+{
+"file": "dialog/door.msg",
+"id": "166",
+"old": "함정을 건드려",
+"new": "함정을 건드려 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You set off the trap and were hit for"
+},
+{
+"file": "dialog/door.msg",
+"id": "168",
+"old": "이(가) 함정을 건드려",
+"new": "이(가) 함정을 건드려 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "sets off the trap and was hit for"
+},
+{
+"file": "dialog/echuntra.msg",
+"id": "150",
+"old": "경험치를 얻었습니다. 게코 가죽을 벗기는 법을 배웠습니다.",
+"new": "점을 얻었습니다. 게코 가죽을 벗기는 법을 배웠습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience points for learning how to skin geckos."
+},
+{
+"file": "dialog/eyebot.msg",
+"id": "159",
+"old": "경험치를 얻었습니다. 로봇의 센서를 성공적으로 수리했습니다.",
+"new": "점을 얻었습니다. 로봇의 센서를 성공적으로 수리했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for successfully repairing the robots sensors."
+},
+{
+"file": "dialog/eyebot.msg",
+"id": "162",
+"old": "경험치를 얻었습니다. 내장 배터리를 개조한 마이크로퓨전 셀로 교체했습니다.",
+"new": "점을 얻었습니다. 내장 배터리를 개조한 마이크로퓨전 셀로 교체했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for replacing the built-in battery with a hotwired Microfusion cell."
+},
+{
+"file": "dialog/eyebot.msg",
+"id": "166",
+"old": "경험치를 얻었습니다. 내장 배터리를 개조한 소형 에너지 셀로 교체했습니다.",
+"new": "점을 얻었습니다. 내장 배터리를 개조한 소형 에너지 셀로 교체했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for replacing the built-in battery with a modified small energy cell."
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "205",
+"old": "첫 번째 회전에서 돈을 모두 잃었지만, 방사능 라운드에서",
+"new": "첫 번째 회전에서 돈을 모두 잃었지만, 방사능 라운드에서 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You lose all your money on the first spin, but win back"
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "207",
+"old": "당첨! 판돈을 돌려받고, 추가로",
+"new": "당첨! 판돈을 돌려받고, 추가로 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Winner! You win back your bet, and win"
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "208",
+"old": "딩딩딩! 판돈의 두 배를 따고, 추가로",
+"new": "딩딩딩! 판돈의 두 배를 따고, 추가로 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Ding Ding Ding! You win double your bet, and also get"
+},
+{
+"file": "dialog/falcon1.msg",
+"id": "209",
+"old": "잭팟! 판돈의 세 배를 따고, 추가로",
+"new": "잭팟! 판돈의 세 배를 따고, 추가로 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "JACKPOT! You win triple your bet, and also get"
+},
+{
+"file": "dialog/farli.msg",
+"id": "104",
+"old": "팔리, 네 코",
+"new": "팔리, 네 코 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Farli, nee ko"
+},
+{
+"file": "dialog/fke_dude.msg",
+"id": "104",
+"old": "당신은",
+"new": "당신은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You are"
+},
+{
+"file": "dialog/fke_dude.msg",
+"id": "116",
+"old": "방사능 오염 수치:",
+"new": "방사능 오염 수치: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Irradiation level:"
+},
+{
+"file": "dialog/fke_dude.msg",
+"id": "118",
+"old": "현재 중독 단계:",
+"new": "현재 중독 단계: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You are poisoned at level"
+},
+{
+"file": "dialog/gastrap.msg",
+"id": "102",
+"old": "가스 함정을 건드려",
+"new": "가스 함정을 건드려 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You set off a gas trap and take"
+},
+{
+"file": "dialog/genchat.msg",
+"id": "103",
+"old": "당신은 ",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn"
+},
+{
+"file": "dialog/genchat.msg",
+"id": "104",
+"old": " 점의 경험치를 얻었습니다.",
+"new": "점을 얻었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience."
+},
+{
+"file": "dialog/genchat.msg",
+"id": "116",
+"old": "당신은 ",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You gain"
+},
+{
+"file": "dialog/genchat.msg",
+"id": "700",
+"old": "경험치 획득!",
+"new": "점을 얻었습니다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience!"
+},
+{
+"file": "dialog/genchat.msg",
+"id": "701",
+"old": "경험치를 얻었습니다. 배양액 탱크를 파괴했습니다.",
+"new": "점을 얻었습니다. 배양액 탱크를 파괴했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for destroying the Vats."
+},
+{
+"file": "dialog/genchat.msg",
+"id": "702",
+"old": "경험치를 얻었습니다. 마스터를 처단했습니다.",
+"new": "점을 얻었습니다. 마스터를 처단했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for destroying The Master."
+},
+{
+"file": "dialog/generic.msg",
+"id": "10",
+"old": "경험치",
+"new": "경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn"
+},
+{
+"file": "dialog/generic.msg",
+"id": "3808",
+"old": "PID:",
+"new": "PID: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "PID:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "3809",
+"old": "아이템 이름:",
+"new": "아이템 이름: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Item Name:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4100",
+"old": "일반:",
+"new": "일반: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Normal:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4101",
+"old": "레이저:",
+"new": "레이저: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Laser:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4102",
+"old": "화염:",
+"new": "화염: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Fire:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4103",
+"old": "플라즈마:",
+"new": "플라즈마: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Plasma:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4104",
+"old": "전기:",
+"new": "전기: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Electrical:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4105",
+"old": "EMP:",
+"new": "EMP: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "EMP:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4106",
+"old": "폭발:",
+"new": "폭발: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Explode:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4107",
+"old": "방사능:",
+"new": "방사능: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Radiation:"
+},
+{
+"file": "dialog/generic.msg",
+"id": "4108",
+"old": "독:",
+"new": "독: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Poison:"
+},
+{
+"file": "dialog/gideon.msg",
+"id": "502",
+"old": "점을 얻었습니다. 초능력자를 설득해 무효화 장치를 받았습니다.",
+"new": "점을 얻었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for convincing the psyker to give you a Nullifier."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "200",
+"old": "이(가) 보안 시스템에 감전되어 피해를 입었습니다:",
+"new": "이(가) 보안 시스템에 감전되어 피해를 입었습니다: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "gets shocked by the security system for"
+},
+{
+"file": "dialog/griffith.msg",
+"id": "125",
+"old": "당신은",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You gain"
+},
+{
+"file": "dialog/griffith.msg",
+"id": "128",
+"old": "점의 경험치를 얻었습니다. 오토바이를 손에 넣었습니다.",
+"new": "점을 얻었습니다. 오토바이를 손에 넣었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for obtaining the motorcycle."
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2200",
+"old": "그 매그넘에 스피드 로더를 장착해 줄 수 있네. 비용은",
+"new": "그 매그넘에 스피드 로더를 장착해 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I can rig a speed loader on that magnum for"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2201",
+"old": "흠, 그 데저트 이글에 확장 탄창을 달면 정말 끝내주겠군. 그렇게 해 줄 수 있네. 비용은",
+"new": "흠, 그 데저트 이글에 확장 탄창을 달면 정말 끝내주겠군. 그렇게 해 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Hmm, that Desert Eagle would sure be a sweet rig with an expanded magazine. I ca"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2203",
+"old": "오, 이런! 마우저 M/96을 가지고 있군! 요즘은 그 물건에 맞는 탄약을 구하기가 쉽지 않지. 원한다면 10mm를 쓰도록 개조해 주겠네. 비용은",
+"new": "오, 이런! 마우저 M/96을 가지고 있군! 요즘은 그 물건에 맞는 탄약을 구하기가 쉽지 않지. 원한다면 10mm를 쓰도록 개조해 주겠네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Oh, wow!  I see you have a Mauser M/96 there! Not easy to get ammo for that thin"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2300",
+"old": "그 헌팅 라이플에 멋진 전천후 조준경을 달아 줄 수 있네. 비용은",
+"new": "그 헌팅 라이플에 멋진 전천후 조준경을 달아 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I can put a nice all-weather scope on that hunting rifle for"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2301",
+"old": "어설트 라이플에 확장 탄창만 한 게 없지. 개조해 줄 수 있네. 비용은",
+"new": "어설트 라이플에 확장 탄창만 한 게 없지. 개조해 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Nothing like having an assault rifle with an expanded magazine. I can fix yours "
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2302",
+"old": "그 고급형 어설트 라이플은 좋은 총이지. 이봐, 마침 거기 맞는 야간 조준경이 하나 있는데 말이야. 비용은",
+"new": "그 고급형 어설트 라이플은 좋은 총이지. 이봐, 마침 거기 맞는 야간 조준경이 하나 있는데 말이야. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "That advanced assault rifle is a good gun. Hey, I got a low-light scope for that"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2303",
+"old": "자네의 전투 산탄총... 드럼 탄창을 달아 줄 수 있네. 비용은",
+"new": "자네의 전투 산탄총... 드럼 탄창을 달아 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Your combat shotgun... I can give it a drum magazine for"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2400",
+"old": "그 가축 몰이 막대 출력을 높이고 싶나? '초강력'으로 충전해 줄 수 있네. 비용은",
+"new": "그 가축 몰이 막대 출력을 높이고 싶나? '초강력'으로 충전해 줄 수 있네. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You want that cattleprod juiced up? We can SUPERCHARGE it for"
+},
+{
+"file": "dialog/hubjake.msg",
+"id": "2500",
+"old": "어디 한번 보세... 그래, 이 정도면 손을 좀 볼 수 있겠군. 비용은",
+"new": "어디 한번 보세... 그래, 이 정도면 손을 좀 볼 수 있겠군. 비용은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Let me take a look... Yeah, we can do something with it for"
+},
+{
+"file": "dialog/ian.msg",
+"id": "169",
+"old": " 점을 얻었습니다. 이안을 설득해 모험에 동참시켰습니다.",
+"new": "점을 얻었습니다. 이안을 설득해 모험에 동참시켰습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for convincing Ian to join your quest."
+},
+{
+"file": "dialog/jarvis.msg",
+"id": "200",
+"old": " 점을 얻었습니다. 자비스의 독을 치료했습니다.",
+"new": "점을 얻었습니다. 자비스의 독을 치료했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for curing Jarvis of his poisoning."
+},
+{
+"file": "dialog/jason.msg",
+"id": "109",
+"old": "마일즈 아저씨 말이, 네가 부품을 가져다줘서 이제 농장을 돌릴 수 있대. 그럼 허브에 총알을 안 팔아도 되겠지. 스미티 아저씨가 자기가 만든 총알이",
+"new": "마일즈 아저씨 말이, 네가 부품을 가져다줘서 이제 농장을 돌릴 수 있대. 그럼 허브에 총알을 안 팔아도 되겠지. 스미티 아저씨가 자기가 만든 총알이 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Miles says that now that you got those parts, he can get the farms working, so t"
+},
+{
+"file": "dialog/jason.msg",
+"id": "111",
+"old": "갱단이랑 안 싸워도 될 줄은 몰랐어. 아버지한테 들었어, 네가 갱단이 우릴 내버려 두겠다고 약속하게 만들었다고. 있잖아, 난 늘 모험을 떠나고 싶다고 생각했는데, 지금은 그냥... 음,",
+"new": "갱단이랑 안 싸워도 될 줄은 몰랐어. 아버지한테 들었어, 네가 갱단이 우릴 내버려 두겠다고 약속하게 만들었다고. 있잖아, 난 늘 모험을 떠나고 싶다고 생각했는데, 지금은 그냥... 음, ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I never thought that we would be able to stop fighting the gangs. My father told"
+},
+{
+"file": "dialog/jennifer.msg",
+"id": "215",
+"old": "형제",
+"new": "형제 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Brother"
+},
+{
+"file": "dialog/julianna.msg",
+"id": "126",
+"old": " 점을 얻었습니다. 로메로의 로켓을 줄리아나에게 전해 주어 불운한 연인들을 도왔습니다.",
+"new": "점을 얻었습니다. 로메로의 로켓을 줄리아나에게 전해 주어 불운한 연인들을 도왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for assisting the star-crossed lovers with the delivery of Romero's l"
+},
+{
+"file": "dialog/junkjail.msg",
+"id": "107",
+"old": "당신은  ",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn"
+},
+{
+"file": "dialog/katja.msg",
+"id": "180",
+"old": " 점을 얻었습니다. L.A. 본야드의 스캐브, 카차를 동료로 삼았습니다.",
+"new": "점을 얻었습니다. L.A. 본야드의 스캐브, 카차를 동료로 삼았습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for picking up Katja, L.A. Boneyard scav."
+},
+{
+"file": "dialog/kenji.msg",
+"id": "104",
+"old": " 점을 얻었습니다. 킬리언이 암살자를 물리치는 것을 도왔습니다.",
+"new": "점을 얻었습니다. 킬리언이 암살자를 물리치는 것을 도왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping Killian fight off the assassin."
+},
+{
+"file": "dialog/killian.msg",
+"id": "269",
+"old": " 포인트의 경험치를 얻었습니다. 킬리언 살해에 가담한 대가입니다. 정크타운은 이전과 같지 않을 것입니다.",
+"new": "점을 얻었습니다. 킬리언 살해에 가담했습니다. 정크타운은 다시는 예전 같지 않을 것입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for your part in the murder of Killian. Junktown will never be the sa"
+},
+{
+"file": "dialog/killian.msg",
+"id": "270",
+"old": " 포인트의 경험치를 얻었습니다. 기즈모의 자백을 받아냈습니다.",
+"new": "점을 얻었습니다. 기즈모의 자백을 받아 냈습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for securing Gizmo's confession."
+},
+{
+"file": "dialog/killsafe.msg",
+"id": "106",
+"old": " 점을 얻었습니다. 킬리언의 개인 금고를 열었습니다. 참 못됐습니다.",
+"new": "점을 얻었습니다. 킬리언의 개인 금고를 열었습니다. 참 못됐습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for cracking Killian's personal safe, you big jerk."
+},
+{
+"file": "dialog/lars.msg",
+"id": "154",
+"old": " 포인트의 경험치를 얻었습니다. 스컬즈를 상대로 위험한 승부수를 던졌습니다.",
+"new": "점을 얻었습니다. 스컬즈를 상대로 위험한 승부수를 던졌습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for taking a risky turn against the Skulz."
+},
+{
+"file": "dialog/lars.msg",
+"id": "174",
+"old": " 포인트의 경험치를 얻었습니다. 스컬즈 갱단을 소탕하는 데 도움을 주었습니다.",
+"new": "점을 얻었습니다. 스컬즈 갱단을 소탕하는 데 도움을 주었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for assisting in the elimination of the Skulz gang."
+},
+{
+"file": "dialog/libcomp.msg",
+"id": "106",
+"old": "당신은",
+"new": "당신은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You spend"
+},
+{
+"file": "dialog/lorraine.msg",
+"id": "104",
+"old": "응, 맞아. 난",
+"new": "응, 맞아. 난 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Yes, I am. I'm called"
+},
+{
+"file": "dialog/lorraine.msg",
+"id": "156",
+"old": "많은 사람이 여기서 살았어. 듣기로는, 생존자들이 볼트라는 큰 장소에 숨었다가 수년 후에 나왔대. 그들 중 일부는 레귤레이터를 시작하고 애디툼을 세웠고,",
+"new": "많은 사람이 여기서 살았어. 듣기로는, 생존자들이 볼트라는 큰 장소에 숨었다가 수년 후에 나왔대. 그들 중 일부는 레귤레이터를 시작하고 애디툼을 세웠고, ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Lots of people lived here. From what I hear, the survivors hid in a big place ca"
+},
+{
+"file": "dialog/medic.msg",
+"id": "165",
+"old": "소요 시간은",
+"new": "소요 시간은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "It will take less than"
+},
+{
+"file": "dialog/medic.msg",
+"id": "167",
+"old": "자네의 방사능 중독을 완전히 치료할 수 있을 걸세. 소요 시간은",
+"new": "자네의 방사능 중독을 완전히 치료할 수 있을 걸세. 소요 시간은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I will be able to completely heal you of your radiation sickness, which is"
+},
+{
+"file": "dialog/medic.msg",
+"id": "168",
+"old": "시간이라네. 자네의 방사능 중독을 완전히 치료할 수 있을 걸세. 소요 시간은",
+"new": "시간이라네. 자네의 방사능 중독을 완전히 치료할 수 있을 걸세. 소요 시간은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "hours. I will be able to completely heal you of your radiation sickness, which i"
+},
+{
+"file": "dialog/miles.msg",
+"id": "3010",
+"old": "좋네. 한 개를",
+"new": "좋네. 한 개를 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Sounds good. I'll take one for"
+},
+{
+"file": "dialog/miles.msg",
+"id": "3011",
+"old": "그 초강력 화염 혼합물을 또 한 묶음 사겠어. 값은",
+"new": "그 초강력 화염 혼합물 한 묶음을 또 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'll take another batch of that super burn-mix for"
+},
+{
+"file": "dialog/morph.msg",
+"id": "500",
+"old": " 포인트의 경험치를 얻었습니다. 대성당의 아이들의 지도자를 처단했습니다.",
+"new": "점을 얻었습니다. 대성당의 아이들의 지도자를 처단했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for destroying the leader of the Children of the Cathedral."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "117",
+"old": " 포인트의 경험치를 얻었습니다. 약간의 청소 작업을 했습니다.",
+"new": "점을 얻었습니다. 약간의 청소 작업을 했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for doing a little clean-up work."
+},
+{
+"file": "dialog/mrhandyc.msg",
+"id": "1001",
+"old": "그것은",
+"new": "그것은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "It is"
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "118",
+"old": " 포인트의 경험치를 얻었습니다. 워터 펌프를 고쳤습니다. 구울들이 고마워할 것입니다!",
+"new": "점을 얻었습니다. 워터 펌프를 고쳤습니다. 구울들이 고마워할 것입니다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for fixing the water pump. The ghouls will be grateful!"
+},
+{
+"file": "dialog/radio.msg",
+"id": "139",
+"old": " 포인트의 경험치를 얻었습니다. 뮤턴트 경비를 속였습니다.",
+"new": "점을 얻었습니다. 뮤턴트 경비를 속였습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for tricking the mutant guards."
+},
+{
+"file": "dialog/radio.msg",
+"id": "140",
+"old": " 포인트의 경험치를 얻었습니다. 들키지 않고 기지 깊숙이 잠입했습니다 (아직은...)",
+"new": "점을 얻었습니다. 들키지 않고 기지 깊숙이 잠입했습니다 (아직은...)",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for sneaking into the depths of the base without getting caught (yet."
+},
+{
+"file": "dialog/raidpris.msg",
+"id": "200",
+"old": " 포인트의 경험치를 얻었습니다. 정크타운의 잭을 구출했습니다.",
+"new": "점을 얻었습니다. 정크타운 출신 잭을 풀어 주었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for freeing Jack from Junktown."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "300",
+"old": " 포인트의 경험치를 얻었습니다. 라드스콜피온 독 해독제 제작을 도왔습니다.",
+"new": "점을 얻었습니다. 라드스콜피온 독 해독제 제작을 도왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping to make an antidote for radscorpion venom."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "2001",
+"old": "여기 라드스콜피온 꼬리",
+"new": "여기 라드스콜피온 꼬리 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Here are"
+},
+{
+"file": "dialog/razor.msg",
+"id": "108",
+"old": "만나서 반가워. 난",
+"new": "만나서 반가워. 난 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Good to meet you. I'm"
+},
+{
+"file": "dialog/rnddesrt.msg",
+"id": "177",
+"old": "다음을 발견했습니다:",
+"new": "다음을 발견했습니다: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You encounter"
+},
+{
+"file": "dialog/rndmtn.msg",
+"id": "138",
+"old": "당신은",
+"new": "당신은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You sustain"
+},
+{
+"file": "dialog/scribec.msg",
+"id": "101",
+"old": "안녕하신가, 형제여",
+"new": "안녕하신가, 형제여 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Greetings, Brother"
+},
+{
+"file": "dialog/scribec.msg",
+"id": "103",
+"old": "미안하군, 형제여",
+"new": "미안하군, 형제여 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Sorry, Brother"
+},
+{
+"file": "dialog/sentry.msg",
+"id": "102",
+"old": "나",
+"new": "나 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Me"
+},
+{
+"file": "dialog/sentry.msg",
+"id": "104",
+"old": "난",
+"new": "난 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm"
+},
+{
+"file": "dialog/shadywst.msg",
+"id": "100",
+"old": " 포인트의 경험치를 얻었습니다. 탄디를 셰이디 샌즈로 데려왔습니다.",
+"new": "점을 얻었습니다. 탄디를 셰이디 샌즈로 데려왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for returning Tandi to Shady Sands."
+},
+{
+"file": "dialog/sink.msg",
+"id": "102",
+"old": "당신은 자신의",
+"new": "당신은 자신의 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You wash your"
+},
+{
+"file": "dialog/slappy.msg",
+"id": "150",
+"old": "당신은",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn"
+},
+{
+"file": "dialog/slappy.msg",
+"id": "151",
+"old": "점의 경험치를 얻었습니다. 데스클로에 대해 알아냈습니다.",
+"new": "점을 얻었습니다. 데스클로에 대해 알아냈습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for learning about the Deathclaw."
+},
+{
+"file": "dialog/ssguide.msg",
+"id": "150",
+"old": " 포인트의 경험치를 얻었습니다. 카트리나에게서 지식을 얻었습니다.",
+"new": "점을 얻었습니다. 카트리나에게서 지식을 얻었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for the knowledge you have gained from Katrina."
+},
+{
+"file": "dialog/taylor.msg",
+"id": "104",
+"old": "내 이름은",
+"new": "내 이름은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "My name's"
+},
+{
+"file": "dialog/theresa.msg",
+"id": "173",
+"old": " 점의 경험치를 얻었습니다. 볼트의 혁명 세력을 평화롭게 진정시켰습니다.",
+"new": "점을 얻었습니다. 볼트의 혁명 세력을 평화롭게 진정시켰습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for peacefully calming the Vault's revolutionary faction."
+},
+{
+"file": "dialog/theresa.msg",
+"id": "177",
+"old": "당신은",
+"new": "당신은 경험치 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn"
+},
+{
+"file": "dialog/theresa.msg",
+"id": "178",
+"old": "점의 경험치를 얻었습니다. 볼트의 혁명 세력을 무력으로 해산시켰습니다.",
+"new": "점을 얻었습니다. 볼트의 혁명 세력을 무력으로 해산시켰습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for violently disbanding the Vault's revolutionary faction."
+},
+{
+"file": "dialog/thomas.msg",
+"id": "300",
+"old": " 점의 경험치를 얻었습니다. 전투 훈련을 참관했습니다. 몇 가지 배운 것 같은 기분이 듭니다!",
+"new": "점을 얻었습니다. 전투 훈련을 참관했습니다. 몇 가지 배운 것 같은 기분이 듭니다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience from watching the combat training. You feel like you've learned a few"
+},
+{
+"file": "dialog/trish.msg",
+"id": "172",
+"old": " 점의 경험치를 얻었습니다. 술집 싸움에서 스컬즈를 물리치는 것을 도왔습니다.",
+"new": "점을 얻었습니다. 술집 싸움에서 스컬즈를 물리치는 것을 도왔습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for helping to defeat the Skulz in the bar fight."
+},
+{
+"file": "dialog/trish.msg",
+"id": "173",
+"old": " 포인트의 경험치를 얻었습니다. 사울과 트리쉬의 관계를 지켰습니다.",
+"new": "점을 얻었습니다. 사울과 트리쉬의 관계를 지켰습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for saving Saul and Trish's relationship."
+},
+{
+"file": "dialog/trish.msg",
+"id": "204",
+"old": " 점의 경험치를 얻었습니다. 사울과 트리쉬의 관계를 중재했습니다.",
+"new": "점을 얻었습니다. 사울과 트리쉬의 관계를 중재했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for mediating in Saul and Trish's relationship."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "173",
+"old": " 점의 경험치를 얻었습니다. 사막 레인저 타이초를 동료로 영입했습니다.",
+"new": "점을 얻었습니다. 사막 레인저 타이초를 동료로 영입했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for recruiting Tycho, the Desert Ranger."
+},
+{
+"file": "dialog/vance.msg",
+"id": "154",
+"old": "나",
+"new": "나 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Me"
+},
+{
+"file": "dialog/vanhag.msg",
+"id": "112",
+"old": " 점의 경험치를 얻었습니다. 당신의 볼트에 대한 대화를 끝까지 엿들었습니다.",
+"new": "점을 얻었습니다. 당신의 볼트에 대한 대화를 끝까지 엿들었습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for overhearing the whole conversation about your Vault."
+},
+{
+"file": "dialog/vinnie.msg",
+"id": "163",
+"old": " 점의 경험치를 얻었습니다. 닐의 유골함을 훔쳤습니다. 죽은 자는 결코 편히 잠들지 못할 것입니다.",
+"new": "점을 얻었습니다. 닐의 유골함을 훔쳤습니다. 죽은 자는 결코 편히 잠들지 못할 것입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for stealing Neal's urn. The dead shall never rest in peace."
+},
+{
+"file": "dialog/vinnie.msg",
+"id": "164",
+"old": " 점의 경험치를 얻었습니다. 닐의 엉덩이에 총알을 박아 주었습니다. 이제 당신도 스컬입니다.",
+"new": "점을 얻었습니다. 닐의 엉덩이에 총알을 박아 주었습니다. 이제 당신도 스컬입니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for puttin' a cap in Neal's ass, you Skul."
+},
+{
+"file": "dialog/wtrthief.msg",
+"id": "104",
+"old": " 점의 경험치를 얻었습니다. 도둑을 죽여 볼트의 물 배급에 대한 위협을 끝냈습니다.",
+"new": "점을 얻었습니다. 도둑을 죽여 볼트의 물 배급에 대한 위협을 끝냈습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for ending the threat to the Vault's water rations by killing the thi"
+},
+{
+"file": "dialog/wtrthief.msg",
+"id": "106",
+"old": " 점의 경험치를 얻었습니다. 물 도둑을 생포했습니다.",
+"new": "점을 얻었습니다. 물 도둑을 생포했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for successfully capturing the water thief."
+},
+{
+"file": "dialog/zack.msg",
+"id": "2200",
+"old": "그 매그넘에 스피드 로더를 달아줄 수 있어. 가격은",
+"new": "그 매그넘에 스피드 로더를 달아줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "We can put a speed loader on that magnum there for"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2201",
+"old": "그 데저트 이글 말인데... 원한다면 대용량 탄창으로 교체해 줄 수 있어. 가격은",
+"new": "그 데저트 이글 말인데... 원한다면 대용량 탄창으로 교체해 줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "That Desert Eagle you got... if you want, we can give it an expanded magazine fo"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2300",
+"old": "그 헌팅 라이플에 스코프를 달아줄 수 있어. 가격은",
+"new": "그 헌팅 라이플에 스코프를 달아줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "We can put a scope on that hunting rifle for"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2301",
+"old": "그 돌격 소총 말이야... 대용량 탄창을 달아줄 수 있어. 가격은",
+"new": "그 돌격 소총 말이야... 대용량 탄창을 달아줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "That assault rifle you got there... We can give it an expanded magazine for"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2302",
+"old": "그 고급 돌격 소총에 달 수 있는 저조도 스코프가 있어. 가격은",
+"new": "그 고급 돌격 소총에 달 수 있는 저조도 스코프가 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I've got a low-light scope that we can put on that advanced assault rifle you go"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2303",
+"old": "그 전투 산탄총... 드럼 탄창용 어댑터를 달아줄 수 있어. 가격은",
+"new": "그 전투 산탄총... 드럼 탄창용 어댑터를 달아줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Your combat shotgun... We can give it an adapter for drum magazines for"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2304",
+"old": "레이저 라이플에 장착할 수 있는 특수 재활용 칩이 아직 남아 있을 거야. 가격은",
+"new": "레이저 라이플에 장착할 수 있는 특수 재활용 칩이 아직 남아 있을 거야. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm sure we still got a special recycling chip that we can put on your laser rif"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2400",
+"old": "그 전기충격기를 강화하고 싶나? 과충전 개조를 해줄 수 있어. 가격은",
+"new": "그 전기충격기를 강화하고 싶나? 과충전 개조를 해줄 수 있어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You want that cattleprod juiced up? We can SUPERCHARGE it for"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2500",
+"old": "어디 보자... 그래, 이 정도면 손을 좀 봐줄 수 있겠어. 가격은",
+"new": "어디 보자... 그래, 이 정도면 손을 좀 봐줄 수 있겠어. 가격은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Let me take a look... Yeah, we can do something with it for"
+},
+{
+"file": "dialog/zax.msg",
+"id": "1481",
+"old": "기꺼이 상대해 드리겠습니다. 귀하의 현재 전적은",
+"new": "기꺼이 상대해 드리겠습니다. 귀하의 현재 전적은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I would be delighted. Your current record is"
+},
+{
+"file": "dialog/zax.msg",
+"id": "213",
+"old": " 점의 경험치를 얻었습니다. 메인프레임 접속 권한을 획득했습니다.",
+"new": "점을 얻었습니다. 메인프레임 접속 권한을 획득했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for gaining access to the mainframe."
+},
+{
+"file": "dialog/zax.msg",
+"id": "227",
+"old": "점의 경험치를 얻었습니다. 체스에서 ZAX를 이겼습니다.",
+"new": "점을 얻었습니다. 체스에서 ZAX를 이겼습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "experience for beating ZAX at chess."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "273",
+"old": "캡을 따고 싶으시다면",
+"new": "캡을 따고 싶으시다면 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "If you're looking to win some caps"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "320",
+"old": "[딜러가 초조하게 당신을 보더니 입술을 깨뭅니다.] 음, 베팅하세요... 최소 베팅 금액은",
+"new": "[딜러가 초조하게 당신을 보더니 입술을 깨뭅니다.] 음, 베팅하세요... 최소 베팅 금액은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "[The dealer looks at you nervously, then chews her lip.] Um, place your bets꿲ini"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "321",
+"old": "베팅하세요, 손님. 최소 베팅 금액은",
+"new": "베팅하세요, 손님. 최소 베팅 금액은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Place your bet, sir. Minimum bet"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "322",
+"old": "베팅하세요, 부인. 최소 베팅 금액은",
+"new": "베팅하세요, 부인. 최소 베팅 금액은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Place your bet, ma'am. Minimum bet"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "323",
+"old": "베팅하세요, 최소 베팅 금액은",
+"new": "베팅하세요, 최소 베팅 금액은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Place your bets, minimum bet"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "327",
+"old": "[보유 금액:",
+"new": "[보유 금액: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "[You have"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "328",
+"old": "베팅:",
+"new": "베팅: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Bet"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "140",
+"old": "최소 베팅액은",
+"new": "최소 베팅액은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The minimum bet is"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "250",
+"old": "삽입:",
+"new": "삽입: ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Insert"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "252",
+"old": "지난번처럼",
+"new": "지난번처럼 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Play last"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "603",
+"old": "세 개의",
+"new": "세 개의 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Three"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "700",
+"old": "배당금은",
+"new": "배당금은 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Payoff is"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2101",
+"old": "나",
+"new": "나 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Me"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2131",
+"old": "나",
+"new": "나 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "ME"
+},
+{
+"file": "dialog/zswsign.msg",
+"id": "110",
+"old": "아동 살해범이자 비열한 쥐새끼를 생사 불문 수배함. 현상금",
+"new": "아동 살해범이자 비열한 쥐새끼를 생사 불문 수배함. 현상금 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Wanted Dead or Alive for Child Killing and being a Rat Bastard. Reward"
+},
+{
+"file": "dialog/zswsign.msg",
+"id": "111",
+"old": "아동 살해범을 생사 불문 수배함. 현상금",
+"new": "아동 살해범을 생사 불문 수배함. 현상금 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Wanted Dead or Alive for Child Killing. Reward"
+},
+{
+"file": "dialog/zswsign.msg",
+"id": "112",
+"old": "비열한 쥐새끼를 생사 불문 수배함. 현상금",
+"new": "비열한 쥐새끼를 생사 불문 수배함. 현상금 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Wanted Dead or Alive for Being a Rat Bastard. Reward"
+},
+{
+"file": "dialog/zswsign.msg",
+"id": "113",
+"old": "캡(사살 시) 또는",
+"new": "캡(사살 시) 또는 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "caps Dead or"
+},
+{
+"file": "game/editor.msg",
+"id": "611",
+"old": "저장 중 오류 발생",
+"new": "저장 중 오류 발생 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Error saving"
+},
+{
+"file": "game/editor.msg",
+"id": "612",
+"old": "불러오는 중 오류 발생",
+"new": "불러오는 중 오류 발생 ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Error loading"
+}
+]

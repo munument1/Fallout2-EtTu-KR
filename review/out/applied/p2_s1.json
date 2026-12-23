@@ -1,0 +1,236 @@
+[
+{
+"file": "dialog/barry.msg",
+"id": "1002",
+"old": "셋",
+"new": "세트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set"
+},
+{
+"file": "dialog/chidinit.msg",
+"id": "119",
+"old": "셋에게 불만이 있다면, 나에게도 불만이 있는 겁니다.",
+"new": "세트에게 불만이 있다면, 나에게도 불만이 있는 겁니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you have a problem with Set, you have a problem with me."
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1007",
+"old": "셋|세스",
+"new": "세트|세스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set|Seth"
+},
+{
+"file": "dialog/folguard.msg",
+"id": "170",
+"old": "글쎄. 떠오르는 건 정보에 접근할 수 있고 바깥과도 오갈 수 있는 사람이어야 한다는 것 정도야. 입회자나 정찰대원을 살펴보는 게 좋겠어.",
+"new": "글쎄. 떠오르는 건 정보에 접근할 수 있고 바깥과도 오갈 수 있는 사람이어야 한다는 것 정도야. 입교자나 정찰대원을 살펴보는 게 좋겠어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Not really. The only thing I can think of is that the person would have to have "
+},
+{
+"file": "dialog/folscout.msg",
+"id": "170",
+"old": "딱히요. 정보에 접근할 수 있고 외부와 소통할 수 있는 사람이어야 한다는 것밖엔 모르겠네요. 입회자나 정찰대원들을 조사해보는 게 좋을 거예요.",
+"new": "딱히요. 정보에 접근할 수 있고 외부와 소통할 수 있는 사람이어야 한다는 것밖엔 모르겠네요. 입교자나 정찰대원들을 조사해보는 게 좋을 거예요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Not really. The only thing I can think of is that the person would have to have "
+},
+{
+"file": "dialog/francis.msg",
+"id": "142",
+"old": "안녕, 형제여. 아니, 착한 입회자답게 명상하면서 시종들한테 세례받길 기다리고 있었어. 걱정할 일은 없을 거야.",
+"new": "안녕, 형제여. 아니, 착한 입교자답게 명상하면서 시종들한테 세례받길 기다리고 있었어. 걱정할 일은 없을 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello, brother. No, I've been meditating like a good Initiate, waiting to be chr"
+},
+{
+"file": "dialog/francis.msg",
+"id": "143",
+"old": "안녕, 자매여. 아니, 착한 입회자답게 명상하면서 시종들한테 세례받길 기다리고 있었어. 걱정할 일은 없을 거야.",
+"new": "안녕, 자매여. 아니, 착한 입교자답게 명상하면서 시종들한테 세례받길 기다리고 있었어. 걱정할 일은 없을 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello, sister. No I've been meditating like a good Initiate, waiting to be chris"
+},
+{
+"file": "dialog/ghdorgrd.msg",
+"id": "116",
+"old": "도와주고 싶지만, 그랬다간 셋이 내 껍질을 벗겨버릴 거야. 알잖아... 높은 분이 시키는 대로 해야 하는 걸.",
+"new": "도와주고 싶지만, 그랬다간 세트가 내 껍질을 벗겨버릴 거야. 알잖아... 높은 분이 시키는 대로 해야 하는 걸.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I wish I could help you, but Set would tan my ass if I did. You know how it is.."
+},
+{
+"file": "dialog/ghguard.msg",
+"id": "103",
+"old": "가렛이 괜찮다고 했어. 셋의 방에서 물건 좀 가져오라고 하던데. 어딘지 알아?",
+"new": "가렛이 괜찮다고 했어. 세트의 방에서 물건 좀 가져오라고 하던데. 어딘지 알아?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Garret told me it was okay. He told me to get something from Set's room for him."
+},
+{
+"file": "dialog/ghguard.msg",
+"id": "113",
+"old": "우린 허락받지 않은 놈들이 셋의 방에 들어가지 못하게 지키고 있다. 사실 셋이 위험해서가 아니라, 들어가는 놈들이 위험해서지. 더 궁금한 거라도?",
+"new": "우린 허락받지 않은 놈들이 세트의 방에 들어가지 못하게 지키고 있다. 사실 세트가 위험해서가 아니라, 들어가는 놈들이 위험해서지. 더 궁금한 거라도?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "We are here to make sure that people that don't belong in Set's room don't go in"
+},
+{
+"file": "dialog/katja.msg",
+"id": "1010",
+"old": "셋",
+"new": "세트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set"
+},
+{
+"file": "dialog/leader.msg",
+"id": "1104",
+"old": "셋의 소위 '궁전'입니다.",
+"new": "세트의 소위 '궁전'입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set's so-called palace."
+},
+{
+"file": "dialog/leader.msg",
+"id": "1105",
+"old": "셋이나 뮤턴트들이 허락만 해준다면 우리가 평화롭게 살고 싶은 죽은 자들의 도시입니다.",
+"new": "세트나 뮤턴트들이 허락만 해준다면 우리가 평화롭게 살고 싶은 죽은 자들의 도시입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "City of the Dead, where we would like to live peacefully, if Set or the Mutants "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2803",
+"old": "셋|세스",
+"new": "세트|세스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set|Seth"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2905",
+"old": "셋이 사업을 하는 망자의 전당에 온 걸 환영하네.",
+"new": "세트가 사업을 하는 망자의 전당에 온 걸 환영하네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You're here, where Set does his business. The Hall of the Dead."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2921",
+"old": "셋이 너한테 시킬 일이 있을지도 몰라.",
+"new": "세트가 너한테 시킬 일이 있을지도 몰라.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Maybe Set has a job for you."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3403",
+"old": "셋|세스",
+"new": "세트|세스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set|Seth"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3505",
+"old": "망자의 전당. 셋이 사업을 하는 곳이지. 네크로폴리스의 정중앙에 있어.",
+"new": "망자의 전당. 세트가 사업을 하는 곳이지. 네크로폴리스의 정중앙에 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Hall of the Dead. Where Set does his business. It's smack right in the cente"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4003",
+"old": "셋|세스",
+"new": "세트|세스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set|Seth"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4105",
+"old": "죽은 자들의 전당이야. 셋이 사업을 하는 곳이지. 네크로폴리스의 정중앙에 있어.",
+"new": "죽은 자들의 전당이야. 세트가 사업을 하는 곳이지. 네크로폴리스의 정중앙에 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Hall of the Dead. Where Set does his business. It's smack right in the cente"
+},
+{
+"file": "dialog/sally.msg",
+"id": "1002",
+"old": "셋",
+"new": "세트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set"
+},
+{
+"file": "dialog/set.msg",
+"id": "1013",
+"old": "셋|세스",
+"new": "세트|세스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set|Seth"
+},
+{
+"file": "dialog/setdesk.msg",
+"id": "101",
+"old": "셋에게 보내는 부관(Lieutenant)의 메모를 발견했습니다. 순수 혈통의 인간들을 감시하라는 내용입니다.",
+"new": "세트에게 보내는 부관(Lieutenant)의 메모를 발견했습니다. 순수 혈통의 인간들을 감시하라는 내용입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You find a note from someone called the Lieutenant to Set. It orders him to watc"
+},
+{
+"file": "dialog/seth.msg",
+"id": "1008",
+"old": "세스|셋",
+"new": "세스|세트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Seth|Set"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "1010",
+"old": "셋",
+"new": "세트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Set"
+},
+{
+"file": "dialog/viola.msg",
+"id": "123",
+"old": "반갑습니다, 입회자님. 어떻게 도와드릴까요?",
+"new": "반갑습니다, 입교자님. 어떻게 도와드릴까요?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Greetings Initiate. How may I be of service to you?"
+}
+]

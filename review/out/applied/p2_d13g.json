@@ -1,0 +1,1010 @@
+[
+{
+"file": "dialog/glo3wep.msg",
+"id": "104",
+"old": "이 문은 잠겨 있습니다.",
+"new": "문이 잠겨 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "125",
+"old": "잠금 해제에 실패했습니다.",
+"new": "문의 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You failed to pick the lock on the door."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "201",
+"old": "이(가) 문을 성공적으로 열었습니다.",
+"new": "이(가) 문의 자물쇠를 열었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "successfully unlocks the door."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "202",
+"old": "이(가) 문의 잠금을 해제하는 데 실패했습니다.",
+"new": "이(가) 문의 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "failed to pick the lock on the door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "101",
+"old": "문에 흐르는 전기장에 가벼운 충격을 받고 1 포인트의 피해를 입었습니다.",
+"new": "문의 전기장에 가볍게 감전되어 1포인트의 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You get a mild shock from the electric field on the door and take a point of dam"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "102",
+"old": "당신은 문에 설치된 전자기장에 크게 감전되어 ",
+"new": "문의 전기장에 강하게 감전되어 ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You get a strong shock from the electric field on the door. You sustain"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "105",
+"old": "이 문은 잠겨 있습니다.",
+"new": "문이 잠겨 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "107",
+"old": "허가받지 않은 사람은 이 방에 들어갈 수 없습니다.",
+"new": "이 방에 들어갈 권한이 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are not authorized to enter this room."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "108",
+"old": "이 물건은 보안 시스템에 아무런 영향을 주지 못합니다.",
+"new": "이 물건은 보안 시스템에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This item does not effect the security systems."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "109",
+"old": "당신은 보안 문에 걸린 잠금을 해제하였습니다.",
+"new": "보안 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You pick the lock on the security door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "110",
+"old": "이 문에는 어떠한 보안장치가 설치되어 있는 것 같습니다.",
+"new": "이 문에는 어떤 보안 장치가 있는 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There seems to be some type of security measure on this door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "112",
+"old": "그 스킬은 문에 아무 영향도 주지 못합니다.",
+"new": "이 기술은 문에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This skill has no effect on the door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "114",
+"old": "전기장의 세기를 더 높여 버렸습니다.",
+"new": "전기장의 출력을 높이고 말았습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You intensified the power of the electric field."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "117",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 큰 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 큰 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take serious damage from the security system."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "118",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take damage from the security system."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "119",
+"old": "보안 시스템에 감전되어 자물쇠를 따던 집중력이 흐트러졌습니다.",
+"new": "보안 시스템에 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are shocked by the security system and lose concentration to pick the lock."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "120",
+"old": "보안 시스템에 심하게 감전되어 자물쇠를 따던 집중력이 흐트러졌습니다.",
+"new": "보안 시스템에 강하게 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You take and intense shock from the security system and lose concentration to pi"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "121",
+"old": "자물쇠를 따려다 완전히 실패하고 락픽까지 망가뜨렸습니다.",
+"new": "자물쇠를 따는 데 완전히 실패하고 락픽을 부러뜨렸습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You utterly fail in trying to pick this lock and destroy your picks."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "122",
+"old": "자물쇠를 따는 데 실패했습니다.",
+"new": "이 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick this lock."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "136",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "137",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "138",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 빨간색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "139",
+"old": "이 문은 전용 빨간색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 빨간색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special red passkey. Additionally, you not"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "152",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "153",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "154",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "155",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "168",
+"old": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 파란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "169",
+"old": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 파란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "170",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 파란색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "171",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "184",
+"old": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 파란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "185",
+"old": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 파란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "186",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 파란색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "187",
+"old": "이 문은 전용 파란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 파란색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special blue passkey. Additionally, you no"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "204",
+"old": "이 문에는 함정이 설치되어 있는 것 같습니다.",
+"new": "이 문에 함정이 있는 것을 발견했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You notice there is a trap on this door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "101",
+"old": "문에 흐르는 전기장에 가벼운 충격을 받고 체력이 1 감소했습니다.",
+"new": "문의 전기장에 가볍게 감전되어 1포인트의 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You get a mild shock from the electric field on the door and take a point of dam"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "102",
+"old": "당신은 문에 설치된 전자기장에 크게 감전되어 ",
+"new": "문의 전기장에 강하게 감전되어 ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You get a strong shock from the electric field on the door. You sustain"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "105",
+"old": "이 문은 잠겨 있습니다.",
+"new": "문이 잠겨 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "106",
+"old": "인증허가. 전기장를 해제합니다.",
+"new": "인증되었습니다. 전기장을 해제합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Authorization granted. Now disarming electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "107",
+"old": "허가받지 않은 사람은 이 방에 들어갈 수 없습니다.",
+"new": "이 방에 들어갈 권한이 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are not authorized to enter this room."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "108",
+"old": "이 아이템은 보안 시스템에 아무런 효과를 주지 못합니다.",
+"new": "이 물건은 보안 시스템에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This item does not effect the security systems."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "109",
+"old": "당신은 보안 문에 걸린 잠금을 해제하였습니다.",
+"new": "보안 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You pick the lock on the security door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "110",
+"old": "이 문에는 어떠한 보안장치가 설치되어 있는 것 같습니다.",
+"new": "이 문에는 어떤 보안 장치가 있는 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There seems to be some type of security measure on this door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "111",
+"old": "당신은 이 문의 잠금을 해제하는데 실패했습니다.",
+"new": "문의 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You failed to pick the lock on the door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "112",
+"old": "그 스킬은 문에 아무 영향도 주지 못합니다.",
+"new": "이 기술은 문에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This skill has no effect on the door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "114",
+"old": "당신은 전기장의 파워를 강화시켰습니다.",
+"new": "전기장의 출력을 높이고 말았습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You intensified the power of the electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "115",
+"old": "당신은 전기장를 해제하는데 실패했습니다.",
+"new": "전기장을 해제하는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to disarm the electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "116",
+"old": "당신은 보안 시스템을 건드리지 않고 문의 잠금을 해제하는데 성공했습니다.",
+"new": "보안 시스템을 건드리지 않고 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You pick the lock on the door without setting off the security system."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "117",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 큰 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 큰 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take serious damage from the security system."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "118",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take damage from the security system."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "119",
+"old": "당신은 보안 시스템으로부터 감전당했고 잠금 해제에 집중을 할 수 없습니다.",
+"new": "보안 시스템에 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are shocked by the security system and lose concentration to pick the lock."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "120",
+"old": "당신은 보안 시스템으로부터 강렬하게 감전당했고 잠금 해제에 집중을 할 수 없습니다.",
+"new": "보안 시스템에 강하게 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You take and intense shock from the security system and lose concentration to pi"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "121",
+"old": "당신은 잠금 해제에 대실패를 했고 락픽을 부러뜨렸습니다.",
+"new": "자물쇠를 따는 데 완전히 실패하고 락픽을 부러뜨렸습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You utterly fail in trying to pick this lock and destroy your picks."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "122",
+"old": "당신은 잠금 해제에 실패했습니다.",
+"new": "이 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick this lock."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "136",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "137",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "138",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 노란색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "139",
+"old": "이 문은 전용 노란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 노란색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special yellow passkey. Additionally, you "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "152",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "153",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "154",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "155",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "168",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "169",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "170",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 빨간색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "171",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "184",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "185",
+"old": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 빨간색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "186",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 빨간색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "187",
+"old": "이 문은 전용 빨간색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 빨간색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special red passkey. Additionally, you not"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "204",
+"old": "이 문에는 함정이 설치되어 있는 것 같습니다.",
+"new": "이 문에 함정이 있는 것을 발견했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You notice there is a trap on this door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "102",
+"old": "당신은 문에 설치된 전자기장에 크게 감전되어 ",
+"new": "문의 전기장에 강하게 감전되어 ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You get a strong shock from the electric field on the door. You sustain"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "105",
+"old": "이 문은 잠겨 있습니다.",
+"new": "문이 잠겨 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "106",
+"old": "인증허가. 전기장를 해제합니다.",
+"new": "인증되었습니다. 전기장을 해제합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Authorization granted. Now disarming electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "107",
+"old": "허가받지 않은 사람은 이 방에 들어갈 수 없습니다.",
+"new": "이 방에 들어갈 권한이 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are not authorized to enter this room."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "108",
+"old": "이 아이템은 보안 시스템에 아무런 효과를 주지 못합니다.",
+"new": "이 물건은 보안 시스템에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This item does not effect the security systems."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "109",
+"old": "당신은 보안 문에 걸린 잠금을 해제하였습니다.",
+"new": "보안 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You pick the lock on the security door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "110",
+"old": "이 문에는 어떠한 보안장치가 설치되어 있는 것 같습니다.",
+"new": "이 문에는 어떤 보안 장치가 있는 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There seems to be some type of security measure on this door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "111",
+"old": "당신은 이 문의 잠금을 해제하는데 실패했습니다.",
+"new": "문의 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You failed to pick the lock on the door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "112",
+"old": "그 스킬은 문에 아무 영향도 주지 못합니다.",
+"new": "이 기술은 문에 아무 효과가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This skill has no effect on the door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "113",
+"old": "당신은 문에 설치된 전기장를 해제하는데 성공했습니다.",
+"new": "문의 전기장을 해제했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You disarm the electric field on the door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "114",
+"old": "당신은 전기장의 파워를 강화시켰습니다.",
+"new": "전기장의 출력을 높이고 말았습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You intensified the power of the electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "115",
+"old": "당신은 전기장를 해제하는데 실패했습니다.",
+"new": "전기장을 해제하는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to disarm the electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "116",
+"old": "당신은 보안 시스템을 건드리지 않고 문의 잠금을 해제하는데 성공했습니다.",
+"new": "보안 시스템을 건드리지 않고 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You pick the lock on the door without setting off the security system."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "117",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 큰 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 큰 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take serious damage from the security system."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "118",
+"old": "당신은 잠금을 해제하는 데 실패했고 보안 시스템에 의해 피해를 입었습니다.",
+"new": "자물쇠를 따는 데 실패하고 보안 시스템에 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick the lock and take damage from the security system."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "119",
+"old": "당신은 보안 시스템으로부터 감전당했고 잠금 해제에 집중을 할 수 없습니다.",
+"new": "보안 시스템에 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are shocked by the security system and lose concentration to pick the lock."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "120",
+"old": "당신은 보안 시스템으로부터 강렬하게 감전당했고 잠금 해제에 집중을 할 수 없습니다.",
+"new": "보안 시스템에 강하게 감전되어 자물쇠를 따는 데 집중할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You take and intense shock from the security system and lose concentration to pi"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "121",
+"old": "당신은 잠금 해제에 대실패를 했고 락픽을 부러뜨렸습니다.",
+"new": "자물쇠를 따는 데 완전히 실패하고 락픽을 부러뜨렸습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You utterly fail in trying to pick this lock and destroy your picks."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "122",
+"old": "당신은 잠금 해제에 실패했습니다.",
+"new": "이 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You fail to pick this lock."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "136",
+"old": "이 초록색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 초록색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this green door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "137",
+"old": "이 초록색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 초록색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this green door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "138",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 초록색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 초록색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "139",
+"old": "이 문은 전용 초록색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 초록색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special green passkey. Additionally, you n"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "152",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "153",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "154",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "155",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "168",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "169",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "170",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 노란색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "171",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "184",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "185",
+"old": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"new": "이 노란색 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "186",
+"old": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"new": "이 문의 자물쇠에는 전용 패스키가 필요한 것 같습니다. 게다가 문 앞에 노란색 역장이 일렁이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "187",
+"old": "이 문은 전용 노란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문의 자물쇠에는 전용 노란색 패스키가 필요한 것 같습니다. 게다가 고전압 보안 시스템이 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The lock on this door seems to need a special yellow passkey. Additionally, you "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "204",
+"old": "이 문에는 함정이 설치되어 있는 것 같습니다.",
+"new": "이 문에 함정이 있는 것을 발견했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You notice there is a trap on this door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "205",
+"old": "이 엘리베이터는 작동하지 않습니다. 전원이 필요한 것 같습니다.",
+"new": "엘리베이터가 작동하지 않습니다. 전력이 필요한 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The elevator is inoperable. It seems to need power."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "400",
+"old": "이(가) 보안 시스템을 건드리지 않고 문의 잠금장치를 땄습니다.",
+"new": "이(가) 보안 시스템을 건드리지 않고 문의 자물쇠를 땄습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "picks the lock on the door without setting off the security system."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "401",
+"old": "이(가) 문의 잠금장치를 따는 데 실패했습니다.",
+"new": "이(가) 문의 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "failed to pick the lock on the door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "402",
+"old": "이(가) 이 잠금장치를 따는 데 실패했습니다.",
+"new": "이(가) 이 자물쇠를 따는 데 실패했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "fails to pick this lock."
+}
+]

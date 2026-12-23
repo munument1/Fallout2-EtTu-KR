@@ -1,0 +1,110 @@
+[
+{
+"file": "dialog/cardrvr.msg",
+"id": "100",
+"old": "캐러밴 드라이버가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see the caravan driver."
+},
+{
+"file": "dialog/cargrd.msg",
+"id": "130",
+"old": "안녕. 일거리를 찾는 거라면 우리 캐러밴 운전사에게 가 봐.",
+"new": "안녕. 일거리를 찾는 거라면 우리 캐러밴 몰이꾼에게 가 봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Hi there. If you're looking for some work, see our caravan driver."
+},
+{
+"file": "dialog/crvndrvr.msg",
+"id": "100",
+"old": "캐러밴 드라이버가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a caravan driver."
+},
+{
+"file": "dialog/crvndrvr.msg",
+"id": "141",
+"old": "(캐러밴 운전사가 당신을 무시합니다.)",
+"new": "(캐러밴 몰이꾼이 당신을 무시합니다.)",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "(The caravan driver is ignoring you.)"
+},
+{
+"file": "dialog/fgtcarvn.msg",
+"id": "100",
+"old": "파 고 트레이더스 캐러밴 드라이버가 보입니다.",
+"new": "파 고 트레이더스 캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see the Far Go Traders' caravan driver."
+},
+{
+"file": "dialog/hgencvan.msg",
+"id": "100",
+"old": "캐러밴 드라이버가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a caravan driver."
+},
+{
+"file": "dialog/hgencvan.msg",
+"id": "502",
+"old": "캐러밴 운전사가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Caravan Driver."
+},
+{
+"file": "dialog/hgencvan.msg",
+"id": "503",
+"old": "캐러밴 운전사가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Caravan Driver."
+},
+{
+"file": "dialog/rutger.msg",
+"id": "277",
+"old": "한번 더 기회를 주지. 수당은 400캡이 될 거야. 캐러밴 드라이버에게 가서 다음 일정에 대해 알아봐.",
+"new": "한번 더 기회를 주지. 수당은 400캡이 될 거야. 캐러밴 몰이꾼에게 가서 다음 일정에 대해 알아봐.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'll give you one more chance. The pay's 400 caps. Go talk to the Caravan Driver"
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "100",
+"old": "캐러밴 드라이버가 보입니다.",
+"new": "캐러밴 몰이꾼이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a caravan driver."
+},
+{
+"file": "game/scrname.msg",
+"id": "661",
+"old": "캐러밴 마부",
+"new": "캐러밴 몰이꾼",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Caravan Driver"
+},
+{
+"file": "game/scrname.msg",
+"id": "917",
+"old": "캐러밴 마부",
+"new": "캐러밴 몰이꾼",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Caravan Teamster"
+}
+]

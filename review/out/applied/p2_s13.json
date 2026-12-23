@@ -1,0 +1,83 @@
+[
+{
+"file": "dialog/choctech.msg",
+"id": "113",
+"old": "넌 이제 거의 나이트킨이나 다름없군. 담금질이 네 지능을 더 떨어뜨리지 않기를 바라마.",
+"new": "넌 이제 거의 나이트킨이나 다름없군. 담그기이 네 지능을 더 떨어뜨리지 않기를 바라마.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You are nearly a Nightkin now. I hope the dipping will not damage your intellige"
+},
+{
+"file": "dialog/fire.msg",
+"id": "128",
+"old": "리퍼 놈들. 마을 반대편에 사는 근친교배 찌꺼기들이지. 신경 꺼. 넌 너무 멍청해서 아무것도 모를 테니까.",
+"new": "리퍼 놈들. 마을 반대편에 사는 근친상간 찌꺼기들이지. 신경 꺼. 넌 너무 멍청해서 아무것도 모를 테니까.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Rippers. Those inbreeds on the other side of town. Never mind. You're too st"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8809",
+"old": "이니시에이트",
+"new": "신병",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiates|Initiate"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "27903",
+"old": "리퍼들은 옴이 오른 개들 같아 - 잔인하고, 근친교배에다 멍청하기까지 하지.",
+"new": "리퍼들은 옴이 오른 개들 같아 - 잔인하고, 근친상간에다 멍청하기까지 하지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Rippers are like mangy dogs - vicious, inbred, and stupid."
+},
+{
+"file": "dialog/set.msg",
+"id": "1008",
+"old": "워터 쉐드|정수 시설|워터쉐드",
+"new": "워터 쉐드|정수 시설|분수계",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Shed|Watershed|Water Shed"
+},
+{
+"file": "dialog/sophia.msg",
+"id": "208",
+"old": "이게 없었다면 내 연구가 지체됐을 거야. 이렇게 신뢰할 만한 이니시에이트가 있다니 다행이군. 외부인을 들인 게 나쁜 결정이 아닐 줄 알았어. 마이클을 찾아가면 보상을 줄 거야.",
+"new": "이게 없었다면 내 연구가 지체됐을 거야. 이렇게 신뢰할 만한 신병가 있다니 다행이군. 외부인을 들인 게 나쁜 결정이 아닐 줄 알았어. 마이클을 찾아가면 보상을 줄 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "My research would have been delayed without them. It's good to see we have such "
+},
+{
+"file": "dialog/sophia.msg",
+"id": "307",
+"old": "요즘 들어 이런 자들을 이니시에이트로 받아들이다니 믿기지가 않는군. 신이시여 우리를 도우소서.",
+"new": "요즘 들어 이런 자들을 신병으로 받아들이다니 믿기지가 않는군. 신이시여 우리를 도우소서.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I can't believe the kind of people we accept as Initiates these days. God help u"
+},
+{
+"file": "dialog/sophia.msg",
+"id": "337",
+"old": "브리는 신무기 연구나 뮤턴트 부검으로 얻은 정보가 우리 역사보다 더 중요하다고 생각하는 모양이야. 그녀는 역사가 우리 삶의 핵심적인 부분이라는 걸 잊었어. 상황이 얼마나 심각하냐면, 신입 이니시에이트들 중 다수가 로저 맥슨이 누구인지, 그가 우리를 위해 정확히 무엇을 했는지조차 모를 정도라니까.",
+"new": "브리는 신무기 연구나 뮤턴트 부검으로 얻은 정보가 우리 역사보다 더 중요하다고 생각하는 모양이야. 그녀는 역사가 우리 삶의 핵심적인 부분이라는 걸 잊었어. 상황이 얼마나 심각하냐면, 신입 신병들 중 다수가 로저 맥슨이 누구인지, 그가 우리를 위해 정확히 무엇을 했는지조차 모를 정도라니까.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Vree seems to think that the research of new weaponry and the information gather"
+},
+{
+"file": "dialog/vree.msg",
+"id": "1013",
+"old": "이니시에이트|입단생",
+"new": "신병",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiates|Initiate"
+}
+]

@@ -93,3 +93,20 @@ python tools/build_translation.py --output dist/x.zip  # 빌드 확인 (CI와 �
 - 읽음: ARADESH MASTER OVER DECKER KILLIAN GIZMO LASHER MORPH MAXSON CABBOT JAIN HAROLD LARS HBETH RHOMBUS VREE TALUS MILES BUTCH RUTGER TANDI MARCELLE NICOLE LAURA KANE SET LOXLEY VIOLA DANE (NPC 대사만, 플레이어 선택지는 안 읽음)
 - 안 읽음: 나머지 NPC 약 4,000줄, 플레이어 선택지 약 8,000줄. 띄어쓰기/표기는 전체 일괄 정리 완료.
 - 사마엘(Sammael) 표기 확정. 키워드 줄은 용어 통일만 적용.
+
+## 2차 다듬기 이어서 (2026-12-23, 브랜치 review/second-pass)
+
+**대사(dialog) 2차 다듬기는 전부 끝났습니다.** 적용 기록은 `review/out/applied/p2_*.json`이고, 17,654건(같은 줄을 다시 고친 것 포함), 중복을 빼면 약 17,150줄입니다. 위 "2차 다듬기 (주요 인물 NPC 대사 재독)"의 "안 읽음" 항목도 모두 처리했습니다.
+
+- 한 일
+  - 나머지 NPC 대사와 플레이어 선택지를 EN/KR로 대조해 다듬음.
+  - 1차 때 "읽음"으로 적힌 파일 약 20개(justin, cleo, tycho, razlo, maxson, killian, over, talus, kane, miles, nicole, set, loxley 등)에 옛 말투의 선택지가 많이 남아 있어 전부 다시 읽음.
+  - 원문이 같은 줄의 번역 통일, 용어 전체 통일.
+  - 경험치 문구는 엔진이 숫자를 앞에 붙이므로 "점을 얻었습니다. ..." 꼴로 맞춤. 이런 줄은 앞뒤 공백도 의미가 있으니 유지할 것.
+  - game: pro_item, perk, skill, trait, stat, quests의 설명문을 다듬음.
+- game 파일 중 문장을 다듬지 않은 것 (저장소 주인 결정: 형식만 확인)
+  - pro_scen, pro_crit, proto, misc, map: 읽었지만 용어와 띄어쓰기 오류만 고침. 직역투 문장은 남아 있음.
+  - combat, combatai, editor, options, worldmap, custom, lsgame, scrnset, pipboy, scrname: 2차에서는 `validate.py` 형식 검사가 중심. 문장 전체를 다듬지는 않음.
+- 용어 결정: 단결(Unity), 신병(브라더후드 Initiate) / 입교자(대성당 Initiate), 서기 / 서기장, 수석 팔라딘, 마스터 나이트, 장로, 하이 엘더, 마디아, 도둑 길드, 언더그라운드, 일반인/최상급 일반인, 평범이(세트의 normie), 순수 혈통 인간, 가축 몰이 막대, 풀즈, L.A. 본야드, 존 짐머만, 케일럽, 중위, 분수계, 워터 펌프, 죽은 자들의 전당, 스캐그, 거룩한 불꽃, 단말기, 모비드 박사, 어던, 모피어스 신부, 배양액 탱크, 레이더(raiders), 캐러밴 몰이꾼, 물 상인, 와츠 일렉트로닉스, 홀로테이프, 가이거 계수기, 조명탄, 오토닥, 저격 라이플, 돌격 소총, 레이저 피스톨, 슈퍼 슬레지망치, 수축기 동력기, 신비한 이방인.
+- 저장소 주인에게 추가로 물어볼 것: 퍽 이름 111 냉정(Presence), 141 구걸하는사람(Scrounger), 149 잽싼 날치기(Quick Pockets)도 원문과 뜻이 다름. 퀘스트 810 고대 질서의 유적 / 고대 수도회 표기.
+- validate problems 0, 빌드 통과. **게임 안에서는 확인하지 않음.** 푸시, PR, 머지, 릴리스는 하지 않음.

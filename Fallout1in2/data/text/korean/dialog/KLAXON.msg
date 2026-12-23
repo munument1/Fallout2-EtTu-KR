@@ -2,4 +2,4 @@
 # from pro_scen.msg:
 # line 90701 - This security light is currently pulsating a bright red.
 
-{100}{}{이 보안등은 현재 붉은색으로 깜빡이고 있습니다.}
+{100}{}{이 보안등은 지금 새빨갛게 깜빡이고 있습니다.}

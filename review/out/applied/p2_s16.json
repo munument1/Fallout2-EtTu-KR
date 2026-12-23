@@ -1,0 +1,299 @@
+[
+{
+"file": "dialog/airgrd.msg",
+"id": "137",
+"old": "내 이름은 카일이다. 나도 너처럼 어머니와 아버지 사이에서 태어났다. 마스터께서는 단지 나의 재탄생을 감독하셨을 뿐이지. 이 근육, 이 피부, 이 힘이 나를 너보다 덜 인간으로 만드는 것은 아니다. 유니티가 지향하는 모든 것이 마음에 들지는 않지만, 이것이 우리가 가진 평화를 위한 최선의 기회다.",
+"new": "내 이름은 카일이다. 나도 너처럼 어머니와 아버지 사이에서 태어났다. 마스터께서는 단지 나의 재탄생을 감독하셨을 뿐이지. 이 근육, 이 피부, 이 힘이 나를 너보다 덜 인간으로 만드는 것은 아니다. 단결이 지향하는 모든 것이 마음에 들지는 않지만, 이것이 우리가 가진 평화를 위한 최선의 기회다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "My name is Kyle. I was born to a mother and a father, like yourself. The Master "
+},
+{
+"file": "dialog/airgrd.msg",
+"id": "139",
+"old": "당신이 인간일지는 몰라도, 그렇다고 당신들의 유니티가 옳다는 건 아냐. 우린 적이 될 수밖에 없겠군.",
+"new": "당신이 인간일지는 몰라도, 그렇다고 당신들의 단결이 옳다는 건 아냐. 우린 적이 될 수밖에 없겠군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You may be human, but that still doesn't make your Unity right. I guess we will "
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1011",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "104",
+"old": "우리 유니티의 일원이 되라!",
+"new": "우리 단결의 일원이 되라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You will become one with the Unity!"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "114",
+"old": "나는 유니티의 일원이다. 우리 마스터의 영광스러운 종이지. 내가 바로 네가 유니티의 일부가 되는 것을 지켜볼 자다.",
+"new": "나는 단결의 일원이다. 우리 마스터의 영광스러운 종이지. 내가 바로 네가 단결의 일부가 되는 것을 지켜볼 자다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I am part of the Unity. I am a glorious servant of our Master. I will be the one"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "116",
+"old": "여기가 바로 우등 인종의 탄생지다! 신의 군대가 진격해 나갈 자궁이지! 약한 자들의 육신에서 다음 인류가 태어날 것이다. 침례에서 살아남은 자들은 신의 전사가 될 것이며, 우리는 그들의 손으로 유니티를 빚어낼 것이다.",
+"new": "여기가 바로 우등 인종의 탄생지다! 신의 군대가 진격해 나갈 자궁이지! 약한 자들의 육신에서 다음 인류가 태어날 것이다. 침례에서 살아남은 자들은 신의 전사가 될 것이며, 우리는 그들의 손으로 단결을 빚어낼 것이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "This is the birthplace of the superior race! This is the womb from which the arm"
+},
+{
+"file": "dialog/choctech.msg",
+"id": "123",
+"old": "너는 유니티의 일원이 되거나, 지옥의 길 잃은 영혼이 되어서야 이곳을 나갈 수 있다! (기술자가 잠시 멈춘다) 게다가, 여기 개종자 놈들과 앉아 있자니... 속을 털어놓으니 좀 시원하군.",
+"new": "너는 단결의 일원이 되거나, 지옥의 길 잃은 영혼이 되어서야 이곳을 나갈 수 있다! (기술자가 잠시 멈춘다) 게다가, 여기 개종자 놈들과 앉아 있자니... 속을 털어놓으니 좀 시원하군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You will only leave here as part of the Unity, or a lost soul in hell! (The tech"
+},
+{
+"file": "dialog/genmutan.msg",
+"id": "136",
+"old": "유니티를 찬양합시다, 형제여.",
+"new": "단결을 찬양합시다, 형제여.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Praise to the Unity, brother."
+},
+{
+"file": "dialog/gensarg.msg",
+"id": "122",
+"old": "유니티를 찬양합시다, 형제여.",
+"new": "단결을 찬양합시다, 형제여.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Praise to the Unity, brother."
+},
+{
+"file": "dialog/gensarg.msg",
+"id": "139",
+"old": "유니티를 찬양합시다, 형제여.",
+"new": "단결을 찬양합시다, 형제여.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Praise to the Unity, brother."
+},
+{
+"file": "dialog/ian.msg",
+"id": "1013",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/jain.msg",
+"id": "1008",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/katja.msg",
+"id": "1009",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/lt.msg",
+"id": "1000",
+"old": "단결|통일|통일성|유니티|THE UNITY",
+"new": "단결|통일|통일성|THE UNITY",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity|UNITY|THE UNITY"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22618",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23818",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "24418",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25018",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25618",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "dialog/set.msg",
+"id": "1005",
+"old": "유니티",
+"new": "단결",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity"
+},
+{
+"file": "game/combatai.msg",
+"id": "2309",
+"old": "유니티에 반대하는 자들은 모두 쓸어버려야 해!",
+"new": "단결에 반대하는 자들은 모두 쓸어버려야 해!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Those who oppose Unity must be swept aside!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2408",
+"old": "유니티가 승리한다!",
+"new": "단결이 승리한다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity shall prevail!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2411",
+"old": "유니티가 아니면 죽음을!",
+"new": "단결이 아니면 죽음을!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Give me Unity, or give me Death!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2416",
+"old": "유니티!!",
+"new": "단결!!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2418",
+"old": "유니티를 멈출 순 없어!",
+"new": "단결을 멈출 순 없어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You will not stop the Unity!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2419",
+"old": "유니티를 위하여!",
+"new": "단결을 위하여!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "For the Unity!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2508",
+"old": "유니티가 승리한다!",
+"new": "단결이 승리한다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity shall prevail!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2516",
+"old": "유니티!!",
+"new": "단결!!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2703",
+"old": "넌 유니티를 이길 수 없어!",
+"new": "넌 단결을 이길 수 없어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You will not defeat Unity"
+},
+{
+"file": "game/combatai.msg",
+"id": "2708",
+"old": "유니티가 승리한다! (승리한다!)",
+"new": "단결이 승리한다! (승리한다!)",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity shall prevail! Prevail!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2711",
+"old": "유니티가 아니면 죽음을! (죽음을!)",
+"new": "단결이 아니면 죽음을! (죽음을!)",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Give me Unity, or give me Death! Death!"
+},
+{
+"file": "game/combatai.msg",
+"id": "2716",
+"old": "유니티!!",
+"new": "단결!!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unity!"
+},
+{
+"file": "game/combatai.msg",
+"id": "7444",
+"old": "유니티를 멈추지 못해!",
+"new": "단결을 멈추지 못해!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You cannot stop the Unity"
+}
+]

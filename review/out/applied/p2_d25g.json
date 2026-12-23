@@ -1,0 +1,20 @@
+[
+{
+"file": "game/proto.msg",
+"id": "588",
+"old": "당신의 조명탄는 벌써 켜져있습니다.",
+"new": "조명탄에는 이미 불이 붙어 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The flare is already lit."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "88601",
+"old": "가로등입니다. 잘 작동하는것처럼 보입니다.",
+"new": "가로등입니다. 잘 작동하는 것처럼 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A lamp post. It looks like it is in good working order."
+}
+]

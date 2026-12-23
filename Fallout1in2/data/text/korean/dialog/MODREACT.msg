@@ -6,18 +6,18 @@
 # The way these were phrased means that they sometimes made no sense when used,
 #  So I've changed them all to just "Goodbye". --Sduibek
 #
-{100}{}{고맙군, 그럼 이만.}
+{100}{}{고마워, 안녕.}
 {101}{}{그럼 안녕.}
-{102}{}{그럼 이만.}
-{103}{}{다음에 보자구.}
-{104}{}{그럼 이만.}
-{105}{}{알겠어, 그럼 잘 가.}
+{102}{}{안녕.}
+{103}{}{또 봐.}
+{104}{}{안녕.}
+{105}{}{알았어, 안녕.}
 #
-{106}{}{[자세히]}
-{107}{}{쿨쿨}
+{106}{}{[더 보기]}
+{107}{}{쿨쿨쿨}
 {108}{}{[완료]}
 #
 # Translation note: 109 is referring to weapons,
 #   if you try to give a hired NPC a weapon they aren't allowed to equip.
 #
-{109}{}{그건 좀...}
+{109}{}{그건 쓸 수 없어.}

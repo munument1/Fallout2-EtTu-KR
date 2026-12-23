@@ -1,0 +1,1784 @@
+[
+{
+"file": "dialog/neil.msg",
+"id": "191",
+"old": "그 스파이를 찾아와. 우린 우리의 기밀을 최대한 더 길게 지켜내야해.",
+"new": "가서 스파이를 찾아. 우리 계획을 좀 더 비밀로 지켜야 해.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Go find that spy. We need to keep our plans secret still longer."
+},
+{
+"file": "dialog/neil.msg",
+"id": "192",
+"old": "헤더를 찾아내 제거한 건 잘했네. 그녀의 참견 때문에 모두가 죽을 뻔했어. 우리가 해줄 수 있는 게 더 있으면 좋을 텐데.",
+"new": "헤더를 찾아내 제거한 건 잘했어. 그녀의 참견 때문에 다들 죽을 뻔했지. 우리가 해 줄 수 있는 게 더 있으면 좋을 텐데.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Good job on finding and removing Heather. Her meddling nearly got everyone kille"
+},
+{
+"file": "dialog/neil.msg",
+"id": "193",
+"old": "어쩌면 널 한번 더 도와줄 수 있을 것 같군.",
+"new": "한 번 더 도와줄 수도 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Perhaps I can help you once more."
+},
+{
+"file": "dialog/neil.msg",
+"id": "194",
+"old": "행운을 빈다구.",
+"new": "행운을 빌어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good luck to you."
+},
+{
+"file": "dialog/neil.msg",
+"id": "195",
+"old": "어떤 식으로?",
+"new": "어떻게?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How so?"
+},
+{
+"file": "dialog/neil.msg",
+"id": "196",
+"old": "추종자들에게 전투 기술을 가르쳐 줄 수 있네. 어쩌면 자네의 승산이 좀 더 높아질지도 모르지.",
+"new": "추종자들에게 전투 기술을 좀 가르칠 수 있어. 승산이 좀 더 높아질지도 몰라.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I can train the Followers in some skills for war. Maybe your chances will improv"
+},
+{
+"file": "dialog/neil.msg",
+"id": "197",
+"old": "떠나야겠군. 그럼 이만.",
+"new": "떠나 줄 수 있어. 안녕.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I can leave. Goodbye."
+},
+{
+"file": "dialog/neil.msg",
+"id": "199",
+"old": "자, 이제 조금은 나아졌을 거야. 그럼 이만.",
+"new": "이제 준비가 조금은 더 됐네. 좋은 저녁 보내.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Now you are a bit more prepared. Good evening."
+},
+{
+"file": "dialog/neil.msg",
+"id": "200",
+"old": "가르침에 감사하네. 이제 저 아이들을 물리칠 기회가 생겼군.",
+"new": "가르쳐 줘서 고마워. 이제 저 아이들을 물리칠 기회가 생겼어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thank you for your teachings. Now we have a chance to beat back those Children."
+},
+{
+"file": "dialog/ngarfrdg.msg",
+"id": "100",
+"old": "이 냉장고는 잠겨있습니다.",
+"new": "냉장고가 잠겨 있습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The fridge is locked."
+},
+{
+"file": "dialog/ngarfrdg.msg",
+"id": "101",
+"old": "이 냉장고는 이미 잠금이 해제 되었습니다.",
+"new": "냉장고는 이미 열려 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The fridge is already unlocked."
+},
+{
+"file": "dialog/ngarfrdg.msg",
+"id": "103",
+"old": "이 잠금을 해제하기엔 너무 서투릅니다.",
+"new": "아직 이 자물쇠를 풀지 못했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You haven't quite gotten this lock yet."
+},
+{
+"file": "dialog/ngarfrdg.msg",
+"id": "200",
+"old": "냉장고의 잠금을 해제한다.",
+"new": "(이)가 냉장고의 잠금을 해제했습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "unlocks the fridge."
+},
+{
+"file": "dialog/ngarfrdg.msg",
+"id": "201",
+"old": "아직 이 잠금장치를 풀지 못했다.",
+"new": "(은)는 아직 이 자물쇠를 풀지 못했습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "hasn't quite gotten this lock yet."
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "112",
+"old": "정수 처리 제어 컴퓨터가 보입니다. 작동하고 있습니다.",
+"new": "정수 처리 제어 컴퓨터가 보입니다. 정상 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a water processing control computer. It is functional."
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "107",
+"old": "물 컴퓨터를 자세히 살펴보기에는 너무 멀리 있습니다.",
+"new": "너무 멀리 있어서 정수 컴퓨터를 자세히 살펴볼 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are too far away to carefully examine the water computer."
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "111",
+"old": "이 아이템은 이 컴퓨터에 쓰일 수 없습니다.",
+"new": "이 아이템은 컴퓨터에 사용할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This item cannot be used on the computer."
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "101",
+"old": "정수 제어 컴퓨터를 성공적으로 조사했습니다. 문제없이 워터 칩을 찾아냈습니다.",
+"new": "정수 처리 제어 컴퓨터를 성공적으로 뒤졌습니다. 문제없이 워터 칩을 찾아냈습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Your search of the water processing control computer is successful. You find the"
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "102",
+"old": "워터 컴퓨터를 조사합니다. 시간이 좀 걸렸지만 결국 워터 칩을 찾아냈습니다.",
+"new": "정수 컴퓨터를 뒤집니다. 시간이 좀 걸렸지만 결국 워터 칩을 찾아냈습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You search the water computer. It takes a while but you eventually discover the "
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "115",
+"old": "컴퓨터를 주의 깊게 살펴봅니다. 당신의 분석적인 마인드가 워터 칩을 쉽게 제거할 수 있는 몇 가지 방법을 찾아냈습니다.",
+"new": "컴퓨터를 주의 깊게 살펴봅니다. 당신의 분석적인 두뇌가 워터 칩을 쉽게 제거할 수 있는 방법 몇 가지를 찾아냈습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You examine the computer carefully. Your analytical mind discovers a couple of m"
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "109",
+"old": "이 컴퓨터에 대해 별다른 특징을 알아내지 못했습니다.",
+"new": "정수 컴퓨터에 대해 특별히 알아낸 것이 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You learn nothing special about the water computer."
+},
+{
+"file": "dialog/nh2ocomp.msg",
+"id": "108",
+"old": "컴퓨터를 수리하는데 실패했습니다.",
+"new": "컴퓨터를 수리하는 데 실패했습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You fail to repair the computer."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "112",
+"old": "이 물 펌프는 작동하지 않고 있습니다.",
+"new": "워터 펌프가 작동하지 않습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The water pump isn't working."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "115",
+"old": "어찌 된 일인지 부품을 망가뜨리고 손에 상처를 입어 1포인트의 피해를 입었습니다.",
+"new": "어찌 된 일인지 부품을 망가뜨리고 손까지 베여 1포인트의 피해를 입었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You somehow manage to destroy the parts while cutting your hand for 1 point of d"
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "116",
+"old": "이 부품을 작동하게 하는 것은 굉장히 어려워 보입니다.",
+"new": "이 부품들을 작동시키는 데 애를 먹고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are having difficulties making these parts work."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "117",
+"old": "이 아이템은 펌프에 사용될 수 없습니다.",
+"new": "이 아이템은 펌프에 사용할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This item cannot be used on the pump."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "100",
+"old": "물 펌프는 고쳐져있고 정상적으로 작동합니다.",
+"new": "워터 펌프가 수리되어 잘 작동하고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The water pump is fixed and working fine."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "101",
+"old": "물 펌프는 진공 펌프의 고장으로 인해 작동하지 않고 있습니다.",
+"new": "진공 펌프가 고장 나서 워터 펌프가 작동하지 않습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The water pump isn't working due to a broken vacuum pump."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "108",
+"old": "물 펌프를 고치는데 실패했습니다. 새로운 퓨즈가 필요합니다.",
+"new": "워터 펌프를 수리하는 데 실패했습니다. 새 퓨즈가 필요할지도 모릅니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You fail to repair the water pump. It might need a new fuse."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "109",
+"old": "물 펌프를 고치는데 실패했습니다.",
+"new": "워터 펌프를 수리하는 데 실패했습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You fail to repair the water pump."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "111",
+"old": "이 물 펌프는 새로운 퓨즈가 필요해보입니다.",
+"new": "이 워터 펌프에는 새 퓨즈가 필요할지도 모릅니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This water pump may need a new fuse."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "110",
+"old": "이 물 펌프는 고장난 진공 펌프 때문에 작동하지 않고 있습니다.",
+"new": "진공 펌프가 고장 나서 이 워터 펌프는 작동하지 않습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This water pump isn't working due to a broken vacuum pump."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "113",
+"old": "별다른 특이한 점을 발견하지 못했습니다.",
+"new": "특이한 점은 보이지 않습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You notice nothing unusual."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "105",
+"old": "새로운 퓨즈가 필요한 것 처럼 보입니다.",
+"new": "새 퓨즈가 필요할지도 모릅니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "It might need a new fuse."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "101",
+"old": "묵시록의 추종자들의 역사에 대해 말해줘.",
+"new": "추종자들의 역사에 대해 좀 얘기해 줘.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tell me a little history behind the Followers."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "102",
+"old": "뭘 숭배하는 거지?",
+"new": "뭘 숭배해?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What do you worship?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "319",
+"old": "대성당의 아이들에 대해 더 알고 있는 거라도 있어?",
+"new": "대성당의 아이들에 대해 또 아는 게 있어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What else do you know about the Children of the Cathedral?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "131",
+"old": "응 괜찮아. 그럼 이만 가볼게.",
+"new": "아니, 괜찮아. 이만 가 볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No, thanks. I'll be going now."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "106",
+"old": "고맙군. 그건 그렇고 뭘 숭배하는지 말해줄 수 있어?",
+"new": "고마워. 여기서 뭘 숭배하는지 더 얘기해 줄 수 있어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Thanks. Can you tell me more about what you worship here?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "107",
+"old": "'변변치 않다'라... 괜찮은 말이지만, '쓰레기 같다'라는 말이 더 좋겠어.",
+"new": "'소박하다'라, 좋은 말이네. '쓰레기장'이 더 어울리겠지만.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "'Humble' is a good word. 'Dump' would be better."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "108",
+"old": "알겠어. 그건 그렇고 몇 가지 질문을 좀 해도 될까?",
+"new": "둘러봤어. 몇 가지 물어봐도 될까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I have. Can I ask you a few questions?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "109",
+"old": "응 알겠어.",
+"new": "뭐, 괜찮은 것 같아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It's okay, I guess."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "110",
+"old": "너허? 어, 너, 너. 허?",
+"new": "너어? 어, 너, 너. 어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nuhh? Uh, nuh, nuh. Huh?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "114",
+"old": "그래서 일은 성공적이야?",
+"new": "성과는 좀 있었어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Have you been successful at all?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "115",
+"old": "꽤나 이상적인 생각이구나, 하지만 현실적이진 못해.",
+"new": "희망 사항처럼 들리네. 별로 현실적이진 않아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sounds like wishful thinking - not very realistic."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "117",
+"old": "걔네는 왜?",
+"new": "그들이 왜?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What about them?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "119",
+"old": "어떻게 아는 거지?",
+"new": "어떻게 알아?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How do you know?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "123",
+"old": "그거 좀 피해망상적인 생각 아니야?",
+"new": "좀 편집증적인 거 아니야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Don't you think you're being a little bit paranoid?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "121",
+"old": "'우리' 라고? 다른 묵시록의 추종자들도 전부 똑같이 생각하는 거야? 아니면 너만 그런 거야?",
+"new": "'우리'? 추종자들 모두가 그렇게 생각하는 거야, 아니면 너만 그런 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "'Us?' Is this what all the Followers think or just you?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "124",
+"old": "증거는 있어?",
+"new": "단서라도 있어?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Do you have any clues?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "125",
+"old": "음, 뭔가를 알아내게 되면 네게 말해줄게.",
+"new": "음, 뭐든 알아내면 꼭 말해 줄게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, I'll make sure to tell you anything I find out."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "126",
+"old": "'우리'가 어쩌고 '우리'가 저쩌고... 남의 입에 말을 집어넣으려는 거야?",
+"new": "'우리'가 어쩌고 '우리'가 저쩌고. 모두를 대신해서 말하려는 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "'We' this and 'we' that. Are you trying to put words in everyone's mouths?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "135",
+"old": "미안하군, 네와 말을 섞는 게 아니였는데... ",
+"new": "너랑 말을 섞은 게 후회되네. ",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm sorry I ever talked to you."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "136",
+"old": "알겠어, 미안해.",
+"new": "알았어, 미안해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, I'm sorry."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "143",
+"old": "전쟁? 누구랑?",
+"new": "누구랑 전쟁을 한다는 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "War with whom?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "145",
+"old": "무슨 소릴 하는 거지? 그들이 뭘 했다고?",
+"new": "무슨 뜻이야? 놈들이 뭘 했는데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What do you mean? What did they do?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "146",
+"old": "왜 평화를 믿는 거지?",
+"new": "왜 평화를 믿어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why do you believe in peace?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "149",
+"old": "그래서 어쩔 셈이야?",
+"new": "그래서 어떻게 할 건데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "So what are you going to do about it?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "152",
+"old": "꽤나 위험하겠군. 뭔가를 알아내면 말해줄게.",
+"new": "위험할 것 같네. 뭐든 알아내면 알려 줄게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sounds dangerous. I'll let you know anything I find out."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "153",
+"old": "분명 평화를 믿는다고 하지 않았나?",
+"new": "평화를 믿는다고 하지 않았어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I thought you said you believed in peace?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "158",
+"old": "꽤나 모순적이군.",
+"new": "내 귀엔 모순처럼 들리는데.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sounds contradictory to me."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "159",
+"old": "그거 꽤나 이중적이군, 안 그래?",
+"new": "그거 좀 이중적이지 않아?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's kind of two-faced, isn't it?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "160",
+"old": "그렇군. 그건 그렇고 다른 질문을 좀 해도 될까?",
+"new": "알았어. 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "164",
+"old": "그래, 아 그건 그렇고 이제 가봐야겠어.",
+"new": "알았어. 이제 가 봐야 할 것 같아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "All right. I think it's time for me to go."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "163",
+"old": "어, 뭐 그래. 그건 그렇고 다른 질문을 좀 해도 될까?",
+"new": "흠, 알았어. 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hmm, okay. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "176",
+"old": "그래서 너네가 희망을 주는 건가?",
+"new": "그래서 너희가 희망을 준다고?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "And you give hope?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "177",
+"old": "대성당의 아이들과 비슷한 말을 하네.",
+"new": "꼭 아이들 같은 소리를 하네!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You sound like one of the Children!"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "178",
+"old": "언제부터 시작한 거지?",
+"new": "이 단체는 언제 시작했어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "When did you start this group?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "186",
+"old": "뭔가를 알아내면 보고해줄게.",
+"new": "뭐, 들은 게 있으면 보고할게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, I'll report back anything I hear."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "187",
+"old": "다른 질문을 좀 해도 될까?",
+"new": "몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can I ask a few more questions?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "188",
+"old": "흥미롭군. 하지만 지금은 내가 좀 바빠서 말이야.",
+"new": "흥미롭네. 하지만 가 봐야 해.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Interesting, but I gotta go."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "190",
+"old": "묵시록의 추종자들의 시초는 어디지?",
+"new": "추종자들은 어디서 시작됐어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Where did the Followers start?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "191",
+"old": "누가 창시한 거지?",
+"new": "누가 시작했어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Who started it?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "192",
+"old": "목표가 뭐야?",
+"new": "너희 목표는 뭐야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What are your goals?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "194",
+"old": "그럼 네가 묵시록의 추종자들을 만든 거야?",
+"new": "그럼 네가 묵시록의 추종자를 만든 거야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "So, you started the Followers of the Apocalypse?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "195",
+"old": "왜 북쪽으로 올라온 거야?",
+"new": "왜 북쪽으로 올라왔어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What made you come up north?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "197",
+"old": "부모님 일은 안됐군.",
+"new": "부모님 일은 유감이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm sorry about your parents."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "198",
+"old": "그 말은 전쟁이 다시 일어날 수도 있다는 건가? 말도 안 돼!",
+"new": "그래서 그런 일이 또 일어날 수도 있는데? 어리석은 짓이야!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "So it could happen again? That's stupid!"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "199",
+"old": "습격자들은 누군지 밝혀냈나?",
+"new": "습격자들은 누구였어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Who were the marauders?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "202",
+"old": "왜? 복수를 해야지!",
+"new": "왜 안 해? 복수할 수 있잖아!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Why not? You could get revenge!"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "205",
+"old": "무서워서 그런 건 아니고?",
+"new": "두려움에 더 가까운 것 같은데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sounds more like fear."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "206",
+"old": "꽤나 숭고하군. 나같으면 놈들은 다 죽여버렸을 텐데.",
+"new": "아주 숭고하네. 나 같으면 다 죽여 버렸을 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Very noble of you. If it was me I'd kill them all."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "207",
+"old": "왜 여기까지 온 거지?",
+"new": "지금은 왜 여기까지 올라와 있어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why are you up here now?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "209",
+"old": "행운을 빌어, 꽤나 힘들겠군. 아, 그게 북쪽에 올라온 이유인가?",
+"new": "행운을 빌어, 설득하기 쉽지 않을 거야. 그래서 지금 북쪽에 와 있는 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good luck, it's a tough sell. Is that why you're up north now?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "210",
+"old": "폭력의 좋은 점을 한번도 생각해본적은 없는 거야?",
+"new": "그럼 폭력이 옳을 때는 전혀 없다고 생각해?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "And you don't think violence is ever good?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "211",
+"old": "질문을 좀 더 하는 건 문제 없는 거지? 그렇지?",
+"new": "그럼 질문에 좀 더 답해 준다고 해될 건 없겠네, 그렇지?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Then answering more questions can't hurt, right?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "212",
+"old": "어, 그래. 난 이만 가봐야겠다.",
+"new": "음, 가 봐야겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, I gotta go."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "215",
+"old": "너네 가족은 어떻게 살아남은 거지?",
+"new": "네 가족은 어떻게 살아남았어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How did your family survive?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "216",
+"old": "아직도 방사능 지대인 건가? 80년이 지났는데도?",
+"new": "아직도 그렇게 방사능이 심해? 80년이나 지났는데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's still that radioactive? After 80 years?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "218",
+"old": "그거 안됐군.",
+"new": "유감이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm sorry."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "219",
+"old": "왜 지금까지 그쪽은 방사능 지대인 거지?",
+"new": "이렇게 오래 지났는데 왜 그쪽은 아직도 그렇게 방사능이 심해?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why is the area down there still that radioactive after all this time?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "225",
+"old": "흥미롭네, 근데 지금은 가봐야겠다.",
+"new": "흥미롭네. 하지만 이제 가 봐야 해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Interesting. But I have to go now."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "320",
+"old": "그들에 대해 조금 더 물어봐도 될까?",
+"new": "그들에 대해 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can I ask you a few more questions about them?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "321",
+"old": "다른 질문을 좀 해도 될까?",
+"new": "다른 걸 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can I ask you about something else?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "322",
+"old": "그들의 리더가 누군지 알고 있나?",
+"new": "지도자가 누군지 알아?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Do you know who their leader is?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "323",
+"old": "그들에 대해 뭔가 의심스러운 점이라도?",
+"new": "그들에 대해 의심스러운 점이라도 있어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Do you have any suspicions about them?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "324",
+"old": "내가 놈들을 해치우는데 도움을 줄 수 있겠어?",
+"new": "놈들을 무너뜨리는 걸 도와줄 수 있어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can you help me destroy them?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "326",
+"old": "정보 고마워. 그럼 이만 가볼게.",
+"new": "알려 줘서 고마워. 이만 가 볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks for the information. I'll be going now."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "325",
+"old": "고마워, 난 받을 수 있는 모든 도움을 받고 말겠어!",
+"new": "고마워, 도움이라면 뭐든 좋아!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Thanks, I can use all the help I can get!"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "228",
+"old": "대성당의 아이들 녀석들이 감추고 있는 걸 알아냈어.",
+"new": "대성당의 아이들 배후에 뭐가 있는지 알아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I know what's behind the Children of the Cathedral."
+},
+{
+"file": "dialog/nicole.msg",
+"id": "229",
+"old": "내게 얼마나 줄 수 있지?",
+"new": "나한테 얼마나 줄 수 있어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How much are you willing to pay me?"
+},
+{
+"file": "dialog/nicole.msg",
+"id": "285",
+"old": "그게 다야. 그럼 가볼게.",
+"new": "지금은 그게 다야. 가 봐야겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That was all for now. I gotta go."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "140",
+"old": "양쪽 발의 지긋지긋한 건막류가 발가락 하나로 자란 것 같습니다. 그래도 끈질기게 따끔거리던 가려움은 사라졌습니다.",
+"new": "양쪽 발의 지긋지긋한 건막류가 발가락 하나로 자라난 것 같습니다. 그래도 끈질기게 화끈거리던 가려움은 사라졌습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That nasty bunion on each foot seems to have turned into an extra toe. But at le"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "130",
+"old": "신발이 너무 꽉 낀다. 건막류에 정말 염증이 생기려 하고 있다.",
+"new": "신발이 너무 꽉 낍니다. 건막류에 정말 염증이 생기고 있습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Your shoes feel really tight; those bunions are really getting inflamed."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "120",
+"old": "양발에 고약한 건막류가 생기고 있다.",
+"new": "양쪽 발에 고약한 건막류가 생기고 있습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're developing a nasty bunion on each foot."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "110",
+"old": "발이 정말 가렵다.",
+"new": "발이 정말 가렵습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Your feet really itch."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2905",
+"old": "세트가 사업을 하는 망자의 전당에 온 걸 환영하네.",
+"new": "여기가 바로 거기야, 세트가 사업을 하는 곳. 죽은 자들의 전당.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're here, where Set does his business. The Hall of the Dead."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3505",
+"old": "망자의 전당. 세트가 사업을 하는 곳이지. 네크로폴리스의 정중앙에 있어.",
+"new": "죽은 자들의 전당. 세트가 사업을 하는 곳이지. 네크로폴리스 한가운데에 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The Hall of the Dead. Where Set does his business. It's smack right in the cente"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4115",
+"old": "여기서 서쪽으로 며칠 걸리는 곳에 있습니다.",
+"new": "여기서 서쪽으로 며칠 걸리는 곳에 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's a place few days somewhere west of here."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4116",
+"old": "매끈이들과 달리, 우린 방사능 따위 신경 안 씁니다.",
+"new": "매끈이들과 달리, 우린 방사능 따위 신경 안 써.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Unlike smooth skins, we don't bother about radiation."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4117",
+"old": "동쪽 어딘가에 있습니다. 거길 가려면 하수도를 통과해야 할 겁니다.",
+"new": "동쪽 어딘가에 있어. 거길 가려면 하수도를 통과해야 할 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's somewhere to the east. You'll have to get through the sewers to reach it."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4118",
+"old": "세트는 화가 났습니다. 그들이 정수 시설을 점거했는데 자기는 아무것도 할 수 없거든요.",
+"new": "세트는 화가 났어. 놈들이 분수계를 차지했는데 자기는 아무것도 할 수 없거든.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Set is angry, because they occupy the Watershed and he can't do shit against it."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4119",
+"old": "정수 시설 남서쪽 건물에 자리를 잡았습니다.",
+"new": "분수계 남서쪽 건물에 자리를 잡았어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They have set up shop in a build south west of the Watershed."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4120",
+"old": "그 맛을 좋아하시는군요.",
+"new": "그 맛은 확실히 좋아하지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sure like the taste."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4121",
+"old": "아마 세트가 당신에게 줄 일이 있을 겁니다. 아직 안 가봤다면 망자의 전당에서 그와 대화해 보세요.",
+"new": "아마 세트가 너한테 시킬 일이 있을 거야. 아직 안 해 봤다면 죽은 자들의 전당에서 그와 얘기해 봐.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Maybe Set has a job for you. Talk to him in the Hall of the Dead if you haven't "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4122",
+"old": "하수도는 도시의 잔해들을 지나갈 수 있는 유일한 길입니다.",
+"new": "하수도가 이 도시의 잔해들을 지나갈 수 있는 유일한 길이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The sewers are the only way past most of the debris in the city."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4123",
+"old": "그게 바로 우리죠.",
+"new": "그게 바로 우리야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's us."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2805",
+"old": "홀|죽은 자들의 전당|데드홀|망자의 전당",
+"new": "홀|죽은 자들의 전당|전당|데드홀|망자의 전당",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Hall|HALL OF THE DEAD|DEADHALL|HALL OF DEAD"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2804",
+"old": "수조|분수령|워터쉐드",
+"new": "분수계|수조|분수령|워터셰드",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Shed|Watershed|Water Shed"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3404",
+"old": "수조|분수령|워터쉐드",
+"new": "분수계|수조|분수령|워터셰드",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Shed|Watershed|Water Shed"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4004",
+"old": "배수지|워터셰드",
+"new": "분수계|배수지|워터셰드",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Shed|Watershed|Water Shed"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4601",
+"old": "물|비축유|물 공급",
+"new": "물|물 비축량|물 공급",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Water|Water Reserves|Water Supply"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4613",
+"old": "지휘 센터|사령부|본부",
+"new": "지휘 센터|지휘|센터",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Command Center|Command|Center"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4614",
+"old": "반항아|반란|반항",
+"new": "반란군|반란|반항아",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Rebels|Rebelion|Rebel|Rebell"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "7117",
+"old": "있잖아요... 그런 거요.",
+"new": "알잖아요... 이것저것요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You know... Stuff."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "7717",
+"old": "알다시피... 그런 것들이지.",
+"new": "알잖나... 이것저것 말일세.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You know... Stuff."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8802",
+"old": "출애굽",
+"new": "엑소더스|대탈출",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Exodus"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8806",
+"old": "실종된 상단|상단",
+"new": "실종된 캐러밴|캐러밴",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Missing Caravans|Caravans|Caravan|Missing Caravan"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8831",
+"old": "글로우|고대 결사|고대|결사",
+"new": "글로우|고대 기사단|고대|기사단",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Glow|Ancient Order|Ancient|Order"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8904",
+"old": "우리가 서 있는 곳입니다.",
+"new": "여러분이 서 있는 바로 이곳입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That is where we stand."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8907",
+"old": "사악한 상인들의 쓰레기장입니다. 다만 아주 가끔은 예의 바른 무역 회사 한두 곳과 물건을 교환하기도 합니다.",
+"new": "그 비열한 상인들의 시궁창입니다. 다만 이따금 비교적 예의 바른 무역 회사 한 곳과 물건을 교환하기도 합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A slime pit for those vile merchants. Though, occasionally, we will let one of t"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "8927",
+"old": "그는 1층 보급고를 관리합니다. 뭔가 필요하다면 그를 먼저 통과해야 할 겁니다.",
+"new": "그는 1층 보급실을 관리합니다. 뭔가 필요하다면 그를 먼저 거쳐야 할 겁니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "He runs the supply room on level 1. If you need something, you'll have to get pa"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11200",
+"old": "신성한 불꽃|신성한 불꽃|신성|불꽃",
+"new": "거룩한 불꽃|거룩한 불꽃|거룩한|불꽃",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Holy Flame|The Holy Flame|Holy|Flame"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11201",
+"old": "통합",
+"new": "단결|통합",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Unity"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11208",
+"old": "탱크|탱크",
+"new": "배양액 탱크|탱크",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The Vats|Vats"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11300",
+"old": "신성한 불꽃은 증오나 전쟁이 없는 멋진 신세계로 우리를 인도할 존재입니다.",
+"new": "거룩한 불꽃은 증오나 전쟁이 없는 멋진 신세계로 우리를 인도할 존재입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The Holy Flame is the one who will lead us into a brave new world which doesn't "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11315",
+"old": "두려워 마십시오! 이전에 죄인이었을지라도 신성한 불꽃은 여전히 당신을 환영합니다.",
+"new": "두려워 마십시오! 이전에 죄인이었을지라도 거룩한 불꽃은 여전히 당신을 환영합니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Fear not! If you were a sinner before, the Holy Flame still welcomes you."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11310",
+"old": "단결이야말로 우리에게 필요한 유일한 도움이지만, 고통스럽다면 우 박사가 당신의 고통을 덜어줄 겁니다.",
+"new": "단결이야말로 우리에게 필요한 유일한 도움이지만, 아프시다면 우 박사가 고통을 덜어 줄 겁니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The Unity is all the help we need, but if you are in pain, Dr. Wu ease your suff"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "11312",
+"old": "대사제님은 우리가 이 폐허를 우리 모두를 위한 더 나은 곳으로 바꿀 것이라고 말씀하셨습니다!",
+"new": "대사제님은 이 황무지를 우리 모두를 위한 더 나은 곳으로 바꿀 것이라고 말씀하셨습니다!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The High Priest says we will turn the wastes into a better place for all of us!"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15400",
+"old": "칸|칸족|레이더|위대한 칸",
+"new": "칸|위대한 칸|레이더",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Khans|Khan|Raider|Raiders|Great Khans"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15402",
+"old": "정크타운|쓰레기 마을",
+"new": "정크타운|정크 타운",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Junktown|Junk Town"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15503",
+"old": "왜 그들을 완전히 박살 내지 않는 건지 모르겠군.",
+"new": "왜 놈들을 완전히 박살 내지 않는 건지 모르겠군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why we don't crush them completely is beyond me."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15504",
+"old": "그들은 남쪽, 약간 서쪽에 있습니다. 우린 그들과 거래합니다. 주로 물이나 탄약이지만, 가끔은 더 좋은 무기도 거래하죠.",
+"new": "남쪽에서 약간 서쪽에 있다. 우린 그들과 거래하지. 주로 물이나 탄약이지만, 가끔은 더 좋은 무기도 산다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They are to the south and slightly west. We trade with them. Mostly for water an"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15506",
+"old": "가를이 한동안 그녀를 지켜봐 왔다고 하더군요. 전 그녀에 대해 들어본 적이 없습니다.",
+"new": "가를이 한동안 그녀를 눈여겨봐 왔다더군. 난 들어 본 적도 없다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Garl says he's had his eye on her for a while. I've never heard of her."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15507",
+"old": "그녀는 고문입니다. 약탈 계획을 짜죠.",
+"new": "그녀는 고문이다. 약탈 계획을 짜지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "She is an advisor. She plans the raids."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15508",
+"old": "그녀는 병기 담당입니다. 우리 장비를 수리하죠.",
+"new": "그녀는 병기 담당이다. 우리 장비를 수리하지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "She is the armorer. She repairs our equipment."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15509",
+"old": "그녀는 부지휘관입니다.",
+"new": "그녀는 부두목이다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "She is second in command."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15510",
+"old": "그는 자비로운 기부자들로부터 보급품을 수거합니다.",
+"new": "그는 자비로운 기부자들한테서 보급품을 거둬 온다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "He collects our supplies from gracious donators."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "15511",
+"old": "이곳 요리사입니다. 요즘은 쥐랑 이구아나 고기밖에 없는 것 같지만...",
+"new": "여기 요리사다. 요즘은 쥐랑 이구아나밖에 없는 것 같지만...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "He's the cook around here, although lately it seems like all we have is rat and "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16000",
+"old": "칸|칸|약탈자|약탈자들|위대한 칸",
+"new": "칸|위대한 칸|레이더|약탈자",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Khans|Khan|Raider|Raiders|Great Khans"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16016",
+"old": "바이퍼|바이퍼",
+"new": "바이퍼",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vipers|Viper"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16101",
+"old": "그는 칸의 우두머리입니다. 셰이디 샌즈를 노리는 가장 위험한 인물 중 하나죠. 그는 철권으로 약탈자 집단을 이끌고 있습니다.",
+"new": "그는 칸의 우두머리입니다. 셰이디 샌즈에 눈독을 들인 가장 위험한 자들 중 하나죠. 레이더 무리를 철권으로 이끌고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "He leads the Khans. He is one of the most dangerous men that has ever set eyes o"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16116",
+"old": "솔직히 말해서, 칸보다 그들이 더 무섭습니다.",
+"new": "솔직히 말해서, 칸보다 그놈들이 더 무섭습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Truth told, they scare me more than the Khans."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16117",
+"old": "오, 예전엔 브라민이 더 많았는데, 불과 몇 달 전 평원에서 약탈자들의 공격을 받아 좀 잃었습니다.",
+"new": "아, 예전엔 브라민이 더 많았는데, 불과 몇 달 전 평원에서 레이더들의 습격을 받아 좀 잃었습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Oh, we had more brahmin in the past, but we lost some to raider attacks on the p"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "16120",
+"old": "이안은 우리 경비원 중 한 명입니다. 약탈자들이 상단을 공격했을 때 부상을 입었는데, 그 후로 우리와 함께 지내고 있죠.",
+"new": "이안은 우리 경비 중 한 명입니다. 레이더들이 그의 캐러밴을 습격했을 때 부상을 입었는데, 그 후로 우리와 함께 지내고 있죠.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Ian is one of our guards. He was wounded when raiders attacked his caravan and i"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "17912",
+"old": "그건 미신입니다.",
+"new": "그건 지어낸 얘기입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That's a myth."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18100",
+"old": "애디툼에 오신 걸 환영합니다, 이방인.",
+"new": "여긴 애디툼이야, 외지인.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're in Adytum, outsider."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18101",
+"old": "추종자들은 바로 북쪽에 있는 오래된 도서관에 살고 있습니다. 그들은 관용과 평화를 설파하죠.",
+"new": "추종자들은 바로 북쪽에 있는 오래된 도서관에 살아. 관용과 평화를 설파하지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The Followers live in an old library just to the north. They preach tolerance an"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18102",
+"old": "대성당은 남쪽 해안가에 있습니다. 아이들은 평화로운 종교인들이에요.",
+"new": "대성당은 여기서 남쪽으로 좀 떨어진 만 근처에 있어. 아이들은 평화로운 종교야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The Cathedral is a ways to the south, by the bay. The Children are a peaceful re"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18103",
+"old": "그들은 서쪽에 있습니다. 매우 잔인하고 함정을 많이 설치해 뒀죠.",
+"new": "서쪽에 있어. 아주 잔인하고 함정을 많이 설치해 뒀지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They're on the west side. They are very vicious and have lots of traps."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18104",
+"old": "그들은 동쪽에 있습니다. 일종의 고성능 칼을 사용하죠.",
+"new": "동쪽에 있어. 무슨 첨단 기술로 만든 칼을 쓰지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They're on the east side. They use some sort of high-tech knives."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18105",
+"old": "그들은 북쪽 추종자들 너머에 있습니다. 갱들에게 무기를 팔죠.",
+"new": "북쪽 추종자들 너머에 있어. 갱단들한테 무기를 팔지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They're past the Followers to the north. They sell weapons to the gangs."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18106",
+"old": "우리는 그들과 거래합니다. 제가 아는 한 가장 큰 도시죠.",
+"new": "우린 그들과 거래해. 내가 아는 한 가장 큰 도시지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "We trade with them. They're the largest city I know of."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18107",
+"old": "우리 북동쪽에 있는 작은 도시입니다.",
+"new": "우리 북동쪽에 있는 작은 도시야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "They're a small city northeast of us."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18108",
+"old": "전혀 들어본 적 없습니다.",
+"new": "들어 본 적 없어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Never heard of it."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18109",
+"old": "타인의 상점은 정문 근처 지하에 있습니다. 그가 많은 물자를 팔 수 있을 겁니다.",
+"new": "타인의 상점은 정문 근처 지하에 있어. 물자를 많이 살 수 있을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Tine's store is underground near the gate. He can sell you many supplies."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18110",
+"old": "그는 시장입니다. 일을 아주 잘하죠.",
+"new": "시장이야. 일을 아주 잘하지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "He's the mayor. He does a good job."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18111",
+"old": "동쪽으로 며칠 거리에 있는 죽은 자들의 도시입니다.",
+"new": "동쪽으로 며칠 거리에 있는 죽은 자들의 도시야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's a city of the dead, several days to the east."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18115",
+"old": "바보야? 여기가 본야드야. 자네는 지금 그 안에 있다고.",
+"new": "바보야? 여기가 본야드야. 넌 지금 그 안에 있다고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Are you an idiot? The Boneyard is here; you're in it."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18116",
+"old": "몇 년 전까지만 해도 의사가 있는 작은 병원이 있었지. 레귤레이터들이 우리 물건을 훔쳤다는 이유로 그를 처단한 건 정당한 일이었어!",
+"new": "몇 년 전까지만 해도 의사가 있는 작은 병원이 있었지. 레귤레이터들이 우리 걸 훔친 죄로 그를 처단했어. 당연한 일이지!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There was a small hospital with a doctor up until a few years ago. The Regulator"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18120",
+"old": "브라민과 함께 여행한다면, 갱단은 분명히 자네를 목표로 삼을 거야.",
+"new": "브라민을 끌고 다닌다면, 갱단은 분명히 널 표적으로 삼을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "If you're traveling with brahmin, the gangs will certainly make you a target."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18311",
+"old": "죽은 자들의 도시? 멀리 동쪽에 이상한 식인종들이 사는 곳이라고 하더군. 내가 자네라면 가보지 않을 거야.",
+"new": "죽은 자들의 도시? 멀리 동쪽에 이상한 식인종들이 사는 곳이라더군. 내가 너라면 안 갈 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The city of the dead? It's supposedly a place inhabited by strange cannibals far"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18200",
+"old": "아디텀|애디툼",
+"new": "애디툼|아디텀",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Adytum|Adytown"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18501",
+"old": "우리는 묵시록의 추종자들이네.",
+"new": "우리는 묵시록의 추종자들이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "We are the Followers of the Apocalypse."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18502",
+"old": "애디툼을 지나 남쪽에 있는 광신도들이지.",
+"new": "애디툼을 지나 남쪽에 있는 사이비 종교지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A cult to the south, past Adytum."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18505",
+"old": "북쪽에 있는 갱단이네.",
+"new": "북쪽에 있는 갱단이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "A gang to the north."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18510",
+"old": "여기가 본야드네.",
+"new": "여기가 본야드야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "This is the Boneyard."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18701",
+"old": "우리는 묵시록의 추종자들입니다. 전쟁의 폭풍 뒤에 나타나 평화의 안식처를 가져다준다는 의미에서 이런 이름을 붙였습니다.",
+"new": "우리는 묵시록의 추종자들입니다. 전쟁의 폭풍이 지나간 뒤에 평화의 위안을 가져다주러 왔다는 의미에서 이런 이름을 붙였습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We are the Followers of the Apocalypse. We take this name because we come after "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18901",
+"old": "우리는 묵시록의 추종자들입니다. 세상에 평화와 학문을 다시 가져오고, 전쟁의 무기가 다시는 대지를 흉터 입히지 않게 하는 것이 우리의 의무입니다.",
+"new": "우리는 묵시록의 추종자들입니다. 세상에 평화와 학문을 다시 가져오고, 전쟁의 무기가 다시는 대지에 상처를 남기지 못하게 하는 것이 우리의 의무입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We are the Followers of the Apocalypse. It is our duty to bring peace and learni"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18903",
+"old": "근친교배와 자칼 같은 놈들입니다. 자기들과 혈연이 아닌 모든 것을 공격하죠. 여기서 서쪽에 함정으로 둘러싸인 요새에 살고 있습니다.",
+"new": "근친상간자에 자칼 같은 놈들입니다. 자기들과 혈연이 아니면 눈에 보이는 건 뭐든 공격하죠. 여기서 서쪽, 함정으로 둘러싸인 요새에 살고 있습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Inbreds and jackals. They attack anything in sight that isn't related to them. T"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18910",
+"old": "이곳은 엔젤스 본야드의 심장부입니다. 옛 도시 로스앤젤레스의 이름과, 폭탄이 떨어진 후 이곳을 뒤덮었던 죽은 이들의 유골(Boneyard)에서 이름을 땄죠.",
+"new": "이곳은 엔젤스 본야드의 심장부입니다. 옛 도시 로스앤젤레스와, 폭탄이 떨어진 뒤 이곳을 뒤덮었던 죽은 이들의 유골에서 이름을 땄죠.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is the heart of the Angel's Boneyard, named for the old city of Los Angeles"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22601",
+"old": "물 상인|워터 머천트",
+"new": "물 상인|물 상인들",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Water Merchants|Water Merchant"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22620",
+"old": "어다이텀|어다이타운",
+"new": "애디툼|애디타운",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Adytum|Adytown"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22628",
+"old": "찌꺼기|낙오자|뮤턴트|변이체",
+"new": "스캐그|뮤턴트",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Skag|Skags|Muties|Mutant|Mutants"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22703",
+"old": "스스로 위험을 자초하지 않고 적정 가격을 제시하는 온건한 상인 집단입니다.",
+"new": "스스로 위험을 찾아 나서지 않으면서 공정한 가격을 제시하는 온건한 상인 집단입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A medium tempered group of traders who offer fair prices without having to seek "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22705",
+"old": "섬뜩한 곳이죠. 어떤 이들은 그곳에 정상인의 뇌를 먹고 사는 변이된 인간들이 나온다고 합니다. 허브의 동쪽 어딘가에 있습니다.",
+"new": "섬뜩한 곳이죠. 사람의 뇌를 먹고 사는 변이된 인간들이 출몰한다는 말도 있습니다. 허브의 동쪽 어딘가에 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Creepy place. Some say that it is haunted by mutated humans who eat normal peopl"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22710",
+"old": "쥐가 들끓는 그곳은 갱단 전쟁으로 엉망입니다. 애디툼과 건 러너들과의 거대한 거래가 아니었다면, 어떤 상인도 그곳에 가려 하지 않았을 겁니다.",
+"new": "쥐가 들끓는 그곳은 갱단 전쟁으로 엉망입니다. 애디툼, 건 러너와의 짭짤한 거래가 아니었다면, 어떤 상인도 그곳에 가려 하지 않았을 겁니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That rat infested place is riddled with gang warfare. Were it not for the great "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22712",
+"old": "올드 타운은 마을 북동쪽에 있습니다. 낙오자들과 뮤턴트들만 머무는 곳이죠. 그곳 어딘가에 소위 '도둑 길드'라는 게 있다고 들었습니다.",
+"new": "올드 타운은 마을 북동쪽에 있습니다. 스캐그와 뮤턴트들만 어슬렁거리는 곳이죠. 그곳 어딘가에 소위 '도둑 길드'라는 게 있다고 들었습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town is on the northeastern side of town. Only people that hang out there ar"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22728",
+"old": "낙오자들과 뮤턴트들은 올드 타운에 머뭅니다. 그들을 멀리하는 게 좋을 겁니다.",
+"new": "스캐그와 뮤턴트들은 올드 타운에 모여 있습니다. 가까이하지 않는 게 좋을 겁니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The skags and muties hang out in Old Town. You want to stay clear of them."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23912",
+"old": "올드 타운은 마을 북동쪽에 있습니다. 부랑자나 돌연변이들만 모이는 곳이죠. 그곳 어딘가에 '도둑 길드'라는 게 있다고 들었습니다.",
+"new": "올드 타운은 마을 북동쪽에 있습니다. 스캐그와 뮤턴트들만 어슬렁거리는 곳이죠. 그곳 어딘가에 소위 '도둑 길드'라는 게 있다고 들었습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Old Town is on the northeastern side of town. Only people that hang out there ar"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22715",
+"old": "어린아이들이 말을 잘 듣게 하려고 겁줄 때 쓰는 신화일 뿐입니다.",
+"new": "어린아이들이 말을 잘 듣게 하려고 겁줄 때 쓰는 지어낸 얘기일 뿐입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A myth to scare little children into behaving."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23915",
+"old": "어린애들 말 잘 듣게 하려고 지어낸 신화일 뿐입니다.",
+"new": "어린애들 말 잘 듣게 하려고 겁주는 지어낸 얘기일 뿐입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A myth to scare little children into behaving."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23802",
+"old": "크림슨 캐러밴|크림슨|크림슨 상단",
+"new": "크림슨 캐러밴|크림슨",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Crimson Caravans|Crimson|Crimson Caravan"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23803",
+"old": "파 고 트레이더|파고|파고 상인|파 고 상단",
+"new": "파 고 트레이더스|파고|파고 상인",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Far Go Traders|Fargo|Fargo Trader|Fargo Traders|FAR-GO-TRADERS|Far Go|Far-Go"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23804",
+"old": "대성당의 아이들|교단|대성당|CoC",
+"new": "대성당의 아이들|아이들|대성당|CoC",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Children of the Cathedral|Children|Cathedral|CoC"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23905",
+"old": "오싹한 곳이죠. 사람의 뇌를 먹는 돌연변이들이 들끓는다는 소문도 있습니다. 허브의 동쪽 어딘가에 있습니다.",
+"new": "섬뜩한 곳이죠. 사람의 뇌를 먹고 사는 변이된 인간들이 출몰한다는 말도 있습니다. 허브의 동쪽 어딘가에 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Creepy place. Some say that it is haunted by mutated humans who eat normal peopl"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23906",
+"old": "여기서 남동쪽에 핵을 맞은 곳이 있다는 이야기가 있습니다.",
+"new": "여기서 남동쪽에 핵탄두를 맞은 곳이 있다는 이야기가 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There are some stories which say there is a place to the southeast of here which"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23913",
+"old": "여기는 다운타운 구역입니다. 무기 상점, 무기고, 대출 회사, 그리고 몰타의 매가 여기에 있습니다.",
+"new": "여기는 다운타운 구역입니다. 무기점, 무기고, 프렌들리 대출 회사, 그리고 몰타의 매가 여기에 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You're in the Downtown district. You can find the Weapon Shop, The Armory, Frien"
+}
+]

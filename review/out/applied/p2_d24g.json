@@ -1,0 +1,902 @@
+[
+{
+"file": "game/proto.msg",
+"id": "456",
+"old": "방사능전갈",
+"new": "라드스콜피온",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Radscorpions"
+},
+{
+"file": "game/proto.msg",
+"id": "459",
+"old": "센타우로스",
+"new": "켄타우로스",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Centaurs"
+},
+{
+"file": "game/proto.msg",
+"id": "307",
+"old": ".40 캘리버",
+"new": ".40구경",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": ".40 cal"
+},
+{
+"file": "game/proto.msg",
+"id": "309",
+"old": ".44 캘리버",
+"new": ".44구경",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": ".44 cal"
+},
+{
+"file": "game/proto.msg",
+"id": "1481",
+"old": "지금까지 짓뭉개버린 맨티(거대 변이 사마귀)의 총수입니다.",
+"new": "지금까지 짓뭉개버린 사마귀(거대 변이 사마귀)의 총수입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This line shows the total number of dead Manti, or large mutated mantis-like ins"
+},
+{
+"file": "game/proto.msg",
+"id": "901",
+"old": "응급 처치 상자의 보급품이 다 떨어졌습니다.",
+"new": "구급함의 보급품이 다 떨어졌습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The supplies in the First Aid Kit run out."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "19400",
+"old": "뉴카콜라 기계",
+"new": "누카콜라 기계",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nuka-Cola Machine"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "4600",
+"old": "학자",
+"new": "서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "20000",
+"old": "학자",
+"new": "서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "26400",
+"old": "초보 기사",
+"new": "신병 기사",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Initiate Knight"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "26900",
+"old": "초보 기사",
+"new": "신병 기사",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Initiate Knight"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "26500",
+"old": "선임 초보 기사",
+"new": "선임 신병 기사",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Initiate Knight"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "27000",
+"old": "선임 초보 기사",
+"new": "선임 신병 기사",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Initiate Knight"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28000",
+"old": "초보 학자",
+"new": "신병 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Initiate Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28500",
+"old": "초보 학자",
+"new": "신병 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Initiate Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28100",
+"old": "선임 초보 학자",
+"new": "선임 신병 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Initiate Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28600",
+"old": "선임 초보 학자",
+"new": "선임 신병 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Initiate Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28200",
+"old": "견습 학자",
+"new": "견습 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Apprentice Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28700",
+"old": "견습 학자",
+"new": "견습 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Apprentice Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28300",
+"old": "일반 학자",
+"new": "일반 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Journeyman Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28800",
+"old": "일반 학자",
+"new": "일반 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Journeyman Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28400",
+"old": "선임 학자",
+"new": "선임 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Scribe"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "28900",
+"old": "선임 학자",
+"new": "선임 서기",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Senior Scribe"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "5001",
+"old": "이 APU는 볼트 단지 내에 오래된 공기를 배출하고 신선한 공기를 주입합니다. 이것은 고장났습니다.",
+"new": "이 APU는 볼트 단지 내에 오래된 공기를 배출하고 신선한 공기를 주입합니다. 이것은 고장 났습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "An APU cleans the old air to provide new air for the complex. This one is broken"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "7901",
+"old": "작은 바위더미입니다.",
+"new": "작은 바위 더미입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A small pile of rocks."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "8001",
+"old": "작은 바위더미입니다.",
+"new": "작은 바위 더미입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A small pile of rocks."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "9301",
+"old": "작은 바위더미입니다.",
+"new": "작은 바위 더미입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A small pile of rocks."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "21001",
+"old": "이 침대는 낡아서 상태가 안좋습니다. (밤에도 그럴 것입니다.)",
+"new": "이 침대는 낡아서 상태가 안 좋습니다. (밤에도 그럴 것입니다.)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This bed has seen better days (and probably nights, too.)"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "23001",
+"old": "이 의자는 매우 낡아서 상태가 안좋습니다.",
+"new": "이 의자는 매우 낡아서 상태가 안 좋습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This chair looks like it has seen better years."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "23601",
+"old": "이 사무실 의자는 낡아서 상태가 안좋습니다. 이것은 이제 쓰레기일 뿐입니다.",
+"new": "이 사무실 의자는 낡아서 상태가 안 좋습니다. 이것은 이제 쓰레기일 뿐입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This office chair has seen better days. It's pretty much trash, now."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "28301",
+"old": "부서진 도자기 싱크대입니다. 그 안에 갈색으로 썩은 물 웅덩이가 있고, 물 위에 죽은 쥐가 떠있습니다.",
+"new": "부서진 도자기 싱크대입니다. 그 안에 갈색으로 썩은 물 웅덩이가 있고, 물 위에 죽은 쥐가 떠 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A broken porcelain sink. There is small puddle of brown water in the basin, with"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "28501",
+"old": "부서진 도자기 싱크대입니다. 그 안에 갈색으로 썩은 물 웅덩이가 있고, 물 위에 죽은 쥐가 떠있습니다.",
+"new": "부서진 도자기 싱크대입니다. 그 안에 갈색으로 썩은 물 웅덩이가 있고, 물 위에 죽은 쥐가 떠 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A broken porcelain sink. There is small puddle of brown water in the basin, with"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "30801",
+"old": "이 변기는 고장났습니다.",
+"new": "이 변기는 고장 났습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This toilet is broken."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "31001",
+"old": "이 변기는 고장났습니다. 그리고 당신이 여자라면 쓸모가 없을 것입니다.",
+"new": "이 변기는 고장 났습니다. 그리고 당신이 여자라면 쓸모가 없을 것입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This toilet is broken and definitely not useable if you're a woman."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "33100",
+"old": "물 탱크",
+"new": "물탱크",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Water Tank"
+},
+{
+"file": "game/pro_scen.msg",
+"id": "33101",
+"old": "이 거대한 물 탱크는 액체를 함유하고 있습니다. 아마 물을 저장하기 위해 만들어졌으리라 믿습니다.",
+"new": "이 거대한 물탱크는 액체를 함유하고 있습니다. 아마 물을 저장하기 위해 만들어졌으리라 믿습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A large tank that holds liquids. In this case, you believe that it was designed "
+},
+{
+"file": "game/pro_scen.msg",
+"id": "44301",
+"old": "작은 바위더미입니다.",
+"new": "작은 바위 더미입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A small pile of rocks."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "56601",
+"old": "간판엔 이렇게 적혀있습니다: 술집. 확실히 그런 것 같군요.",
+"new": "간판엔 이렇게 적혀 있습니다: 술집. 확실히 그런 것 같군요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The sign reads BAR. That should be pretty self-evident."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "60401",
+"old": "좋아보이는 금속제 테이블입니다.",
+"new": "좋아 보이는 금속제 테이블입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A nice looking metal table."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "60501",
+"old": "좋아보이는 금속제 테이블입니다.",
+"new": "좋아 보이는 금속제 테이블입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A nice looking metal table."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "60601",
+"old": "좋아보이는 금속제 테이블입니다.",
+"new": "좋아 보이는 금속제 테이블입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A nice looking metal table."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "60701",
+"old": "좋아보이는 금속제 테이블입니다.",
+"new": "좋아 보이는 금속제 테이블입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A nice looking metal table."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "61801",
+"old": "당신이 변기 페티쉬가 있다면, 이것은 멋진 변기가 될 것입니다.",
+"new": "당신이 변기 페티시가 있다면, 이것은 멋진 변기가 될 것입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "If you had a toilet fetish, then this would be a nice toilet."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "65101",
+"old": "이 테이블은 매우 녹슬었습니다. 중앙의 배수구는 막혀있습니다.",
+"new": "이 테이블은 매우 녹슬었습니다. 중앙의 배수구는 막혀 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This table is very rusty. The drain in the center of the table is clogged."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "65701",
+"old": "거대한 물 탱크입니다. 관리가 잘된 것 같은데, 아마 좋은 일일 겁니다.",
+"new": "거대한 물탱크입니다. 관리가 잘된 것 같은데, 아마 좋은 일일 겁니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A large water-tank. Looks well-maintained, which is probably a good thing."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "67801",
+"old": "매우 좋아보이는 침대입니다.",
+"new": "매우 좋아 보이는 침대입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very nice looking bed."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "67901",
+"old": "매우 좋아보이는 침대입니다.",
+"new": "매우 좋아 보이는 침대입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very nice looking bed."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "68001",
+"old": "매우 좋아보이는 침대입니다.",
+"new": "매우 좋아 보이는 침대입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very nice looking bed."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "68101",
+"old": "매우 좋아보이는 침대입니다.",
+"new": "매우 좋아 보이는 침대입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very nice looking bed."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "76601",
+"old": "이 받침대는 숨을 쉬고 있는 것 처럼 보입니다.",
+"new": "이 받침대는 숨을 쉬고 있는 것처럼 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The pedestal looks as if it were slowly breathing in and out."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "78801",
+"old": "이 모니터는 고장났고 작동시킬 수 없습니다.",
+"new": "이 모니터는 고장 났고 작동시킬 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "These monitors are broken and cannot function."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "78901",
+"old": "이 모니터는 고장났고 작동시킬 수 없습니다.",
+"new": "이 모니터는 고장 났고 작동시킬 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "These monitors are broken and cannot function."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "79001",
+"old": "이 모니터는 고장났고 작동시킬 수 없습니다.",
+"new": "이 모니터는 고장 났고 작동시킬 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "These monitors are broken and cannot function."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "79101",
+"old": "이 모니터는 고장났고 작동시킬 수 없습니다.",
+"new": "이 모니터는 고장 났고 작동시킬 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "These monitors are broken and cannot function."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "79801",
+"old": "이 테이블의 상태는 매우 안좋습니다.",
+"new": "이 테이블의 상태는 매우 안 좋습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This table is in very poor condition."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "80401",
+"old": "이 컴퓨터는 고장났습니다.",
+"new": "이 컴퓨터는 고장 났습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This computer is broken."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "80501",
+"old": "이 컴퓨터는 고장났습니다.",
+"new": "이 컴퓨터는 고장 났습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This computer is broken."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "80601",
+"old": "이 컴퓨터는 고장났습니다.",
+"new": "이 컴퓨터는 고장 났습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This computer is broken."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "84801",
+"old": "아주 평범한 나무문입니다.",
+"new": "아주 평범한 나무 문입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very normal wooden door."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "84901",
+"old": "아주 평범한 나무문입니다.",
+"new": "아주 평범한 나무 문입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very normal wooden door."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "85001",
+"old": "아주 평범한 나무문입니다.",
+"new": "아주 평범한 나무 문입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A very normal wooden door."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "85101",
+"old": "이 사인은 '친구론' 이라고 적혀있습니다.",
+"new": "이 사인은 '친구론' 이라고 적혀 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This sign stands for Friendly Lending Company."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "85401",
+"old": "이것은 몰타의 매라고 적혀진 네온 사인 간판입니다.",
+"new": "이것은 몰타의 매라고 적혀진 네온사인 간판입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is a neon sign for the Maltese Falcon."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "87001",
+"old": "간판엔 이렇게 적혀있습니다: 경찰.",
+"new": "간판엔 이렇게 적혀 있습니다: 경찰.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The sign reads: Police."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "87101",
+"old": "이 간판에는 '파 고 트레이더스'라고 적혀있습니다.",
+"new": "이 간판에는 '파 고 트레이더스'라고 적혀 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is the sign of the Far Go Traders."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "87201",
+"old": "간판에는 이렇게 적혀있습니다: 건 러너.",
+"new": "간판에는 이렇게 적혀 있습니다: 건 러너.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This sign is labeled: Gunrunners."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "87301",
+"old": "이 간판에는 크림슨 캐러밴 무역 회사라고 적혀있습니다.",
+"new": "이 간판에는 크림슨 캐러밴 무역 회사라고 적혀 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is the sign of the Crimson Caravan trading company."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "87401",
+"old": "간판엔 이렇게 적혀있습니다: 병원. 아마도 좋은 곳 같습니다.",
+"new": "간판엔 이렇게 적혀 있습니다: 병원. 아마도 좋은 곳 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This sign reads: Hospital. This might be a good thing."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "88601",
+"old": "가로등입니다. 잘 작동하는것 처럼 보입니다.",
+"new": "가로등입니다. 잘 작동하는것처럼 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A lamp post. It looks like it is in good working order."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "88701",
+"old": "간판엔 이렇게 적혀있습니다: 모텔.",
+"new": "간판엔 이렇게 적혀 있습니다: 모텔.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The sign reads: Motel."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "89101",
+"old": "간판엔 이렇게 적혀있습니다: 감옥.",
+"new": "간판엔 이렇게 적혀 있습니다: 감옥.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This sign reads: Jail."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "89201",
+"old": "이 간판은 스컴 핏 바와 매드하우스의 간판입니다.",
+"new": "이 간판은 스컴 피트 바와 매드하우스의 간판입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is the sign of the Skum Pitt bar and madhouse."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "186001",
+"old": "이 크리살리스 모터스 크루저는 연식에 비해 꽤 상태가 좋아 보입니다.",
+"new": "이 크리설리스 모터스 크루저는 연식에 비해 꽤 상태가 좋아 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This Chrysalis Motors Cruiser looks to be in pretty good shape for its age."
+},
+{
+"file": "game/pro_scen.msg",
+"id": "186101",
+"old": "이 크리살리스 모터스 크루저는 연식에 비해 꽤 상태가 좋아 보입니다.",
+"new": "이 크리설리스 모터스 크루저는 연식에 비해 꽤 상태가 좋아 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This Chrysalis Motors Cruiser looks to be in pretty good shape for its age."
+},
+{
+"file": "game/pro_item.msg",
+"id": "7900",
+"old": "플레어",
+"new": "조명탄",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Flare"
+},
+{
+"file": "game/pro_item.msg",
+"id": "20500",
+"old": "플레어",
+"new": "조명탄",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Flare"
+},
+{
+"file": "game/proto.msg",
+"id": "587",
+"old": "플레어에 불을 붙였습니다.",
+"new": "조명탄에 불을 붙였습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You light the flare."
+},
+{
+"file": "game/proto.msg",
+"id": "588",
+"old": "당신의 플레어는 벌써 켜져있습니다.",
+"new": "당신의 조명탄는 벌써 켜져있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The flare is already lit."
+},
+{
+"file": "game/proto.msg",
+"id": "911",
+"old": "야전 응급 처치 키트의 물자가 다 떨어졌습니다.",
+"new": "야전 구급함의 물자가 다 떨어졌습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The supplies in the Field Medic First Aid Kit run out."
+},
+{
+"file": "game/map.msg",
+"id": "242",
+"old": "1 층",
+"new": "1층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "243",
+"old": "2 층",
+"new": "2층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 2"
+},
+{
+"file": "game/map.msg",
+"id": "245",
+"old": "3 층",
+"new": "3층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 3"
+},
+{
+"file": "game/map.msg",
+"id": "246",
+"old": "4 층",
+"new": "4층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 4"
+},
+{
+"file": "game/map.msg",
+"id": "252",
+"old": "탑 1 층",
+"new": "탑 1층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tower Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "254",
+"old": "탑 2 층",
+"new": "탑 2층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tower Level 2"
+},
+{
+"file": "game/map.msg",
+"id": "255",
+"old": "탑 3 층",
+"new": "탑 3층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tower Level 3"
+},
+{
+"file": "game/map.msg",
+"id": "256",
+"old": "탑 4 층",
+"new": "탑 4층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tower Level 4"
+},
+{
+"file": "game/map.msg",
+"id": "293",
+"old": "요새 1 층",
+"new": "요새 1층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Stronghold Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "294",
+"old": "요새 2 층",
+"new": "요새 2층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Stronghold Level 2"
+},
+{
+"file": "game/map.msg",
+"id": "299",
+"old": "굴 1 층",
+"new": "굴 1층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Lair Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "300",
+"old": "굴 2 층",
+"new": "굴 2층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Lair Level 2"
+},
+{
+"file": "game/map.msg",
+"id": "302",
+"old": "굴 3 층",
+"new": "굴 3층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Lair Level 3"
+},
+{
+"file": "game/map.msg",
+"id": "303",
+"old": "굴 4 층",
+"new": "굴 4층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Lair Level 4"
+},
+{
+"file": "game/map.msg",
+"id": "326",
+"old": "1 층",
+"new": "1층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 1"
+},
+{
+"file": "game/map.msg",
+"id": "327",
+"old": "2 층",
+"new": "2층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 2"
+},
+{
+"file": "game/map.msg",
+"id": "328",
+"old": "3 층",
+"new": "3층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 3"
+},
+{
+"file": "game/map.msg",
+"id": "329",
+"old": "4 층",
+"new": "4층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 4"
+},
+{
+"file": "game/map.msg",
+"id": "330",
+"old": "5 층",
+"new": "5층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 5"
+},
+{
+"file": "game/map.msg",
+"id": "331",
+"old": "6 층",
+"new": "6층",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level 6"
+},
+{
+"file": "game/pro_misc.msg",
+"id": "2400",
+"old": "플레어",
+"new": "조명탄",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Flare"
+}
+]

@@ -1,0 +1,218 @@
+[
+{
+"file": "dialog/globldor.msg",
+"id": "190",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "191",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "194",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "198",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 파란색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this blue door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "199",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 파란색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this blue door. You wonder if there is"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "202",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 파란색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this blue door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "203",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 파란색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this blue door. You wonder if there is"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "190",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "191",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "194",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "198",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "199",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "202",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "203",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 빨간색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "190",
+"old": "이 초록색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 초록색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this green door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "191",
+"old": "이 초록색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 초록색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this green door. You wonder if there i"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "194",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "198",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "199",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "202",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "203",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"new": "이 노란색 문에는 고전압 보안 시스템이 보입니다. 우회할 패스키가 있을지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+}
+]

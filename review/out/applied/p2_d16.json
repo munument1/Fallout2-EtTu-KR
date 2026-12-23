@@ -1,0 +1,281 @@
+[
+{
+"file": "dialog/prisonr.msg",
+"id": "125",
+"old": "점을 얻었습니다. 구울 죄수를 풀어주었습니다.",
+"new": "점을 얻었습니다. 구울 죄수를 풀어 주었습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "experience for freeing the ghoul prisoner."
+},
+{
+"file": "dialog/nh2opump.msg",
+"id": "118",
+"old": "점을 얻었습니다. 워터 펌프를 고쳤습니다. 구울들이 고마워할 것입니다!",
+"new": "점을 얻었습니다. 물 펌프를 고쳤습니다. 구울들이 고마워할 것입니다!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "experience for fixing the water pump. The ghouls will be grateful!"
+},
+{
+"file": "dialog/harold.msg",
+"id": "112",
+"old": "너한테 무슨 일이 있었던 거야?",
+"new": "너 어쩌다 그렇게 됐어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What happened to you?"
+},
+{
+"file": "dialog/harold.msg",
+"id": "114",
+"old": "상황이 나아지길 바라. 나중에 봐.",
+"new": "상황이 나아지면 좋겠네. 또 봐.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hope things get better. See you around."
+},
+{
+"file": "dialog/harold.msg",
+"id": "121",
+"old": "그럼 네 나이가 얼마나 되는지 알고 있어?",
+"new": "그럼 네 나이가 몇인지 알기는 해?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Do you realize how old that makes you?"
+},
+{
+"file": "dialog/harold.msg",
+"id": "127",
+"old": "경비들은 도와주지 않았어?",
+"new": "경비들이 도와주지 않았어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Didn't the guards help?"
+},
+{
+"file": "dialog/harold.msg",
+"id": "129",
+"old": "당연히 도움이 됐지, 이 멍청아! 그냥 감당하기에 너무 많았을 뿐이라고!",
+"new": "당연히 도와줬지, 이 멍청아! 감당하기엔 빌어먹게 너무 많았을 뿐이야!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Course they helped, ya bonehead! Just too damn many to handle!"
+},
+{
+"file": "dialog/harold.msg",
+"id": "131",
+"old": "아니, 죽었지! [웃으며 쿨럭] 이 농담 참 좋아한다니까.",
+"new": "아니, 죽었지! [웃다가 쿨럭] 아, 이 농담 참 좋다니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Didn't. Got killed! [laughing cough] Love that joke."
+},
+{
+"file": "dialog/harold.msg",
+"id": "157",
+"old": "내 방식대로 듣든가, 아니면 나가든가. 선택하게나, 친구.",
+"new": "내 방식대로 하든가, 그냥 가든가. 선택하게, 친구.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "My way or walk away. Your choice, friend."
+},
+{
+"file": "dialog/harold.msg",
+"id": "158",
+"old": "난 갈래.",
+"new": "갈래.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Walking."
+},
+{
+"file": "dialog/harold.msg",
+"id": "159",
+"old": "알겠어. 긴 걸로 해.",
+"new": "알았어. 긴 걸로 해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay. Long it is."
+},
+{
+"file": "dialog/harold.msg",
+"id": "160",
+"old": "일종의 오래된 군사 기지였어. 거기 들어가면서 사람을 아주 많이 잃었지.",
+"new": "무슨 오래된 군사 기지였어. 들어가면서 사람을 많이 잃었지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Some sort of old military base. We lost a lotta folks getting in there."
+},
+{
+"file": "dialog/viola.msg",
+"id": "179",
+"old": "그 대재앙을 일으킨 인간들을 보세요! 그들은 평화와 단결 또한 믿지 않습니다. 그리고 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"new": "대재앙을 일으킨 사람들을 보세요! 그들은 평화와 단결을 믿지 않았고, 우리에게 무슨 짓을 했는지 보세요! 단결만이 이런 일이 다시 일어나는 것을 막을 유일한 길입니다. 그리고 단결은 '지금' 이루어져야 합니다. 전 세계의 다른 볼트들이 병력을 모을 기회를 갖기 전에요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Look at the people who caused the Apocalypse! They didn't believe in peace and u"
+},
+{
+"file": "dialog/viola.msg",
+"id": "207",
+"old": "세상이 변화가 없진 않을 거예요. 절대요. 만약에 우리 모두가 집단을 형성하길 시작한다면, 결국엔 하나의 집단의 힘이 강력해지고, 대재앙은 재발되겠지요. 저희와 함께해서 이런 일이 시작되기 전에 통일 해요! 한번 생각해보세요!",
+"new": "세상은 그 상태로 머물지 않아요. 절대로요. 우리가 하는 일이 강력한 고립 집단을 여럿 만드는 것뿐이라면, 결국 그중 하나가 대재앙을 다시 일으킬 만큼 강해질 거예요. 그 전에 우리와 함께 세상을 단결시켜요! 생각해 보세요!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "The world won't stay like that. It never does. And if all we do is build packs o"
+},
+{
+"file": "dialog/viola.msg",
+"id": "208",
+"old": "그건 어떤 문제도 해결할 수 없는 겁쟁이 같은 변명일 뿐이에요. 만약 삶이 구리다면, 바꾸도록 노력해봐야죠. 그것이 우리 스스로에 대한, 우리의 자식 세대를 위한 의무예요. 만약 우리가 전쟁으로 분열된다면 그때도 세상이 멀쩡히 존재할 수 있을까요? 한번 생각해보세요!",
+"new": "그건 아무것도 해결하지 못하는 비겁한 변명일 뿐이에요. 삶이 엿 같다면 바꾸려고 노력해야죠. 우리 자신과 우리 아이들을 위해 그래야 해요. 우리가 서로 싸우는 조각으로 갈라져도 세상이 그대로일 것 같아요? 생각해 보세요!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "And that's just a cowardly excuse that solves nothing. If life is shitty, we sho"
+},
+{
+"file": "dialog/viola.msg",
+"id": "212",
+"old": "대재앙 때문이죠. 그들이 한 짓을 보세요! 단결은 이런 일이 재발하는 것을 막기 위한 유일한 방법입니다. 지금 당장 실행하는 수밖에 없습니다. 볼트에 남아 있는 사람들이 힘을 모으기 전에 어서요.",
+"new": "대재앙 때문이죠! 그게 우리에게 무슨 짓을 했는지 보세요! 단결만이 이런 일이 다시 일어나는 것을 막을 유일한 길입니다. 그리고 단결은 '지금' 이루어져야 합니다. 전 세계의 다른 볼트들이 병력을 모을 기회를 갖기 전에요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Because of the Apocalypse! Look what it did to us! Unity is the only way to prev"
+},
+{
+"file": "dialog/viola.msg",
+"id": "288",
+"old": "가능한 크게요. 세상은 혼돈에 빠져있습니다. 저희는 질서가 필요해요, 그렇지 못하면 저흰 살아남을 수 없어요. 우리는 질서를 가져오고, 괴물들로부터 해를 입는 것을 방지합니다. 대재앙 때 처럼은 안 되지요. 한번 잘 생각해보세요. 그럼 이만.",
+"new": "최대한 크게요. 세상은 혼돈에 빠져 있어요. 질서가 없으면 살아남지 못할 거예요. 우리가 질서를 가져오고, 대재앙 때처럼 괴물들이 세상을 다시 해치지 못하게 막을 거예요. 어쨌든 생각해 볼 만한 얘기죠. 안녕히 가세요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "As large as possible. The world is in chaos. It needs order, or it will not surv"
+},
+{
+"file": "dialog/viola.msg",
+"id": "289",
+"old": "그들의 이기적인 욕망으로 선량한 인간에게 피해를 준 자들입니다. 대재앙은 그런 이기적인 인간에 의해 일어났습니다. 만약 세상이 살아남으려면, 이런 광기가 사람에 의해 정화되지 않으면 안됩니다. 한번 잘 생각해보세요. 그럼 이만.",
+"new": "이기적인 욕망 때문에 인류의 더 큰 이익을 거스르는 자들이에요. 대재앙은 인간의 이기심 때문에 일어났어요. 세상이 살아남으려면 인간의 마음에서 이 광기를 몰아내야 해요. 어쨌든 생각해 볼 만한 얘기죠. 안녕히 가세요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Those who would let their selfish desires oppose the better good of humanity. Th"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2281",
+"old": "(슬롯머신이 보입니다. 튼튼하고 거친 프레임과 황금색 손잡이가 조명 아래서 태양신처럼 빛납니다. 동전 투입구가 유혹적으로 당신을 유인하고, 당신의 허벅지는 기대감으로 달아오릅니다. 쳐다보고 있자니 갑자기 동전 투입구에서 굵직한 남자의 목소리가 속삭입니다.) *여기서 당신 같은 미인은 본 적이 없는데 말이야. 운에 한번 맡겨보겠어?*",
+"new": "(슬롯머신이 보입니다. 튼튼하고 다부진 틀과 금빛 손잡이가 조명 아래서 태양신처럼 빛납니다. 동전 투입구가 유혹하듯 당신을 부르고, 당신의 허벅지는 기대감으로 달아오릅니다. 바라보고 있자니 갑자기 동전 투입구에서 굵직한 남자 목소리가 속삭입니다.) *이 근처에서 당신 같은 미인은 처음 보는데, 아가씨. 운을 한번 시험해 보겠어?*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "(You see a slot machine. Its strong, rugged frame and golden handle gleam like a"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2301",
+"old": "*난 아직 여기 있어, 달링.* (슬롯머신이 목소리를 낮춥니다.) *정말 멋진 남자네, 알고 있어? 자, 어서... 이 늙은 아가씨한테 동전 좀 넣어주지 않을래?*",
+"new": "*나 아직 여기 있어, 자기.* (슬롯머신이 목소리를 낮춥니다.) *당신 정말 멋진 남자야, 알고 있어? 자, 어서... 이 가련한 나한테 동전 좀 넣어 주지 않을래?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Ah'm still here, sugah.* (The slot machine lowers its voice.) *You're one fine "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2321",
+"old": "*난 당신의 이상형이야, 달링. 내가 원하는 건 약간의 관심뿐이야. 이 늙고 가련한 아가씨를 도와줄 수 있어? 자, 동전 한두 개면 돼.*",
+"new": "*난 당신의 이상형이야, 자기. 내가 원하는 건 약간의 관심뿐이야. 이 예쁜 나 좀 도와줄래? 자, 동전 한두 개면 돼.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*I'm your ideal woman, sugar. All's ah want is a little attention. Can you help "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2341",
+"old": "*물론이지, 달링, 물론이고말고.* (슬롯머신이 동정 어린 표정을 짓습니다.) *무슨 고민이 있어, 잘생긴 친구?*",
+"new": "*물론이지, 자기야, 되고말고.* (슬롯머신이 안쓰러운 표정을 짓습니다.) *무슨 고민이 있어, 잘생긴 자기?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Course we can, sugah, course we can.* (The slot machine looks sympathetic.) *Wh"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2371",
+"old": "*그래, 그래... 더는 고민하지 마, 달링... 그냥 다 나한테 맡겨. 자, 내 어깨에 기대렴. 그래, 그렇게. 다 쏟아내버려.*",
+"new": "*자, 자... 더는 그런 걸로 고민하지 마, 자기야... 다 나한테 맡겨. 자, 그 잘생긴 머리를 나한테 기대. 그래, 그렇게. 다 털어놔.*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*There, there...don't trouble yourself about it no more, sugah꿭ust let me take c"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2380",
+"old": "*괜찮겠니, 얘야? 이런 상태인 널 혼자 보내려니 마음이 안 놓이는구나.*",
+"new": "*괜찮겠어, 자기야? 이런 상태로 혼자 보내려니 마음이 안 놓이네.*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*You going be all right, sweetheart? I don't feel comfortable letting you go out"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2382",
+"old": "*괜찮겠어, 달링? 이런 상태인 널 혼자 보내려니 마음이 안 놓이네.*",
+"new": "*괜찮겠어, 자기? 이런 상태로 혼자 보내려니 마음이 안 놓이네.*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*You going be all right, sugah? Ah don't feel comfortable letting you go out alo"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2400",
+"old": "*넌 이 쓰레기 같은 세상의 유일한 여걸이야! 몸조심해야 해, 알겠지, 얘야?* (고개를 돌리며) *사내자식이 꼴사납게 보이기 전에 어서 가렴.*",
+"new": "*이 개자식들과 도둑놈들뿐인 싸구려 세상에 영웅이라곤 당신뿐이야! 몸조심해야 해, 알겠지, 자기야?* (고개를 돌립니다.) *내가 남자답지 못하게 굴기 전에 어서 가.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*You're the only heroine we got in this two-bit world of bastards and thieves! Y"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2402",
+"old": "*넌 이 쓰레기 같은 세상의 유일한 영웅이야! 넌... 넌... 몸조심해야 해, 알겠지, 달링?* (고개를 돌리며) *내가 울기 전에 어서 가.*",
+"new": "*이 개자식들과 도둑놈들뿐인 싸구려 세상에 영웅이라곤 당신뿐이야! 당신... 당신... 몸조심해야 해, 알겠지, 자기?* (고개를 돌립니다.) *내가 울음을 터뜨리기 전에 어서 가.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*You're the only hero we got in this two-bit world of bastards and thieves! You뀂"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2207",
+"old": "*난 너한테서 원하는 걸 얻었어 자기. 그냥 포기하지 그래?*",
+"new": "*난 너한테서 원하는 걸 다 얻었어, 자기. 그만 포기하지 그래?*",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "*I got what I wanted from you baby. Why don't you give up?*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2209",
+"old": "*나가는 길에 문에 엉덩이나 찧지 마라.*",
+"new": "*나가다가 문에 엉덩이나 찧지 마.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*Don't let the door hit you in the ass on your way out.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2343",
+"old": "나 엄마 보고 시퍼 볼트가 공격바다써 그래서... 어디 있는지도 몰라... *흑흑*",
+"new": "나 엄마 보고 시퍼 볼트가 공격바다써 그래서... 어디 있는지 알고 시퍼... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me miss MOM and VAULT wuz ATTACKED and I꿥unna where they are꿢nd�*sniff*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "3002",
+"old": "! 아빠한테 새 플라즈마 소총이 필요하다!",
+"new": "! 아빠한테 새 플라즈마 라이플이 필요하다!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "! Daddy needs a new plasma rifle!"
+}
+]

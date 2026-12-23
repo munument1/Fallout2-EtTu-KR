@@ -1,0 +1,965 @@
+[
+{
+"file": "dialog/butch.msg",
+"id": "224",
+"old": "네가... 네가 그걸 죽였다고? 음... 그... 어... 어, 이 돌연변이들은 대체 어디서 온 거야?",
+"new": "네가... 네가 그걸 죽였다고? 음... 그... 어... 어, 이 뮤턴트들은 대체 어디서 온 거야?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You... you killed it? Well... I uh... um... uh, where did these mutants come fro"
+},
+{
+"file": "dialog/butch.msg",
+"id": "233",
+"old": "좋아, 데스클로가 아니었다고 치자. 하지만 올드 타운의 돌연변이들이 우리 캐러밴에 원하는 게 뭐겠어? 무슨 음모라도 꾸미는 게 아닌 이상 말이야.",
+"new": "좋아, 데스클로가 아니었다고 치자. 하지만 올드 타운의 뮤턴트들이 우리 캐러밴에 원하는 게 뭐겠어? 무슨 음모라도 꾸미는 게 아닌 이상 말이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Alright, so it wasn't the Deathclaw. But what would the mutants in Old Town want"
+},
+{
+"file": "dialog/butch.msg",
+"id": "234",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 북쪽 산맥에 군대까지 거느리고 있다고.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 북쪽 산맥에 군대까지 거느리고 있다고.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green and they have an army i"
+},
+{
+"file": "dialog/butch.msg",
+"id": "332",
+"old": "머나먼 북서쪽의 요새화된 군사 전초기지에서 왔어. 평범한 돌연변이들도 아니야. 덩치도 크고 중무장을 했지. 마스터라고 불리는 어떤 미친놈 밑에서 일하고 있어. 조직적으로 움직이면서 캐러밴 사람들을 납치하고 있다고.",
+"new": "머나먼 북서쪽의 요새화된 군사 전초기지에서 왔어. 평범한 뮤턴트들도 아니야. 덩치도 크고 중무장을 했지. 마스터라고 불리는 어떤 미친놈 밑에서 일하고 있어. 조직적으로 움직이면서 캐러밴 사람들을 납치하고 있다고.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Far to the northwest, from a fortified military outpost. They aren't your regula"
+},
+{
+"file": "dialog/butch.msg",
+"id": "333",
+"old": "머나먼 북서쪽의 요새화된 군사 전초기지에서 왔어. 평범한 돌연변이들도 아니야. 덩치도 크고 중무장을 했지.",
+"new": "머나먼 북서쪽의 요새화된 군사 전초기지에서 왔어. 평범한 뮤턴트들도 아니야. 덩치도 크고 중무장을 했지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Far to the northwest, from a fortified military outpost. They aren't your regula"
+},
+{
+"file": "dialog/butch.msg",
+"id": "341",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 초록색이고 머나먼 북서쪽 요새화된 군사 전초기지에서 온다고. 평범한 놈들도 아니야. 덩치도 크고 중무장했지. 마스터라는 미친놈 밑에서 일하면서 조직적으로 캐러밴 사람들을 납치하고 있어.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 초록색이고 머나먼 북서쪽 요새화된 군사 전초기지에서 온다고. 평범한 놈들도 아니야. 덩치도 크고 중무장했지. 마스터라는 미친놈 밑에서 일하면서 조직적으로 캐러밴 사람들을 납치하고 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are green, and they come from far to the "
+},
+{
+"file": "dialog/butch.msg",
+"id": "342",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 초록색이고 머나먼 북서쪽 요새화된 군사 전초기지에서 온다고. 평범한 놈들도 아니야. 덩치도 크고 중무장했지.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 초록색이고 머나먼 북서쪽 요새화된 군사 전초기지에서 온다고. 평범한 놈들도 아니야. 덩치도 크고 중무장했지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are green, and they come from far to the "
+},
+{
+"file": "dialog/butch.msg",
+"id": "343",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 머나먼 북서쪽에서 와. 무슨 전초기지나 작전 본부 같은 곳에서 말이야. 마스터라는 미친놈 밑에서 일하며 조직적으로 캐러밴 사람들을 납치하고 있단 말이다.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 머나먼 북서쪽에서 와. 무슨 전초기지나 작전 본부 같은 곳에서 말이야. 마스터라는 미친놈 밑에서 일하며 조직적으로 캐러밴 사람들을 납치하고 있단 말이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green, and they come from far"
+},
+{
+"file": "dialog/butch.msg",
+"id": "344",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 머나먼 북서쪽에서 와. 무슨 전초기지나 작전 본부 같은 곳에서 말이야.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 머나먼 북서쪽에서 와. 무슨 전초기지나 작전 본부 같은 곳에서 말이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green, and they come from far"
+},
+{
+"file": "dialog/butch.msg",
+"id": "345",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 북서쪽에서 온다고. 마스터라는 미친놈 밑에서 일하며 조직적으로 캐러밴 사람들을 납치하고 있어.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 북서쪽에서 온다고. 마스터라는 미친놈 밑에서 일하며 조직적으로 캐러밴 사람들을 납치하고 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green, and they come from the"
+},
+{
+"file": "dialog/butch.msg",
+"id": "346",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 북서쪽에서 와. 거기 무슨 전초기지 같은 게 있는 것 같아.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 북서쪽에서 와. 거기 무슨 전초기지 같은 게 있는 것 같아.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green, and they come from the"
+},
+{
+"file": "dialog/butch.msg",
+"id": "347",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색인 데다 마스터라는 미친놈 밑에서 일해. 조직적으로 캐러밴 사람들을 납치하고 있단 말이야.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색인 데다 마스터라는 미친놈 밑에서 일해. 조직적으로 캐러밴 사람들을 납치하고 있단 말이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green, and they work for some"
+},
+{
+"file": "dialog/butch.msg",
+"id": "348",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색이라고. 마을 근처 동굴에 한 놈이 있었는데, '마스터'라는 놈의 임무에 대해 지껄이고 있었단 말이다.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색이라고. 마을 근처 동굴에 한 놈이 있었는데, '마스터'라는 놈의 임무에 대해 지껄이고 있었단 말이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green. There was one in a cav"
+},
+{
+"file": "dialog/butch.msg",
+"id": "349",
+"old": "아냐, 아냐, 아냐, 이 멍청아. 그 돌연변이들은 크고 초록색이야. '마스터'에 대해 떠들어대던 커다란 초록색 돌연변이한테서 이 이상한 디스크를 찾아냈다고.",
+"new": "아냐, 아냐, 아냐, 이 멍청아. 그 뮤턴트들은 크고 초록색이야. '마스터'에 대해 떠들어대던 커다란 초록색 돌연변이한테서 이 이상한 디스크를 찾아냈다고.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, no, no, you pinhead. These mutants are big and green. I found this weird dis"
+},
+{
+"file": "dialog/cathshop.msg",
+"id": "101",
+"old": "성스러운 불꽃께서는 예배당에 도둑과 부랑자가 있는 것을 원치 않으신다. 벌을 받게 될 것이다!",
+"new": "거룩한 불꽃께서는 예배당에 도둑과 부랑자가 있는 것을 원치 않으신다. 벌을 받게 될 것이다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Holy Flame does not appreciate thieves and scoundrels in his house of worshi"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1018",
+"old": "성스러운 불꽃",
+"new": "거룩한 불꽃",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Holy Flame"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1115",
+"old": "진정 신자라면, 성스러운 불꽃이 황무지에서 당신을 안전한 곳으로 인도할 것입니다.",
+"new": "진정 신자라면, 거룩한 불꽃이 황무지에서 당신을 안전한 곳으로 인도할 것입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "If you really are a believer, the Holy Flame will guide you through the wastes i"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1118",
+"old": "성스러운 불꽃은 증오나 전쟁이 없는 멋진 신세계로 우리를 인도할 분입니다.",
+"new": "거룩한 불꽃은 증오나 전쟁이 없는 멋진 신세계로 우리를 인도할 분입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Holy Flame is the one who will lead us into a brave new world which doesn't "
+},
+{
+"file": "dialog/jain.msg",
+"id": "1010",
+"old": "불꽃|신성한 불꽃",
+"new": "불꽃|거룩한 불꽃",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Flame|Holy Flame"
+},
+{
+"file": "dialog/jerem.msg",
+"id": "110",
+"old": "도대체 네가 누구길래 나한테 질문을 하는 거지?! 성스러운 불꽃에게 널 고발하지 않는 걸 다행으로 알아라!!",
+"new": "도대체 네가 누구길래 나한테 질문을 하는 거지?! 거룩한 불꽃에게 널 고발하지 않는 걸 다행으로 알아라!!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Who the hell are you to be asking me questions?! You're lucky I don't report you"
+},
+{
+"file": "dialog/set.msg",
+"id": "121",
+"old": "글쎄. 가능성이 좀 보이는군... 흐흐... 널 위한 놀잇감이 있다, 나의 번쩍이는 평범이여. 분수계에 있는 돌연변이들을 손봐줘. 그래, 그래, 할 수 있겠지... 어때?",
+"new": "글쎄. 가능성이 좀 보이는군... 흐흐... 널 위한 놀잇감이 있다, 나의 번쩍이는 평범이여. 분수계에 있는 뮤턴트들을 손봐줘. 그래, 그래, 할 수 있겠지... 어때?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well. I see some potential here... heh... I have playmates for you, my sparkling"
+},
+{
+"file": "dialog/set.msg",
+"id": "140",
+"old": "네크로폴리스는 내 거였다. 모든 게 훌륭하진 않았지만, 내 동족에겐 딱 맞는 곳이었지. 그때 마스터가 나타났어. 날 완전히 박살 낼 수도 있었겠지만, 놈은 그냥 돌연변이들을 세워두고 감시하는 편을 택했지.",
+"new": "네크로폴리스는 내 거였다. 모든 게 훌륭하진 않았지만, 내 동족에겐 딱 맞는 곳이었지. 그때 마스터가 나타났어. 날 완전히 박살 낼 수도 있었겠지만, 놈은 그냥 뮤턴트들을 세워두고 감시하는 편을 택했지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Necropolis was mine. Not an all-things-great, but a straight-place for my ki"
+},
+{
+"file": "dialog/set.msg",
+"id": "143",
+"old": "분수계에 있는 돌연변이들을 영원히 재워줘야겠어. 그래야 내 그림자가 커지니까. 네가 놈들을 썰어버리면 보상이 쏟아질 거다. 정보도 포함해서 말이지.",
+"new": "분수계에 있는 뮤턴트들을 영원히 재워줘야겠어. 그래야 내 그림자가 커지니까. 네가 놈들을 썰어버리면 보상이 쏟아질 거다. 정보도 포함해서 말이지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The mutants at the Watershed need dirt-naps. Makes my shadow grow. You slice 'em"
+},
+{
+"file": "dialog/set.msg",
+"id": "146",
+"old": "일자리를 원하나, 떠돌이? 네 실력을 보여봐. 분수계에 있는 돌연변이들을 처치해. 놈들에게 매운맛을 보여주면 네 자리는 확실해진다.",
+"new": "일자리를 원하나, 떠돌이? 네 실력을 보여봐. 분수계에 있는 뮤턴트들을 처치해. 놈들에게 매운맛을 보여주면 네 자리는 확실해진다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You want employ, walker? Show me you can scuffle. Take down the mutants at the W"
+},
+{
+"file": "dialog/set.msg",
+"id": "161",
+"old": "분수계로 가서 돌연변이들을 영원히 재워버려라. 완수하면 계속 걸어 다닐 것이고, 못 하면 안식에 들게 될 거다.",
+"new": "분수계로 가서 뮤턴트들을 영원히 재워버려라. 완수하면 계속 걸어 다닐 것이고, 못 하면 안식에 들게 될 거다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Stride to the Watershed, dirt-nap the mutants there. Do it, you continue a walke"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "205",
+"old": "햇빛을 너무 오래 쬐었나보군. 여기서 부디 치료할 수 있길 바라지. 마스터를 경배하라! 신성한 불꽃을 찬양하라!",
+"new": "햇빛을 너무 오래 쬐었나보군. 여기서 부디 치료할 수 있길 바라지. 마스터를 경배하라! 거룩한 불꽃을 찬양하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I fear you may have had too much sun. I hope you find healing here. Praise the M"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "206",
+"old": "네 말은 증오와 경멸로 가득 차 있군! 자네를 동정한다, 친구. 하지만 동정은 기쁨으로도 이어질 수 있지. 탑에 가서 모피어스 사제를 찾아라. 그는 훌륭한 분이니 너의 마음을 다시 사랑으로 채워줄 수 있을 것이다.",
+"new": "네 말은 증오와 경멸로 가득 차 있군! 자네를 동정한다, 친구. 하지만 동정은 기쁨으로도 이어질 수 있지. 탑에 가서 모피어스 신부를 찾아라. 그는 훌륭한 분이니 너의 마음을 다시 사랑으로 채워줄 수 있을 것이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Your words are full of such pain and hate! I pity you, my friend, but pity can b"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "214",
+"old": "우리의 적들은 우릴 트집 잡지! 명령을 내리는 누군가가 나타나면 사람들은 쉽게 겁먹고 말아! 하지만 신성한 불꽃과 마스터를 따르게 된 이후로는 나에게 두려움이 사라졌다. 마스터님은 우리에게 더 이상 두려워 할 필요가 없다고 했어!",
+"new": "우리의 적들은 우릴 트집 잡지! 명령을 내리는 누군가가 나타나면 사람들은 쉽게 겁먹고 말아! 하지만 거룩한 불꽃과 마스터를 따르게 된 이후로는 나에게 두려움이 사라졌다. 마스터님은 우리에게 더 이상 두려워 할 필요가 없다고 했어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Our enemies slander us! People are so easily frightened, especially when someone"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "242",
+"old": "당신이 평화에 관심이 있다니 기쁘군. 모피어스 사제랑 래셔 형제와 대화해보게. 그들이 더 많은 걸 가르쳐 줄 수 있을 거야.",
+"new": "당신이 평화에 관심이 있다니 기쁘군. 모피어스 신부랑 래셔 형제와 대화해보게. 그들이 더 많은 걸 가르쳐 줄 수 있을 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm glad to hear you express an interest in peace. Talk with Father Morpheus and"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "243",
+"old": "미안하지만 당신에게 도움을 줄 수 없을 것 같군. 모피어스 사제만이 마스터님과 대화할 수 있다. 탑에 가보면 그를 볼 수 있을 거야.",
+"new": "미안하지만 당신에게 도움을 줄 수 없을 것 같군. 모피어스 신부만이 마스터님과 대화할 수 있다. 탑에 가보면 그를 볼 수 있을 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm afraid I can't help you. Only Father Morpheus communes with the Master. You "
+},
+{
+"file": "dialog/slummer.msg",
+"id": "246",
+"old": "모피어스 사제라. 정말 평화로워 보이는 이름이군. 그 사람 조수 이름은 어떻게 되나? 머더러 형제님? 데스 형제님? 아니면 킬 자매님이라도 되나?",
+"new": "모피어스 신부라. 정말 평화로워 보이는 이름이군. 그 사람 조수 이름은 어떻게 되나? 머더러 형제님? 데스 형제님? 아니면 킬 자매님이라도 되나?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Father Morpheus. That's a real peaceful sounding name. Who's his assistant, Brot"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "260",
+"old": "그는 신성한 불꽃의 수호자이다. 불화와 갈등을 모조리 씻어내고자 노력하는 자이지. 그는 칼과 쟁기 모두를 쓰지만, 파괴하는 것보단 일궈내는 쪽을 좋아해. 마스터를 찬양하라! 단결을 경배하라!",
+"new": "그는 거룩한 불꽃의 수호자이다. 불화와 갈등을 모조리 씻어내고자 노력하는 자이지. 그는 칼과 쟁기 모두를 쓰지만, 파괴하는 것보단 일궈내는 쪽을 좋아해. 마스터를 찬양하라! 단결을 경배하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "He is Keeper of the Holy Flame, one who strives to wipe away all divisions, all "
+},
+{
+"file": "dialog/slummer.msg",
+"id": "268",
+"old": "네 영혼은 참으로 슬프구나, 내 친구여. 도대체 어떤 끔찍한 일을 겪었기에 이리도 굳게 마음을 닫았단 말인가. 이제 마음을 열고 평화를 찾아라. 화면을 보고 모피어스 사제의 말에 귀를 기울여라. 마스터를 찬양하라.",
+"new": "네 영혼은 참으로 슬프구나, 내 친구여. 도대체 어떤 끔찍한 일을 겪었기에 이리도 굳게 마음을 닫았단 말인가. 이제 마음을 열고 평화를 찾아라. 화면을 보고 모피어스 신부의 말에 귀를 기울여라. 마스터를 찬양하라.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Yours is a sad soul, my friend. I can only guess what horrors you've seen that m"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "275",
+"old": "좋은 대화였지만, 더 이상 내 기도 시간을 미룰 순 없겠군. 잘 가게. 마스터를 찬양하라! 신성한 불꽃을 경배하라! 다 함께 신성한 노래를 부를지니... ",
+"new": "좋은 대화였지만, 더 이상 내 기도 시간을 미룰 순 없겠군. 잘 가게. 마스터를 찬양하라! 거룩한 불꽃을 경배하라! 다 함께 신성한 노래를 부를지니... ",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "This has been a wonderful talk, but I am falling behind in my praises. Farewell."
+},
+{
+"file": "dialog/slummer.msg",
+"id": "284",
+"old": "난 당신을 도울 수 없을 것 같군, 친구. 잘 가게. 좋은 하루 보내길. 마스터를 경배하라! 신성한 불꽃을 찬양하라!",
+"new": "난 당신을 도울 수 없을 것 같군, 친구. 잘 가게. 좋은 하루 보내길. 마스터를 경배하라! 거룩한 불꽃을 찬양하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I do not believe that I can help you, my friend. Farewell, and have a nice day. "
+},
+{
+"file": "dialog/slummer.msg",
+"id": "285",
+"old": "미안하지만 그건 내가 도울 수 있는 일이 아니군. 이제 난 마스터님의 영화로움에 대해 묵상을 가져야겠어. 실례하지. 마스터를 찬양하라! 신성한 불꽃을 경배하라!",
+"new": "미안하지만 그건 내가 도울 수 있는 일이 아니군. 이제 난 마스터님의 영화로움에 대해 묵상을 가져야겠어. 실례하지. 마스터를 찬양하라! 거룩한 불꽃을 경배하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I can't help you with that, I'm afraid. Well, I must meditate on the glories of "
+},
+{
+"file": "dialog/slummer.msg",
+"id": "286",
+"old": "여기 모두는 사랑으로 가득 차 있지! 하지만 어떤 사람들에겐 그 사랑을 표현하는 게 무척 힘든 일이기도 하지. 특히 나이트킨들은 더욱 어려워하고. 하지만 당신은 당신 스스로 깨달아야 할 것이야. 마스터를 찬양하라! 신성한 불꽃을 경배하라!",
+"new": "여기 모두는 사랑으로 가득 차 있지! 하지만 어떤 사람들에겐 그 사랑을 표현하는 게 무척 힘든 일이기도 하지. 특히 나이트킨들은 더욱 어려워하고. 하지만 당신은 당신 스스로 깨달아야 할 것이야. 마스터를 찬양하라! 거룩한 불꽃을 경배하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Everyone here is filled with love! But it's hard for some people to express thei"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "287",
+"old": "우린 반드시 마스터와 신성한 불꽃에 종사해야 한다. 우리가 스스로를 증명해낸다면 세례를 받음과 동시에 신에게 보다 가까워진다. 우리 모두가 세례를 받는 날이 왔을 때, 우리 모두는 하나 되어 마스터 아래 단결로서 존재할지니!",
+"new": "우린 반드시 마스터와 거룩한 불꽃에 종사해야 한다. 우리가 스스로를 증명해낸다면 세례를 받음과 동시에 신에게 보다 가까워진다. 우리 모두가 세례를 받는 날이 왔을 때, 우리 모두는 하나 되어 마스터 아래 단결로서 존재할지니!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "We must submit to the Master and the Holy Flame. When we have proven ourselves, "
+},
+{
+"file": "dialog/slummer.msg",
+"id": "299",
+"old": "마스터님이 단결하지 못했기 때문이라 말씀하셨으니 필히 그러했을 것이다. 그 분의 고위 사제를 찾아라! 모피어스 사제가 네가 고한 거짓을 정정해줄 것이다.",
+"new": "마스터님이 단결하지 못했기 때문이라 말씀하셨으니 필히 그러했을 것이다. 그 분의 고위 사제를 찾아라! 모피어스 신부가 네가 고한 거짓을 정정해줄 것이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Master has said that it was lack of Unity, so it must have been. Seek his Hi"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "321",
+"old": "안타깝게도, 난 세례반을 볼 특권을 가져본 적이 없다. 마스터님을 향해 충분히 기도한다면 내게 축복이 내려질지도 모르겠지. 마스터를 숭배하라! 신성한 불꽃을 경배하라! 평화와 단결을 숭배하라!",
+"new": "안타깝게도, 난 세례반을 볼 특권을 가져본 적이 없다. 마스터님을 향해 충분히 기도한다면 내게 축복이 내려질지도 모르겠지. 마스터를 숭배하라! 거룩한 불꽃을 경배하라! 평화와 단결을 숭배하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Unfortunately, I have never been privileged enough to see the baptismal font. Pe"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "322",
+"old": "물론 그 분은 그러지 않으시겠지. 그 분은 마스터이시니까. 그 분은 제자들에게 절대 그런 짓을 하지 않으신다. 세례를 통한 성스러운 힘과 성스러운 불꽃이 우릴 변화시킬지니. 바이러스는 필히 정화될 구시대의 악일뿐이다.",
+"new": "물론 그 분은 그러지 않으시겠지. 그 분은 마스터이시니까. 그 분은 제자들에게 절대 그런 짓을 하지 않으신다. 세례를 통한 성스러운 힘과 거룩한 불꽃이 우릴 변화시킬지니. 바이러스는 필히 정화될 구시대의 악일뿐이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Of course he won't. He's the Master. He would never do that to his disciples. It"
+},
+{
+"file": "dialog/slummer.msg",
+"id": "327",
+"old": "그 질문엔 스스로 대답을 찾아야 할 것이다. 마스터를 찬양하라! 신성한 불꽃을 경배하라!",
+"new": "그 질문엔 스스로 대답을 찾아야 할 것이다. 마스터를 찬양하라! 거룩한 불꽃을 경배하라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You will have to find the answer to that question yourself. Praise the Master! P"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "138",
+"old": "성스러운 불꽃께서 사람들을 치유하라 명하셨소. 그분의 지혜는 반박할 수 없으니 나는 따를 뿐이오. 대성당 밖의 세상에 대해서도 이미 많은 것을 배웠소.",
+"new": "거룩한 불꽃께서 사람들을 치유하라 명하셨소. 그분의 지혜는 반박할 수 없으니 나는 따를 뿐이오. 대성당 밖의 세상에 대해서도 이미 많은 것을 배웠소.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Holy Flame commands that I heal people. Its wisdom is incontrovertible, so I"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "148",
+"old": "옛사람 중 현명한 이들은 덕이 곧 보상이라고 믿었소. 나 역시 그렇게 믿소. 더 많은 이가 그리 생각했다면 성스러운 불꽃은 필요 없었을지도 모르지... 실례지만 나는 긴 대화를 나눌 인내가 없소. 나보다 더 잘 가르칠 이들이 있을 것이니 이만 실례하겠소.",
+"new": "옛사람 중 현명한 이들은 덕이 곧 보상이라고 믿었소. 나 역시 그렇게 믿소. 더 많은 이가 그리 생각했다면 거룩한 불꽃은 필요 없었을지도 모르지... 실례지만 나는 긴 대화를 나눌 인내가 없소. 나보다 더 잘 가르칠 이들이 있을 것이니 이만 실례하겠소.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "There were a few wise ones among the ancients who believed virtue is its own rew"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "151",
+"old": "아아, 당신의 상처는 내 힘이 미치지 못할지도 모르겠소. 성스러운 불꽃은 어리석음이라는 저주를 받은 이도 구원으로 이끈다 하니, 당신을 위해 기도하겠소.",
+"new": "아아, 당신의 상처는 내 힘이 미치지 못할지도 모르겠소. 거룩한 불꽃은 어리석음이라는 저주를 받은 이도 구원으로 이끈다 하니, 당신을 위해 기도하겠소.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Alas, your injuries may be beyond my ability to cure. It is said that the Holy F"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "169",
+"old": "불쌍한 존재여. 당신 같은 낮은 지능의 짐승은 성스러운 불꽃의 치유력으로도 힘들 것 같군. 여기서 나가시오...",
+"new": "불쌍한 존재여. 당신 같은 낮은 지능의 짐승은 거룩한 불꽃의 치유력으로도 힘들 것 같군. 여기서 나가시오...",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Poor creature. A beast with your low intellect would be a challenge even for the"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "171",
+"old": "아주 아름다운 곳이오, 요즘은 좀 붐비긴 하지만. 우리보다 한참 남쪽에 있소. 신도들은 우리 주인이신 성스러운 불꽃을 찬양하고 평화와 단결을 기원하러 모이오. 자, 더 할 말이 없다면...",
+"new": "아주 아름다운 곳이오, 요즘은 좀 붐비긴 하지만. 우리보다 한참 남쪽에 있소. 신도들은 우리 주인이신 거룩한 불꽃을 찬양하고 평화와 단결을 기원하러 모이오. 자, 더 할 말이 없다면...",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "It's a very beautiful place, although a little overcrowded these days. It's far "
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "176",
+"old": "우리는 성스러운 불꽃을 받을 자격이 없는 악의적이고 폭력적이며 어리석은 종족임을 배웠소. 가는 곳마다 탐욕과 악을 보았지. 과감한 조치를 하지 않는 한 우리는 다시 성스러운 불꽃에 타 버릴 것이오...",
+"new": "우리는 거룩한 불꽃을 받을 자격이 없는 악의적이고 폭력적이며 어리석은 종족임을 배웠소. 가는 곳마다 탐욕과 악을 보았지. 과감한 조치를 하지 않는 한 우리는 다시 거룩한 불꽃에 타 버릴 것이오...",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I have learned we are a spiteful, violent and stupid species, unworthy of the Ho"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "194",
+"old": "옛 세계는 악과 타락으로 가득했소. 성스러운 불꽃이 그것을 쓸어 버렸지. 우리는 성스러운 불꽃을 두려워하거나, 숭배하며 이해하려 해 볼 수 있소. 아이들은 이해를 택했소. 물론 성스러운 불꽃이 다시 풀려나기를 바라지는 않소.",
+"new": "옛 세계는 악과 타락으로 가득했소. 거룩한 불꽃이 그것을 쓸어 버렸지. 우리는 거룩한 불꽃을 두려워하거나, 숭배하며 이해하려 해 볼 수 있소. 아이들은 이해를 택했소. 물론 거룩한 불꽃이 다시 풀려나기를 바라지는 않소.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The old world was filled with evil and decadence. The Holy Flame destroyed it. W"
+},
+{
+"file": "dialog/thorndyk.msg",
+"id": "204",
+"old": "성스러운 불꽃은 옛 세계의 죽음과 새 세계의 시작을 가리키는 은유요. 삶과 죽음의 권능이지. 그보다 숭배할 만한 것이 어디 있겠소?",
+"new": "거룩한 불꽃은 옛 세계의 죽음과 새 세계의 시작을 가리키는 은유요. 삶과 죽음의 권능이지. 그보다 숭배할 만한 것이 어디 있겠소?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Holy Flame is a metaphor for the death of the old world and the beginning of"
+},
+{
+"file": "dialog/viola.msg",
+"id": "302",
+"old": "다시 성스러운 불꽃을 불러일으킬 계획은 없는 것으로 압니다. 신성한 불꽃이 신성했던 유일한 이유는 세상의 불완전함을 정화할 기회를 주었기 때문입니다. 불꽃을 성스럽게 만드는 것은 우리의 행동입니다. 우리는 세상의 악을 가져다가 선을 위한 도구로 만들어야 합니다. 당신의 무기가 생명을 지키듯, 우리의 행동이 세상을 지키는 것입니다. 안녕히 가십시오, 친구여.",
+"new": "다시 거룩한 불꽃을 불러일으킬 계획은 없는 것으로 압니다. 거룩한 불꽃이 신성했던 유일한 이유는 세상의 불완전함을 정화할 기회를 주었기 때문입니다. 불꽃을 성스럽게 만드는 것은 우리의 행동입니다. 우리는 세상의 악을 가져다가 선을 위한 도구로 만들어야 합니다. 당신의 무기가 생명을 지키듯, 우리의 행동이 세상을 지키는 것입니다. 안녕히 가십시오, 친구여.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I know of no plans to invoke the Holy Flame again. The Sacred Fire was sacred on"
+},
+{
+"file": "dialog/viola.msg",
+"id": "303",
+"old": "다시 성스러운 불꽃을 불러일으킬 계획은 없는 것으로 압니다. 신성한 불꽃이 신성했던 유일한 이유는 세상의 불완전함을 정화할 기회를 주었기 때문입니다. 불꽃을 성스럽게 만드는 것은 우리의 행동입니다. 우리는 세상의 악을 가져다가 선을 위한 도구로 만들어야 합니다. 당신의 무기가 생명을 지키듯, 우리의 행동이 세상을 지키는 것입니다. 안녕히 가십시오, 친구여.",
+"new": "다시 거룩한 불꽃을 불러일으킬 계획은 없는 것으로 압니다. 거룩한 불꽃이 신성했던 유일한 이유는 세상의 불완전함을 정화할 기회를 주었기 때문입니다. 불꽃을 성스럽게 만드는 것은 우리의 행동입니다. 우리는 세상의 악을 가져다가 선을 위한 도구로 만들어야 합니다. 당신의 무기가 생명을 지키듯, 우리의 행동이 세상을 지키는 것입니다. 안녕히 가십시오, 친구여.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I know of no plans to invoke the Holy Flame again. The Sacred Fire was sacred on"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2344",
+"old": "나 나쁜 돌연변이들 막아야 대... 근데 어떻게 하는지 몰라... 그리고 어-어-엄마도 없어졌어... *흑흑*",
+"new": "나 나쁜 뮤턴트들 막아야 대... 근데 어떻게 하는지 몰라... 그리고 어-어-엄마도 없어졌어... *흑흑*",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Me need to stop big, bad mutants꿢nd I dunna know HOW꿢nd muh-muh-my Mom's GONE an"
+},
+{
+"file": "game/combat.msg",
+"id": "509",
+"old": "아이쿠! %s 이(가) %s(을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s을(를) 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s were hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "511",
+"old": "%s(은)는 치명타를 통해 %s에  %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 통해 %s에  %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "512",
+"old": "%s(은)는 %s에 %d의 피해를 입었습니다.",
+"new": "%s은(는) %s에 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "513",
+"old": "%s(은)는 %d의 피해를 입었습니다.",
+"new": "%s은(는) %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "514",
+"old": "%s(은)는 치명적인 실수를 했습니다.",
+"new": "%s은(는) 치명적인 실수를 했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed"
+},
+{
+"file": "game/combat.msg",
+"id": "515",
+"old": "%s(은)는 빗맞혔습니다.",
+"new": "%s은(는) 빗맞혔습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s missed"
+},
+{
+"file": "game/combat.msg",
+"id": "520",
+"old": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 맞고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "521",
+"old": "%s(은)는 %s에 치명타를 맞고 1피해를 입었습니다.",
+"new": "%s은(는) %s에 치명타를 맞고 1피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "522",
+"old": "%s(은)는 %s를 맞고 1의 피해를 입었습니다.",
+"new": "%s은(는) %s를 맞고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "523",
+"old": "%s(은)는 1의 피해를 입었습니다.",
+"new": "%s은(는) 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "524",
+"old": "%s(은)는 치명타를 통해 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 통해 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "525",
+"old": "%s(은)는 %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "526",
+"old": "%s(은)는 %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "527",
+"old": "%s(은)는 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "528",
+"old": "%s(은)는 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s were critically hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "533",
+"old": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "534",
+"old": "%s(은)는 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "609",
+"old": "아이쿠! %s 이(가) %s (을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s 을(를) 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "611",
+"old": "%s(은)는 %s에 치명타를 맞고 %d의 피해를 입었습니다.",
+"new": "%s은(는) %s에 치명타를 맞고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "612",
+"old": "%s(은)는 %s에 %d의 피해를 입었습니다.",
+"new": "%s은(는) %s에 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "613",
+"old": "%s(은)는 %d의 피해를 입었습니다.",
+"new": "%s은(는) %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "614",
+"old": "%s(은)는 치명적인 실수를 했습니다.",
+"new": "%s은(는) 치명적인 실수를 했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed"
+},
+{
+"file": "game/combat.msg",
+"id": "615",
+"old": "%s(은)는 빗맞혔습니다.",
+"new": "%s은(는) 빗맞혔습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s missed"
+},
+{
+"file": "game/combat.msg",
+"id": "620",
+"old": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 맞고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "621",
+"old": "%s(은)는 %s에 치명타를 맞고 1피해를 입었습니다.",
+"new": "%s은(는) %s에 치명타를 맞고 1피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "622",
+"old": "%s(은)는 %s를 맞고 1의 피해를 입었습니다.",
+"new": "%s은(는) %s를 맞고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "623",
+"old": "%s(은)는 1의 피해를 입었습니다.",
+"new": "%s은(는) 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "624",
+"old": "%s(은)는 치명타를 통해 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 통해 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "625",
+"old": "%s(은)는 %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "626",
+"old": "%s(은)는 %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "627",
+"old": "%s(은)는 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "628",
+"old": "%s(은)는 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "633",
+"old": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "634",
+"old": "%s(은)는 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "709",
+"old": "아이쿠! %s 이(가) %s (을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s 을(를) 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "711",
+"old": "%s(은)는 %s에 치명타를 맞고 %d의 피해를 입었습니다.",
+"new": "%s은(는) %s에 치명타를 맞고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "712",
+"old": "%s(은)는 %s에 %d의 피해를 입었습니다.",
+"new": "%s은(는) %s에 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "713",
+"old": "%s(은)는 %d의 피해를 입었습니다.",
+"new": "%s은(는) %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "714",
+"old": "%s(은)는 치명적인 실수를 했습니다.",
+"new": "%s은(는) 치명적인 실수를 했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed"
+},
+{
+"file": "game/combat.msg",
+"id": "715",
+"old": "%s(은)는 빗맞혔습니다.",
+"new": "%s은(는) 빗맞혔습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s missed"
+},
+{
+"file": "game/combat.msg",
+"id": "720",
+"old": "%s(은)는 치명타를 맞고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 맞고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "721",
+"old": "%s(은)는 %s에 치명타를 맞고 1피해를 입었습니다.",
+"new": "%s은(는) %s에 치명타를 맞고 1피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "722",
+"old": "%s(은)는 %s를 맞고 1의 피해를 입었습니다.",
+"new": "%s은(는) %s를 맞고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "723",
+"old": "%s(은)는 1의 피해를 입었습니다.",
+"new": "%s은(는) 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "724",
+"old": "%s(은)는 치명타를 통해 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명타를 통해 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "725",
+"old": "%s(은)는 %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 치명적인 공격을 당했지만, 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "726",
+"old": "%s(은)는 %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"new": "%s은(는) %s에 공격을 받았지만 아무런 피해도 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit in %s for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "727",
+"old": "%s(은)는 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "728",
+"old": "%s(은)는 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"new": "%s은(는) 치명 공격을 받았지만, 아무런 피해를 입지 않았습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s was critically hit for no damage"
+},
+{
+"file": "game/combat.msg",
+"id": "733",
+"old": "%s(은)는 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 1의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "734",
+"old": "%s(은)는 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"new": "%s은(는) 치명적인 실수를 하고 %d의 피해를 입었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took %d hit points"
+},
+{
+"file": "game/combatai.msg",
+"id": "7519",
+"old": "네놈이 신성한 불꽃의 의미를 훼손하고 있어!",
+"new": "네놈이 거룩한 불꽃의 의미를 훼손하고 있어!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You desecrate the Holy Flame!"
+},
+{
+"file": "game/editor.msg",
+"id": "607",
+"old": " (은)는 성공적으로 저장되었습니다.",
+"new": " 은(는) 성공적으로 저장되었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "was successfully saved."
+},
+{
+"file": "game/editor.msg",
+"id": "608",
+"old": " (을)를 성공적으로 불러왔습니다.",
+"new": " 을(를) 성공적으로 불러왔습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "was successfully loaded."
+}
+]
