@@ -1,0 +1,94 @@
+name: Publish release
+# 태그를 푸시하면 GitHub 릴리스를 만들고 Nexus Mods에 새 버전을 올립니다.
+# 저장소 시크릿 NEXUSMODS_API_KEY가 없으면 nexus 작업만 실패합니다.
+# 시크릿을 등록한 뒤 "Re-run failed jobs"로 다시 실행하면 됩니다.
+on:
+  push:
+    tags: ['v*-native-beta.*']
+permissions:
+  contents: read
+concurrency: release-${{ github.ref_name }}
+jobs:
+  github:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build, verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          notes="docs/releases/$TAG.md"
+          test -f "$notes"
+          zip="Fallout2-EtTu-KR-native-beta${TAG##*beta.}-data.zip"
+          grep -qF "$zip" README.md
+          grep -qF "$zip" "$notes"
+          python tools/build_translation.py --output "dist/$zip"
+          (cd dist && sha256sum "$zip" > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG is already published; leaving it unchanged."
+            exit 0
+          fi
+          baseline="${TAG#v}"
+          gh release create "$TAG" "dist/$zip" dist/SHA256SUMS.txt --verify-tag --latest \
+            --title "Et Tu ${baseline%%-*} 한국어 번역 데이터 (${baseline#*-})" --notes-file "$notes"
+  nexus:
+    needs: github
+    runs-on: ubuntu-latest
+    env:
+      MOD_ID: '1846835937469' # fallout2/mods/189
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare the published ZIP and find the Nexus file
+        id: prep
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEXUS_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [ -z "$NEXUS_KEY" ]; then
+            echo "::error::저장소 시크릿 NEXUSMODS_API_KEY가 없습니다. 등록한 뒤 Re-run failed jobs를 누르세요."
+            exit 1
+          fi
+          version="${TAG#v}"
+          live=$(curl -fsS "https://api.nexusmods.com/v3/games/fallout2/mods/189" | jq -r '.data.version')
+          if [ "$live" = "$version" ]; then
+            echo "::error::Nexus에 이미 $version 버전이 있습니다. 중복 업로드를 막기 위해 멈춥니다."
+            exit 1
+          fi
+          gh release download "$TAG" --dir dist
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          curl -fsS -H "apikey: $NEXUS_KEY" "https://api.nexusmods.com/v3/mods/$MOD_ID/files" > files.json
+          jq -r '.data.mod_files[] | "\(.id) \(.name)"' files.json
+          if [ "$(jq '.data.mod_files | length' files.json)" != 1 ]; then
+            echo "::error::Nexus 페이지의 파일이 1개가 아니어서 어느 파일을 갱신할지 정할 수 없습니다."
+            exit 1
+          fi
+          {
+            echo "file_id=$(jq -r '.data.mod_files[0].id' files.json)"
+            echo "zip=$(ls dist/*.zip)"
+            echo "version=$version"
+            echo "changelog<<CHANGELOG_END"
+            cat "docs/releases/$TAG.nexus.txt"
+            echo "CHANGELOG_END"
+          } >> "$GITHUB_OUTPUT"
+      - uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ steps.prep.outputs.file_id }}
+          filename: ${{ steps.prep.outputs.zip }}
+          version: ${{ steps.prep.outputs.version }}
+          display_name: Et Tu Korean Translation Data
+          category: main
+          archive_existing_version: true
+          primary_mod_manager_download: true
+          update_mod_version: true
+          mod_id: ${{ env.MOD_ID }}
+          changelog: ${{ steps.prep.outputs.changelog }}
