@@ -1,0 +1,164 @@
+[
+{
+"file": "dialog/globldor.msg",
+"id": "100",
+"old": "이 보안 문의 틀에는 파란 페인트가 남아 있습니다.",
+"new": "이 보안 문의 문틀에는 파란 페인트 자국이 남아 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The frame of this security door has remnants of blue paint."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "132",
+"old": "빨간색 페인트가 칠해진 잠겨진 문이 보입니다.",
+"new": "빨간색 페인트가 칠해진 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with red paint on it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "133",
+"old": "빨간색 페인트가 칠해진 잠겨진 문이 보입니다.",
+"new": "빨간색 페인트가 칠해진 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with red paint on it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "135",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "151",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "158",
+"old": "잠기지는 않았지만, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"new": "잠겨 있지 않은 문이 보입니다. 그 앞에 붉은 역장이 움직이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see an unlocked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "166",
+"old": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"new": "잠긴 문이 보입니다. 그 앞에 붉은 역장이 움직이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "167",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "174",
+"old": "잠기지는 않았지만, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"new": "잠겨 있지 않은 문이 보입니다. 그 앞에 붉은 역장이 움직이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see an unlocked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "182",
+"old": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"new": "잠긴 문이 보입니다. 그 앞에 붉은 역장이 움직이고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "183",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "135",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "151",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "167",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "183",
+"old": "고전압의 보안 시스템이 작동하는 잠겨 있는 문이 보입니다.",
+"new": "고전압 보안 시스템이 작동 중인 잠긴 문이 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a locked door with a high voltage security system armed upon it."
+},
+{
+"file": "dialog/master2.msg",
+"id": "102",
+"old": "이곳이 당신이 세상에 흔적을 남기는 자리입니다. [작은 잿더미]",
+"new": "여기가 당신이 세상에 흔적을 남긴 곳입니다. [작은 잿더미]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is where you make your mark on the world. [A small pile of ash]"
+},
+{
+"file": "dialog/master2.msg",
+"id": "106",
+"old": "이 곳은 세상에 남겨진 당신의 흔적입니다. [작은 잿더미]",
+"new": "여기가 당신이 세상에 흔적을 남긴 곳입니다. [작은 잿더미]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is where you make your mark on the world. [A small pile of ash]"
+},
+{
+"file": "dialog/master2.msg",
+"id": "110",
+"old": "이 곳은 세상에 남겨진 당신의 흔적입니다. [작은 잿더미]",
+"new": "여기가 당신이 세상에 흔적을 남긴 곳입니다. [작은 잿더미]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is where you make your mark on the world. [A small pile of ash]"
+}
+]

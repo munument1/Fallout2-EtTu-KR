@@ -1,0 +1,227 @@
+[
+{
+"file": "dialog/jain.msg",
+"id": "114",
+"old": "그렇다면 대성당의 최고 장로가 축복을 거저 내리지 않는다는 걸 알았을 것이다. 이제 물러가라.",
+"new": "그렇다면 대성당의 하이 엘더들이 축복을 거저 '나눠 주지' 않는다는 걸 알았을 것이다. 이제 물러가라.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Then you would have known High Elders of the Cathedral do not just 'hand out' bl"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2203",
+"old": "그 레이저 권총... 새로운 조준 시스템을 달면 레이저 집속도를 높일 수 있을 거야.",
+"new": "그 레이저 피스톨... 새로운 조준 시스템을 달면 레이저 집속도를 높일 수 있을 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That Laser Pistol... I'm sure we can tighten up the laser emission with a new ta"
+},
+{
+"file": "dialog/zack.msg",
+"id": "2230",
+"old": "와츠 1000 레이저 권총에 새 조준 장치를 달아 줘.",
+"new": "와츠 1000 레이저 피스톨에 새 조준 시스템을 달아 줘.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Upgrade the Wattz 1000 laser pistol with a new targeting system."
+},
+{
+"file": "dialog/alya.msg",
+"id": "100",
+"old": "사막 약탈자가 보입니다. 다른 사람들이 그녀를 보는 눈빛으로 보아, 중요한 직책이나 권한을 가진 인물임이 틀림없습니다.",
+"new": "사막 레이더가 보입니다. 다른 사람들이 그녀를 보는 눈빛으로 보아, 중요한 직책이나 권한을 가진 인물임이 틀림없습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a desert raider. Judging by how the others look at her, she must have so"
+},
+{
+"file": "dialog/diana.msg",
+"id": "100",
+"old": "기분 좋은 미소를 띠고 묘한 도구들을 챙긴 사막 약탈자가 보입니다.",
+"new": "기분 좋은 미소를 띠고 묘한 도구들을 챙긴 사막 레이더가 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see a desert raider with a pleasant smile and an odd assortment of tools."
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "117",
+"old": "아, 그럼 신경 쓰지 마. 나중에 다시 보자구.",
+"new": "신경 쓰지 마, 나중에 봐.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Never mind, see you later."
+},
+{
+"file": "dialog/lars.msg",
+"id": "153",
+"old": "자, 갈 길 가라구.",
+"new": "자, 갈 길 가라고.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Move along there, fella."
+},
+{
+"file": "dialog/lorenzo.msg",
+"id": "245",
+"old": "나중에 보자구!",
+"new": "또 보자고, 친구!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "See you around, pal!"
+},
+{
+"file": "dialog/saul.msg",
+"id": "179",
+"old": "다음에 보자구.",
+"new": "다음에 보자고.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "See you around."
+},
+{
+"file": "dialog/neil.msg",
+"id": "100",
+"old": "묵시록의 추종자단의 경비대장 닐이 보입니다.",
+"new": "추종자들의 경비대장 닐이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Neil, the head of the guard for the Followers."
+},
+{
+"file": "dialog/neil.msg",
+"id": "101",
+"old": "묵시록의 추종자단의 경비대장 닐이 보입니다.",
+"new": "추종자들의 경비대장 닐이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Neil, the head of the guard for the Followers."
+},
+{
+"file": "dialog/hunter.msg",
+"id": "1109",
+"old": "추종자들의 리더지.",
+"new": "추종자들의 지도자지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "She's the leader of the Followers."
+},
+{
+"file": "dialog/katja.msg",
+"id": "1160",
+"old": "추종자들의 리더야. 지적인 여성이고 마음씨도 좋아.",
+"new": "추종자들의 지도자야. 지적인 여성이고 마음씨도 좋아.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "She's the leader of the Followers. An intelligent woman, and good hearted, too."
+},
+{
+"file": "dialog/caleb.msg",
+"id": "100",
+"old": "레귤레이터의 리더, 케일럽이 보입니다.",
+"new": "레귤레이터의 지도자, 케일럽이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Caleb, leader of the Regulators."
+},
+{
+"file": "dialog/gabriel.msg",
+"id": "101",
+"old": "건 러너의 리더, 가브리엘이 보입니다.",
+"new": "건 러너의 지도자, 가브리엘이 보입니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You see: Gabriel, leader of the Gun Runners."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1106",
+"old": "허허허. 잘 생기고 멋진, 바람직한 사내지. 하이 엘더는 장로들 사이의 회의를 중재하는 자리라네. 알다시피 2년 전에 설득당해서 맡게 됐지. 그때 알았더라면...",
+"new": "허허허. 멋지고 잘생기고 강직한 사내지. 하이 엘더는 장로들의 회의를 중재하는 자리네. 2년 전에 설득에 넘어가서 맡게 됐지. 그때 알았더라면...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hehehe. A fine, handsome, upstanding man. The High Elder position is to mediate "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1108",
+"old": "뭐 그게 현재 자네 신분이지. 신병들은 훈련을 받고 기사나 서기가 되네.",
+"new": "음, 그게 바로 자네지. 신병은 훈련하고 배워서 기사나 서기가 되네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well that's what you are. Initiates train and learn to become Knights or Scribes"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1110",
+"old": "기사는 무기를 만드네. 기사의 실력이 충분하면 팔라딘으로 진급이 가능하지. 그 다음은 장로, 다음은 하이 엘더 순으로 말이네. 현재는 롬버스가 기사의 수장이네.",
+"new": "기사들은 무기를 만드네. 실력이 충분해지면 팔라딘으로 올라가고, 그다음엔 장로, 그런 식이지. 지금은 롬버스가 기사들의 우두머리네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The Knights make the weapons. And when he's good enough, a Knight can advance to"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1111",
+"old": "팔라딘은 보안 활동이나 외부 활동 전체를 담당하네. 허브와 거래를 했던 때가 생각이 나는군. 장로들의 정찰 임무 중이었는데, 그 때가 참 좋은 시절이었지.",
+"new": "팔라딘은 경비와 외부 활동을 전부 맡고 있네. 허브와 거래하고, 장로들의 정찰 임무를 나가던 때가 생각나는군. 아, 참 좋은 시절이었지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Paladins are in charge of all security and outside activities. I remember tradin"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1115",
+"old": "물장수들에 대해 듣고 싶단 말이지. 껄껄. 그놈들은 믿을 수가 없네. 몇 해 전에, 그들이 많은 무기 비축분을 대가로 우리에게 물을 공급해 주겠다고 제안했었지. 우리는 거절했지만, 그들이 무슨 짓을 했는지 아나? 도둑들을 보내 무기를 훔치려 했었네! 우리가 그들을 잡긴 했지만, 장로들은 허브로 내려가 상인들에게 본때를 보여주자는 안건을 부결시켰지.",
+"new": "물 상인들 얘기가 듣고 싶나. 허허허, 그놈들은 믿으면 안 되네. 몇 년 전에 엄청난 양의 무기를 주면 물을 주겠다고 하더군. 우린 거절했지. 그랬더니 어떻게 했는지 아나? 도둑을 보내 무기를 훔치려 했네! 잡긴 했지만, 허브로 내려가 그 상인들에게 본때를 보여 주자는 안은 장로들이 부결시켰어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You want to hear about the Water Merchants. Hehehe, well you can't trust them. A"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1116",
+"old": "홀로디스크? 흐음? 요 근래에 그런 것들은 본 적이 없네만.",
+"new": "홀로디스크? 흠... 한동안 못 봤군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Holodisks? Hmm... I haven't seen those in a while."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1117",
+"old": "브리가 도서관 어딘가에 보관하고 있지.",
+"new": "브리가 도서관 어딘가에 갖고 있을 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Vree has it someplace in the Library."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1120",
+"old": "글쎄 나는 군대가 북쪽에서부터 산 동쪽까지 밀집해 있다고 보네. 다만 그걸 증명할 길이 없을 뿐이지. 장로들은 귀 담아 들을 생각이 전혀 없네.",
+"new": "음, 북쪽과 동쪽 산맥에 군대가 모이고 있다고 보네. 하지만 증명할 방법이 없어. 장로들은 들으려고도 하지 않고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well I believe there's an army massing to the north and in the mountains to the "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1124",
+"old": "그건 본야드 아래에 있는 정착지네. 나는 거기... 어... 꽤 오래 전에 가본 적이 있어. 장로들의 정찰 임무를 수행 중이었지.",
+"new": "본야드에 있는 정착지네. 거기 가 본 적이... 아... 아주 오래전이군. 장로들의 정찰 임무를 하던 중이었지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's a settlement down in the Boneyard. I went there... oh... a long time ago."
+},
+{
+"file": "dialog/over.msg",
+"id": "163",
+"old": "음, 자네는 확실히 그럴 권리가 있네. 하지만 생존 문제부터 해결하자고. 일단 칩을 내게 주게. 보고를 마친 후에 이 일에 대해 논의하도록 하지.",
+"new": "음, 자네는 확실히 그럴 권리가 있네. 하지만 생존 문제부터 해결하세. 칩을 내게 주게. 이 일은 자네가 보고할 때 의논하지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, you've certainly earned that right. But let's take care of survival first."
+}
+]

@@ -2,7 +2,7 @@
 {101}{}{애디툼 출신의 스캐브 로레인이 보입니다.}
 {102}{}{안녕. 여기 처음 왔어?}
 {103}{}{응. 여기 상황 좀 알려줄 수 있어?}
-{104}{}{응, 맞아. 난}
+{104}{}{응, 맞아. 난 }
 {105}{}{라고 해.}
 {106}{}{머어?}
 {107}{}{그러지 뭐. 뭐가 알고 싶은데?}
@@ -57,7 +57,7 @@
 
 # interestingly, the german string is different is talking about making computer games
 # "Hier lebten damals viele Menschen, und sie machten wichtige Dinge, wie z.B. Computerspiele. Soviel ich weiss haben sich die Uberlebenden an einem riesigen Ort versteckt, der Vault genannt wurde. Erst Jahre spater kamen sie dort wieder heraus. Einige von ihnen grundeten Adytum, doch die "
-{156}{}{많은 사람이 여기서 살았어. 듣기로는, 생존자들이 볼트라는 큰 장소에 숨었다가 수년 후에 나왔대. 그들 중 일부는 레귤레이터를 시작하고 애디툼을 세웠고,}
+{156}{}{많은 사람이 여기서 살았어. 듣기로는, 생존자들이 볼트라는 큰 장소에 숨었다가 수년 후에 나왔대. 그들 중 일부는 레귤레이터를 시작하고 애디툼을 세웠고, }
 
 {157}{}{다른 이들은 블레이드를 결성했지. 건 러너들은 원래 여기 출신이 아니야.}
 {158}{}{그 볼트는 어디 있어?}

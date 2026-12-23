@@ -5,11 +5,11 @@
 {100}{}{경찰관이 보입니다.}
 # Police Officer is male
 
-{101}{}{반갑소! 조심해야... 어, 그러니까, 조심... [경관이 다른 경관들을 이상한 눈초리로 쳐다보며 당신 쪽으로 고개를 까닥입니다.]}
+{101}{}{안녕! 조심해야... 어, 그러니까, 조심... [경관이 다른 경관들에게 이상한 눈짓을 하며 당신 쪽으로 고개를 까닥입니다.]}
 {102}{}{안녕하시오, 이방인... 잠깐! 난 널 알아! 절도 혐의로 수배 중이지! 꼼짝 마!}
 # Stranger is the player. Consider Male.
 
-{103}{}{알았어, 항복한다.}
+{103}{}{알았어, 항복할게.}
 {104}{}{총알이나 먹어라!}
 # "Eat lead" is equivalant to "I'm going to kill you."
 
@@ -17,7 +17,7 @@
 # "Kor Rok" is just garbled sounds a moronic player is saying.
 
 {106}{}{[자수한다.]}
-{107}{}{뒤를 조심해, 여긴 안전한 곳이 아니야.}
+{107}{}{뒤를 조심해. 여긴 안전한 곳이 아니야.}
 
 # 108/109, 108/110 are lines which go together. "Watch your scripts, guy." or "Watch your scripts, lady."
 {108}{}{돈 간수 잘해, }
@@ -25,8 +25,8 @@
 
 {109}{}{친구.}
 {110}{}{아가씨.}
-{111}{}{넌 여기 있으면 안 돼. 여긴 안전하지 않아.}
-{112}{}{올드 타운은 정말 엉망이 됐군.}
+{111}{}{여기 있으면 안 돼. 안전하지 않아.}
+{112}{}{올드 타운은 정말 엉망이 됐어.}
 # Old Town is another section of town. This is were the poor and down-trodden live.
 
 {113}{}{여기 냄새나는군.}
@@ -40,7 +40,7 @@
 {117}{}{말썽 피우지 마.}
 # == Don't do anything illegal.
 
-{118}{}{이봐. 난 널 알아. 더 이상 싸움은 안 돼, 알았지?}
+{118}{}{이봐. 너 알아. 이제 싸움은 그만, 알았지?}
 {119}{}{또 싸움을 벌일 생각은 하지 않는 게 좋을 거야!}
 {120}{}{또 싸우다 걸리면, 감방에 처넣을 거다!}
 # "You're going in" equals "You are going to jail"
@@ -51,13 +51,13 @@
 {122}{}{물 상인들은 끝장났어. 축복이지.}
 # Water Merchants is a merchant's guild
 
-{123}{}{누군가 크림슨 캐러밴을 전멸시켰대.}
+{123}{}{누가 크림슨 캐러밴을 몰살했어.}
 # Crimson Caravans is a merchant's guild
 
 {124}{}{들었어!? 언더그라운드가 마침내 소탕됐대!}
 # Underground is a rough organization for assassins. Akin to the Mafia
 
-{125}{}{데커가 죽었대!}
+{125}{}{데커가 죽었어!}
 # Decker is Male
 
 {126}{}{데커만 사라지면 이 마을은 더 안전해질 텐데.}

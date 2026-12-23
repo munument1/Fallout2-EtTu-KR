@@ -1,6 +1,6 @@
 # For lines 177 and 180 and 181, spaces are intentional.
 # Line 177 is prepended to encounter type. (they begin at 183 below)
-{177}{}{다음을 발견했습니다:}
+{177}{}{다음을 발견했습니다: }
 {178}{}{예.}
 {179}{}{아니오.}
 {180}{}{당신은 경험치 }

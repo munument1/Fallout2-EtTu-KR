@@ -4,7 +4,7 @@
 # on anything that you give her to work with.
 
 {100}{}{묵시록 추종자단의 정찰병 헤더가 보입니다.}
-{101}{}{여기서 뭐 하고 있어?}
+{101}{}{여기서 뭐 해?}
 {102}{}{이거!}
 # moronic line for This
 
@@ -12,14 +12,14 @@
 # moronic line for "Goodbye".
 
 {104}{}{그냥 둘러보는 중이야.}
-{105}{}{널 죽이러 왔지!}
+{105}{}{널 죽이러 왔어!}
 {106}{}{이 근처에서 무슨 일이 벌어지고 있는지 궁금해서.}
 {107}{}{정말? 그래서 뭘 찾고 있는데?}
 {108}{}{이미 그녀를 찾은 것 같은데.}
 {109}{}{스파이를 찾고 있어.}
 {110}{}{별거 아니야. 그냥 둘러보는 중이야.}
 {111}{}{그냥 정보를 좀.}
-{112}{}{고마워, 하지만 남자친구 있으니까. 슬슬 떠나줬으면 하는데.}
+{112}{}{고맙지만, 난 이미 임자가 있어. 이제 가 줘야 할 것 같은데.}
 # "I am already spoken for" == "i am already dating someone else"
 
 {113}{}{그래, 그 스파이. 성가신 해충 얘긴 들었어. 정말 잡고 싶어.}
@@ -50,7 +50,7 @@
 {124}{}{좋은 사람 같던데. 잘 모르겠네.}
 {125}{}{왜 그 사람이라고 생각해?}
 {126}{}{고마워. 이게 나한테 얼마나 큰 의미인지 모를 거야. 증거를 잡으면 그를 죽여.}
-{127}{}{뭘 모른다는 거야? 그 사람은 아이들과 접촉할 수 있어. 다들 자는 밤에 일하고. 그 사람이 틀림없어.}
+{127}{}{모를 게 뭐가 있어? 닐은 대성당의 아이들과 접촉할 수 있어. 다들 자는 밤에 일하고. 닐이 틀림없어.}
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
 # consider Male.
@@ -60,14 +60,14 @@
 {130}{}{그렇게 생각한다니 정말 유감이네. 내가 스파이라고 의심받는 건 참을 수 없어. 널 해임하겠어.}
 # Spy is female. "I will remove you from service" == "i am going to have to kill you now"
 
-{131}{}{그 사람은 밤중에 아이들한테 접근할 수 있어. 보초 서는 걸 본 사람도 없고. 그 사람이 틀림없어.}
+{131}{}{밤중에 대성당의 아이들한테 접근할 수 있어. 근무 서는 걸 본 사람도 없고. 닐이 틀림없어.}
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
 # consider Male.
 
 {132}{}{알았어, 알아볼게.}
 {133}{}{됐어. 넌 내 주의를 딴 데로 돌리려는 것 같아!}
-{134}{}{누군지는 확실히 몰라. 경비든 학자든 둘 중 하나 같아. 밤마다 아이들의 대성당에 계속 숨어들더라고.}
+{134}{}{누군지는 확실히 몰라. 경비 아니면 학자일 거야. 밤마다 대성당의 아이들의 성당에 계속 숨어들더라고.}
 # Guard is considered male. Scholar is considered female.
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -87,7 +87,7 @@
 # is is refering to a male spy. Scholar and guard are male.
 
 {139}{}{알았어. 도와줘서 고마워.}
-{140}{}{맞아. 우리 정찰대가 아이들을 여러 번 습격했는데 요즘 피해가 너무 커. 이 스파이 때문에 손해가 막심해.}
+{140}{}{맞아. 우리 정찰대는 대성당의 아이들을 여러 번 습격하는데, 요즘 피해가 너무 커. 이 첩자 때문에 손해가 막심해.}
 # scouts is male. spy is male.
 # Children is short for Children of the Cathedral. Religous cult who believe in destroying
 # anyone who gets in there way or acts against thier wishes. They are really bad people.
@@ -137,11 +137,11 @@
 # spy is male.
 
 {161}{}{그럼 다른 데를 찾아봐. 여긴 네가 있을 곳이 아니야.}
-{162}{}{알고 싶은 게 있다면 니콜을 찾아봐. 그녀는 자기가 모든 걸 안다고 생각하거든.}
+{162}{}{정보가 필요하면 니콜을 찾아가. 자기가 다 안다고 생각하거든.}
 # Nicole is female. said in a snotty manner.
 
 {163}{}{무슨 일이 벌어지고 있는지 알려 줄 수도 있어. 대가만 있다면.}
-{164}{}{얼만데?}
+{164}{}{얼마야?}
 {165}{}{비밀을 팔겠다고?}
 {166}{}{됐어. 돈이 없어.}
 {167}{}{300캡이면 그 정보는 네 거야.}
@@ -159,4 +159,4 @@
 {177}{}{날 내버려 둬. 좀 쉬려는 중이야.}
 
 # new:
-{200}{}{지금은 새로운 정보가 없어.}
+{200}{}{지금은 새 정보가 없어.}

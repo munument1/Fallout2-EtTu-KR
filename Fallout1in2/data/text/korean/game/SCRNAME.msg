@@ -558,7 +558,7 @@
 {658}{}{Ç¥ÁöÆÇ}                                           #  bobsign.int
 {659}{}{·Î·»Á¶ÀÇ °æÈ£¿ø}                                #  cally.int
 {660}{}{Å¬·¹¿À}                                           #  cleo.int
-{661}{}{Ä³·¯¹ê ¸¶ºÎ}                                 #  crvndrvr.int
+{661}{}{Ä³·¯¹ê ¸ôÀÌ²Û}                                 #  crvndrvr.int
 {662}{}{´í}                                            #  dan.int
 {663}{}{´íÀÇ ¾Æ³»}                                     #  danwife.int
 {664}{}{Çãºê ÁÖ¹Î}                                        #  deadguy.int
@@ -814,7 +814,7 @@
 {914}{}{ÄÄÇ»ÅÍ}                                       #  MstrComp.int
 {915}{}{¹®}                                           #  Childoor.int
 {916}{}{ÈÇ¸®¿À}                                          #  HWMHost.int
-{917}{}{Ä³·¯¹ê ¸¶ºÎ}                               #  CarvLead.int
+{917}{}{Ä³·¯¹ê ¸ôÀÌ²Û}                               #  CarvLead.int
 {918}{}{Ã¥Àå}                                       #  GenBCase.int
 {919}{}{Á¤¿¹ µ¹°Ý ÆÈ¶óµò}                          #  BroInvad.int
 {920}{}{ÃßÁ¾ÀÚ Á¤Âûº´}                                 #  FolInvad.int

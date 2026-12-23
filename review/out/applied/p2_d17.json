@@ -1,0 +1,4178 @@
+[
+{
+"file": "dialog/justin.msg",
+"id": "101",
+"old": "이런, 무고한 사람을 학살한 자로군. 소문은 들었어. 내가 배지를 달고 있어서 그 자리에서 날려 버리지 못하는 걸 다행으로 알아. 당장 우리 마을을 떠나길 권하네. 그리고 우리 아이들 근처엔 얼씬도 마.",
+"new": "이런, 무고한 사람들을 학살한 자로군. 자네 얘긴 들었네. 이 배지 때문에 그 자리에서 날려 버리지 못하는 걸 다행으로 알게. 당장 우리 마을을 떠나게. 그리고 우리 아이들 근처엔 얼씬도 하지 말게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Aw, it's the slayer of the innocents. I've heard of you, and you're lucky I have"
+},
+{
+"file": "dialog/justin.msg",
+"id": "102",
+"old": "어서 오게, 선생! 난 저스틴 그린이야. 이 멋진 도시의 보안관이지. 이 좋은 날 내가 뭘 도와줄까?",
+"new": "안녕하신가, 선생! 난 저스틴 그린이네. 이 멋진 도시의 보안관이지. 이 좋은 날 내가 뭘 도와줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello sir! The name's Justin Greene. I'm the sheriff of this fine city. Is there"
+},
+{
+"file": "dialog/justin.msg",
+"id": "103",
+"old": "어서 오게, 부인! 난 저스틴 그린이야. 이 멋진 도시의 보안관이지. 이 좋은 날 내가 뭘 도와줄까?",
+"new": "안녕하신가, 부인! 난 저스틴 그린이네. 이 멋진 도시의 보안관이지. 이 좋은 날 내가 뭘 도와줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello ma'am! The name's Justin Greene. I'm the sheriff of this fine city. Is the"
+},
+{
+"file": "dialog/justin.msg",
+"id": "105",
+"old": "데커가 상인과 그의 아내를 죽이라고 날 고용했어.",
+"new": "데커가 어떤 상인이랑 그 아내를 죽이라고 날 고용하려 했어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Decker tried to hire me to kill some merchant and his wife."
+},
+{
+"file": "dialog/justin.msg",
+"id": "106",
+"old": "데커가 제인이라는 이름을 가진 사람을 죽이기 위해 날 고용하려 들더군.",
+"new": "데커가 제인이라는 사람을 죽이라고 날 고용하려 했어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Decker tried to hire me to kill someone named Jain."
+},
+{
+"file": "dialog/justin.msg",
+"id": "108",
+"old": "미안하지만 말해 줄 수 없어. 말하면 살해당할 거야.",
+"new": "미안하지만 말해 줄 수 없어. 말하면 난 죽어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sorry, I can't tell you. I'd be dead."
+},
+{
+"file": "dialog/justin.msg",
+"id": "110",
+"old": "고맙군.",
+"new": "다시 한번 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks again."
+},
+{
+"file": "dialog/justin.msg",
+"id": "111",
+"old": "떠나줄 시간이야, 아동 살인범.",
+"new": "떠날 시간이네, 아동 살해범.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's time for you to leave, child killer."
+},
+{
+"file": "dialog/justin.msg",
+"id": "117",
+"old": "기꺼이 하도록 하지.",
+"new": "기꺼이 할게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It'll be a pleasure."
+},
+{
+"file": "dialog/justin.msg",
+"id": "118",
+"old": "미안, 전부 선불로 해줘.",
+"new": "미안, 전부 선불로 받고 싶어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, I want it all up front."
+},
+{
+"file": "dialog/justin.msg",
+"id": "119",
+"old": "거절하지. 알아서 해결하라구.",
+"new": "절대 안 돼! 알아서 해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No way! You're on your own."
+},
+{
+"file": "dialog/justin.msg",
+"id": "121",
+"old": "자 한번 해보자구.",
+"new": "한번 해 보자.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Let's do it."
+},
+{
+"file": "dialog/justin.msg",
+"id": "124",
+"old": "준비 됐어.",
+"new": "준비됐어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm ready."
+},
+{
+"file": "dialog/justin.msg",
+"id": "125",
+"old": "알았어, 그럼 이만.",
+"new": "알았어, 안녕.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, Bye."
+},
+{
+"file": "dialog/justin.msg",
+"id": "126",
+"old": "아 그런가. 만약 마음이 바뀌면 바로 와주게, 하지만 너무 오래는 기다려줄 수 없어.",
+"new": "정말 유감이네. 마음이 바뀌면 알려 주게. 하지만 아주 오래 기다려 줄 순 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm really sorry to hear that. If you change your mind, let me know, but I can't"
+},
+{
+"file": "dialog/justin.msg",
+"id": "127",
+"old": "좋아, 하겠어. 잠깐만 준비하고 올테니깐 기다려줘.",
+"new": "알았어, 할게. 준비물 좀 챙길 때까지만 기다려 줘.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, I'll do it. Just wait for me to get some supplies."
+},
+{
+"file": "dialog/justin.msg",
+"id": "128",
+"old": "넌 미쳤군.",
+"new": "미쳤네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're mad."
+},
+{
+"file": "dialog/justin.msg",
+"id": "129",
+"old": "그럼 안녕.",
+"new": "안녕.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Bye."
+},
+{
+"file": "dialog/justin.msg",
+"id": "132",
+"old": "네 말이 맞아. 자 이제 네 차례야.",
+"new": "네 말이 맞아. 이제 네 차례야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're right. Now's it's your turn."
+},
+{
+"file": "dialog/justin.msg",
+"id": "133",
+"old": "어떻게 그런 말을!",
+"new": "감히 날 의심하다니!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How dare you accuse me!"
+},
+{
+"file": "dialog/justin.msg",
+"id": "134",
+"old": "난 네 생각은 관심 없어.",
+"new": "네가 어떻게 생각하든 상관없어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I don't care what you think."
+},
+{
+"file": "dialog/justin.msg",
+"id": "135",
+"old": "그는 아무 짓도 하지 않았어.",
+"new": "뭐, 아무 짓도 안 하던데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, he didn't try anything."
+},
+{
+"file": "dialog/justin.msg",
+"id": "138",
+"old": "쥐새끼는 냄새로 알아! 내가 증거가 없는 걸 행운으로 알라구. 내가 증거를 찾기 전에 마을을 벗어나는 게 좋을걸.",
+"new": "쥐새끼는 냄새만 맡아도 알지! 증거가 없는 걸 다행으로 알고, 내가 증거를 찾기 전에 마을을 떠나는 게 좋을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I know a rat when I smell one! You're lucky I don't have any proof, and I sugges"
+},
+{
+"file": "dialog/justin.msg",
+"id": "141",
+"old": "좋아, 가볼까...",
+"new": "좋아, 가자...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, let's go..."
+},
+{
+"file": "dialog/justin.msg",
+"id": "142",
+"old": "자수하러 온 건가? 감동했어.",
+"new": "그래, 자수하러 온 건가? 놀랍군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "So, you came to turn yourself in? I'm impressed."
+},
+{
+"file": "dialog/justin.msg",
+"id": "143",
+"old": "그래. 미안하군.",
+"new": "그래, 미안해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes, I'm sorry."
+},
+{
+"file": "dialog/justin.msg",
+"id": "144",
+"old": "자수라고? 웃기고 있네.",
+"new": "자수? 웃기지 마.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Turn myself in? Don't make me laugh."
+},
+{
+"file": "dialog/justin.msg",
+"id": "146",
+"old": "그녀를 잡아!",
+"new": "저 여자를 잡아!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Get her!"
+},
+{
+"file": "dialog/justin.msg",
+"id": "147",
+"old": "좋아, 감방으로 가는 거야.",
+"new": "좋아, 감방으로 들어가게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Alright, into your cell you go."
+},
+{
+"file": "dialog/justin.msg",
+"id": "148",
+"old": "그대로 앉아 있어. 당분간 아무데도 가지 않으니깐.",
+"new": "얌전히 있게. 당분간 아무 데도 못 갈 테니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Just sit tight. You're not going anywhere for a while."
+},
+{
+"file": "dialog/justin.msg",
+"id": "150",
+"old": "탈주범이다! 놈을 잡아!",
+"new": "탈주범이다! 저 여자를 잡아!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Fugitive! Get her!"
+},
+{
+"file": "dialog/justin.msg",
+"id": "154",
+"old": "우그.",
+"new": "욱.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ug."
+},
+{
+"file": "dialog/justin.msg",
+"id": "155",
+"old": "드디어 데커가 죽었군. 살아서 이런 날을 보게 될 줄이야... 상상도 못했다구.",
+"new": "드디어 데커가 죽었다니 믿을 수가 없군. 이런 날이 올 줄은 꿈에도 몰랐네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I can't believe Decker's finally dead. I never thought I'd see the day."
+},
+{
+"file": "dialog/justin.msg",
+"id": "156",
+"old": "생각이 바뀐 건가? 아직 네가 들어올 자리는 있어. 일전에 말한 그 악을 처단하는 일 말이야.",
+"new": "생각이 바뀌었나? 전에 말한 그 병폐를 없애는 데 아직 자네 힘이 필요하네.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Have you changed your mind? We could still use you to get rid of that disease we"
+},
+{
+"file": "dialog/justin.msg",
+"id": "157",
+"old": "가도록 하지.",
+"new": "갈게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'll go."
+},
+{
+"file": "dialog/justin.msg",
+"id": "158",
+"old": "아니, 안바꼈어.",
+"new": "아니, 미안.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "No, sorry."
+},
+{
+"file": "dialog/justin.msg",
+"id": "162",
+"old": "일 잘해 주고 있군.",
+"new": "아주 잘하고 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're doing a fine job."
+},
+{
+"file": "dialog/justin.msg",
+"id": "163",
+"old": "그냥 지나가는 길에 들렸어. 다음에 보자구.",
+"new": "그냥 지나가다 들렀어. 또 봐.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Just stopping by. See ya."
+},
+{
+"file": "dialog/justin.msg",
+"id": "164",
+"old": "울라.",
+"new": "우하.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oula."
+},
+{
+"file": "dialog/justin.msg",
+"id": "165",
+"old": "안녕. 도와줄 일이라도?",
+"new": "또 왔군, 선생. 오늘은 뭘 도와줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello again, sir. What can I do for you today?"
+},
+{
+"file": "dialog/justin.msg",
+"id": "166",
+"old": "안녕. 도와줄 일이라도?",
+"new": "또 왔군, 부인. 오늘은 뭘 도와줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello again, ma'am. What can I do for you today?"
+},
+{
+"file": "dialog/justin.msg",
+"id": "167",
+"old": "안녕. 도와줄 일이라도 있어?",
+"new": "안녕하신가. 뭘 도와줄까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hello. How can I help you?"
+},
+{
+"file": "dialog/justin.msg",
+"id": "168",
+"old": "응?",
+"new": "음?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes?"
+},
+{
+"file": "dialog/justin.msg",
+"id": "172",
+"old": "세상에, 정말 엄청난 전투였어! 아주 잘해주었네. 이제 데커와 케인이 사라졌으니 언더그라운드의 나머지 잔당들도 곧 무너질 걸세. 지도자가 없으면 그런 조직은 오래 못 가거든. 여기엔 그 자리를 이어받을 만큼 똑똑한 놈이 아무도 없으니까.",
+"new": "세상에, 정말 엄청난 전투였어! 아주 잘해 주었네. 이제 데커와 케인이 사라졌으니 언더그라운드의 나머지도 금방 무너질 걸세. 지도자가 없으면 그런 조직은 오래 못 가거든. 이 근처엔 그 자리를 이어받을 만큼 똑똑한 놈도 없고.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Man, that was one hell of a battle! You did well in there. Now that Decker and K"
+},
+{
+"file": "dialog/justin.msg",
+"id": "186",
+"old": "그래. 알았어, 우리가 처리하지. 제보 고마워.",
+"new": "그래. 알겠네, 우리가 처리하지. 신고해 줘서 고맙네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Right. Okay, we'll take care of this. Thanks for your report."
+},
+{
+"file": "dialog/justin.msg",
+"id": "202",
+"old": "감방에 처넣기 전에 당장 여기서 나가는 게 좋을 거야.",
+"new": "내 손으로 자네를 감방에 처넣기 전에 당장 나가는 게 좋을 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You better get out of here now before I'll put YOU in one of our cells."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "101",
+"old": "후퇴도, 항복도 없다.",
+"new": "후퇴도, 항복도 없어, 친구.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "No retreat, no surrender, pal."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "102",
+"old": "후퇴도, 항복도 없다.",
+"new": "후퇴도, 항복도 없어, 아가씨.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "No retreat, no surrender, lady."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "105",
+"old": "록슬리에 대해 말해줘.",
+"new": "록슬리에 대해 말해 줘.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Tell me about Loxley."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "106",
+"old": "재스민에 대해 말해줘.",
+"new": "재스민에 대해 말해 줘.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Tell me about Jasmine."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "108",
+"old": "데커에 대해 말해줘.",
+"new": "데커에 대해 말해 줘.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Tell me about Decker."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "109",
+"old": "실종된 캐러밴에 대해 말해줘.",
+"new": "실종된 캐러밴에 대해 말해 줘.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Tell me about the missing caravans."
+},
+{
+"file": "dialog/cleo.msg",
+"id": "111",
+"old": "어, 아!",
+"new": "음, 으!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Um, ugh!"
+},
+{
+"file": "dialog/cleo.msg",
+"id": "157",
+"old": "안녕.",
+"new": "너도 안녕.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hi yourself."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "102",
+"old": "또 새로운 얼굴이군. 여행자들은 널렸지만, 자네는 좀 달라 보이는군. 나랑 술 한잔 하겠나?",
+"new": "또 새로운 얼굴이군. 여기 여행자야 널리고 널렸지만, 자네는 어딘가 달라 보여. 나랑 술 한잔하겠나?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Another new face. Travelers here are a dime a dozen. But you have the look of so"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "108",
+"old": "그래, 물 한 잔이라. 신경 쓰지 마.",
+"new": "그래, 물 한 잔이라. 됐어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yeah, a drink of water. Never mind."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "109",
+"old": "나도 자네에게 똑같이 물어볼 수 있겠군. 친목을 위해 내가 먼저 말하지. 난 타이초라고 하네. 동쪽 끝, 예전에 네바다라고 불리던 곳에서 왔지.",
+"new": "나도 자네에게 똑같이 물을 수 있겠군. 친목을 위해 내가 먼저 말하지. 난 타이초라고 하네. 동쪽, 예전에 네바다라고 불리던 곳에서 왔지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I could ask the same of you. In the interest of amity, I suppose I'll tell first"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "112",
+"old": "그래, 그랬지. 한동안 쉬기로 했어. 누군가 쓰레기들만 좀 치워준다면 여기도 꽤 괜찮아 보이거든.",
+"new": "그래, 그랬지. 한동안 쉬엄쉬엄 지내기로 했어. 누군가 쓰레기들만 좀 치워 준다면 여기도 꽤 괜찮아 보이거든.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Yeah, it was. Decided to take it easy for a while. This place shows some promise"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "115",
+"old": "훈련을 꽤 잘 받았고, 좋은 무기도 있었지. 할아버지가 옛날에 레인저셨는데, 아버지에게 아는 걸 다 가르쳐주셨거든. 아버지는 그걸 내게 물려주셨고. 덕분에 빛나는 물은 마시지 않을 정도의 지식은 있지.",
+"new": "훈련을 꽤 잘 받았고, 좋은 무기도 있었지. 할아버지가 옛날에 레인저셨는데, 아버지에게 아는 걸 다 가르쳐 주셨거든. 아버지는 그걸 내게 물려주셨고. 그러니까, 빛나는 물은 마시지 않을 만큼은 안다는 얘기지.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Had some pretty good training, and some good weapons, too. My grandfather was a "
+},
+{
+"file": "dialog/tycho.msg",
+"id": "122",
+"old": "그래, 뭐, 우리 가족은 생존에 관한 모든 걸 가르쳐줬지. 예를 들어, 벌레나 이끼 하나 없이 너무 깨끗한 물은 마시지 말게. 황무지에서 그 정도로 깨끗한 물은 독이 들었거나 방사능에 오염된 물뿐이니까. 조심해야 할 작은 것들이 아주 많아.",
+"new": "그래, 뭐, 우리 가족이 생존에 관한 건 모조리 가르쳐 줬지. 예를 들어, 벌레나 이끼 하나 없이 맑은 물은 마시지 말게. 야생에서 그렇게 깨끗한 물은 독이 들었거나 방사능에 오염된 물뿐이니까. 그 밖에도 조심해야 할 자잘한 것들이 많아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yeah, well, my family taught me everything there is to know about survival. Don'"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "127",
+"old": "워워, 성급하긴. 통성명도 안 끝났잖아, 안 그래? 자네 이름이 뭔가, 이방인?",
+"new": "워워, 서두르지 말게. 통성명도 안 끝났잖나. 자네 이름이 뭔가, 이방인?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Whoa, not so fast. We never finished introductions, remember? What's your name, "
+},
+{
+"file": "dialog/tycho.msg",
+"id": "130",
+"old": "네 알 바 아니야, 이 얼간아.",
+"new": "네가 알 바 아니야, 이 미친놈아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "None of your business, you nut."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "132",
+"old": "이런, 무례하게 굴 것까지야. 하지만 그런 태도라면 어서 갈 길 가는 게 좋겠군.",
+"new": "이런 이런, 무례하게 굴 필요는 없잖나. 하지만 그런 태도라면 그만 갈 길 가는 게 좋겠군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Now, now, no need to get impolite. But with that attitude you'd best be on your "
+},
+{
+"file": "dialog/tycho.msg",
+"id": "134",
+"old": "뭐, 됐어. 또 보자.",
+"new": "됐어. 또 봐.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Whatever. See ya."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "136",
+"old": "사생활 방해해서 미안. 딴 데 가서 딸이나 쳐.",
+"new": "혼자만의 시간을 방해해서 미안하네. 딴 데 가서 딸이나 치게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sorry to disturb your private time. Go wank somewhere else."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "144",
+"old": "자네가 기즈모와 접촉했다는 소문이 돌더군. 나라면 저 비계 덩어리 주변에선 조심해서 행동할 거야.",
+"new": "자네가 기즈모와 접촉한다는 소문이 돌더군. 나라면 그 비곗덩어리 근처에선 조심하겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Word is out that you've been having some contact with Gizmo. I'd step carefully "
+},
+{
+"file": "dialog/tycho.msg",
+"id": "146",
+"old": "그래, 지금 기즈모 밑에서 일해. 그게 뭐 어때서?",
+"new": "그래, 지금 기즈모 밑에서 일해. 그게 뭐 어쨌다고?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yeah, I work for Gizmo now. What's it to you?"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "147",
+"old": "알겠네. 하지만 뒤조심해. 기즈모는 부하들을 배려하는 놈이 아니니까.",
+"new": "알겠네. 하지만 뒤를 조심하게. 기즈모는 부하들을 아끼는 걸로 유명한 놈이 아니니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Fair enough. But watch your back. Gizmo isn't known for his consideration for hi"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "148",
+"old": "자네 고용주가 이 마을에 충분히 많은 고통과 분쟁을 일으켰다는 것만 말해두지. 누구에게도 도움을 기대하지 말게. 기즈모는 말할 것도 없고. 아쉽군. 자네라면 이 마을을 더 좋게 바꿀 수도 있었을 텐데.",
+"new": "자네 고용주가 이 마을에 고통과 분쟁을 지긋지긋할 만큼 일으켰다고만 해 두지. 누구에게도 큰 도움은 기대하지 말게. 기즈모한테는 더더욱. 아쉽군. 자네라면 이 마을을 더 좋게 바꿀 수도 있었을 텐데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Suffice to say that your employer has caused more than enough misery and strife "
+},
+{
+"file": "dialog/tycho.msg",
+"id": "152",
+"old": "그래, 저런 걸 만든 게 뭐든지 간에 당장 여기서 떨어지는 게 좋겠어. 진심이야, 저런 건 한 번도 본 적이 없거든. 당장 떠나는 게 상책이야.",
+"new": "그래, 저런 걸 만든 게 뭐든 간에 근처에도 안 가는 게 좋겠어. 진심이야, 저런 건 한 번도 본 적이 없거든. 빨리 떠나는 게 상책일 것 같네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yeah, I'd stay the hell away from whatever made that. Seriously, I've never seen"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "153",
+"old": "좋아. 영광이었고 즐거웠다고 말해 둬야겠군.",
+"new": "좋아. 함께해서 영광이었고 즐거웠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Very well. I must say that it has been an honor and a pleasure."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "154",
+"old": "방사능 오염 지역을 조심해. 여긴 분명 핵 직격탄을 맞았고, 2차 연쇄 방사능이 심각할 수도 있어. 가능하다면 이곳을 완전히 피하는 걸 추천하네.",
+"new": "방사능 오염 지점을 조심하게. 여긴 분명 핵을 직격으로 맞았고, 2차 연쇄 방사능도 심할 수 있어. 가능하면 이곳은 아예 피하는 게 좋겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Watch out for radioactive hot spots. This place obviously sustained a direct nuc"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "155",
+"old": "꽤 넓은 범위에 동물이 전혀 없다는 걸 주목하게. 그리고 저 뼈 무더기들도. 여기 사는 게 뭐든 진짜 괴물임이 틀림없어. 무기를 준비하게.",
+"new": "꽤 멀리까지 동물이 전혀 없는 게 보이나. 저 뼈 무더기도. 여기 사는 게 뭐든 진짜 괴물이야. 무기를 바로 쓸 수 있게 해 두게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Note the lack of any animal life for quite a distance. And the piles of bones. W"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "156",
+"old": "이런 군사 기지라면 분명 어딘가에 중앙 작전실 같은 게 있을 거야.",
+"new": "이런 군사 시설이라면 분명 어딘가에 중앙 지휘실이 있을 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A military place like this must have a central command room somewhere."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "160",
+"old": "나는 얼마나 떨어져 있길 원하나?",
+"new": "내가 얼마나 떨어져 있으면 되겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What distance do you want me at?"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "163",
+"old": "더 먼 거리로 물러나 있어.",
+"new": "더 멀리 떨어져 있어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Move out to longer range."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "165",
+"old": "꽤 괜찮은 레인저 훈련을 받았지. 소형 권총과 소총에 능숙하네. 물론 급할 때는 창도 쓸 수 있고.",
+"new": "꽤 훌륭한 레인저 훈련을 받았지. 소형 권총과 소총을 잘 다루네. 물론 급하면 창도 쓸 수 있고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Pretty good Ranger training. I'm skilled with small pistols and rifles. I can al"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "166",
+"old": "어, 아니 됐어.",
+"new": "어, 됐어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Uh, never mind."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "168",
+"old": "드디어 때가 됐군. 앞장서시게, 대장. 거리 청소 좀 해보자고. 가능하다면 기즈모를 거꾸러뜨리는 걸 추천하네.",
+"new": "드디어 때가 됐군. 앞장서게, 대장. 거리 청소 좀 해 보자고. 괜찮다면 기즈모부터 쓰러뜨리는 걸 추천하네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well it's about time. Lead on, sir, and let's do some street sweeping. I'd recom"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "170",
+"old": "응?",
+"new": "왜 그러나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes?"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "171",
+"old": "아무래도 역시 같이 다니는 게 낫겠어.",
+"new": "아무래도 같이 다니는 게 낫겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I think maybe we should stick together, after all."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "172",
+"old": "아니, 아무것도. 됐어.",
+"new": "아무것도 아니야. 됐어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Nothing. Never mind."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "177",
+"old": "정크타운 시민들의 복수를 해주마!",
+"new": "정크타운 시민들의 원수를 갚아 주마!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Junktown's citizens will be avenged!"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "301",
+"old": "우리를 지체하게 만들 건 아무것도 없네.",
+"new": "우릴 굼뜨게 할 만한 건 하나도 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Got nothing that'll slow us down."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "2001",
+"old": "무슨 일이지?",
+"new": "무슨 일인가?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes?"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "2010",
+"old": "가장 좋은 무기를 꺼내.",
+"new": "제일 좋은 무기를 꺼내.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Draw your best weapon."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "2012",
+"old": "근접전보다 원거리전을 선호해.",
+"new": "근접전보다 원거리전 위주로 싸워.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Prefer ranged combat against close."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "2013",
+"old": "원거리전보다 근접전을 선호해.",
+"new": "원거리전보다 근접전 위주로 싸워.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Prefer close combat against ranged."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "2500",
+"old": "생각해 봤는데, 있잖아? 그렇게 큰 분대와 같이 다니는 건 내키지 않아. 좀 더 작은 팀이라면 함께 하겠네.",
+"new": "생각해 봤는데 말이야. 이렇게 큰 무리로 다니는 건 내키지 않네. 더 작은 팀이라면 함께하지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Thinking about it, you know what? I don't like the idea of travelling in a big s"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "3500",
+"old": "목발이랑 휠체어가 당장이라도 필요할 지경이야.",
+"new": "이러다간 목발이랑 휠체어가 필요하겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm about due for some crutches and a wheelchair over here."
+},
+{
+"file": "dialog/tycho.msg",
+"id": "3501",
+"old": "몸에서 네온사인처럼 빛이 나고 있군. 방사능 치료제 좀 있나?",
+"new": "몸이 네온사인처럼 빛나는군. 방사능 치료제 좀 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm glowing like a neon sign over here. Got any anti-radiation drugs?"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "3503",
+"old": "드디어 아는 얼굴을 만났군. 앞장서게!",
+"new": "드디어 반가운 얼굴이군. 앞장서게!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Finally a friendly face. Lead the way!"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "107",
+"old": "탄디가 사라져? 정말 큰일이군. 그녀를 찾을 수 있길 바라네.",
+"new": "탄디가 사라졌다고? 끔찍한 일이군. 찾을 수 있으면 좋겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Tandi is gone? That is a terrible thing. I hope they find her."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "108",
+"old": "흠, 탄디가 사라졌다고? 믿기 힘들군. 하지만 아마 세스와 같이 도망친 걸지도 모르지. 요즘 둘이 서로 눈독을 들이는 것 같았거든. 아라데쉬는 항상 좀 고지식했으니, 탄디도 결국 참을 수 없었을 거야.",
+"new": "흠, 탄디가 사라졌다고? 믿기 힘들지만, 어쩌면 세스와 도망쳤을지도 모르지. 요즘 둘이 서로 눈길을 주고받더군. 아라데쉬가 늘 좀 고지식했으니, 탄디도 결국 못 견딘 걸지도 몰라.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hmm, Tandi is gone? I find this hard to believe, but maybe she ran away with Set"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "112",
+"old": "세상에! 그게 사실이라면, 다치지 않았으면 좋겠군. 누가 찾고 있나?",
+"new": "저런, 끔찍하군! 그게 사실이라면, 다치지 않았으면 좋겠네. 누가 찾고 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How awful! If that is the case, I hope she is not hurt. Who is looking for her?"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "115",
+"old": "너무 늦기 전에 그녀를 찾을 수 있길 바라네.",
+"new": "너무 늦기 전에 찾으면 좋겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I hope she is found before it is too late."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "117",
+"old": "탄디가 곧 돌아오길 바라네. 아라데쉬가 지금 아주 괴로울 거야.",
+"new": "탄디가 빨리 돌아오면 좋겠군. 아라데쉬가 지금 몹시 괴로울 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I hope Tandi gets back soon. Aradesh must be feeling terrible right now."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "118",
+"old": "탄디를 구하는 걸 도왔다고 들었네. 축하하고 고맙네. 치료가 필요하면 언제든 오게나.",
+"new": "탄디를 구하는 걸 도왔다고 들었네. 축하하고, 고맙네. 치료가 필요하면 언제든 여기로 오게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I heard that you helped save Tandi. Congratulations and thank you. Any time you "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "119",
+"old": "슬픔이 가시질 않는군. 내 친한 친구의 외동딸인 탄디가 사라졌어. 지금은 일을 할 수가 없네.",
+"new": "슬픔이 끝이 없군. 내 좋은 친구의 하나뿐인 자식 탄디가 사라졌네. 지금은 일을 할 수가 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "My grief knows no end. Tandi, the only child of my good friend, is gone. I canno"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "127",
+"old": "난 이미 해줄 수 있는 만큼 해주었네. 그럼 행운을 비네.",
+"new": "이미 줄 수 있는 만큼 다 줬네. 행운을 비네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I have already given you as much as I can. Good luck."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "128",
+"old": "흠, 인상이 좋지 않군. 용무가 있어 온 거길 바라네. 그리고 금방 떠나줬으면 좋겠어...",
+"new": "흐음, 자네 인상이 마음에 안 드는군. 볼일이 있어서 왔길 바라네. 그리고 금방 떠나 주길 바라고...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hmmm, I don't like your looks. I hope that you have come for business, and will "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "130",
+"old": "도와주세요. 치료가 필요해요.",
+"new": "도와주세요, 치료가 필요해요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Help, I need some healing."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "136",
+"old": "물론. 또 자네군. 이번엔 무슨 일인가?",
+"new": "그래. 또 자네군. 이번엔 뭔가?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Of course. It's you again. Now what?"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "140",
+"old": "그럴 것 같았다네.",
+"new": "그렇겠지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Of course you do."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "153",
+"old": "그리 많지는 않네. 북미 황제 전갈이 거대하게 변한 것 같더군. 내 의학 지식과는 반대로, 그들의 독은 약해지기는커녕 예상보다 훨씬 강력해졌어. 세스가 놈들을 사냥하고 있는데, 덕분에 내 실험에 도움이 좀 되고 있지.",
+"new": "많진 않네. 북미 황제전갈이 엄청나게 커진 것 같더군. 내 의학 지식과는 반대로, 독이 예상대로 묽어지기는커녕 더 강해졌네. 세스가 놈들을 사냥하고 있는데, 내 실험에 도움이 좀 되지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Not too much. They seem to be extremely large versions of the North American Emp"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "154",
+"old": "그리고 그렇게 큰 생물이 자연적인 진화나 방사능 변이로 어떻게 가능한 건지 내 이해를 넘어서는군.",
+"new": "게다가 그렇게 큰 생물이 자연적인 진화나, 심지어 방사능으로 인한 돌연변이로 어떻게 나올 수 있는지 나로선 이해할 수가 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "And how such a large creature can even be possible by natural evolution, or even"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "158",
+"old": "놈들은 빛에 민감한 것 같아. 야행성이지. 놈들의 독 샘플, 특히 꼬리에 있는 독 분비낭을 구할 수 있다면 해독제를 만들 수 있을 텐데.",
+"new": "빛에 민감한 것 같아. 야행성이지. 놈들의 독, 특히 꼬리에 있는 독샘 주머니를 구할 수 있다면 해독제를 만들 수 있을 텐데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "They seem to be sensitive to light. Nocturnal. If I could get a sample of their "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "168",
+"old": "응?! 뭐야? 북쪽에서 온 웅얼거리는 거대한 짐승 때문에 잠이 깼군. 아침에 다시 오게.",
+"new": "흐응?! 뭐야? 훌륭하군, 북쪽에서 온 웅얼대는 거대한 짐승이 날 깨웠어. 아침에 다시 오게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hnn?! What is that? Great, I get awakened by the great mumbling beast of the nor"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "175",
+"old": "거의 다치지 않았군. 하룻밤 푹 자고 쉬는 걸 추천하네. 시간이 지나면 자연스럽게 나을 거야.",
+"new": "거의 안 다쳤군. 푹 자고 쉬는 걸 권하네. 시간이 지나면 저절로 나을 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're barely hurt. I suggest a good nights sleep and some rest; you will heal n"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "176",
+"old": "별로 심하지도 않은데 엄살은. 아침에 다시 오게.",
+"new": "거의 안 다쳤잖나, 이 엄살쟁이. 아침에 다시 오게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're barely hurt, you wimp. Come back in the morning."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "183",
+"old": "어떻게 아직 걷고 있는 건가?! 상태가 극도로 심각해 보이는군. 특별한 기도와 엄청난 행운이 필요하겠어. 물론 100캡도 필요하고 말이야.",
+"new": "어떻게 아직도 걸어 다니는 건가?! 몹시 심각해 보이는군. 특별한 기도와 엄청난 행운이 필요하겠어. 물론 100캡도.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How can you still be walking?! This looks extremely serious. We'll need some spe"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "186",
+"old": "돈이 부족하군! 미안하지만 내 직업 윤리상 공짜로 치료해 줄 순 없네. 돈을 충분히 모아서 다시 오게.",
+"new": "돈이 부족하군! 미안하지만 내 직업윤리상 공짜로 치료해 줄 순 없네. 돈이 충분해지면 다시 오게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You don't have enough money! I'm sorry, but my work ethic doesn't permit me to h"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "302",
+"old": "너가아.",
+"new": "아니.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nunga."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "306",
+"old": "독 주머니를 보여 주게! 그래, 이걸로 뭘 해볼 수 있겠군. 이 훌륭한 선물의 보답으로 치료도 해주겠네.",
+"new": "독주머니를 보여 주게! 그래, 이걸로 뭔가 할 수 있겠군. 이 훌륭한 선물의 답례로 치료도 해 주겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Let me see the sac! Yes, I can do something with this, as well as heal you for t"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "307",
+"old": "시간이 좀 걸릴 걸세. 내가 독 주머니를 다루는 동안 저 뒤에서 좀 쉬게. 준자 주스 때문에 약간 두통이 생길 수도 있네. 이리 오게, 이리...",
+"new": "시간이 좀 걸릴 걸세. 내가 독주머니를 다루는 동안 뒤에서 편히 쉬게. 준자 주스 때문에 머리가 좀 아플 수도 있네. 자, 이리 오게...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This will take a little bit of time. Come, relax in the back, while I work with "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "196",
+"old": "시간이 좀 걸릴 걸세. 자, 뒤쪽에서 편히 쉬게. 준자 주스 때문에 약간 두통이 생길 수도 있네. 이리 오게, 이리...",
+"new": "시간이 좀 걸릴 걸세. 자, 뒤에서 편히 쉬게. 준자 주스 때문에 머리가 좀 아플 수도 있네. 자, 이리 오게...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This will take a little bit of time. Come, relax in the back. You might have a s"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "161",
+"old": "독 주머니를 보여 주게! 그래, 이걸로 뭔가 할 수 있겠군.",
+"new": "독주머니를 보여 주게! 그래, 이걸로 뭔가 할 수 있겠군.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Let me see the sac! Yes, I can do something with this."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "982",
+"old": "들어본 적 없네.",
+"new": "들어 본 적 없네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Never heard of it."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1102",
+"old": "남서쪽으로 4일에서 6일 정도 거리에 있네. 가끔 좋은 거래가 성사되기도 하지만, 대부분은 우릴 속이려 들지.",
+"new": "남서쪽으로 나흘에서 엿새 거리네. 가끔은 거래할 만하지만, 대개는 우릴 등쳐 먹으려 들지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It's four to six days to the southwest. Good trading occasionally, but more ofte"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1104",
+"old": "정크타운보다 훨씬 남쪽에 있네. 허브는 내가 들어본 것 중 가장 큰 도시야. 적어도 천 명은 넘게 살고 있을 거라더군.",
+"new": "정크타운보다 훨씬 더 남쪽에 있네. 허브는 내가 들어 본 도시 중에 제일 커. 못해도 천 명은 살 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Much farther to the south than Junktown. The Hub is the largest city I've heard "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1106",
+"old": "아라데쉬의 딸일세. 언젠가 우릴 이끌 수도 있겠지만, 제멋대로인 성격을 죽이는 법부터 배워야 해.",
+"new": "아라데쉬의 딸일세. 언젠가 우릴 이끌 수도 있겠지만, 성질부터 다스릴 줄 알아야 해.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "She is the daughter of Aradesh. Some day she could lead us, but she must learn t"
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1113",
+"old": "뭐, 대단한 건 없네. 정문 오른쪽에 경비 초소가 있고, 거기에 세스가 있을 거야. 농경지는 동쪽에 있고, 브라민 울타리도 그 근처에 있네.",
+"new": "뭐, 별거 없네. 정문 오른쪽에 경비 초소가 있고, 거기에 세스가 있을 거야. 농경지는 동쪽에 있고, 브라민 우리도 그 근처에 있네.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, there is not much. The guard house is right of the gate. You'll find Seth "
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1115",
+"old": "놈들의 꼬리를 조심하게. 독은 제때 치료하지 않으면 치명적일 수 있어.",
+"new": "꼬리를 조심하게. 독은 제때 치료하지 않으면 목숨을 앗아 갈 수 있네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Be careful of their tail. Their poison can be lethal if not looked after."
+},
+{
+"file": "dialog/razlo.msg",
+"id": "1119",
+"old": "아직 만나지 않았다면 아라데쉬와 대화해 보게.",
+"new": "아직 안 만났다면 아라데쉬와 이야기해 보게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You should talk to Aradesh if you haven't yet."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "101",
+"old": "브라더후드의 진짜 정체는 뭐지?",
+"new": "브라더후드는 정확히 뭐 하는 곳이야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What's the Brotherhood really about?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "102",
+"old": "당신은 분명 브라더후드의 배경에 대해 많은 걸 알고 있을 것 같군.",
+"new": "브라더후드의 역사에 대해 많이 알고 있을 것 같은데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'll bet you know a lot of the history behind the Brotherhood."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "103",
+"old": "무슨 괜찮은 소문 들은 거 있나?",
+"new": "재밌는 소문 들은 거 있어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Heard any good rumors?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "104",
+"old": "알려줄 정보가 좀 있어.",
+"new": "보고할 정보가 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I have some information to report."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "105",
+"old": "그게 다야. 고맙군.",
+"new": "그게 다야. 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's all. Thanks."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "107",
+"old": "외부인들? 무슨 뜻이지?",
+"new": "외부인? 그게 무슨 뜻이야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Outsiders? What do you mean by that?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "111",
+"old": "지독하군. 당신이 뭐라도 하는 게 어때?",
+"new": "거참 고약하네. 직접 뭐라도 해 보지 그래?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That stinks. Why don't you do something?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "113",
+"old": "여기 출생이 아닌 신입이라. 외부인의 가입을 허용한 건 정말 오랜만이군. 거의 20년 만인가.",
+"new": "여기서 태어나지 않은 신병이라. 외부인을 받아들인 건 정말 오랜만이군. 이제 거의 20년이 됐지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "An Initiate not born here. You're the first Outsider we've let join in a long, l"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "114",
+"old": "왜 나지?",
+"new": "왜 나야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why me?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "115",
+"old": "비행기 태우는군. 이제 몇 가지 물어봐도 될까?",
+"new": "영광이네. 이제 좀 물어봐도 될까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm flattered. How about some of those questions now?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "118",
+"old": "그 실종된 캐러밴들은 어찌 된 거지?",
+"new": "사라진 캐러밴은 어떻게 된 거야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What about these missing caravans?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "119",
+"old": "흠. 그럼 물어봐야 할 게 좀 더 있는 것 같은데.",
+"new": "흠. 그럼 물어볼 게 좀 더 있을 것 같네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hmm. I guess there are some more things I need to ask then."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "120",
+"old": "정찰병들에게 무슨 문제가 있는 거지?",
+"new": "정찰병들한테 무슨 문제가 있는 거야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What's the problem with the scouts?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "121",
+"old": "당신에게 필요한 정보가 좀 있는데.",
+"new": "쓸 만한 정보가 좀 있는데.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I have some info you might want."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "123",
+"old": "스무 마리를 군대라고 하진 않지. 뭐가 무서운 거지?",
+"new": "스무 명은 군대가 아니잖아. 왜 걱정하는 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Twenty isn't an army. Why are you worried?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "124",
+"old": "자네 쪽 정찰병이 햇볕에 너무 오래 쬐었나 보군.",
+"new": "그 정찰병이 햇볕을 너무 오래 쬔 것 같은데.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sounds like your guy baked in the sun too long."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "125",
+"old": "내가 할 수 있는 걸 해보지.",
+"new": "할 수 있는 데까지 해 볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'll do what I can."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "126",
+"old": "동쪽 어디쯤이라고 하던가?",
+"new": "동쪽 어디라고 했어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Did he say where to the east?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "128",
+"old": "그들이 훌륭한 정찰대원일 수도 있고 아닐 수도 있네만, 내 부하들의 진실성을 의심하진 말게. 우린 언제든지 자네의 신입 단원 자격을 박탈할 수 있으니까.",
+"new": "훌륭한 정찰병일 수도 있고 아닐 수도 있네만, 내 부하들의 정직함은 의심하지 말게. 자네의 신병 자격은 언제든 박탈할 수 있으니까.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "They may or may not be good scouts, but don't question the truthfulness of my me"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "129",
+"old": "당신이 날 필요로 하는 게 내가 당신을 필요로 하는 것보다 더 커 보이는데.",
+"new": "내가 당신을 필요로 하는 것보다 당신이 날 더 필요로 하는 것 같은데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Sounds like you need me more than I need you."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "130",
+"old": "미안하네.",
+"new": "미안해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "132",
+"old": "자넨 외부인이네. 그래도 우리 방식을 좀 익혀줬으면 좋겠군. 내가 주시하고 있을 테니 말이지. 자, 이제 질문을 해보게.",
+"new": "자네는 외부인이지만, 우리 방식을 배우길 바라네. 지켜보겠네. 자, 이제 물어보게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're an Outsider, but I expect you to learn our ways. I'll be watching. Now, a"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "133",
+"old": "그래. 또 다른 거 물어볼 게 있나? ",
+"new": "좋아. 또 물어볼 게 있나? ",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Good. Anything else you need to ask?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "134",
+"old": "산 속 깊은 곳이라더군. 더 자세히는 말하지 못했네.",
+"new": "산속 깊은 곳이라더군. 그보다 자세히는 말하지 못했네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Deep in the mountains. He couldn't be more specific."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "135",
+"old": "안타깝군. 다른 걸 더 물어봐도 될까?",
+"new": "안됐네. 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Too bad. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "136",
+"old": "북쪽은 어떻게 된 거지?",
+"new": "북쪽은 어때?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What about to the north?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "137",
+"old": "계속해. ",
+"new": "말해 보게. ",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Go ahead."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "138",
+"old": "그래, 물어보도록 하게.",
+"new": "그래, 물어보게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah, fire away."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "139",
+"old": "물론.",
+"new": "물론이지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sure."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "140",
+"old": "해보게.",
+"new": "말해 보게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Shoot."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "142",
+"old": "그럼, 내가 할 수 있는 걸 해보지.",
+"new": "뭐, 할 수 있는 데까지 해 볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, I'll do what I can."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "143",
+"old": "뭔가 시도해보는 게 어때?",
+"new": "직접 뭐라도 해 보지 그래?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Why don't you do something?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "144",
+"old": "내겐 좀 버거운 일이군. 난 빼 줘.",
+"new": "나한텐 좀 벅찬 것 같아. 난 빼 줘.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I think I'm in a bit over my head. Count me out."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "145",
+"old": "그거에 관해선 내가 알고 있는 게 좀 있어.",
+"new": "그거라면 정보가 좀 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I have some info on that."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "147",
+"old": "그들이 어디서 사라졌다고?",
+"new": "어디서 사라졌는데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Where did they disappear?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "148",
+"old": "당신은 하이 엘더가 아닌가? 뭔가 시도해보는 게 어때?",
+"new": "당신이 하이 엘더 아니야? 직접 뭐라도 해 보지 그래?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Aren't you the High Elder? Why don't you do something?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "149",
+"old": "당신도 아무것도 하지 않았나?",
+"new": "아무것도 안 했어?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Didn't you do anything?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "151",
+"old": "내가 들은 소식으로는 캐러밴들이 동쪽 산맥 남단 근처에서 사라졌다고 하더군. 허브 상인들이 아마 더 자세히 알고 있을 거다.",
+"new": "내가 듣기론 캐러밴들이 동쪽 산맥 남쪽 끝 근처에서 사라졌다더군. 허브의 상인들이 더 자세히 알 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The word I got was that the caravans disappeared around the southern tip of the "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "152",
+"old": "고맙군. 괜찮다면 좀 더 물어보고 싶은데.",
+"new": "고마워. 괜찮다면 몇 가지 더 물어볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks. I've got some more questions, if that's okay."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "153",
+"old": "고맙군. 나중에 또 오도록 하지.",
+"new": "고마워. 나중에 또 얘기하자.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks. I'll talk to you later."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "158",
+"old": "난 여기서 너무 고립되어 자랐어. 평생을 한 좁은 곳에서만 지내다가 세상 밖으로 나가야 한다는 걸 상상할 수 있겠나?",
+"new": "난 여기서 너무 고립된 채 자랐네. 평생을 좁은 곳에서만 지내다가 바깥세상으로 나가야 한다는 게 상상이 되나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I grew up too isolated here. Can you imagine spending your whole life inside one"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "159",
+"old": "글쎄, 실은 말이지...",
+"new": "음, 사실은 말이야...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, as a matter a fact..."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "160",
+"old": "그럼 내가 당신 정찰병으로 정해진 것 같군.",
+"new": "그럼 내가 당신네 정찰병이 될 운명인가 보네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I guess I'm destined to be your scout, then."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "161",
+"old": "그러니까 그들이 밖에 안 나가니 내가 당신네 허드렛일을 하라는 거군. 됐어.",
+"new": "그러니까 당신들이 밖에 안 나가니까 내가 궂은일을 해야 한다는 거네. 됐어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "So because they didn't get out, I get to do your dirty work. Forget it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "162",
+"old": "그럼 문제가 뭔지 이해한 것 같군. 살아남으려면, 외부에 대해 잘 아는 누군가가 필요할 수밖에 없네. 자네처럼 말일세,",
+"new": "그럼 문제를 이해했군. 살아남으려면 바깥을 아는 사람이 필요하네. 자네처럼 말일세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Then you understand the problem. To survive, we need someone who knows the outsi"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "163",
+"old": "좋아, 내가 하도록 하지.",
+"new": "알았어, 할게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, I'll do it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "164",
+"old": "난 이미 내 문제로도 벅차. 난 빼주도록 해줘.",
+"new": "나도 내 문제가 있어. 난 빠질게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I've got my own problems. I pass."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "165",
+"old": "글쎄... 앞으로 닥칠 일을 생각하면, 기여하지 않을 사람에게 줄 시간은 없어. 우리와 협력하든가, 아니면 꺼지든가 해.",
+"new": "글쎄... 앞으로 닥칠 일을 생각하면... 보탬이 안 될 사람에게 내줄 시간은 없네. 자, 우리와 함께 일하든가, 아니면 꺼지게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well... with what I guess is coming, we don't have time for anyone who's gonna.."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "166",
+"old": "뭐, 그런 식으로 생각한다면 나도 해야겠군.",
+"new": "뭐, 그렇게까지 말한다면 할게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, if you put it that way, I'm in."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "167",
+"old": "산책하기에 날씨가 참 좋은걸.",
+"new": "산책하기 좋은 날 같네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Looks like a nice day for a stroll."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "168",
+"old": "자네가 선택한 거야. 문제없길 바라네. ",
+"new": "자네 선택이네. 후회 없이 살 수 있길 바라지. ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Your choice. Hope you can live with it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "169",
+"old": "뭐? 이건 우리의 정체성이자 살아가는 이유다. 바로 이상이지. 우리와 시간을 더 보내다 보면 이해하게 될 거다.",
+"new": "뭐? 이게 우리의 정체성이고 우리가 사는 이유네. 이상이지. 우리와 더 오래 지내다 보면 이해하게 될 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What? It's who we are and what we live for. It's ideals. As you spend more time "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "170",
+"old": "그러시겠지, 헌데 당신이 진짜 하는 일이 뭔가?",
+"new": "그래, 그런데 실제로는 뭘 하는데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah, but what do you actually do?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "171",
+"old": "난 확신하지 못하겠는데.",
+"new": "이건 잘 모르겠는데.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm not too sure about this."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "172",
+"old": "우리의 주요 목표는 생존이네. 서기들은 옛 무기들의 설계도를 복사하거나 새로운 무기를 설계하지. 그리고 기사들은 이로부터 총기를 직접 만들지. 대부분의 총기는 우리들로부터 나온 것이네.",
+"new": "우리의 주된 목표는 생존이네. 서기들이 옛 무기 설계도를 베끼거나 새 무기를 설계하면, 기사들이 그걸로 총을 만들지. 총은 대부분 우리한테서 나온다네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Our main goal is to survive. The Scribes copy old plans for weapons or design ne"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "173",
+"old": "허브와도 무기 거래를 했나?",
+"new": "그 무기를 허브랑 거래하는 거야?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You trade the weapons to the Hub?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "174",
+"old": "그게 당신이 하는 일 전부인가?",
+"new": "그게 다야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's all you do?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "175",
+"old": "그렇군. 다른 몇 가지 물어볼 게 좀 있는데.",
+"new": "그렇구나. 물어볼 게 몇 가지 더 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Makes sense. There's a couple of other things I need to ask."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "177",
+"old": "그래, 알았어. 다른 몇 가지 물어볼 게 좀 있는데.",
+"new": "그래, 알겠어. 물어볼 게 몇 가지 더 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, I get it. There's a couple of other things I need to ask."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "178",
+"old": "알았어. 그런데 이제 가봐야겠군.",
+"new": "알았어. 그런데 이제 가 봐야겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay. I need to get going now, though."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "179",
+"old": "난 확신하지 못하겠는데.",
+"new": "이건 아무래도 잘 모르겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Guess I'm not too sure about this."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "180",
+"old": "전부? 이건 정말 중요한 일이네. 우리 생존 여부에 치명적인 일이란 말일세.",
+"new": "다냐고? 이건 더럽게 중요한 일이네. 우리 생존이 걸려 있단 말일세.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "All? It's damn important. It's critical to our survival."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "181",
+"old": "어쨌든. 몇 가지 더 물어볼 게 있는데.",
+"new": "아무튼. 몇 가지 더 물어볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Whatever. I need to ask a few more questions."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "182",
+"old": "아, 그래 어리석기 짝이 없군.",
+"new": "그래, 뭐, 멍청한 짓이네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah, well, it's stupid."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "183",
+"old": "그래, 고마워. 그런데 이제 정말 가봐야 될 것 같군.",
+"new": "그래, 고마워. 그런데 이제 정말 가 봐야겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay, thanks. I really should be going now, though."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "184",
+"old": "그렇다면 확신해야 할 것이야. 불확실은 자네를 죽음으로 몰고 갈 테니.",
+"new": "그럼 확신을 가지게. 확신이 없으면 죽게 마련이니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Then you need to get sure. Because being unsure is bound to get you killed."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "185",
+"old": "정보가 있어야 확신을 하겠지.",
+"new": "많이 알수록 확신도 커지겠지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The more I know, the more sure I'll be."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "186",
+"old": "보게, 지금은 그렇게 긴 이야기를 할 시간이 없네. 자, 우린 모두 이걸 읽고 자랐다네.",
+"new": "보게, 지금은 그렇게 긴 이야기를 할 시간이 없네. 자. 우린 모두 이걸 보며 자랐지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Look I don't have time for a story that long right now. Here. All of us grew up "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "187",
+"old": "허브에서 실종된 캐러밴에 관한 소문이 있네. 동쪽 산맥에서 세력을 키우고 있는 기이한 군대에 관한 건 물론이고.",
+"new": "허브에서 사라진 캐러밴에 관한 소문이 있네. 동쪽 산맥에서 세력을 키우는 수상한 군대 얘기도 있고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There's rumors concerning the missing caravans in the Hub, as well as the strang"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "188",
+"old": "좋아.",
+"new": "알았어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "192",
+"old": "난 소문엔 그리 신경 쓰질 않네.",
+"new": "난 소문은 믿지 않네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I don't take stock in rumors."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "194",
+"old": "아주 좋군. 다른 걸 더 물어봐도 될까?",
+"new": "꽤 좋아. 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Pretty good. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "195",
+"old": "뭐, 실은 최악이야.",
+"new": "음, 사실은 엿 같아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, actually, it sucks."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "196",
+"old": "그래, 고맙다. 그런데 지금 가봐야 되거든.",
+"new": "그래, 고마워. 그런데 가 봐야 해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes, thanks, but I gotta go."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "197",
+"old": "우리가 자네 눈에 차지 않아 유감이네만, 자기 절제 정도는 좀 보여야 하지 않겠나.",
+"new": "자네가 익숙한 것과 달라서 미안하네만, 자기 절제 정도는 보여 줄 수 있지 않나.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm sorry we're not what you're used to but you could show a little self-discipl"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "198",
+"old": "미안하네. 다른 걸 더 물어봐도 될까?",
+"new": "미안해. 몇 가지 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "199",
+"old": "왜? 여긴 웃기는 곳이잖아.",
+"new": "왜? 여긴 웃음거리잖아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Why? This place is a joke."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "200",
+"old": "가 봐야겠군. 잘 있게.",
+"new": "가 봐야 해. 안녕.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I have to get going. Bye."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "201",
+"old": "이젠 또 뭐가 필요한 건가? ",
+"new": "이번엔 또 뭘 원하나? ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What the hell do you want now?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "202",
+"old": "왜 등신 같은 놈이 여길 담당하고 있는지 알고 싶은데.",
+"new": "왜 여기 책임자가 멍청이인지 알고 싶어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I want to know why an idiot is in charge here."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "203",
+"old": "몇 가지 더 물어볼 게 있는데.",
+"new": "몇 가지 더 물어볼게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I need to ask a few more questions."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "204",
+"old": "신경 쓰지 마. 고마워.",
+"new": "아무것도 아니야, 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Never mind, thanks."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "205",
+"old": "뭘 알아 왔나? ",
+"new": "뭘 가져왔나? ",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Whaddya got?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "206",
+"old": "미안하지만, 아무것도 건진 게 없어.",
+"new": "미안, 딱히 알아낸 게 없어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, I don't really have anything."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "207",
+"old": "허브 캐러밴들은 녹색의 거대한 뮤턴트들에게 끌려갔어. 그들이 군대를 모으고 있지.",
+"new": "허브 캐러밴을 거대한 초록색 뮤턴트들이 잡아가고 있어. 군대를 모으고 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The Hub caravans are being taken by huge, green mutants. They're gathering an ar"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "208",
+"old": "북쪽에 마스터라 불리는 어떤 자에 의해 통제되는 큰 군대가 있다.",
+"new": "북쪽에 마스터라는 자가 지배하는 큰 군대가 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "There's a large army to the north controlled by someone called the Master."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "210",
+"old": "어... 그가... 군대로 뭘 할 계획인 것이지? ",
+"new": "어... 그자가 그... 군대로 뭘 할 계획인가? ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Uh... What's he plan to do with this... army of his?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "211",
+"old": "그는 브라더후드나 허브, 정크타운은 물론... 모든 곳을 지배할 계획이다.",
+"new": "브라더후드, 허브, 정크타운... 전부 다 점령할 계획이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "He plans to take over the Brotherhood, the Hub, Junktown... everyone."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "212",
+"old": "이 정보에 대해 얼마를 줄 생각이지?",
+"new": "이 정보에 얼마 줄 거야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How much are you paying for this information?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "214",
+"old": "안 돼! 이해를 못했군. 그들은 사람들을 뮤턴트로 만들어 자신들의 군대에 보태려 하고 있다고.",
+"new": "아니야! 이해를 못 하네. 놈들은 사람을 뮤턴트로 바꿔서 군대에 더하고 있다고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No! You don't understand. They are turning people into mutants and adding them t"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "217",
+"old": "그래서 그들이 여기 올 때 즈음이면, 이미 그들을 막을 순 없을 거라고. 거기다 그들은 진보된 무기를 갖추고 있지, 당신네들처럼. 당신에겐 기회가 없어.",
+"new": "그러니까, 놈들이 여기 올 때쯤엔 막을 수 없을 거야. 게다가 당신네 것 같은 첨단 무기도 있어. 당신들은 상대가 안 돼.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "So, by the time they get here, they'll be unstoppable. And they have advanced we"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "218",
+"old": "그래, 알았어. 어쩌면 그냥 참고 견디는 게 옳을지도 모르지.",
+"new": "뭐, 알았어. 참호를 파고 버티는 게 맞을지도 모르지.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Well, okay. Maybe digging in is the right thing."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "220",
+"old": "내가 마스터의 기지를 공격할 수 있도록 도와줘. 내가 위치를 알아.",
+"new": "마스터의 기지를 공격하게 도와줘. 어디 있는지 알아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Help me attack the Master's base. I know where it is."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "223",
+"old": "자네의 충의와 우선순위 설정 방식은 매우 흥미롭군.",
+"new": "자네 우선순위와 충성심이 참 흥미롭군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Pretty interesting set of priorities and loyalties you got there."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "224",
+"old": "난 나 자신에게만 충성하지. 500캡이야. 받든가 말든가.",
+"new": "난 나 자신한테 충성해. 500캡이야. 싫으면 말고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Loyal to myself. 500 caps. Take it or leave it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "225",
+"old": "아... 그래. 좋아. 말해 주지. 그는 사람은 물론 모든 것들을 지배할 계획을 갖고 있어.",
+"new": "아... 그래. 알았어, 말해 줄게. 그자는 모든 사람과 모든 것을 지배할 계획이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oh... yeah. Okay, I'll tell you. He plans to take over everyone and everything."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "226",
+"old": "듣겠네. 사람을 살리려면 우린 그 정보가 필요해.",
+"new": "사겠네. 사람들을 살리려면 그 정보가 필요해.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I'll take it. We need the information to save lives."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "227",
+"old": "아주 간단해. 그는 사람들을 뮤턴트로 바꾸지. 그리고 그는 진보된 무기들을 갖고 있어. 그는 모든 걸 지배할 생각이야.",
+"new": "아주 간단해. 그자는 인간을 뮤턴트로 바꾸고 있고, 첨단 무기도 있어. 모든 걸 지배할 계획이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Pretty simple. He's changing humans into mutants and he's got advanced weapons. "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "228",
+"old": "만일 그가 그리 한다면, 자네의 그 캡을 쓸 수 있는 곳이 남아 있길 빌겠네.",
+"new": "뭐, 정말로 그렇게 되면 자네가 그 돈을 쓸 곳이나 찾을 수 있길 바라네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, if he does, hope you find a place to use your scripts."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "230",
+"old": "자네 지금 자기가 뭘 하는지 알고나 있나? 내려놓게. 그거 당장 내려놓으라고!",
+"new": "지금 뭐 하는 짓인가? 내려놓게. 당장 내려놓으라고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What do you think you're doing? Put that down. Put it down now!"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "232",
+"old": "이봐, 이봐, 이봐, 이봐! 진정하라고. 멈춰. 당장 멈추라고!",
+"new": "이봐, 이봐, 이봐, 이봐! 잠깐 기다리게. 그만두게. 당장 그만두라고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hey, hey, hey, hey! Hold on now. Stop that. Stop it right now!"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "235",
+"old": "난 했던 말 또 하는 취미는 없네. 그러니 자네 귀를 좀 열어두시게.",
+"new": "난 같은 말을 되풀이하는 버릇은 없네. 그러니 귀를 열고 듣게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I am not in the habit of repeating myself. So open your ears."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "236",
+"old": "자네 내 이미 말하지 않았던가. 자네가 못 알아먹은 것은 내 잘못이 아니지.",
+"new": "이보게, 이미 말했네. 못 알아들은 건 내 잘못이 아니야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Look I told ya' already. It's not my fault if you didn't get it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "237",
+"old": "그래서 자네가 그 모양인 거야. 자세한 이야기를 듣고 싶다면 브리와 얘기해보도록 하게.",
+"new": "자네가 있는 곳이 바로 거기네. 긴 이야기를 듣고 싶으면 브리에게 가 보게.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "That's where you are. You want the long version, go talk to Vree."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "239",
+"old": "아, 그는 괜찮은 아이지. 서기관을 지망하고 있긴 하지만 말이네.",
+"new": "아, 좋은 녀석이지. 서기가 되고 싶어 하긴 해도 말이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Oh, he's a good kid, even if he does want to be a Scribe."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "240",
+"old": "브리는 서기관 대표네. 보통 그 여자는 도서관에 있지. 그 여자는 이야기 나누는 걸 언제나 환영하네. ",
+"new": "브리는 서기장이네. 보통 도서관에 있지. 그녀는... 늘 이야기하는 걸 좋아한다네. ",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Vree's the Head Scribe. She's usually in the library; she... always likes to tal"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "241",
+"old": "거기엔 무기 명세서나 역사서를 보관하네.",
+"new": "거기엔 무기 제원과 역사 기록을 보관하네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We keep weapon specs and history there."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "242",
+"old": "롬버스는 여기 있은 지 오래 됐네. 다소 고집스러우면서도 뛰어난 병사지.",
+"new": "롬보는 여기 오래 있었네. 좀 뻣뻣하지만, 끝내주는 군인이지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Rhombo's been here a long time. A bit stiff, but a helluva soldier."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "244",
+"old": "보다시피 그들은 네 명이 있지. 그리고 그 네 명의 의견이 일치되는 일은 절대 없어. 심지어 저 혼자 요강에다 소변을 봤으면 봤지 절대 같이 화장실에도 갈 일이 없을 정도라니까.",
+"new": "보다시피 넷이 있는데, 넷이라는 것 말고는 의견이 맞는 게 없다네. 오줌을 쌀지 말지도 못 정하는데, 어느 요강에 쌀지는 말할 것도 없지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well you see there's four of them and that's about all they can ever agree on. T"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1107",
+"old": "보다시피 그들은 네 명이 있지. 그리고 그 네 명의 의견이 일치되는 일은 절대 없어. 심지어 저 혼자 요강에다 소변을 봤으면 봤지 절대 같이 화장실에도 갈 일이 없을 정도라니까.",
+"new": "보다시피 넷이 있는데, 넷이라는 것 말고는 의견이 맞는 게 없다네. 오줌을 쌀지 말지도 못 정하는데, 어느 요강에 쌀지는 말할 것도 없지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, you see, there's four of them and that's about all they can ever agree on."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "246",
+"old": "음, 서기들은 무기 제원을 기록하지. 우리에겐 할아버지 시대까지 거슬러 올라가는 정보가 있다네. 가끔 서기가 무기에 대한 새로운 아이디어를 내놓기도 하지. 헤헤헤. 자주 있는 일은 아니지만. 그들은 모두 브리에게 보고한다네.",
+"new": "음, 서기들은 무기 제원을 베껴 두지. 우리 할아버지 때까지 거슬러 올라가는 정보가 다 있네. 가끔 서기가 새 무기를 구상해 내기도 해. 헤헤헤. 자주 있는 일은 아니지. 다들 브리에게 보고한다네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, Scribes copy down the weapon specs. We've got information all the way back"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1109",
+"old": "음, 서기들이 무기 제원을 기록하지. 우리에겐 할아버지 시대까지 거슬러 올라가는 정보가 있다네. 가끔 서기가 무기에 대한 새로운 아이디어를 내놓기도 하지. 헤헤헤. 자주 있는 일은 아니지만. 그들은 모두 브리에게 보고한다네.",
+"new": "음, 서기들은 무기 제원을 베껴 두지. 우리 할아버지 때까지 거슬러 올라가는 정보가 다 있네. 가끔 서기가 새 무기를 구상해 내기도 해. 헤헤헤. 자주 있는 일은 아니지. 다들 브리에게 보고한다네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, Scribes copy down the weapon specs. We've got information dating all the w"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "249",
+"old": "허브는 남동쪽 아래에 있네. 거기선 음식이나 우리가 여기서 무기를 만들 때 필요한 것들을 팔고 있지. 혹시 내려갈 일이 있다면 부치 해리스와 얘기해보게.",
+"new": "허브는 여기서 남동쪽으로 내려가면 있네. 우리가 여기서 만드는 무기를 받고 식량이나 물건을 내주지. 혹시 거기 가게 되면 부치 해리스와 얘기해 보게.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "The Hub's down to the southeast. They trade us food and things for the weapons w"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "250",
+"old": "부치는 파 고 트레이더스의 우두머리야. 조금 불쾌한 양반이긴 하지만 인간쓰레기 수준은 아니지. 물장수들과는 달리 말이네. 물장수들은 전부 꼭 시체 독수리와 다를 바가 없어.",
+"new": "부치는 파 고 트레이더스의 우두머리네. 좀 느끼하지만 아주 못 쓸 놈은 아니야. 그 물 상인들과는 다르지. 빌어먹을 독수리 떼야, 전부.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Butch is the head of the Far Go Traders. He's a little slimy, but he's not a tot"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "251",
+"old": "그들이 우리의 주요 거래 대상이네. 전부 믿음직스럽진 않지만 다른 애들만큼 나쁘지는 않아. ",
+"new": "우리의 주된 거래처네. 완전히 믿을 수는 없지만, 다른 놈들만큼 나쁘진 않아. ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "They're the main ones we trade with. Not totally trustworthy, but not as bad as "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "255",
+"old": "로저 맥슨? 그는 브라더후드의 대이동은 물론 그 탄생 때부터 우리를 이끌었었지. 훌륭한 지도자였네.",
+"new": "로저 맥슨? 음, 그분이 대이동 때 우리를 이끌고 여기로 오셔서 브라더후드를 맨바닥에서 일으키셨지. 대단한 지도자였네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Roger Maxson huh? Well he led our people here in the great Exodus, started the B"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "256",
+"old": "글쎄 그건 내 할아버지, 로저 맥슨 때 일이네. 그가 여기 병사들을 이끌고 브라더후드를 만들었네. 그는 그들이 어디에서 왔는지 절대 말하지 않았네만, 그건 별로 중요한 일이 아니지. 이제는 여기가 우리 집이니까 말이네.",
+"new": "음, 그건 내 할아버지 로저 맥슨이 병사들을 이끌고 여기로 와서 브라더후드를 세웠을 때 일이네. 어디서 왔는지는 한 번도 말씀하지 않으셨지만, 별로 중요하진 않아. 왜냐면... 음, 이젠 여기가 우리 집이니까.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Well that was when my granddad, Roger Maxson, led his soldiers here and started "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "258",
+"old": "사이비 종교 광신도 집단들이지. 내 생각에 그들의 주요 성당은 본야드에 있을 것 같네.",
+"new": "내가 보기엔 종교에 미친 놈들이지. 본당은 본야드에 있을 걸세.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "A bunch of religious whackos, if you ask me. I think their main church is in the"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "259",
+"old": "글쎄 나도 잘은 모르네. 그 주변엔 깡패 무리가 여럿 있고, 애디툼이랑 대성당의 아이들도 있지. 그 외엔 별거 없어. 정말 황량한 곳이야.",
+"new": "글쎄, 나도 많이는 모르네. 그 주변에 갱단이 여럿 있고, 애디툼과 대성당의 아이들도 있지. 그 외엔 별거 없어. 아주 황량한 곳이야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well I don't know a lot. There's a bunch of gangs around there, as well as Adytu"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "260",
+"old": "글쎄, 말해줄 수 있는 게 그리 많지 않아. 그들에게 가 본 적은 없지만, 애디툼 사람들에게 고민거리가 좀 있다는 건 들은 적 있네.",
+"new": "글쎄, 말해 줄 게 별로 없네. 직접 마주친 적은 없거든. 그래도 애디툼 사람들에게 골칫거리라는 얘기는 들었네.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Well, there's not much to tell. I never ran into any of them. I've heard they're"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "262",
+"old": "아. 그냥 또 다른 멍청한 소문일 뿐이네. 어떤 사람들은 그게 거대한 엄니를 가진 괴물이라고도 하고 또 다른 이들은 흡혈귀라고도 하더군.",
+"new": "아. 그것도 멍청한 소문일 뿐이네. 어떤 사람들은 거대한 송곳니가 난 괴물이라고 하고, 또 어떤 사람들은 흡혈귀라고 하더군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh. Just another stupid rumor. Some people say it's a huge fanged monster and ot"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "264",
+"old": "그게 뭐지? 난 그런 건 들어본 적도 없는 것 같군.",
+"new": "그게 뭔가? 아니. 들어 본 적이 없는 것 같군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What was that? No. I don't believe I've ever heard of it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "981",
+"old": "그게 뭐지? 난 그런 건 들어본 적도 없는 것 같군.",
+"new": "그게 뭔가? 아니. 들어 본 적이 없는 것 같군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What was that? No. I don't believe I've ever heard of it."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "266",
+"old": "내가 와서 놀랐나? 혼자 재미 좀 봤나?",
+"new": "날 보고 놀랐나? 재미를 자네 혼자 다 보게 둘 순 없지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Surprised to see me? And let you have all the fun?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "268",
+"old": "아, 전혀 어렵지 않았네. 그냥 차분히 상황을 설명했지. 그리고 짠 이렇게 된 거지. 앞장서게 친구.",
+"new": "아, 전혀 어렵지 않았네. 그냥 차분하게 상황을 설명했지. 그랬더니 짜잔, 이렇게 왔네. 앞장서게, 친구.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh wasn't hard at all. I just calmly explained the situation. And bingo here we "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "270",
+"old": "미안하군. 나가려던 참이었네.",
+"new": "미안, 그냥 갈게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, I'll just leave."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "271",
+"old": "내 알 바 아니지. 난 여기 서 있겠어.",
+"new": "상관없어, 난 여기 있을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I don't care, I'm staying."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "272",
+"old": "그래, 가는 길에 문 좀 닫아주게.",
+"new": "좋아, 나가면서 문이나 닫게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good, now shut the door on the way out."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "273",
+"old": "경고하겠네. 방해하지 말게.",
+"new": "분명히 말하는데, 방해하지 말게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm telling you, do not interfere."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "274",
+"old": "하! 자네 몰랐나본데, 난 이런 걸 가르치는 데 아주 익숙하지.",
+"new": "하! 잊었나 보군. 내가 이런 걸 가르치던 사람이네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ha! You forget. I used to teach this stuff."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "275",
+"old": "자네 의견과는 반대지만, 우리는 뇌도 없는 병사는 필요하지 않네.",
+"new": "흔히들 생각하는 것과 달리, 우린 뇌가 텅 빈 병사는 원하지 않네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Contrary to opinion, we don't want soldiers with no brains whatsoever."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "276",
+"old": "내 부하인 마디아와 그에 관해 얘길 해보는 게 좋겠네.",
+"new": "음, 그 얘기는 내 조수 마디아와 하는 게 좋겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, I suggest you talk to my assistant, Mathia, about that."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "278",
+"old": "훌륭하군! 임무를 성공적으로 마쳤으니 1층의 무기 창고 출입을 허가하겠다. 다른 질문 있나?",
+"new": "훌륭하군! 임무를 성공적으로 마쳤으니 1층 무기고 출입을 허가하겠네. 또 물어볼 게 있나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Excellent! Due to the successfully completed mission I grant you access to the w"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "318",
+"old": "신경 쓰지 마.",
+"new": "아무것도 아니야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Never mind."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "319",
+"old": "알았어, 알았어. 공짜로 해줄게.",
+"new": "알았어, 알았어. 공짜로 해 줄게.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Okay, okay, I'll do it for free."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "349",
+"old": "다른 걸 물어봐도 될까?",
+"new": "하나 더 물어봐도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can I ask you another question?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1101",
+"old": "마디아는 내 부하일세,",
+"new": "마디아는 내 조수일세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Mathia's my assistant."
+},
+{
+"file": "dialog/killian.msg",
+"id": "101",
+"old": "당신은 누구십니까?",
+"new": "넌 누구야?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Who are you?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "113",
+"old": "안녕, 예쁜이. 뭘 도와줄까?",
+"new": "안녕, 자기. 뭘 줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hello, darlin'. What can I get ya?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "114",
+"old": "무엇을 원하지?",
+"new": "뭘 원하나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What do you want?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "123",
+"old": "내 이름은 킬리언이네. 킬리언 다크워터지. 이 멋진 마을의 시장이라네. 자네는 누구신가?",
+"new": "난 킬리언이네. 킬리언 다크워터. 이 멋진 마을의 시장이지. 자네는 누군가?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The name's Killian. Killian Darkwater. I'm the mayor of this fine town. And who "
+},
+{
+"file": "dialog/killian.msg",
+"id": "129",
+"old": "그쪽엔 셰이디 샌즈랑 사막 말고는 없는데 말이지. 그쪽에서 왔다고?",
+"new": "그쪽엔 사막이랑 셰이디 샌즈 말고는 별거 없는데. 거기서 왔나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Not much up that way 'cept desert and Shady Sands. You from there?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "135",
+"old": "뭐, 네가 그렇게 말한다면야. 그래서 원하는 게 있나?",
+"new": "그래, 자네가 그렇게 말한다면야. 그래서 뭐가 필요한가?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah, if you say so. So what do you need?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "136",
+"old": "오, 그래, 그러시겠지. 그리고 네가 아기였을 때, 아마 네 요람은 금고였겠지.",
+"new": "아, 그래, 그러시겠지. 자네 아기 때 요람은 금고였고 말이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oh yeah, sure you do. And when you were a baby, your crib was a safe."
+},
+{
+"file": "dialog/killian.msg",
+"id": "139",
+"old": "기분 나빠 말게, 내가 들은 최악의 이야기는 아니니까. 그래서... 내가 뭘 도와줄까?",
+"new": "너무 속상해하지 말게. 들어 본 것 중에 최악의 이야기는 아니니까. 그래서... 뭘 도와줄까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Don't feel bad, ain't the worst story I've been told. So... what can I do for ya"
+},
+{
+"file": "dialog/killian.msg",
+"id": "140",
+"old": "음, 여행자들 말로는 북쪽에 바이퍼라는 미친놈들이 있고, 동쪽에는 칸이라는 얼간이들이 있다는군. 두 집단 모두 자네를 저녁 식사에 초대한다면, 자네가 주메뉴가 될 확률이 높네. 무슨 말인지 알겠지.",
+"new": "음, 여행자들 말로는 북쪽에 바이퍼라는 미친놈들이 있다더군. 동쪽엔 칸이라는 망나니들이 있고. 둘 다 자네를 저녁 식사에 초대한다면 주메뉴로 부르는 걸 거야. 무슨 말인지 알겠지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, travelers tell me there's a bunch of crazies up north called the Vipers. A"
+},
+{
+"file": "dialog/killian.msg",
+"id": "142",
+"old": "고맙군.",
+"new": "고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks."
+},
+{
+"file": "dialog/killian.msg",
+"id": "143",
+"old": "남서쪽에는 허브가 있네. 하지만 남쪽으로는 가지 말게. 거긴 네크로폴리스라네. 음... 거긴 날씨와 상관없이 기후가 아주 안 좋거든. 내 말이 무슨 뜻인지 알겠나.",
+"new": "음, 남서쪽엔 허브가 있네. 남쪽으로는 가지 말게. 거긴 네크로폴리스야. 거긴, 어... 비가 오나 해가 뜨나 날씨가 나쁘거든. 무슨 말인지 알겠나.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, ya got the Hub southwest. Don't go south, though. That'd be Necropolis; th"
+},
+{
+"file": "dialog/killian.msg",
+"id": "147",
+"old": "물론, 물어보라고, 친구.",
+"new": "젠장, 안 될 거 있나. 물어보게, 친구.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hell, why not. Ask away, friend."
+},
+{
+"file": "dialog/killian.msg",
+"id": "148",
+"old": "그래, 물어봐. 하지만 빨리 하라고, 나도 일해야 하니까.",
+"new": "그래, 알았네. 빨리 하게, 할 일이 있으니까.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah, okay. But make it quick, I got work to do."
+},
+{
+"file": "dialog/killian.msg",
+"id": "149",
+"old": "정크타운이 대단한 곳은 아니지만, 그래도 내 집이라네. 주로 사람들과 거래를 하거나 잠시 시름을 잊게 해주지. 물론 우리도 나름의 고민거리가 있네.",
+"new": "글쎄, 정크타운이 대단한 곳은 아니지만 내 집이지. 주로 사람들과 거래하거나, 잠시 시름을 잊게 해 준다네. 물론 우리도 문제가 있긴 하지.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Well, Junktown's not much, but it's home. Mostly we trade with people or let 'em"
+},
+{
+"file": "dialog/killian.msg",
+"id": "153",
+"old": "고맙군.",
+"new": "고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks."
+},
+{
+"file": "dialog/killian.msg",
+"id": "154",
+"old": "외부에서는 칸 일당과 소동이 좀 있었지. 하지만 최근엔 꽤 조용해졌네. 내부에서는 스컬즈 놈들이 문제고. 허브 쪽에서도 이상한 일들이 벌어지고 있다는 소문이 들리던데, 다행히 아직 우리한테까지 영향을 미치진 않았네. 장모님 머리라도 두드려야겠어.",
+"new": "바깥으로는 칸이랑 가끔 한바탕할 때가 있었지. 요즘은 꽤 조용하지만. 안으로는 스컬즈가 말썽이고. 허브 쪽에서 이상한 일이 벌어진다는 얘기도 들리는데, 우리한텐 아직 영향이 없네. 부정 타지 않게 우리 장모님 머리라도 두드려야지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "From outside, we've had the occasional to-do with the Khans. But they've been pr"
+},
+{
+"file": "dialog/killian.msg",
+"id": "155",
+"old": "오, 할 일은 아주 많지. 입구 쪽 동편에 스컴 피트가 있네. 술 마시기 아주 좋은 곳이지. 기즈모의 카지노도 근처에 있고. 만약 다쳤다면 모비드 박사가 제격이라네.",
+"new": "아, 할 거야 많지. 동쪽 입구 옆에 스컴 피트가 있네. 술 마시기 아주 좋은 곳이야. 그 근처에 기즈모네 카지노가 있고. 다쳤으면 모비드 박사한테 가 보게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, we got tons to do. The Skum Pitt's on the east side, by the entrance. Great "
+},
+{
+"file": "dialog/killian.msg",
+"id": "156",
+"old": "고맙군.",
+"new": "고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks."
+},
+{
+"file": "dialog/killian.msg",
+"id": "158",
+"old": "글쎄, 우리가 너무 빨랐다면 그냥 지나가게나, 친구. 친구 맞지?",
+"new": "글쎄, 우리가 자네한테 너무 빠르다면 그냥 지나가게, 친구. '친구' 맞지?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, if we're too fast for ya, just pass on by, pal. It is pal, ain't it?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "161",
+"old": "물론 당연하지.",
+"new": "당연하고말고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "By a damn sight."
+},
+{
+"file": "dialog/killian.msg",
+"id": "162",
+"old": "오, 자네 말대꾸를 다 받아줄 사람으로 나를 착각한 모양이군. 어머니한테 예의 좀 더 배우고 나서 다시 오게나.",
+"new": "이런, 날 자네 건방진 소리나 받아 줘야 하는 사람으로 착각했나 보군. 엄마한테 예의 좀 배우고 다시 오지 그러나.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, you obviously have me confused with someone who has to take your lip. Why do"
+},
+{
+"file": "dialog/killian.msg",
+"id": "163",
+"old": "이거 정말 기막힌 우연이군! 바로 그럴 때를 위해 이 상점이 있는 거라네! 필요한 건 거의 다 있네. 이쪽으로 와서 물건 좀 보게나...",
+"new": "거참 기막힌 우연이군! 이 가게가 바로 그러라고 있는 거라네! 필요한 건 거의 다 있지. 이쪽에 있는 것들 좀 보여 주겠네...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well that's a damn fine coincidence! That's what this store's here for! We got a"
+},
+{
+"file": "dialog/killian.msg",
+"id": "164",
+"old": "물론이지. 허브에 있는 상점들만큼 크지는 않겠지만, 사람들은 보통 원하는 걸 찾아가곤 한다네. 천천히 둘러보게...",
+"new": "물론이지. 허브에 있는 가게들만큼 크진 않아도, 찾는 물건은 대개 있을 걸세. 둘러보게...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You bet. May not be as big as some in the Hub, but people usually find what they"
+},
+{
+"file": "dialog/killian.msg",
+"id": "166",
+"old": "오, 안녕하시오! 뭘 도와 드릴까?",
+"new": "어, 안녕하신가! 오늘은 뭘 도와줄까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, howdy! What can I do for you today?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "167",
+"old": "자네 또 왔군. 뭘 원하지?",
+"new": "또 자네군. 이번엔 뭘 원하나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You again. What do you want now?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "168",
+"old": "그걸 살 게 아니라면, 내려놓는 게 좋을 거야.",
+"new": "돈 낼 거 아니면 내려놓는 게 좋을 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Unless you're gonna pay for that, you'd better put it down."
+},
+{
+"file": "dialog/killian.msg",
+"id": "169",
+"old": "머리가 썩 좋진 않군, 안 그래? 얘들아...",
+"new": "머리가 별로 안 좋군, 그렇지? 얘들아...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're not too bright, are ya. Boys..."
+},
+{
+"file": "dialog/killian.msg",
+"id": "170",
+"old": "네 엄마가 밥상머리교육을 제대로 안 해주셨나 보군. 내가 대신 해줄까?",
+"new": "자네 엄마가 예의를 안 가르쳐 준 게 뻔하군. 내가 가르쳐 줘야겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It's obvious your mama didn't teach you manners. Am I gonna have to?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "171",
+"old": "그래, 축하하네. 자네 스스로 유치장에서 하룻밤을 보낼 자격을 얻었어. 애들아...",
+"new": "그래, 축하하네. 유치장에서 하룻밤 묵을 자격을 얻었군. 얘들아...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, congratulations. You just earned yourself a night in a cell. Boys..."
+},
+{
+"file": "dialog/killian.msg",
+"id": "172",
+"old": "지금 여기서 자네 지금 뭘 하고 있다고 생각하는 거지?",
+"new": "도대체 여기서 지금 뭐 하는 짓인가?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Now what the Uncle Sam-hell do you think you're doing here?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "176",
+"old": "여기가 내 가게인 게 당연하지! 당장 꺼지지 않으면 자네 머리를 벽 장식으로 만들어 버리겠어!",
+"new": "당연히 내 가게지! 자네 머리를 벽 장식으로 만들기 전에 당장 꺼지게!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're damn straight this is my place! Now get the hell out before I make your h"
+},
+{
+"file": "dialog/killian.msg",
+"id": "179",
+"old": "아니. 네 정신줄이 길을 잃은 거지. 당장 나가!",
+"new": "어, 아니. 멍청해진 거겠지. 여기서 나가게!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Uh, no. You got stupid. Get out of here!"
+},
+{
+"file": "dialog/killian.msg",
+"id": "182",
+"old": "정직한 도둑이라니. 흠. 그래도 자네를 연행해야겠어. 조용히 따라오면 다치지는 않을 거네.",
+"new": "정직한 도둑이라. 흠. 그래도 자네를 연행해야겠네. 조용히 따라오면 다치지 않을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "An honest thief. Hmpf. Well, I'm still gonna have to take you in. Come along qui"
+},
+{
+"file": "dialog/killian.msg",
+"id": "185",
+"old": "내가 말했잖아...",
+"new": "말했다시피...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Like I said..."
+},
+{
+"file": "dialog/killian.msg",
+"id": "186",
+"old": "내가 이미 말했잖아...",
+"new": "이미 말했잖나...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I already told you..."
+},
+{
+"file": "dialog/killian.msg",
+"id": "188",
+"old": "자네 귀가 먼 건 아니지? 내가 말했잖아...",
+"new": "귀는 멀쩡한가? 말했잖나...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Are you hearing okay? I said..."
+},
+{
+"file": "dialog/killian.msg",
+"id": "189",
+"old": "이봐, 기억 못 하는 건 네 사정이야.",
+"new": "이보게, 기억 안 나면 할 수 없지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Look, if you don't remember, that's tough."
+},
+{
+"file": "dialog/killian.msg",
+"id": "190",
+"old": "이봐, 이미 수십 번을 얘기했잖아.",
+"new": "이보게, 그건 벌써 여러 번 말했네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Listen, I've already told you that numerous times."
+},
+{
+"file": "dialog/killian.msg",
+"id": "191",
+"old": "벌써 떠나려고? 대가는 치르고 가야지.",
+"new": "벌써 가려고? 계산부터 하는 게 좋을 텐데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You leaving so soon? Better pay first."
+},
+{
+"file": "dialog/killian.msg",
+"id": "192",
+"old": "이런 건 내가 장난으로 받아들이지 않네. 자. 빨리 대가를 치르게.",
+"new": "난 이런 걸 장난으로 넘기지 않네. 자. 돈 내게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is not something I take as a joke. Now. Pay up."
+},
+{
+"file": "dialog/killian.msg",
+"id": "193",
+"old": "알았네. 좋아. 유치장에서 하룻밤 지내면서 열 좀 식히는지 보자고.",
+"new": "좋아. 알았네. 유치장에서 하룻밤 자면 머리가 좀 식는지 보자고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "All right. Fine. Let's see if a night in the locker will cool you off a bit."
+},
+{
+"file": "dialog/killian.msg",
+"id": "197",
+"old": "그럼 마을에서 볼 수 있기를 바라네. 너무 문제 일으키지는 말라고.",
+"new": "그럼 마을에서 또 보세. 너무 말썽 부리지 않게 조심하고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "See ya 'round town then. Be careful not to get into too much trouble."
+},
+{
+"file": "dialog/killian.msg",
+"id": "198",
+"old": "내 생명을 구해줘서 고맙네. 정말 용감한 행동이었어. 아무래도 상황이 좀 복잡해진 것 같군. 기즈모가 배후라는 건 알지만, 증거가 필요하네. 도와줄 마음이 있나?",
+"new": "이보게. 목숨을 구해 줘서 고맙네. 정말 용감한 일이었어. 아무래도 상황이 좀 생긴 것 같군. 배후가 기즈모라는 건 알지만 증거가 필요하네. 도와줄 생각 있나?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Listen. Thanks for saving my life. It's a mighty brave thing to do. Looks like w"
+},
+{
+"file": "dialog/killian.msg",
+"id": "202",
+"old": "증거만 확보하면 정크타운 사람들이 그놈을 쫓아낼 걸세. 내가 생각하기엔 자네가 그놈 사무실에 도청기를 설치하거나, 녹음기를 차고 그놈의 자백을 받아내야 하네. 할 수 있겠나?",
+"new": "증거만 있으면 정크타운 사람들이 그놈을 쫓아낼 걸세. 내 생각엔, 자네가 그놈 가게에 도청기를 설치하거나, 녹음기를 차고 가서 자백을 받아 내야 해. 할 수 있겠나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Now, if I get proof, the people of Junktown will kick him out. Way I figure it, "
+},
+{
+"file": "dialog/killian.msg",
+"id": "210",
+"old": "자네가 하는 게 가장 좋을 것 같네. 기즈모는 자네를 모르니까 믿을지도 모르지. 아니면 적어도 나를 의심하긴 어려울 거야. 어느 쪽이든 자네가 적임자네.",
+"new": "자네가 하는 게 제일 좋네. 기즈모는 자네를 모르니까 믿을지도 몰라. 적어도 날 탓하기는 어려울 거고. 어느 쪽이든 이 일엔 자네가 적임자야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It'll work best if it's you. Gizmo doesn't know you, so he might trust you. Or, "
+},
+{
+"file": "dialog/killian.msg",
+"id": "214",
+"old": "자네에게 제안하겠네. 가게에 있는 건 뭐든, 아무리 비싼 거라도 자네 것이네. 공짜로 말이야. 총이라면 자네가 들 수 있는 만큼 탄약을 주겠네. 공평하지 않나?",
+"new": "이렇게 하지. 가게에 있는 건 뭐든, 제일 비싼 거라도 하나 가져가게. 공짜로. 총이라면 탄약도 들 수 있는 만큼 주겠네. 이 정도면 공평한가?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'll tell you what. Anything in the store, even the most expensive, it's yours. "
+},
+{
+"file": "dialog/killian.msg",
+"id": "217",
+"old": "이런, 안타깝군. 하지만 이 일이 끝날 때까지 자네를 가둬둬야겠어. 기즈모가 눈치채게 할 순 없으니까. 미안하네.",
+"new": "이런, 젠장. 안타깝군. 하지만 이 일이 끝날 때까지 자네를 가둬 둬야겠네. 기즈모한테 들킬 위험을 감수할 순 없거든. 미안하네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Well, damn. That's too bad. But, you know, I'm gonna have to lock you up until t"
+},
+{
+"file": "dialog/killian.msg",
+"id": "218",
+"old": "좋아, 신세를 지는군. 여기 도청기와 녹음기일세. 다 되면 알려 주게. 행운을 비네.",
+"new": "좋아, 신세를 지는군. 여기 도청기와 녹음기네. 끝나면 알려 주게. 행운을 비네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "All right, I owe you. Here's the bug and the wiretap. You let me know when it's "
+},
+{
+"file": "dialog/killian.msg",
+"id": "222",
+"old": "글쎄, 그놈이 여기까지 와서 자백하진 않을 거 아닌가! 일이 끝날 때까지 나랑 같이 있는 걸 들켜서도 안 되네. 이제 가게.",
+"new": "글쎄, 그놈이 여기 와서 자백하진 않을 거 아닌가! 끝날 때까진 나랑 같이 있는 모습도 보이면 안 되네. 이제 가게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, he's not going to come here and confess! You shouldn't even be seen with m"
+},
+{
+"file": "dialog/killian.msg",
+"id": "223",
+"old": "어느거지? 녹음기? 도청기?",
+"new": "어느 쪽인가, 도청기인가 녹음테이프인가?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Which, bug or tape?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "226",
+"old": "좋아! 제대로 설치했는지 들어 보자고.",
+"new": "훌륭하군! 제대로 작동하는지 확인해 보지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Great! Let me make sure it's working."
+},
+{
+"file": "dialog/killian.msg",
+"id": "227",
+"old": "크고 확실하게 들리는군. 우리가 그놈을 잡을 거네. 그동안 우리 일을 좀 처리해야겠군...",
+"new": "아주 또렷하게 들리는군. 이제 놈을 잡을 수 있겠어. 그동안 우리끼리 처리할 일이 있네...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Loud and clear. We're going to get him. In the mean time, we've got some busines"
+},
+{
+"file": "dialog/killian.msg",
+"id": "228",
+"old": "들어보자고.",
+"new": "들어 보세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Let's hear it."
+},
+{
+"file": "dialog/killian.msg",
+"id": "229",
+"old": "그놈 목소리를 듣고 이렇게 기뻤던 건 처음이군. 고맙네, 친구. 이제 자네와 내가 다른 일을 처리할 시간이군.",
+"new": "저놈 목소리가 반가운 건 처음이군. 고맙네, 친구. 이제 자네와 나 사이의 다른 일을 처리할 시간이야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That's the first time I've been happy to hear his voice. Thanks, friend. Now, ti"
+},
+{
+"file": "dialog/killian.msg",
+"id": "230",
+"old": "다시 한번 고맙네. 아, 들어보게. 경비대원들을 데리고 기즈모와 그 패거리들을 마을에서 쫓아낼 생각인데, 총잡이가 한 명 더 필요해서 말이야. 같이 하겠나? 꽤 재미있는 구경거리가 될 거네.",
+"new": "다시 한번 고맙네. 아, 들어 보게. 경비들을 데리고 가서 기즈모와 그 패거리를 마을에서 쫓아낼 건데, 총잡이가 한 명 더 있으면 좋겠군. 할 생각 있나? 재미있을지도 모르네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, thanks again. Oh, listen, I'm gonna take the guards and run Gizmo and his "
+},
+{
+"file": "dialog/killian.msg",
+"id": "234",
+"old": "경비 초소에 있는 라스에게 가게. 그가 자세히 알려줄 거네. 그리고 정크타운이 자네에게 큰 빚을 졌다는 걸 잊지 말게.",
+"new": "경비 초소의 라스에게 가게. 자세히 알려 줄 거야. 그리고 이 마을은 자네에게... 큰 빚을 졌네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Go to Lars at the guard station. He'll fill you in. And listen, this town owes y"
+},
+{
+"file": "dialog/killian.msg",
+"id": "238",
+"old": "좋아. 라스를 찾아가게, 자세한 내용을 설명해 줄걸세.",
+"new": "그 정도면 됐네. 라스한테 가게. 자세한 내용을 알려 줄 걸세.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good enough. Go see Lars, he'll give you the details."
+},
+{
+"file": "dialog/killian.msg",
+"id": "239",
+"old": "내 제안은 이게 전부네. 증거를 가져와 준 건 고맙지만, 자네에게 애걸복걸하지는 않겠어.",
+"new": "이보게, 내가 줄 수 있는 건 그게 다네. 증거를 가져온 건 고맙지만, 도와 달라고 매달리진 않겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Listen, that's all I'm offering. Thanks for getting the evidence, but I'm not go"
+},
+{
+"file": "dialog/killian.msg",
+"id": "242",
+"old": "여행에 행운을 비네. 이제 실례하지, 저 뚱뚱한 엉덩이를 치우러 가야 하거든.",
+"new": "여행에 행운을 비네. 그럼 실례하지, 치워야 할 뚱뚱한 엉덩이가 있어서.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good luck in your travels. Now if you'll excuse me, I have a fat ass to move."
+},
+{
+"file": "dialog/killian.msg",
+"id": "243",
+"old": "기즈모는 카지노를 소유하고 있지. 자기 이름을 땄지. 그놈 주변에서는 조심하게나.",
+"new": "기즈모는 카지노 주인이네. 자기 이름을 따서 지었지. 그놈 근처에선 아주 조심하게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Gizmo owns the casino. Named it after himself. Be very careful around him."
+},
+{
+"file": "dialog/killian.msg",
+"id": "244",
+"old": "그게 나일세. 어디 갔다 온 건가?",
+"new": "음, 그게 날세. 어디 갔다 왔나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, that's me. Where have you been?"
+},
+{
+"file": "dialog/killian.msg",
+"id": "245",
+"old": "아, 라스는 여기 경비대장이라네. 좋은 친구지. 꽤 신뢰할 수 있어.",
+"new": "아, 라스는 여기 경비대장이네. 좋은 친구지. 꽤 믿을 만해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oh, Lars heads up the guards here. He's a good guy. Pretty trustworthy."
+},
+{
+"file": "dialog/killian.msg",
+"id": "246",
+"old": "음, 비니는 골칫덩이 중 하나지. 스컬즈라는 양아치 무리를 이끌고 있네. 그래도 집세는 잘 내고, 아직까지는 누구를 크게 괴롭히지는 않았어.",
+"new": "음, 비니는 문제아 중 하나지. 스컬즈라는 양아치 무리를 이끌고 있네. 그래도 집세는 내고, 누굴 그리 크게 괴롭힌 적도 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well Vinnie, he's one of the problem children. He leads a group of punks called "
+},
+{
+"file": "dialog/killian.msg",
+"id": "247",
+"old": "음, 박사님은 마을 한가운데에 작은 가게를 가지고 있네. 필요하다면 상처를 잘 꿰매주지. 가격도 꽤 합리적이라네.",
+"new": "음, 박사는 마을 한가운데에 작은 진료소를 갖고 있네. 필요하면 상처를 잘 꿰매 주지. 값도 꽤 적당해.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, Doc owns a little place in the middle of the town. Does a nice patch job i"
+},
+{
+"file": "dialog/killian.msg",
+"id": "248",
+"old": "스컬즈는 기즈모 밑에서 일하는 양아치 놈들이네. 큰 말썽을 피우지는 않지만, 나랑 라스가 눈여겨보고 있지.",
+"new": "스컬즈는 기즈모 밑에서 일하는 양아치 패거리네. 그렇게 말썽을 부리진 않지만, 나랑 라스가 눈여겨보고 있지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The Skulz are a bunch of punks who work for Gizmo. They don't cause that much tr"
+},
+{
+"file": "dialog/killian.msg",
+"id": "249",
+"old": "글쎄, 칸 일당은 동쪽 외곽에 사는 깡패들이네. 내가 기억하는 한 아주 오랫동안 정크타운을 차지하려고 애쓰고 있지만, 정문조차 통과하지 못했지.",
+"new": "음, 칸은 동쪽 바깥에 사는 불량배들이네. 내가 기억하는 한 내내 정크타운을 차지하려고 했지만, 정문을 넘은 적이 없지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, the Khans are a bunch of bullies who live outside to the east. They've bee"
+},
+{
+"file": "dialog/killian.msg",
+"id": "250",
+"old": "바이퍼는 북쪽에서 온 미친놈들이라네. 뱀을 숭배한다나 뭐라나.",
+"new": "바이퍼는 북쪽의 미친 패거리네. 뱀인가 뭔가를 숭배한다더군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "The Vipers are a crazy bunch from up north. They worship snakes, or something."
+},
+{
+"file": "dialog/killian.msg",
+"id": "251",
+"old": "바로 내 가게지. 필요한 게 있으면, 내가 가지고 있지.",
+"new": "그건 내 가게지. 필요한 건 다 있네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That's my store. You need it, I got it."
+},
+{
+"file": "dialog/killian.msg",
+"id": "252",
+"old": "저렴한 방을 구하기 좋은 곳이지. 그리 더럽지도 않고. 하지만 주인인 마르셀은 건드리지 말게. 건방지게 굴면 팔을 뽑아버릴지도 모르니까.",
+"new": "싼 방을 구하기 아주 좋은 곳이지. 그렇게 더럽지도 않아. 하지만 주인 마르셀은 건드리지 말게. 건방지게 굴면 팔을 뽑아 버릴 테니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Great place to get a cheap room. Not too dirty, either. But don't mess with the "
+},
+{
+"file": "dialog/killian.msg",
+"id": "253",
+"old": "아, 기즈모의 카지노는 입구 근처에 있네. 들어오면서 못 봤다니 놀랍군. 보통 수 킬로미터 밖에서도 냄새가 나거든. 뭐, 어쨌든 관광객들을 끌어모으긴 하지.",
+"new": "아, 기즈모네는 입구 옆에 있는 카지노네. 들어오면서 못 봤다니 놀랍군. 보통은 몇 마일 밖에서도 냄새가 나는데. 뭐, 그래도 관광객을 끌어오긴 하지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ah, Gizmo's is the casino by the entrance. I'm surprised you didn't notice it on"
+},
+{
+"file": "dialog/killian.msg",
+"id": "254",
+"old": "우리 마을 술집이라네. 음식은 괜찮고 맥주 맛은 아주 좋지. 주인인 닐은 말대꾸를 용납하지 않아. 여기 들르는 약탈자들한테도 말이지.",
+"new": "우리 마을 술집이네. 음식은 괜찮고, 맥주는 끝내주지. 주인 닐은 건방진 소리를 절대 안 참아. 찾아오는 레이더 놈들한테도 말이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That's our resident bar. The food's okay, but the beer's great. The owner, Neal,"
+},
+{
+"file": "dialog/killian.msg",
+"id": "255",
+"old": "말할 게 별로 없군. 모비드 박사가 꽤 열 받았어. 그들의 의료품 가격이 더 싸거든. 마을 서쪽에 있네.",
+"new": "별로 할 말은 없네. 의료품 값이 자기보다 싸다고 모비드 박사가 꽤 열받았지. 서쪽에 있네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Not much to say. Doc Morbid's pretty pissed 'cause their prices are lower for me"
+},
+{
+"file": "dialog/killian.msg",
+"id": "256",
+"old": "데스클로? 아, 그건 애들 재울 때나 하는 옛날이야기지. 피를 마시고 보름달을 보며 울부짖는다느니... 참나.",
+"new": "데스클로? 아, 그건 애들 재울 때 하는 얘기지. 피를 마시고 보름달을 보며 울부짖는다나. 퍽이나.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The Deathclaw? Oh, that's a bedtime story. Drinks blood and howls at the full mo"
+},
+{
+"file": "dialog/killian.msg",
+"id": "257",
+"old": "음, 허브는 주요 무역 거점이라네. 여기서 못 찾는 건 아마 허브에서 찾을 수 있을 거야. 요새 이상한 일들이 많이 벌어지고 있어서 얼마나 안전할지는 모르겠지만.",
+"new": "음, 허브는 교역의 중심지네. 여기서 못 찾는 건 아마 허브에 있을 거야. 요즘 이상한 일이 많다니 얼마나 안전한지는 모르겠지만.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, the Hub's the main place for trade. Anything you don't find here you'll pr"
+},
+{
+"file": "dialog/killian.msg",
+"id": "258",
+"old": "셰이디 샌즈? 북쪽에 있는 작은 마을이라네. 그들과 더 많은 거래를 하고 싶군.",
+"new": "셰이디 샌즈? 북쪽에 있는 작은 마을이네. 그쪽이랑 거래를 더 하고 싶군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Shady Sands? That's a little place up to the north. I'd like to do more trading "
+},
+{
+"file": "dialog/killian.msg",
+"id": "259",
+"old": "그 도시는 죽음의 땅이라네. 정찰대를 두 번이나 보냈지만 아무도 돌아오지 않았어.",
+"new": "그 도시는 죽음 그 자체네. 정찰대를 두 번 보냈는데 한 명도 돌아오지 않았어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That city's death. I sent two patrols down there and neither one of them returne"
+},
+{
+"file": "dialog/killian.msg",
+"id": "260",
+"old": "음, 두 종류가 있네. 칸과 바이퍼지. 바이퍼는 보통 문제를 일으키지 않고, 몇몇은 실제로 마을을 통과하기도 하네. 하지만 칸 일당은 아주 고약한 놈들이야. 자기들이 세상을 정복할 수 있다고 믿는 머저리들이지.",
+"new": "음, 두 부류가 있네. 칸이랑 바이퍼지. 바이퍼는 대개 말썽을 안 부리고, 몇 명은 마을을 지나가기도 하네. 하지만 칸은 고약한 놈들이야. 자기들이 세상을 정복할 수 있다느니 하는 개소리를 믿지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, there are two kinds, the Khans and the Vipers. We usually don't get troubl"
+},
+{
+"file": "dialog/killian.msg",
+"id": "261",
+"old": "지난 100년 동안 어디 처박혀 있었나? 벽장 속이라도 있었어? 우리 아버지는 내게 전쟁 이야기를 해주시곤 했지. 할아버지는 정크타운을 세우기 전에는 군인이셨다네.",
+"new": "지난 100년 동안 어디 있었나? 벽장 속에? 아버지가 전쟁 얘기를 자주 해 주셨지. 할아버지는 정크타운을 세우기 전에 군인이셨네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Where've you been for the last 100 years? In a closet? My father used to tell me"
+},
+{
+"file": "dialog/killian.msg",
+"id": "262",
+"old": "글쎄, 허브 쪽에서 소문이 들려오고 있네. 상단이 사라지고, 사람들이 살해당하고, 심지어 인간의 살을 먹는 커다란 초록색 괴물 이야기도 들리더군. 온갖 기괴한 일들 말이야.",
+"new": "음, 허브 쪽에서 소문이 올라오고 있네. 캐러밴이 사라지고, 사람들이 도륙당하고, 심지어 인육을 먹는 커다란 초록 괴물 얘기까지 있지. 온갖 괴상한 일들이야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, there're some rumors coming up from the Hub. Caravans disappearing, people"
+},
+{
+"file": "dialog/killian.msg",
+"id": "263",
+"old": "아니, 그런 건 들어 본 적이 없군.",
+"new": "아니, 그런 건 들어 본 적 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nope, I've never heard of anything like that."
+},
+{
+"file": "dialog/killian.msg",
+"id": "980",
+"old": "아니, 그런 건 들어본적이 없군.",
+"new": "아니, 그런 건 들어 본 적 없네.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Nope, I've never heard of anything like that."
+},
+{
+"file": "dialog/killian.msg",
+"id": "265",
+"old": "어... 내가 말해 줄 수 있는 게 없군.",
+"new": "어어... 그건 정말 말해 줄 게 없군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ohhh... I really couldn't tell ya."
+},
+{
+"file": "dialog/killian.msg",
+"id": "982",
+"old": "어... 내가 말해줄 수 있는 게 없군.",
+"new": "어어... 그건 정말 말해 줄 게 없군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ohhh... I really couldn't tell ya."
+},
+{
+"file": "dialog/killian.msg",
+"id": "266",
+"old": "라스에게 가서 물어봐. 나보다 잘 말해줄 거야.",
+"new": "라스한테 가서 얘기해 보게. 더 알려 줄 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Go talk to Lars. He'll tell you more."
+},
+{
+"file": "dialog/killian.msg",
+"id": "267",
+"old": "[끝]",
+"new": "[완료]",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "[Done]"
+},
+{
+"file": "dialog/killian.msg",
+"id": "268",
+"old": "[다음]",
+"new": "[더 보기]",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "[More]"
+},
+{
+"file": "dialog/killian.msg",
+"id": "271",
+"old": "널 체포해야겠다, 기즈모. 이번엔 증거까지 제대로 가지고 있다.",
+"new": "자네를 연행하러 왔네, 기즈모. 이번엔 필요한 증거도 있지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm here to take you in, Gizmo. This time, I've got the proof I need."
+},
+{
+"file": "dialog/killian.msg",
+"id": "281",
+"old": "여행도구들을 한번 보고 싶은데.",
+"new": "여행 장비를 보고 싶은데.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'd like to take a look at traveling gear."
+},
+{
+"file": "dialog/killian.msg",
+"id": "282",
+"old": "내가 직접 찾아보지, 고맙소.",
+"new": "혼자 둘러볼게, 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'll look around on my own, thanks."
+},
+{
+"file": "dialog/killian.msg",
+"id": "284",
+"old": "증거도 없이 기즈모를 공격했군. 그놈이 깨끗하지 않았던 건 알지만, 자네도 마찬가지야. 라스를 찾아가 보게.",
+"new": "증거도 없이 기즈모를 쳤군. 뭐, 그놈도 정직하진 않았지만 자네도 마찬가지야. 라스를 만나 보게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up, bu"
+},
+{
+"file": "dialog/killian.msg",
+"id": "1104",
+"old": "글쎄, 의사는 마을 한가운데에 작은 진료소를 가지고 있어. 실력이 좋으니 다치면 가봐. 가격도 꽤 합리적이야.",
+"new": "음, 박사는 마을 한가운데에 작은 진료소를 갖고 있어. 필요하면 상처를 잘 꿰매 주지. 값도 꽤 적당해.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well, Doc owns a little place in the middle of the town. Does a nice patch job i"
+},
+{
+"file": "dialog/killian.msg",
+"id": "1106",
+"old": "음, 칸은 동쪽 밖에 사는 양아치 놈들이야. 기억도 안 날 정도로 오랫동안 정크타운을 차지하려고 했지만, 문턱조차 한 번도 넘어본 적 없지.",
+"new": "음, 칸은 동쪽 바깥에 사는 불량배들이야. 내가 기억하는 한 내내 정크타운을 차지하려고 했지만, 정문을 넘은 적이 없지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, the Khans are a bunch of bullies who live outside to the east. They've bee"
+},
+{
+"file": "dialog/killian.msg",
+"id": "1112",
+"old": "별거 없어. 모비드 박사가 자기들보다 약값이 싸다고 아주 화가 나 있더군. 서쪽에 있어.",
+"new": "별로 할 말은 없어. 의료품 값이 자기보다 싸다고 모비드 박사가 꽤 열받았지. 서쪽에 있어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Not much to say. Doc Morbid's pretty pissed 'cause their prices are lower for me"
+},
+{
+"file": "dialog/killian.msg",
+"id": "1117",
+"old": "글쎄, 칸과 바이퍼 두 종류가 있지. 바이퍼는 보통 문제를 일으키지 않고 마을을 지나가기도 해. 하지만 칸 놈들은 아주 지독해. 지들이 세상을 정복할 수 있다고 믿는 모양이야.",
+"new": "음, 두 부류가 있지. 칸이랑 바이퍼. 바이퍼는 대개 말썽을 안 부리고, 몇 명은 마을을 지나가기도 해. 하지만 칸은 고약한 놈들이야. 자기들이 세상을 정복할 수 있다느니 하는 개소리를 믿지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, there are two kinds, the Khans and the Vipers. We usually don't get troubl"
+},
+{
+"file": "dialog/over.msg",
+"id": "101",
+"old": "아, 왔군. 좋아. 음, 자네가 여기 있는 것만은 다행이야. 문제가 생겼네. 아주 큰 문제야. 정수 시스템의 제어 칩이 수명을 다했어. 새로 만들 수도 없고 우회 시스템을 만들기엔 과정이 너무 복잡하다네. 간단히 말해서, 마실 물이 바닥나고 있어. 물이 없으면 볼트도 없지. 자네가 자라면서 우리 사이에 의견 차이가 있었다는 건 우리 둘 다 알지. 자네에겐 방랑벽이 있어. 볼트가 만족시켜 줄 수 없는 것들에 대한 갈망 말이야. 그리고 난 여기가 여전히 세상에서 가장 안전한 곳이라고 생각하기 때문에 모험을 떠나려는 이들을 항상 걱정했네. 뭐, 모두가 떠나면 난 실업자가 되겠지! 농담이 아니라 이건 생존이 달린 중대한 문제야. 그리고 솔직히 자네가 우리의 유일한 희망이라고 생각하네. 가서 제어 칩을 하나 더 찾아오게.",
+"new": "아, 왔군. 좋아. 음, 자네가 와 준 것만 좋다는 얘기네. 문제가 생겼어. 아주 큰 문제야. 정수 시스템의 제어 칩이 수명을 다했네. 새로 만들 수도 없고, 다른 장치로 대신하기엔 과정이 너무 복잡해. 간단히 말해, 마실 물이 바닥나고 있네. 물이 없으면 볼트도 없지. 자네가 자라는 동안 우리가 서로 의견이 다를 때가 있었다는 건 둘 다 아는 사실이네. 자네에겐 방랑벽이 있어. 볼트가 채워 줄 수 없는 것들을 향한 갈망 말이야. 그리고 난 여기가 세상에 마지막으로 남은 안전한 곳일지도 모른다고 생각하니까, 모험을 떠나고 싶어 하는 이들이 늘 걱정스러웠네. 이런, 다들 떠나면 난 실업자가 되잖나! 농담은 그만하고, 이건 우리 생존이 달린 일이네. 그리고 솔직히, 자네가 우리의 유일한 희망인 것 같아. 가서 제어 칩을 하나 더 찾아오게.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Ahh, you're here. Good. Well, only good that you're here. We've got a problem. A"
+},
+{
+"file": "dialog/over.msg",
+"id": "102",
+"old": "핍보이를 확인해보게, 분명 도움이 될걸세.",
+"new": "알아볼 수 있게 자네 핍보이에 사진을 넣어 두었네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There's a picture on your PIP to help you identify it."
+},
+{
+"file": "dialog/over.msg",
+"id": "103",
+"old": "볼트의 물이 바닥나기 전까지 칩을 회수할 시간은 3개월 남았네.",
+"new": "볼트의 물이 바닥나기 전에 칩을 되찾아 올 시간은 석 달이네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You have three months to retrieve the chip before the Vault runs out of water."
+},
+{
+"file": "dialog/over.msg",
+"id": "107",
+"old": "자, 이 장비가 분명 도움이 될걸세.",
+"new": "여기, 아마 필요할 장비들이네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Here's some equipment you'll probably need."
+},
+{
+"file": "dialog/over.msg",
+"id": "116",
+"old": "이봐, 힘들 거라는 거 아네. 하지만 우린 자네만 믿고 있어. 그리고 시간이 다 되어 가네. 제발! 계속 노력해 주게!",
+"new": "이보게, 힘들 거라는 건 아네. 하지만 우린 자네만 믿고 있어. 그리고 시간이 다 돼 가네. 제발! 계속 찾아 주게!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Look, I know it's got to be tough. But we're counting on you. And we're running "
+},
+{
+"file": "dialog/over.msg",
+"id": "117",
+"old": "아, 자네는 내 말을 전혀 안 듣는군. 우리에겐 이제 필요한 부품이 없어. 필요한 보급품을 모두 써버렸단 말이야.",
+"new": "아, 자네는 내 말을 듣는 법이 없군. 이제 필요한 부품이 없네. 필요한 물자를 다 써 버렸어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Ahh, you never did listen to me. We don't have the necessary parts anymore. We'v"
+},
+{
+"file": "dialog/over.msg",
+"id": "121",
+"old": "칩을 찾았나?",
+"new": "그래, 칩은 가져왔나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, do you have the chip?"
+},
+{
+"file": "dialog/over.msg",
+"id": "126",
+"old": "[오버시어가 한숨을 쉽니다.] 미안해하지 말게. 자네가 최선을 다하고 있다는 걸 알고 있고 그건 큰 의미가 있네. 하지만 지금 포기할 수는 없어.",
+"new": "[오버시어가 한숨을 쉽니다.] 미안해하지 말게. 자네가 최선을 다하고 있다는 거 알고, 그건 정말 고마운 일이네. 하지만 지금 포기할 순 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[The Overseer sighs.] Don't be sorry. I know you're trying your best and that me"
+},
+{
+"file": "dialog/over.msg",
+"id": "127",
+"old": "지금은 그걸 논쟁할 적절한때가 아니네. 칩을 가져오게, 선택권은 그때 생기는 거야. 나를 포함해 여기 사람 대부분은 밖에서 살아남지 못할 걸세.",
+"new": "지금은 그걸 따질 때가 아니네. 칩을 가져와서 우리에게 선택할 기회를 주게. 나를 포함해 여기 사람 대부분은 저 밖에서 살아남지 못할 걸세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This isn't the best time to debate that. Get the chip, give us the option. Most "
+},
+{
+"file": "dialog/over.msg",
+"id": "129",
+"old": "우리에게 시간도, 선택지도 없네. 자네에게 큰 책임이라는 건 알지만, 다른 방법이 없군. 지금 당장 칩이 필요하네.",
+"new": "시간도 없고, 선택지도 없네. 자네에게 무거운 책임인 건 알지만, 달리 방법이 없어. 지금 당장 칩이 필요하네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We have no time, no options. I know it's a lot of responsibility for you, but we"
+},
+{
+"file": "dialog/over.msg",
+"id": "134",
+"old": "너-어.",
+"new": "어-어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nuh-uh."
+},
+{
+"file": "dialog/over.msg",
+"id": "135",
+"old": "계속 찾아주게나. 시간은 계속 줄어들고 있다네.",
+"new": "그럼 계속 찾아보게. 시간이 얼마 안 남았네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, keep looking. Time's growing short."
+},
+{
+"file": "dialog/over.msg",
+"id": "136",
+"old": "이러고 있을 시간 없다네. 우린 워터 칩이 필요하네. 시간은 줄어들고 있어. [한숨]",
+"new": "이러고 있을 시간 없네! 칩이 필요해. 시간이 다 돼 가고 있어. [한숨]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We don't have time for this! We need the chip. Time's running out. [Sigh]"
+},
+{
+"file": "dialog/over.msg",
+"id": "137",
+"old": "무슨 문제라도 있나? 장비가 더 필요한가? 우리가 도와줄 수 있는 게 있다면 말해보게.",
+"new": "무슨 문제라도 있나? 장비가 더 필요한가? 우리가 도울 수 있는 일이 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Is there some problem, do you need more equipment? Is there anything we can do t"
+},
+{
+"file": "dialog/over.msg",
+"id": "141",
+"old": "최선을 다하게나. 그리고 기억하게, 우리 모두가 자네에게 의지하고 있다네.",
+"new": "최선을 다하게. 기억하게, 우리 모두 자네만 믿고 있네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Do your best. Remember, we're all counting on you."
+},
+{
+"file": "dialog/over.msg",
+"id": "146",
+"old": "충분해야지. 만약 네가 실패하면, 그건 볼트도 마찬가지야.",
+"new": "충분해야 하네. 자네가 실패하면 볼트도 끝이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It has to be. If you fail, so does the Vault."
+},
+{
+"file": "dialog/over.msg",
+"id": "149",
+"old": "좋아, 그럼 출발하게나!",
+"new": "좋아, 그럼 출발하게!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Good, then get going!"
+},
+{
+"file": "dialog/over.msg",
+"id": "154",
+"old": "훌륭하군! 자, 내게 건네 주게나. 작동하는지 봐야지.",
+"new": "훌륭하군! 이리 주게. 작동하는지 봐야지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Great! Let me have it. We'll see if it works."
+},
+{
+"file": "dialog/over.msg",
+"id": "155",
+"old": "부탁이네, 칩을!",
+"new": "부탁이네, 칩을 주게!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Please, the chip!"
+},
+{
+"file": "dialog/over.msg",
+"id": "159",
+"old": "아무것도 아니라고? 아니, 오! 천만에! 이건 대단한 일이야. 자네가 한 일을 과소평가하지 말게. 자네는 수많은 목숨을 구했어. 좋아, 이제 밖이 어떤지 보고를 받아야겠군. 도서관으로 가주게.",
+"new": "별거 아니라고? 아니, 이런, 아니지! 대단한 일이었네. 자네가 한 일을 깎아내리지 말게. 수많은 목숨을 구했어. 자, 이제 밖에 뭐가 있는지 보고를 받아야겠네. 도서관으로 가 주게.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Nothing? No, oh no! It was something. Don't downplay what you've done. You've sa"
+},
+{
+"file": "dialog/over.msg",
+"id": "160",
+"old": "알겠어.",
+"new": "알았어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Okay."
+},
+{
+"file": "dialog/over.msg",
+"id": "161",
+"old": "자네가 볼트를 구했네. 자랑스러워해도 좋아. 하지만 이제 보고가 필요하네. 도서관에서 이야기를 듣도록 하지. 지금 거기로 가주게.",
+"new": "자네가 볼트를 구했네. 자랑스러워해도 돼. 하지만 이제 보고가 필요하네. 도서관에서 듣도록 하지. 지금 거기로 가 주게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You saved the Vault. You should be proud. But now, we need your report. We'll ge"
+},
+{
+"file": "dialog/over.msg",
+"id": "166",
+"old": "훌륭하군! 칩을 건네 주겠나?",
+"new": "아, 잘됐군! 칩을 주겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oh, that's great! Can I have the chip, please?"
+},
+{
+"file": "dialog/over.msg",
+"id": "167",
+"old": "아냐 아냐. 내 말은 '컴-퓨-터' 칩 말일세...",
+"new": "아니, 그거 말고. '컴-퓨-터' 칩을 달라는 말일세.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "No, not that. I want the com-pu-ter chip."
+},
+{
+"file": "dialog/over.msg",
+"id": "168",
+"old": "아니, 칩 말이야.",
+"new": "아니. 칩 말이네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No. The chip."
+},
+{
+"file": "dialog/over.msg",
+"id": "169",
+"old": "칩 말이야 칩! 칩을 달라고!!!",
+"new": "그냥-칩을-달라니까!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Just-give-me-the-chip!"
+},
+{
+"file": "dialog/over.msg",
+"id": "170",
+"old": "고맙네. 그럼 도서관으로 가보게나. 휴식도 좀 취하고, 알겠나?",
+"new": "고맙네. 이제 도서관으로 가서 좀 쉬게, 알겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thank you. Now, go to the library and rest for a while, okay?"
+},
+{
+"file": "dialog/over.msg",
+"id": "174",
+"old": "오 그래. 아주 잘했네, 분명 할 말이 많겠지.",
+"new": "아, 그래. 잘했네. 할 얘기도 많겠지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Oh, yes. You did good and I'm sure you have a lot to tell."
+},
+{
+"file": "dialog/over.msg",
+"id": "175",
+"old": "아, 그냥 수자원 공급이 안정되었다는 걸 알려 주고 싶었네. 사실, 비축량도 다시 채우고 있지. 자네가 큰일을 해냈어... 그런데, 한 가지 걱정되는 게 있네.",
+"new": "난, 어, 물 공급이 안정됐다는 걸 알려 주고 싶었네. 사실 비축량도 다시 채우고 있지. 자네가 큰일을 했어... 그런데, 어, 좀 걱정되는 게 있네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I uh, I just wanted to let you know that the water supply has stabilized. Actual"
+},
+{
+"file": "dialog/over.msg",
+"id": "178",
+"old": "자네의 보고서가 - 마음에 들지 않아. 아니, 정확히는 보고서 내용 말이야. 허. 사실, 그 내용이 날 정말 겁나게 했네. 바로 그 뮤턴트들 때문이지. 계산을 좀 해봤는데, 음, 불쾌한 결론에 도달했네.",
+"new": "자네 보고가... 마음에 안 드네. 그러니까, 보고 내용 말이야. 허. 사실 등골이 오싹하더군. 그 뮤턴트들 말일세. 계산을 좀 해 봤는데, 음, 달갑지 않은 결론에 이르렀네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I - I don't like your reports. What was in the reports, that is. Heh. In fact, t"
+},
+{
+"file": "dialog/over.msg",
+"id": "180",
+"old": "[한숨] 뮤턴트의 개체 수가 자연적인 증가나 돌연변이로 예상할 수 있는 범위를 훨씬 넘어섰어. 이건 누군가가 - 정확히는 이해할 수 없네만, 누군가가 새로운 뮤턴트를 만들어내고 있다는 생각에 이르게 하네. 그것도 놀라운 속도로 말이야.",
+"new": "[한숨] 뮤턴트의 수가 자연 증가나 돌연변이로 예상할 수 있는 정도를 훨씬 넘네. 그래서 내 생각엔... 솔직히 잘 이해가 안 되네만, 누군가 새로운 뮤턴트를 만들어 내고 있는 것 같아. 그것도 놀라운 속도로.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "[Sigh] The mutant population is far greater than could be expected by natural gr"
+},
+{
+"file": "dialog/over.msg",
+"id": "183",
+"old": "누군가 뮤턴트를 만들어내고 있다네!",
+"new": "누군가 뮤턴트를 만들고 있어!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Someone's making mutants!"
+},
+{
+"file": "dialog/over.msg",
+"id": "185",
+"old": "정확해! 자네도 짐작했겠지만, 이런 돌연변이는 전쟁 당시의 방사능을 고려하더라도 자연적으로는 일어날 수 없는 일이야.",
+"new": "바로 그거야! 자네도 짐작했겠지만, 이런 돌연변이는 전쟁의 방사능이 있다 해도 자연적으로는 절대 생길 수 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Exactly! And as you've probably guessed, none of these mutations could have occu"
+},
+{
+"file": "dialog/over.msg",
+"id": "187",
+"old": "누군가가 이런 속도로 적대적인 뮤턴트를 계속 만들어내는 한, 볼트의 안전은 위태롭네! 가능한 한 빨리 이 연구소를 찾아내서 파괴하게.",
+"new": "누군가 이런 속도로 적대적인 뮤턴트를 만들어 내는 한, 볼트의 안전이 위태롭네! 가능한 한 빨리 그 연구소를 찾아서 파괴하게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "As long as someone is creating hostile mutants at this rate, the Vault's safety "
+},
+{
+"file": "dialog/over.msg",
+"id": "190",
+"old": "자네를 다시 바깥으로 보내야 하는 내 심정이 어떤지 자넨 모를 걸세.",
+"new": "자네를 다시 내보내게 되어 얼마나 미안한지 모를 걸세.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You have no idea how sorry I am to send you back out."
+},
+{
+"file": "dialog/over.msg",
+"id": "191",
+"old": "오, 그래. 흠... 내 말은 - 내 말은 - 이런 거야. 나쁜 뮤턴트들이 나오는 나쁜 곳이 있어. 거긴 나빠. 볼트는 좋아. 가서 그 나쁜 곳을 없애줘.",
+"new": "아, 그래. 흠... 그러니까, 그러니까... 이런 거네. 나쁜 뮤턴트들이 나오는 나쁜 곳이 있어. 거긴 나빠. 볼트는 좋아. 가서 나쁜 곳을 부숴 주게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, yeah. Hmm... I - I - I - It's like this. There is a bad place where the bad "
+},
+{
+"file": "dialog/over.msg",
+"id": "192",
+"old": "뮤턴트 연구소를 벌써 찾아냈나? 파괴했다는 소식이라면 더 좋겠군.",
+"new": "뮤턴트 연구소는 찾았나? 파괴했다고 말해 주면 더 좋겠군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Has the mutant laboratory been discovered yet? Even better, tell me it's been de"
+},
+{
+"file": "dialog/over.msg",
+"id": "197",
+"old": "그렇다면 계속 찾아주게.",
+"new": "그럼 계속 찾아보게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, keep searching."
+},
+{
+"file": "dialog/over.msg",
+"id": "198",
+"old": "좋네. 하지만 서두르게. 그들이 생산할 시간을 더 가질수록 막아내기 힘들어질 거야.",
+"new": "좋네. 하지만 서두르게. 뮤턴트를 만들 시간을 주면 줄수록 막기 어려워질 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good. But hurry, the more time they have to produce them, the harder they'll be "
+},
+{
+"file": "dialog/over.msg",
+"id": "199",
+"old": "자네가 제공한 인구 밀도 정보에 따르면, 서쪽을 집중적으로 수색하는 게 좋겠네.",
+"new": "음, 자네가 알려 준 개체 밀도로 보면, 서쪽을 집중적으로 찾아보는 게 좋겠네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, based on the information you provided about population density, I think yo"
+},
+{
+"file": "dialog/over.msg",
+"id": "200",
+"old": "뮤턴트에 대한 새로운 뉴스라도 있나?",
+"new": "뮤턴트에 대해 새로운 소식이 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What news do you have of the mutants?"
+},
+{
+"file": "dialog/over.msg",
+"id": "213",
+"old": "새로운 뉴스라도 있나?",
+"new": "뮤턴트에 대해 새로운 소식이 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What news of the mutants?"
+},
+{
+"file": "dialog/over.msg",
+"id": "220",
+"old": "뮤턴트 리더는? 그러니깐 그 '마스터'라고 불리는 자는?",
+"new": "뮤턴트 지도자는? 마스터라는 그자는 어떻게 됐나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What about the mutant leader? What about this so-called Master?"
+},
+{
+"file": "dialog/over.msg",
+"id": "210",
+"old": "뭐라고? 뮤턴트 수장을 죽였다고?",
+"new": "뭐라고? 뮤턴트 지도자를 죽였다고?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "What's that? You've killed the mutant leader?"
+},
+{
+"file": "dialog/over.msg",
+"id": "224",
+"old": "뮤턴트 리더... 해치웠나?",
+"new": "뮤턴트 지도자는... 처리했나?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Is the mutant leader... taken care of?"
+},
+{
+"file": "dialog/over.msg",
+"id": "212",
+"old": "여전히 뮤턴트들이 더 나타나고 있다고? 그들의 탱크를 파괴해야 한다고? 훌륭하네! 다시 나가서 해결해 주게.",
+"new": "아직도 뮤턴트가 더 나타나고 있다고? 놈들의 배양액 탱크를 파괴해야 한다고? 훌륭하네! 다시 나가서 처리해 주게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There are still more mutants appearing? You need to destroy their vats? Great jo"
+},
+{
+"file": "dialog/over.msg",
+"id": "228",
+"old": "이 일이 자네에게 힘들었다는 건 아네. 하지만 이 마스터라는 자는 뮤턴트 군대를 재건할 타입이야. 그러고 나면 우릴 노리러 오겠지. 부탁하네, 가서 일을 끝내주게.",
+"new": "자네에게 힘든 일이었다는 건 아네. 하지만 이 마스터라는 자는 뮤턴트 군대를 다시 일으킬 놈이야. 그러고는 우릴 노리겠지. 부탁이네, 가서 일을 끝내 주게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I know this has been hard on you. But this Master's the type who'll rebuild his "
+},
+{
+"file": "dialog/over.msg",
+"id": "229",
+"old": "오, 그 - 그 - 그거 정말 잘됐군. 아주 좋아. 밖에서 일을 잘 통제하고 있는 것 같군. 어서 마무리 짓고 자네와 내가... 밖에 있을 때, 볼트 사람들이 자네가 자신들을 구했다는 걸 알고 있다는 사실을 기억하게.",
+"new": "그거, 그, 그거 잘됐군. 아주 좋아. 바깥일을 잘 해내고 있는 것 같네. 부탁이네, 얼른 마무리하게. 그래야 자네와 내가... 밖에 있는 동안 기억하게. 볼트 사람들은 자네가 자신들을 구했다는 걸 알고 있네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, Th - Tha - That's great. That's very good. You sound like you're in contro"
+},
+{
+"file": "dialog/over.msg",
+"id": "230",
+"old": "이런 일은 있을 수 없네. 지금은 아니야. 다른 모든 상황을 고려해봐도 말이지. 볼트의 규칙은 우리의 보호와 인류의 생존을 위해 존재하는 거라네.",
+"new": "이런 일은 용납할 수 없네. 지금은 안 돼. 이런저런 일이 다 벌어지고 있는 마당에 말이야. 볼트의 규칙은 우리를 지키고 우리 종을 존속시키기 위해 있는 거네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We can't have this. Not now. Not with everything else going on. The rules of the"
+},
+{
+"file": "dialog/over.msg",
+"id": "231",
+"old": "자네 대체 왜 그러나? 우리에게 등을 돌리다니?! 용납할 수 없네.",
+"new": "자네 왜 이러나? 우리에게 등을 돌린 건가?! 용납할 수 없네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What's wrong with you? You turned against us?! I cannot allow that."
+},
+{
+"file": "dialog/over.msg",
+"id": "232",
+"old": "허브라는 곳에서 물 캐러밴이 도착하기 시작했네. 수치를 따져봤는데, 좋지 않은 소식이 있군.",
+"new": "허브라는 곳에서 물 캐러밴이 오기 시작했네. 수치를 따져 봤는데, 심란한 소식이 있어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The water caravans from this Hub place have started to arrive. I've been running"
+},
+{
+"file": "dialog/over.msg",
+"id": "235",
+"old": "오, 신경 쓰지 말게. 그냥 워터 칩을 찾도록 노력해봐. 칩을 가져오게. 여전히 그게 필요해.",
+"new": "아, 됐네. 그냥 워터 칩을 찾아보게. 칩을 가져와. 아직 필요하니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, never mind. Just try and find the Water Chip. Get the chip. We still need it"
+},
+{
+"file": "dialog/over.msg",
+"id": "236",
+"old": "캐러밴의 물은 현재 공급량을 유지해주긴 하겠지만, 실질적으로 늘려주진 않을 걸세. 게다가 이 허브 상인들이 터무니없는 대가를 요구하고 있어. 도움이 되긴 하고 감사한 일이지만, 근본적인 해결책은 아니네.",
+"new": "캐러밴이 가져온 물로 지금의 공급량은 유지되겠지만, 크게 늘지는 않을 걸세. 게다가 허브 상인들이 터무니없는 값을 받고 있어. 도움이 되고 고맙기도 하지만, 해결책은 아니네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The caravan water will maintain our current supply, but not increase it substant"
+},
+{
+"file": "dialog/over.msg",
+"id": "239",
+"old": "계속 대체 칩을 찾아보게. 그게 우리의 독립성과 고립을 통한 안전을 유지할 유일한 방법이야.",
+"new": "계속 대체 칩을 찾아보게. 우리의 독립을 지키고, 외부와 단절된 덕에 누리는 안전을 유지할 방법은 그것뿐이야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Keep looking for a replacement chip. It's the only way we can maintain our indep"
+},
+{
+"file": "dialog/over.msg",
+"id": "240",
+"old": "이 사람들에게 우리 볼트로 오는 길을 알려 주는 건 끔찍한 모험이네. 자네의 선택을 이해하고, 그게 우릴 살릴 수도 있겠지. 하지만 걱정이 되는군. 이 사람들을 믿어도 될까?",
+"new": "이 사람들에게 우리 볼트로 오는 길을 알려 준 건 끔찍한 모험이네. 자네의 선택은 이해하고, 그 덕에 우리가 살지도 모르지. 하지만 걱정되네. 이 사람들을 믿어도 되겠나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We're taking a terrible risk by showing these people the way to our Vault. I und"
+},
+{
+"file": "dialog/over.msg",
+"id": "241",
+"old": "그들을 믿어.",
+"new": "난 그 사람들을 믿어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I trust them."
+},
+{
+"file": "dialog/over.msg",
+"id": "243",
+"old": "이해는 하네만, 장기적인 생존과 경제적 안정을 위해서는 그 대체 칩이 필요해. 우리는 이 물값을 치를 만큼 충분한 물건을 생산하지 못하고 있고, 곧 지불 능력이 바닥날 거야. 칩을 찾아보게.",
+"new": "자네는 그렇겠지. 하지만 장기적인 생존과 경제적 안정을 위해서는 대체 칩이 필요하네. 이 물값을 치를 만큼 물건을 만들어 내지 못하고 있고, 곧 값을 못 치르게 될 거야. 칩을 찾게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm sure you do, but we need that replacement chip for our long-term survival an"
+},
+{
+"file": "dialog/over.msg",
+"id": "244",
+"old": "잘 알겠네. 자네도 대체 칩이 필요하다는 우리 상황을 이해해야 하네. 계속 수색해 주게.",
+"new": "자네는 그렇겠지. 하지만 대체 칩이 필요한 우리 사정도 이해해 주게. 계속 찾아 주게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm sure you do. You must also understand our need for that replacement chip. Pl"
+},
+{
+"file": "dialog/over.msg",
+"id": "245",
+"old": "부탁이니 워터 칩을 계속 찾아주게. 이 물 캐러밴은 장기적으로 우리에게 문제를 일으킬 거야.",
+"new": "부탁이니 워터 칩을 계속 찾아 주게. 이 물 캐러밴은 길게 보면 문제를 일으킬 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Please keep looking for the Water Chip. These water caravans are going to cause "
+},
+{
+"file": "dialog/over.msg",
+"id": "246",
+"old": "해냈군! 정말... 훌륭해. 놀라워! 자네가 이룬 성취와 그간 견뎌낸 고난이 정말 자랑스럽네. 볼트 사람들이 자네가 한 일에 대해 충분히 감사할 길은 없을 거야. 자네는 우리 모두의 생명을 구했네. 어쩌면 인류 전체를 구했을지도 모르지. [오버시어가 한숨을 내쉽니다.] 그래서 다음 말을 꺼내기가 더 힘들군. 모두가 자네와 이야기하고 싶어 할 거야. 모든 아이가 자네를 우러러보고 따라 하고 싶어 하겠지. 그러면 어떻게 될까? 그들도 떠나고 싶어 할 걸세. 세대에서 가장 뛰어난 이들을 잃는다면 볼트는 어떻게 되겠나? 만약 우리가 세상에서 유일하게 안전한 곳이라면? 자네는 방금 이 모든 생명을 돌려주었지만... 난 그들을 잃을 위험을 감수할 수 없네. 이 직책을 맡은 후로 수많은 힘든 결정을 내렸지만, 이번 결정보다 힘든 건 없었어. 자네는 우리를 구했지만, 또한 우리를 죽일 수도 있네. 미안하네. 자네는 영웅이야... 그리고 이제 떠나야 하네.",
+"new": "해냈군! 정말... 훌륭해. 놀라워! 자네가 이룬 일, 자네가 견뎌 낸 일이 정말 자랑스럽네. 볼트 사람들이 자네가 한 일에 아무리 감사해도 모자랄 거야. 자네는 우리 모두의 목숨을 구했네. 누가 아나, 어쩌면 인류를 구했을지도 모르지. [오버시어가 한숨을 쉽니다.] 그래서 나머지 이야기가 더 힘들군. 모두가 자네와 이야기하고 싶어 할 거야. 아이들은 모두 자네를 우러러보고, 자네처럼 되고 싶어 하겠지. 그다음엔? 떠나고 싶어 할 걸세. 한 세대의 가장 뛰어난 이들을 잃으면 볼트는 어떻게 되겠나? 우리가 세상에서 유일하게 안전한 곳이라면? 자네는 방금 그 모든 생명을 우리에게 돌려줬네... 난 그들을 잃을 위험을 감수할 수 없어. 이 자리에 앉은 뒤로 힘든 결정을 많이 내렸지만, 이보다 힘든 건 없었네. 자네는 우리를 구했지만, 우리를 죽게 만들 걸세. 미안하네. 자네는 영웅이야... 그리고 떠나야 하네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You've done it! That's... wonderful. Amazing! I'm so proud of what you've accomp"
+},
+{
+"file": "dialog/over.msg",
+"id": "261",
+"old": "해냈군! 정말... 훌륭해. 놀라워! 자네가 이룬 성취와 견뎌낸 고난이 정말 자랑스럽네.",
+"new": "해냈군! 정말... 훌륭해. 놀라워! 자네가 이룬 일, 자네가 견뎌 낸 일이 정말 자랑스럽네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You've done it! That's... wonderful. Amazing! I'm so proud of what you've accomp"
+},
+{
+"file": "dialog/over.msg",
+"id": "262",
+"old": "볼트 사람들이 자네가 한 일에 충분히 감사할 방법은 없을 걸세. 자네는 우리 모두의 생명을 구했어. 어쩌면 인류 전체를 구했을지도 모르지. [오버시어가 한숨을 내쉽니다.] 그래서 다음 말을 하기가 더 어렵군.",
+"new": "볼트 사람들이 자네가 한 일에 아무리 감사해도 모자랄 거야. 자네는 우리 모두의 목숨을 구했네. 누가 아나, 어쩌면 인류를 구했을지도 모르지. [오버시어가 한숨을 쉽니다.] 그래서 나머지 이야기가 더 힘들군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "There's no way the people of the Vault can ever thank you enough for what you've"
+},
+{
+"file": "dialog/over.msg",
+"id": "263",
+"old": "모두가 자네와 이야기하고 싶어 할 거야. 모든 아이가 자네를 우러러보며 자네를 닮고 싶어 하겠지. 그러면 어떻게 되겠나?",
+"new": "모두가 자네와 이야기하고 싶어 할 거야. 아이들은 모두 자네를 우러러보고, 자네처럼 되고 싶어 하겠지. 그다음엔?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Everyone will want to talk to you. Every youngster will look up to you, and want"
+},
+{
+"file": "dialog/over.msg",
+"id": "264",
+"old": "그들은 떠나고 싶어 할 걸세. 세대에서 가장 뛰어난 이들을 잃는다면 볼트는 어떻게 되겠나? 만약 우리가 세상에서 유일하게 안전한 곳이라면? 자네는 방금 우리에게 이 모든 생명을 돌려주었지만... 난 그들을 잃을 위험을 감수할 수 없네.",
+"new": "떠나고 싶어 할 걸세. 한 세대의 가장 뛰어난 이들을 잃으면 볼트는 어떻게 되겠나? 우리가 세상에서 유일하게 안전한 곳이라면? 자네는 방금 그 모든 생명을 우리에게 돌려줬네... 난 그들을 잃을 위험을 감수할 수 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "They'll want to leave. What happens to the Vault if we lose the best of a genera"
+},
+{
+"file": "dialog/over.msg",
+"id": "265",
+"old": "이 직책을 맡은 후로 수많은 힘든 결정을 내렸지만, 이번 결정보다 힘든 건 없었네. 자네는 우리를 구했지만, 또한 우리를 죽일 수도 있어. 미안하네. 자네는 영웅이야... 그리고 이제 떠나야 하네.",
+"new": "이 자리에 앉은 뒤로 힘든 결정을 많이 내렸지만, 이보다 힘든 건 없었네. 자네는 우리를 구했지만, 우리를 죽게 만들 걸세. 미안하네. 자네는 영웅이야... 그리고 떠나야 하네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I've made a lot of tough decisions since I took this position. But none of them "
+},
+{
+"file": "dialog/over.msg",
+"id": "248",
+"old": "물을 정화하는 데 꼭 필요한 부품이야. 이게 없으면 마실 물이 바닥나고 말 거야.",
+"new": "물을 정화하는 데 꼭 필요한 부품이네. 그게 없으면 마실 물이 바닥날 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It is a critical part that allows us to purify the water. Without it, we'll run "
+},
+{
+"file": "dialog/over.msg",
+"id": "249",
+"old": "여긴 우리의 고향이야. 볼트가 없었다면 우린 진작에 다 죽었겠지. 잘 관리한다면 오랫동안 버텨줄 거다.",
+"new": "여긴 우리 집이네. 여기가 없었다면 다들 죽었을 거야. 잘 돌보면 오래도록 버텨 줄 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "This is our home. We'd all be dead without it. If we care for it properly, it sh"
+},
+{
+"file": "dialog/over.msg",
+"id": "250",
+"old": "끔찍했지. 우리가 교훈을 얻어 다시는 그런 일이 일어나지 않기를 바랄 뿐이다.",
+"new": "끔찍했지. 우리가 교훈을 얻어서 다시는 그런 짓을 안 했으면 좋겠군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It was terrible. I hope we learned our lesson and we never do it again."
+},
+{
+"file": "dialog/over.msg",
+"id": "251",
+"old": "내가 어떻게 알겠나? 여기서 일어나는 일들을 챙기기만 해도 벅차단 말이야! 아마 자네가 직접 확인하게 될 거다.",
+"new": "내가 어떻게 알겠나? 여기서 일어나는 일을 따라가기도 벅차네! 아마 자네가 알아내게 될 것 같군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How would I know? I can barely keep up with what goes on in here! I suspect you'"
+},
+{
+"file": "dialog/over.msg",
+"id": "252",
+"old": "워터 칩을 반환하고 볼트를 구한 보상으로 경험치 7500을 얻었습니다. 축하합니다!",
+"new": "워터 칩을 되찾아 볼트를 구해 경험치 7500점을 얻었습니다. 축하합니다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You earn 7500 experience for returning the Water Chip and saving the Vault. Cong"
+},
+{
+"file": "dialog/over.msg",
+"id": "253",
+"old": "자, 여기 이 사진이 도움이 될걸세.",
+"new": "여기, 알아보는 데 도움이 될 사진이네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Here's a picture to help you identify it."
+},
+{
+"file": "dialog/over.msg",
+"id": "1105",
+"old": "이럴 시간 없어!",
+"new": "이럴 시간 없네!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "We don't have time for this!"
+},
+{
+"file": "dialog/talus.msg",
+"id": "101",
+"old": "안녕하시오, 자네가 외부에서 온 입단자로군. 만나서 반갑네. 무엇을 도와줄까?",
+"new": "안녕, 네가 그 외부 출신 신병이구나. 만나서 반가워. 뭘 도와줄까?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Hello, you must be the outsider Initiate. Nice to meet you. What can I do for yo"
+},
+{
+"file": "dialog/talus.msg",
+"id": "116",
+"old": "서두르는군? 입단자로서 몇 가지 권리가 있어. 컴뱃 아머 허가와 탄약 주문 세 번, 탄은 네가 골라. 옆방 마이클한테 가서 보급품을 받아.",
+"new": "서두르는군? 신병에겐 몇 가지 권리가 있어. 컴뱃 아머 허가랑 탄약 주문 세 번, 탄은 네가 골라. 옆방 마이클한테 가서 보급품을 받아.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "In a hurry, are we? As an Initiate, you are entitled to a few things. I'll put i"
+},
+{
+"file": "dialog/talus.msg",
+"id": "122",
+"old": "아주 좋은 생각이군. 빨리 시작하지 않고 뭐 하나?",
+"new": "그거 좋은 생각이네. 지금 당장 시작하지 그래?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "That sounds great. Why don't you start now?"
+},
+{
+"file": "dialog/talus.msg",
+"id": "125",
+"old": "내 아이디어였는데, 그 일로 좀 추궁을 받고 있거든. 그들에게 무슨 일이 생겼는지 알아내 준다면, 그만한 보상을 해 주겠네.",
+"new": "내 생각이었는데, 그 일로 좀 욕을 먹고 있어. 그들에게 무슨 일이 있었는지 알아내 주면 섭섭지 않게 해 줄게.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It was my idea, and I'm sort of taking some heat for it. If you can find out wha"
+},
+{
+"file": "dialog/talus.msg",
+"id": "127",
+"old": "실례하네, 입단자. 무기를 휘두르지 말게. 사용할 계획이 아니라면 집어넣어.",
+"new": "실례지만, 신병. 무기를 휘두르지 마. 쓸 게 아니면 집어넣어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Excuse me, Initiate. Please don't brandish your weapon. Put it away unless you p"
+},
+{
+"file": "dialog/talus.msg",
+"id": "128",
+"old": "무기를 넣게, 입단자. 지금 훈련 중이 아니니 집어넣어.",
+"new": "무기 집어넣어, 신병. 훈련 중이 아니잖아.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Holster your weapon, Initiate. You're not in a training exercise, put it away."
+},
+{
+"file": "dialog/talus.msg",
+"id": "136",
+"old": "아무것도 아냐. 그럼 이만.",
+"new": "아무것도 아니야, 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Nothing, thanks."
+},
+{
+"file": "dialog/talus.msg",
+"id": "137",
+"old": "그건 내가 도와줄 수 있지. 입단자로서 몇 가지 권리가 있어. 컴뱃 아머 허가와 탄약 주문 세 번, 탄은 네 마음대로 골라.",
+"new": "그건 내가 도와줄 수 있어. 신병에겐 몇 가지 권리가 있거든. 컴뱃 아머 허가랑 탄약 주문 세 번, 탄은 네가 골라.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I can help you with that. As an Initiate, you are entitled to a few things. I'll"
+},
+{
+"file": "dialog/talus.msg",
+"id": "138",
+"old": "옆방의 마이클에게 가서 보급에 대해 말해봐.",
+"new": "옆방 마이클한테 가서 보급품을 받아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Just see Michael in the next room for the supplies."
+},
+{
+"file": "dialog/talus.msg",
+"id": "139",
+"old": "네가 입고 있는 그 강철 슈트는?",
+"new": "네가 입은 그 금속 옷은?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What about that metal suit you're wearing?"
+},
+{
+"file": "dialog/talus.msg",
+"id": "141",
+"old": "글쎄... 우리 모두가 중요한 사람들이지만, 자네가 누굴 말하는지는 알겠군.",
+"new": "글쎄, 우린 모두 중요하지만 누굴 말하는지는 알겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Well, we are all important, but I know who you are referring to."
+},
+{
+"file": "dialog/talus.msg",
+"id": "142",
+"old": "문제없네. 동료 형제들을 잘 알아두는 게 좋을 거야. 우리 인원이 많아서 모두를 기억하기 힘들 수도 있겠지만 말이야.",
+"new": "문제없어. 동료 형제들을 잘 알아 두는 게 좋지. 우리가 수가 많아서 다 기억하기 힘들 수도 있다는 거 알아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That's not a problem. You should get to know your fellow Brothers well. I know t"
+},
+{
+"file": "dialog/talus.msg",
+"id": "143",
+"old": "롬버스가 있네. 그는 우리의 팔라딘 대장이자 마스터 기사로도 불리지. 그리고 브리가 있네, 그녀는 서기 대장이야. 그리고 물론 우리의 존경하는 하이 엘더 맥슨 님도 잊어서는 안 되겠지.",
+"new": "롬버스가 있어. 우리 수석 팔라딘이고, 마스터 나이트라고도 불리지. 그다음은 서기장 브리. 그리고 물론 우리의 존경하는 하이 엘더 맥슨 님을 빼놓을 수 없지.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "There's Rhombus. He's our Head Paladin, also known as the Master Knight. Then th"
+},
+{
+"file": "dialog/talus.msg",
+"id": "147",
+"old": "롬버스는 내 가장 친한 친구이자 멘토, 우상이며 아버지 같은 분이기도 하지. 좀 거칠긴 하지만, 그 위치에 있으려면 그럴 수밖에 없네.",
+"new": "롬버스는 내 제일 친한 친구이자 스승이고, 우상이자 아버지 같은 사람이야. 좀 거칠지만, 그 자리에 있으려면 그래야 해.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Rhombus is my best friend, mentor, idol, and father figure all combined into one"
+},
+{
+"file": "dialog/talus.msg",
+"id": "150",
+"old": "고맙군. 그럼 이만.",
+"new": "고마워, 안녕.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks, bye."
+},
+{
+"file": "dialog/talus.msg",
+"id": "152",
+"old": "브리는 내가 아는 사람 중 가장 똑똑한 사람 중 하나야. 그녀는 물리와 화학에 대한 타고난 이해력을 가지고 태어난 것 같아.",
+"new": "브리는 내가 아는 사람 중에 손꼽히게 똑똑해. 물리랑 화학을 타고난 것 같아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Vree is one of the most intelligent people I've ever known. I think she was born"
+},
+{
+"file": "dialog/talus.msg",
+"id": "157",
+"old": "맥슨은 정말 억센 노인이지. 그는 창립자 중 한 분의 고손자... 아니, 증고손자던가? 아무튼. 우리 창립자 가문의 후손이야. 물론 지금은 하이 엘더고.",
+"new": "맥슨 님은 참 억센 노인이야. 고손자... 아니, 현손자였나? 뭐, 어쨌든. 우리 창립자 중 한 분의 후손이야. 물론 하이 엘더고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Maxson is one tough old man. He's the great, great grandson...  or was it great,"
+},
+{
+"file": "dialog/talus.msg",
+"id": "158",
+"old": "꽤 명성을 쌓았더군. 내가 확인해 본 사람들도 자네를 높게 평가하고 있어. 자네는 도움이 필요 없을 정도로 유능해 보이네. 하지만 내 작은 문제를 도와준다면 보답을 해 줄 수도 있네.",
+"new": "꽤 명성을 쌓았더군. 내가 알아본 사람들은 다들 널 높이 평가해. 넌 유능해 보이니까 도움은 필요 없을 것 같아. 하지만 내 작은 문제를 도와주면 뭔가 보답할 수도 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You've built quite a reputation for yourself. The people I've checked with hold "
+},
+{
+"file": "dialog/talus.msg",
+"id": "161",
+"old": "꽤 신경 쓰이게 만드는군 그래. 원하는 게 뭐야?",
+"new": "신경에 거슬리게 하는군, 꼬마. 이번엔 뭘 원해?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're getting on my nerves, little one. What do you want now?"
+},
+{
+"file": "dialog/talus.msg",
+"id": "166",
+"old": "날 그만 괴롭혀!",
+"new": "내 시간 그만 낭비해!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Stop wasting my time!"
+},
+{
+"file": "dialog/talus.msg",
+"id": "167",
+"old": "거긴 어떻게 들어간 거지? 당장 나가.",
+"new": "여긴 어떻게 들어왔어? 내 눈앞에서 사라져.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How did you get in here? Get out of my sight."
+},
+{
+"file": "dialog/talus.msg",
+"id": "170",
+"old": "미안하군, 자네는 이번 주 할당량을 넘겼어. 가진 걸로 버텨야 할 거야. 우리 탄약 공급이 무한한 게 아니거든.",
+"new": "미안, 이번 주 네 몫은 이미 넘겼어. 가진 걸로 버텨야 해. 탄약이 끝없이 나오는 게 아니거든.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, you've had more than your share for this week. You'll have to make do wit"
+},
+{
+"file": "dialog/talus.msg",
+"id": "175",
+"old": "꽤 명성을 쌓았더군. 자네는 도움이 필요 없을 정도로 유능해 보이네. 하지만 조사해야 할 일이 하나 있는데, 자네가 날 도와준다면 나도 자네를 도와줄 수 있을 것 같네.",
+"new": "꽤 명성을 쌓았더군. 넌 유능해 보이니까 도움은 필요 없을 것 같아. 하지만 알아봐야 할 일이 하나 있는데, 날 도와주면 나도 널 도와줄 수 있을지 몰라.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You've built quite a reputation for yourself. I don't think you need any help, y"
+},
+{
+"file": "dialog/talus.msg",
+"id": "180",
+"old": "아니. 떠나는 게 좋겠군.",
+"new": "아니. 넌 가는 게 좋겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No. I think you should leave."
+},
+{
+"file": "dialog/talus.msg",
+"id": "181",
+"old": "얼마 전에 입단자 하나를 허브로 보냈는데 소식이 없어. 무슨 일이 있었는지 알아봐 주면 정말 고맙겠어.",
+"new": "얼마 전에 우리 신병 하나를 허브로 보냈는데 소식이 없어. 무슨 일이 있었는지 알아봐 주면 정말 고맙겠어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I sent one of our Initiates out to the Hub a short while back and we haven't hea"
+},
+{
+"file": "dialog/talus.msg",
+"id": "185",
+"old": "겨우 하나? 우리 단이 자네를 도울 수 있을 것 같지 않군. 그럼 이만.",
+"new": "겨우? 우리 기사단이 널 도울 수는 없을 것 같네. 잘 가.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Only? I don't think our order will be able to help you. Good day."
+},
+{
+"file": "dialog/talus.msg",
+"id": "186",
+"old": "어떤 상황이었는지는 알 필요도 없지. 그럼 이만.",
+"new": "자초지종은 알 필요 없어. 잘 가.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I don't need to know the whole story. Good day."
+},
+{
+"file": "dialog/talus.msg",
+"id": "187",
+"old": "고맙네. 이 일을 기억해 두었다가 자네가 충분한 경험을 쌓았다고 판단되면 우리 단체의 특별한 것을 줄 수도 있네.",
+"new": "고마워. 이 일은 기억해 둘게. 네가 충분히 경험을 쌓았다고 보이면 우리 기사단의 특별한 걸 줄 수도 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thank you. I'll remember this and when I've seen that you've gained enough exper"
+},
+{
+"file": "dialog/talus.msg",
+"id": "188",
+"old": "정말? 어떤 거지?",
+"new": "정말? 뭔데?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Really? What?"
+},
+{
+"file": "dialog/talus.msg",
+"id": "190",
+"old": "좋군. 그럼 이만.",
+"new": "좋네. 안녕.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sounds good. Bye."
+},
+{
+"file": "dialog/talus.msg",
+"id": "191",
+"old": "말하면 안 되지만, 무기는 아니야. 우리 단의 정예만 가질 수 있는 거지. 하지만 넌 외부인이고 더 절실하니 예외를 둘 수도 있어.",
+"new": "말하면 안 되지만, 무기는 아니야. 우리 기사단의 정예만 가질 수 있는 거지. 하지만 넌 외부인이고 더 절실하니 예외를 둘 수도 있어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I shouldn't say, but it's not a weapon. It's something that only the elite in ou"
+},
+{
+"file": "dialog/talus.msg",
+"id": "194",
+"old": "아마 짐작 가는 바가 있겠지. 그 얘긴 여기까지 하세.",
+"new": "아마 벌써 짐작했을 거야. 그 얘긴 그쯤 해 두자.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I think you probably already have an idea. Let's leave it at that."
+},
+{
+"file": "dialog/talus.msg",
+"id": "198",
+"old": "결국 우리 단에 똑똑한 신입이 들어왔군... [탈루스가 당신을 곁눈질합니다.] 나한테 건방 떨지 마라, 입교생. 그럴 기분도 아니고 인내심도 없으니까!",
+"new": "그래, 우리 기사단에 똑똑한 신입이 들어오긴 했군... [탈루스가 당신을 노려봅니다.] 나한테 건방 떨지 마, 신병. 그럴 기분도 아니고 인내심도 없으니까!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Well I see we have a bright new addition to our order after all... [Talus leers "
+},
+{
+"file": "dialog/talus.msg",
+"id": "199",
+"old": "네가 그 정도론 똑똑할 줄 알았는데. 난 너한테 줄 의무 없어. 지금 당장 쫓겨나지 않는 걸 다행으로 알아. 마음 바뀌기 전에 나가는 게 좋을 거야.",
+"new": "그보다는 똑똑한 줄 알았는데. 난 너한테 아무것도 줄 필요 없어. 지금 당장 쫓아내지 않는 걸 다행으로 알아. 내 마음이 바뀌기 전에 나가는 게 좋을 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I thought you were smarter than that. I don't have to give you anything. You're "
+},
+{
+"file": "dialog/talus.msg",
+"id": "202",
+"old": "! 조나단 형제에게 소식을 들었습니다. 그를 구해줘서 고맙소.",
+"new": "! 조나단 형제한테서 소식 들었어. 구해 줘서 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "! I've received word from Brother Jonathan. Thank you for rescuing him."
+},
+{
+"file": "dialog/talus.msg",
+"id": "203",
+"old": "데커가 죽었다는 소식을 들었네. 자네는 생각보다 재능이 있군. 대단한 일이야.",
+"new": "데커가 죽었다며. 넌 생각보다 재주가 좋네. 이거 대단한 칭찬이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I understand Decker's dead, you're more talented than I thought, and that's sayi"
+},
+{
+"file": "dialog/talus.msg",
+"id": "304",
+"old": "지금은 피곤해 자고 싶군. 떠나주게.",
+"new": "피곤해서 자고 싶어. 나가 줘.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm tired and I want to go to bed, please leave."
+}
+]
