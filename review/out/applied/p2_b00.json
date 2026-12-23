@@ -1,0 +1,668 @@
+[
+{
+"file": "dialog/blade.msg",
+"id": "106",
+"old": "빛나는 비를 본적이 있니?",
+"new": "빛나는 비를 본 적 있어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Have you ever seen the rain glow?"
+},
+{
+"file": "dialog/blast.msg",
+"id": "101",
+"old": "당신은 폭탄을 떨어뜨려서 폭발했습니다!",
+"new": "폭발물을 떨어뜨리자 그대로 폭발했습니다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You drop the explosives and they go off!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "101",
+"old": "난 너에게 절대 속지 않는다고!",
+"new": "내 돈을 몽땅 털어 가게 두진 않을 거야!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "No way I'll let you rob me blind!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "102",
+"old": "이봐, 난 귀찮은 일에 말려들지 싫다고!",
+"new": "이봐, 난 귀찮은 일은 싫다고!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Hey, I don't want no trouble!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "106",
+"old": "모비드 의사와 비밀의 식재료에 대해 이야기하지 않겠나?",
+"new": "모비드 의사와 네 비밀 재료에 대해 얘기 좀 해야겠는데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I think we need to talk about Doc Morbid and some of your secret ingredients."
+},
+{
+"file": "dialog/bob.msg",
+"id": "108",
+"old": "뭐 귀찮은 일? 내가 뭘 귀찮게 한다는 거지",
+"new": "뭐, 내가 골칫거리라고? 왜 그렇게 생각하지?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "What, me trouble? What gives you that impression?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "109",
+"old": "배고파! 꼬르르르륵",
+"new": "나 배고프다! 으르르르!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me hungry! Grrrr!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "110",
+"old": "패밀리 레스토랑 밥의 이구아나 비트에 어서오세요. 주문은 어떻게 하실건가요?",
+"new": "안녕. 패밀리 레스토랑 밥의 이구아나 비트에 온 걸 환영해. 주문하겠어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hi. Welcome to Bob's Iguana Bits, the family eating place. May I take your order"
+},
+{
+"file": "dialog/bob.msg",
+"id": "116",
+"old": "허브에 관해 재밌는 일 없었나?",
+"new": "허브에 뭔가 재밌는 일은 없나?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Anything interesting happening in the Hub?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "118",
+"old": "미안하지만, 이구아나가 다 팔렸어",
+"new": "미안하지만, 이구아나가 다 팔렸어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Sorry, we're all out of iguana."
+},
+{
+"file": "dialog/bob.msg",
+"id": "119",
+"old": "지금 있는 건 이구아나 꼬치뿐이야. 1개  20 캡이야",
+"new": "지금은 통 이구아나 꼬치뿐이야. 하나에 20캡.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "We only have whole iguana on a stick. Twenty bucks each."
+},
+{
+"file": "dialog/bob.msg",
+"id": "120",
+"old": "지금 있는 건 엄선된 프리미엄 상품 뿐이야. 1개 8 캡이야.",
+"new": "지금은 특선 등심뿐이야. 그래도 맛은 끝내주지. 하나에 8캡.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "We only have prime cut select. It tastes great, though. Eight bucks each."
+},
+{
+"file": "dialog/bob.msg",
+"id": "121",
+"old": "물론, 이구나아 꼬치는 20 캡, 엄선된 프리미엄 상품은 8 캡이야.",
+"new": "물론이지. 통 이구아나 꼬치는 20캡, 특선 등심은 8캡이야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Sure. We got whole iguana on a stick for twenty bucks, and our prime cut pieces "
+},
+{
+"file": "dialog/bob.msg",
+"id": "122",
+"old": "이구아나 꼬치를 줘.",
+"new": "통 이구아나로 하나 줘.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'll take a whole iguana."
+},
+{
+"file": "dialog/bob.msg",
+"id": "123",
+"old": "엄선된 프리미엄을 줘.",
+"new": "특선 등심으로 줘.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'll take your prime cut."
+},
+{
+"file": "dialog/bob.msg",
+"id": "124",
+"old": "이거 알아? 그 엄선된 프리미엄은 닭고기 맛이 난다더군.",
+"new": "그거 알아? 그 특선 등심은 닭고기 맛이 난다던데.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You know, I hear your prime cut tastes like chicken."
+},
+{
+"file": "dialog/bob.msg",
+"id": "125",
+"old": "그딴 건 필요없어! 이구아나를 내놔!",
+"new": "쪼끄만 거 싫다! 나 이구아나 다 원해! 우가!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "No sissy portions! Me want all iguana! Ugh!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "126",
+"old": "흠 냄새가 좋군. 엄선된 프리미엄은 맛있어!",
+"new": "흠, 냄새 좋다! 특선 등심, 배 행복해!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Hmm, smell good! Prime cut make tummy happy!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "127",
+"old": "그런 상품은 없어,다른 용무는 없나?",
+"new": "그런 건 안 팔아. 다른 건?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "We don't serve that here. Anything else?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "134",
+"old": "데커는 우수한 비즈니스맨이었지 제대로 된 일을 한 적이 없다만... 다른 용무는 없나?",
+"new": "데커 씨는 그다지 떳떳하지 못한 사업에서 이름을 날린 훌륭한 사업가지. 다른 건?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Mr. Decker is a distinguished businessman in a less than distinguished business."
+},
+{
+"file": "dialog/bob.msg",
+"id": "138",
+"old": "그놈은 아주 지독한 자식이었어. 그놈이 죽은 걸 기뻐하지 않는 놈은 다 거짓말쟁이야. 주문하시겠어?",
+"new": "그놈은 아주 지독한 자식이었어. 그놈이 죽은 걸 기뻐하지 않는 놈은 다 거짓말쟁이야. 주문하겠어?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "He was a mean son of a bitch and anyone who isn't glad he's dead is a damned lia"
+},
+{
+"file": "dialog/bob.msg",
+"id": "146",
+"old": "200 캡은 줘야 하지 않겠나?",
+"new": "200캡은 받아야겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I want two hundred."
+},
+{
+"file": "dialog/bob.msg",
+"id": "147",
+"old": "100 캡을 받겠어. 형제여!",
+"new": "100캡 받지.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I'll take the hundred."
+},
+{
+"file": "dialog/bob.msg",
+"id": "148",
+"old": "경찰을 부르겠어.",
+"new": "경찰에 신고하겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm going to the police."
+},
+{
+"file": "dialog/bob.msg",
+"id": "156",
+"old": "아니야. 별로 좋지 않은걸 물어봤군. 살짝 들었을 뿐이야. 그럼 다른 용무는 없나?",
+"new": "아무것도 아니야. 괜한 얘길 꺼내서 미안하군. 그냥 소문을 들었을 뿐이야. 자, 더 도와줄 일이라도 있나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nothing. Sorry to bring it up. I just hear stories. Now is there anything else I"
+},
+{
+"file": "dialog/bob.msg",
+"id": "163",
+"old": "누군가가 데커를 죽였어. 모두가 슬퍼하고 있지. 허브의 술이 떨어질 때까지는말이야.",
+"new": "누군가 데커를 죽였어. 우린 애도 중이지. 적어도 허브에 술이 떨어질 때까지는 말이야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Someone killed Decker. We're in mourning, at least until the Hub runs out of boo"
+},
+{
+"file": "dialog/bob.msg",
+"id": "164",
+"old": "그린 보안관이 누군가에게 총을 맞았어. 보안대리관에 대해선 모르겠군.",
+"new": "누군가 그린 보안관을 쐈어. 부보안관은 어떻게 됐는지 모르겠군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Someone shot Sheriff Greene. Don't know about the deputy though."
+},
+{
+"file": "dialog/bob.msg",
+"id": "165",
+"old": "대런 하이타워는 살해당했어. 그의 돈은 그를 살리지 못한 것 같더군. 아이러니한 이야기지. 안 그런가?",
+"new": "대런 하이타워가 살해당했어. 그 많은 돈도 그를 구해 주진 못한 거지. 아이러니하지 않아?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Daren Hightower was murdered. And all that money couldn't save him. Ironic, ain'"
+},
+{
+"file": "dialog/bob.msg",
+"id": "168",
+"old": "대성당에서 제인이 누군가에게 살해당했지. 난 그녀가 창녀라고 들었다만.",
+"new": "누군가 대성당에서 제인을 죽였대. 아주 못된 년이었다고 들었어!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Someone killed Jain over at the Cathedral. I hear she was a real bitch!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "169",
+"old": "글쎄, 유일하게 새로운 소식은 대성당의 아이들이 병원을 점령했다는 거야. 요즘 여긴 꽤 지루해. 뭐, 묘한 집단이긴 하더라만.",
+"new": "글쎄, 유일하게 새로운 소식은 대성당의 아이들이 병원을 점령했다는 거야. 요즘 여긴 꽤 지루해. 그나저나 참 이상한 놈들이야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, the only new thing is that the Children of the Cathedral have taken over t"
+},
+{
+"file": "dialog/bob.msg",
+"id": "170",
+"old": "다른 용무는 없나?",
+"new": "다른 건?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Anything else?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "177",
+"old": "이구아나 꼬치 하나 대령이요! 다른 용무는 없나?",
+"new": "통 이구아나 하나 나갑니다! 다른 필요한 거라도?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "One whole iguana, coming up! Anything else?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "183",
+"old": "나는 다른 이구아나를 원해!",
+"new": "나 이구아나 하나 더!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me want another iguana!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "184",
+"old": "이야 잘 먹었다!",
+"new": "나 배부르다! 꺼어억!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me stuffed! URRRP!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "186",
+"old": "엄선된 이구아나 특상급 부위, 나갑니다! 더 필요하신 건 없으십니까?",
+"new": "특선 등심 하나 나갑니다! 다른 필요한 거라도?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "One iguana prime cut select, coming up! Anything else?"
+},
+{
+"file": "dialog/bob.msg",
+"id": "201",
+"old": "이런 미친 개새끼가!",
+"new": "이 욕심 많은 개새끼!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You greedy son of a bitch!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "202",
+"old": "이런 미친년이!",
+"new": "이 욕심 많은 년!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You greedy whore!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "203",
+"old": "알겠어. 너의 승리다. 이 돈을 쳐먹고 다시는 오지 마라!",
+"new": "알았어, 네가 이겼다. 자, 돈 받고 다시는 오지 마!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "All right, you win. Here's your money. Take it and don't come back!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "206",
+"old": "그래, 밥. 경찰들도 이해해 주겠지.",
+"new": "그렇겠지, 밥. 경찰도 분명 같은 생각일 거야.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I'm sure it is, Bob. And I'm sure the police will agree."
+},
+{
+"file": "dialog/bob.msg",
+"id": "207",
+"old": "식인은 인류성에 어긋나는 범죄야. 밥. 나는 네가 네 죄를 참회했으면 해.",
+"new": "식인은 인류에 대한 범죄야, 밥. 반드시 그 대가를 치르게 해 주겠어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Cannibalism is a crime against humanity, Bob. I'm going to see that you pay for "
+},
+{
+"file": "dialog/bob.msg",
+"id": "209",
+"old": "절대 안 돼! 네 말은 절대 안 따를 꺼야. 이거나 먹어라!",
+"new": "어림없지! 네놈한테 당하고만 있진 않아! 이거나 먹어라!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "No way! I ain't letting you screw me! Eat this!"
+},
+{
+"file": "dialog/bob.msg",
+"id": "210",
+"old": "네 양심때문에 내가 망할수 는 없지I 너나 그렇게 되버려라! 이거나 먹어라!!",
+"new": "네 양심 때문에 내가 망할 순 없지. 하지만 넌 그 양심 때문에 죽을 거다! 이거나 먹어라!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I ain't going broke because of your scruples, but you're gonna die from them! Ea"
+},
+{
+"file": "dialog/bonebody.msg",
+"id": "100",
+"old": "무엇에 습격당한지는 모르겠지만, 이 사람은 살이 깨끗이 분해되어 뼈만 남았습니다.",
+"new": "무엇이 이 사람을 습격했는지는 몰라도, 뼈만 남기고 깨끗이 발라 먹었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Whatever attacked this person cleaned them down to the bones."
+},
+{
+"file": "dialog/bookcase.msg",
+"id": "104",
+"old": "책장 옆에 있는 벽이 스윽하고 열립니다.",
+"new": "책장 옆에 있는 벽이 조용히 미끄러지며 열립니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The wall next to the bookshelf quietly slides out of the way."
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "101",
+"old": "보이는 것: 브라더후드 의료 시설의 수석 의사인 로리입니다.",
+"new": "브라더후드 의료 시설의 수석 의사, 로리가 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see: Lorri, the Head Doctor of the Brotherhood's medical facilities."
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "112",
+"old": "다 됐습니다. 몸이 좀 나아지셨길 바래요.",
+"new": "다 됐습니다. 몸이 좀 나아지셨길 바라요.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "There you are. I hope you feel better."
+},
+{
+"file": "dialog/boslorri.msg",
+"id": "155",
+"old": "배 아파요!",
+"new": "배 속 아파!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Tummy feel sick!"
+},
+{
+"file": "dialog/boxguard.msg",
+"id": "106",
+"old": "만약 배팅을 하고 싶은 거라면 가스토퍼에게 말해봐.",
+"new": "돈을 걸고 싶으면 가스토퍼에게 말해 봐.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Talk to Gustofer if you want to bet."
+},
+{
+"file": "dialog/boxguard.msg",
+"id": "102",
+"old": "총을 쏴!",
+"new": "총이다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Guns!"
+},
+{
+"file": "dialog/brenden.msg",
+"id": "102",
+"old": "좋은 하루. 도와줄 일이라도 있어?",
+"new": "안녕. 도와줄 일이라도 있어?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Good day. How may I be of assistance?"
+},
+{
+"file": "dialog/brenden.msg",
+"id": "108",
+"old": "음, 아마 내가 도와줄 수 있는 일은 아닌 것 같구나.",
+"new": "음, 아마 내가 도와줄 수 있는 일은 아닌 것 같아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hmm. Apparently I may not be of assistance."
+},
+{
+"file": "dialog/brenden.msg",
+"id": "119",
+"old": "성전 기사단?",
+"new": "템플 기사단?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "The Knights Templar?"
+},
+{
+"file": "dialog/broeld.msg",
+"id": "101",
+"old": "안녕하신가 신입.",
+"new": "안녕하신가, 신입.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Greetings, Initiate."
+},
+{
+"file": "dialog/broeld.msg",
+"id": "102",
+"old": "맥슨은 최근 스트레스가 쌓인듯 하네.",
+"new": "맥슨이 요즘 스트레스를 좀 받는 것 같더군.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Maxson seems a bit stressed lately."
+},
+{
+"file": "dialog/broeld.msg",
+"id": "104",
+"old": "맥슨이 말한 북쪽의 군대에 대한 것이 맞는지 궁금하구만.",
+"new": "북쪽의 군대에 대한 맥슨의 말이 맞는지 궁금하구만.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I wonder if Maxson is right about that army in the north."
+},
+{
+"file": "dialog/broinvad.msg",
+"id": "105",
+"old": "이야기 할 시간없어.",
+"new": "이야기할 시간 없어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "No time to chat, sir."
+},
+{
+"file": "dialog/broinvad.msg",
+"id": "111",
+"old": "이야기 할 시간없어.",
+"new": "이야기할 시간 없어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "No time to chat, ma'am."
+},
+{
+"file": "dialog/broinvad.msg",
+"id": "114",
+"old": "여기있으면 왠지 소름이 돋는군.",
+"new": "여기 있으니 왠지 소름이 돋는군.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This place is starting to give me the heebee-jeebies."
+},
+{
+"file": "dialog/broinvad.msg",
+"id": "102",
+"old": "자 빨리빨리 움직이자구.",
+"new": "자, 움직이자고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Let's move out."
+},
+{
+"file": "dialog/bullbord.msg",
+"id": "101",
+"old": "일이 필요하십니까? 파 고 트레이더는 현재 일해줄 사람을 구하고 있습니다:",
+"new": "일이 필요하십니까? 파 고 트레이더스는 현재 일해줄 사람을 구하고 있습니다:",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "NEED WORK? The Far Go Traders are currently filling the following positions:"
+},
+{
+"file": "dialog/bullbord.msg",
+"id": "104",
+"old": "무기와 총알은 지급되지 않습니다. 파 고 트레이더 사무실의 룻거에게 말해 주세요.",
+"new": "모든 업무에 무기와 탄약을 직접 지참해야 합니다. 파 고 트레이더스 사무실의 룻거에게 문의하세요.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Weapons and ammo are required for all jobs. Inquire with Rutger at the Far Go Tr"
+},
+{
+"file": "dialog/butch.msg",
+"id": "112",
+"old": "돈 때문에 온 거지 아님 뭐겠어?",
+"new": "뭐 하러 왔냐고, 아니면 돈 때문이냐고?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Here for the what or the money?"
+},
+{
+"file": "dialog/butch.msg",
+"id": "119",
+"old": "뭐, 초치는 걸로 느꼈다면 그냥 룻거랑 얘기하도록 할게.",
+"new": "뭐, 그렇게 나온다면 그냥 룻거랑 얘기하도록 할게.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, if you feel that way, I'll just go talk to Rutger."
+},
+{
+"file": "dialog/butch.msg",
+"id": "127",
+"old": "어, 그러니까 얼마준다고?",
+"new": "어, 그러니까 얼마 준다고?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Uh, how much does it pay again?"
+},
+{
+"file": "dialog/butch.msg",
+"id": "163",
+"old": "내 말은 네가 그것들을 마주보기엔 너무 겁을 많이 먹은 것 같다고 돌려 말한 것이었어.",
+"new": "네가 그것들을 찾으러 가기엔 너무 겁을 먹은 것 같다는 뜻이었어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I was implying that you were too frightened to go look for them."
+},
+{
+"file": "dialog/butch.msg",
+"id": "170",
+"old": "됐어. 그래서 내가 뭘 하면 되지??",
+"new": "됐어. 그래서 내가 뭘 하면 되지?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Nothing. So, what do you want me to do?"
+},
+{
+"file": "dialog/butch.msg",
+"id": "177",
+"old": "다른 건 없어??",
+"new": "다른 건 없어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Anything else?"
+},
+{
+"file": "dialog/butch.msg",
+"id": "185",
+"old": "그냥 뭐 여기 장소를 좀 알고 싶어서.",
+"new": "그냥 가 볼 만한 곳을 좀 알고 싶어서.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I just want to know some general places."
+},
+{
+"file": "dialog/butch.msg",
+"id": "220",
+"old": "나도 확실히는 몰라. 어쟀든 뮤턴트 짓이야. 데스클로가 아니라.",
+"new": "나도 확실히는 몰라. 어쨌든 뮤턴트 짓이야. 데스클로가 아니라.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I don't know for sure, but it's mutants, not the Deathclaw."
+},
+{
+"file": "dialog/butch.msg",
+"id": "217",
+"old": "쥐새끼들이지! 엄청 큰 이빨을 지닌 거대한 쥐새끼들말야!",
+"new": "쥐새끼들이지! 엄청 큰 이빨을 지닌 거대한 쥐새끼들 말이야!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Rats! BIG rats with BIG teeth..."
+},
+{
+"file": "dialog/butch.msg",
+"id": "223",
+"old": "내 말은 그게 데스클로 짓이 아니라고.",
+"new": "내 말은 그게 데스클로 짓이 아니라는 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm telling you that it wasn't the Deathclaw."
+},
+{
+"file": "dialog/butch.msg",
+"id": "229",
+"old": "나도 잘은 몰라. 하지만 더 알아봐야 겠지.",
+"new": "나도 잘은 몰라. 하지만 알아낼 생각이야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm not sure. But I intend to find out."
+},
+{
+"file": "dialog/butch.msg",
+"id": "230",
+"old": "그래, 내가 봤어! 그리고 그가 널 잡으러 올 거야!",
+"new": "그래, 내가 봤어! 지금 널 잡으러 오고 있다고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yep, I've seen him! And he's coming to get you!"
+},
+{
+"file": "dialog/butch.msg",
+"id": "255",
+"old": "아직은 모르지만 알아낼 거야",
+"new": "아직은 모르지만 알아낼 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I don't know yet, but I'll find out."
+}
+]

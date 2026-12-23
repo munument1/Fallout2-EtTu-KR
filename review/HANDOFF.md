@@ -93,3 +93,14 @@ python tools/build_translation.py --output dist/x.zip  # 빌드 확인 (CI와 �
 - 읽음: ARADESH MASTER OVER DECKER KILLIAN GIZMO LASHER MORPH MAXSON CABBOT JAIN HAROLD LARS HBETH RHOMBUS VREE TALUS MILES BUTCH RUTGER TANDI MARCELLE NICOLE LAURA KANE SET LOXLEY VIOLA DANE (NPC 대사만, 플레이어 선택지는 안 읽음)
 - 안 읽음: 나머지 NPC 약 4,000줄, 플레이어 선택지 약 8,000줄. 띄어쓰기/표기는 전체 일괄 정리 완료.
 - 사마엘(Sammael) 표기 확정. 키워드 줄은 용어 통일만 적용.
+
+## 2차 다듬기 이어서 (2026-12-23, 브랜치 review/second-pass)
+- EN/KR 대조로 나머지 NPC 대사와 플레이어 선택지를 dialog 알파벳 순으로 zark까지 읽고 고침. 적용 기록은 `review/out/applied/p2_*.json` (10202건, 같은 줄을 다시 고친 것 포함).
+- **안 읽음(고칠 것)**: zax, zccrpdel, zidcegrl, zilocker, zislots, zswsign.
+- **남은 일괄 정리**
+  - 같은 파일에서 EN과 옛 KR이 똑같은 중복 줄에 수정 내용 퍼뜨리기 (obj_dude, viola 216/223 등. 읽을 때 중복 줄은 한 번만 봤음).
+  - 용어 잔여: 터미널→단말기(codedisk, vree, pipboy), 입문자/신참→신병(maxson, baka), 배양 탱크/탱크→배양액 탱크(map, quests, scrname, worldmap, pro_scen, cheater), 대참사/아포칼립스 표기(viola, zark, 키워드 줄), 경비병→경비, 마스터 상인(merch1, merchrd1, scrname 698), 피프보이→핍보이.
+  - 디스크 "이미 존재합니다" 안내문 통일(artifact, codedisk, diska, diskd, fevdisk, regdisk, secdisk, sopdisk, vreedisk 101).
+  - 일괄 치환 뒤 조사 깨짐 확인, 띄어쓰기 잔여.
+- 용어 결정: 단결(Unity), 신병(브라더후드 Initiate) / 입교자(대성당 Initiate), 장로, 하이 엘더, 서기장, 도둑 길드, 언더그라운드, 일반인/최상급 일반인, 순수 혈통 인간, 가축 몰이 막대, 풀즈, L.A. 본야드, 존 짐머만, 케일럽, 중위, 분수계, 죽은 자들의 전당, 스캐그, 거룩한 불꽃, 단말기, 모비드 박사, 어던, 모피어스 신부, 배양액 탱크.
+- validate problems 0, 빌드 통과. 게임 안에서는 확인하지 않음.

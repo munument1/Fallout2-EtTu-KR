@@ -1,0 +1,299 @@
+[
+{
+"file": "dialog/carvlead.msg",
+"id": "123",
+"old": "LA 본야드에서 이쪽 구역을 애디툼이라고 불러. 본야드는 기본적으로 갱들이 휘어잡고 있고 꽤 험한 곳이니까 조심해. 애디툼은 레귤레이터들이 다스려. 갱 전쟁 속에서 이곳을 지키려고 애쓰는 중이지. 낯선 사람을 의심하는 것도 당연하니까, 돌아다니기 전에 먼저 그들한테 말부터 해 두는 게 좋아.",
+"new": "L.A. 본야드에서 이쪽 구역을 애디툼이라고 불러. 본야드는 기본적으로 갱들이 휘어잡고 있고 꽤 험한 곳이니까 조심해. 애디툼은 레귤레이터들이 다스려. 갱 전쟁 속에서 이곳을 지키려고 애쓰는 중이지. 낯선 사람을 의심하는 것도 당연하니까, 돌아다니기 전에 먼저 그들한테 말부터 해 두는 게 좋아.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "This part of L.A. Boneyard is called Adytum. L.A. Boneyard is basically run by g"
+},
+{
+"file": "dialog/carvlead.msg",
+"id": "134",
+"old": "LA 본야드의 이 구역은 애디툼이라고 불러. 본야드는 기본적으로 갱단들이 지배하고 있지. 꽤 험한 지역이니 조심해.",
+"new": "L.A. 본야드의 이 구역은 애디툼이라고 불러. 본야드는 기본적으로 갱단들이 지배하고 있지. 꽤 험한 지역이니 조심해.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "This part of L.A. Boneyard is called Adytum. L.A. Boneyard is basically run by g"
+},
+{
+"file": "dialog/childmem.msg",
+"id": "1003",
+"old": "본야드|본야드|L.A. 본야드|LA|로스앤젤레스|LA 본야드",
+"new": "본야드|본야드|L.A. 본야드|LA|로스앤젤레스|L.A. 본야드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Boneyard|The Boneyard|L.A. Boneyard|LA|Los Angeles|LA Boneyard"
+},
+{
+"file": "dialog/ian.msg",
+"id": "1056",
+"old": "짐머맨|존 짐머맨",
+"new": "짐머만|존 짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman|Jon Zimmerman|Jon|Zimermann|Jon Zimmermann|Zimmermann"
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "115",
+"old": "오직 풀스만이 스크랩힙을 통치할 진정한 지식을 갖췄다.",
+"new": "오직 풀즈만이 스크랩힙을 통치할 진정한 지식을 갖췄다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Only Fools have true knowledge to rule Scrapheap."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "200",
+"old": "도망쳐라, 풀스 놈들아. 목숨이 붙어 있을 때 말이야.",
+"new": "도망쳐라, 풀즈 놈들아. 목숨이 붙어 있을 때 말이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Run, Fools, while you still have a chance to live."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "201",
+"old": "헤이, 레이즈, 방금 사냥철이 시작됐어. 저 풀스 놈들이 멍청한 짐승 목록에 올라와 있군.",
+"new": "헤이, 레이즈, 방금 사냥철이 시작됐어. 저 풀즈 놈들이 멍청한 짐승 목록에 올라와 있군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hey, Rayze, hunting season just openned, and Fools are on the list of dumb anima"
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "202",
+"old": "얘들아, 나도 죽일 풀스 놈 하나만 남겨줘.",
+"new": "얘들아, 나도 죽일 풀즈 놈 하나만 남겨줘.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hey guys, leave a Fool for me to kill."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "204",
+"old": "풀스 놈들이 살아야 할 이유는 없지.",
+"new": "풀즈 놈들이 살아야 할 이유는 없지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Fools got no reason to live."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "207",
+"old": "넌 매장당할 거다, 풀스!",
+"new": "넌 매장당할 거다, 풀즈!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You going to get buried, Fool!"
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "209",
+"old": "크립트가 짱이다! 풀스 놈들은 질질 짜기나 해라!",
+"new": "크립트가 짱이다! 풀즈 놈들은 질질 짜기나 해라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Crypts rule! And Fools drool!"
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "213",
+"old": "브라민이 저 풀스 놈보단 눈치 있겠다.",
+"new": "브라민이 저 풀즈 놈보단 눈치 있겠다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Brahmin have more sense than a Fool."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "214",
+"old": "풀스 놈들은 너무 약해서 렉스도 놈들을 전부 때려잡을 수 있을 정도야.",
+"new": "풀즈 놈들은 너무 약해서 렉스도 놈들을 전부 때려잡을 수 있을 정도야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Fools are so weak, even Lex can beat them all up."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "215",
+"old": "하하! 죽일 풀스 놈들이 더 있네!!",
+"new": "하하! 죽일 풀즈 놈들이 더 있네!!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Haha! More fools to kill!!"
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "216",
+"old": "너희 풀스 놈들이 통치할 유일한 건 묘비뿐이다.",
+"new": "너희 풀즈 놈들이 통치할 유일한 건 묘비뿐이다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The only thing you Fools will rule is a tombstone."
+},
+{
+"file": "dialog/junkdemo.msg",
+"id": "219",
+"old": "납탄이나 처먹어라, 풀스 놈들아.",
+"new": "납탄이나 처먹어라, 풀즈 놈들아.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Eat lead fools."
+},
+{
+"file": "dialog/katja.msg",
+"id": "1056",
+"old": "짐머맨",
+"new": "짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman"
+},
+{
+"file": "dialog/keri.msg",
+"id": "184",
+"old": "LA 본야드가 예전에는 LA라고 불리는 곳이었다고 들었어. 그게 누구 이름 약자인지는 모르겠지만, 어쨌든 멋진 곳이야.",
+"new": "L.A. 본야드가 예전에는 LA라고 불리는 곳이었다고 들었어. 그게 누구 이름 약자인지는 모르겠지만, 어쨌든 멋진 곳이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm told L.A. Boneyard used to be a place called LA. I don't know what the perso"
+},
+{
+"file": "dialog/lorenzo.msg",
+"id": "224",
+"old": "그들의 리더인 모피어스라는 자는 분명 알 거지가 아닐 거야! 암, 그렇고말고! LA 본야드에서 호의호식하며 살고 있을걸!",
+"new": "그들의 리더인 모피어스라는 자는 분명 알 거지가 아닐 거야! 암, 그렇고말고! L.A. 본야드에서 호의호식하며 살고 있을걸!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'll bet their leader, this Morpheus character, he's not broke! No sir! I'll bet"
+},
+{
+"file": "dialog/lorraine.msg",
+"id": "109",
+"old": "LA 본야드에 대해 정보를 좀 줄 수 있어?",
+"new": "L.A. 본야드에 대해 정보를 좀 줄 수 있어?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Can you give me some information about L.A. Boneyard?"
+},
+{
+"file": "dialog/lorraine.msg",
+"id": "171",
+"old": "존 짐머맨.",
+"new": "존 짐머만.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Jon Zimmerman."
+},
+{
+"file": "dialog/lorraine.msg",
+"id": "177",
+"old": "짐머맨은 우리 마을을 보살펴. 모두가 먹을 것을 얻고, 각자 할 일을 갖도록 확실히 관리하지.",
+"new": "짐머만은 우리 마을을 보살펴. 모두가 먹을 것을 얻고, 각자 할 일을 갖도록 확실히 관리하지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman watches over our town. He makes sure that everyone gets fed, and that "
+},
+{
+"file": "dialog/morbid.msg",
+"id": "1016",
+"old": "본야드|LA 본야드|로스앤젤레스",
+"new": "본야드|L.A. 본야드|로스앤젤레스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Boneyard|The Boneyard|L.A. Boneyard|LA|Los Angeles|LA Boneyard"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "17810",
+"old": "짐머맨|존|존 짐머맨",
+"new": "짐머만|존|존 짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman|Jon|Jon Zimmermann"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18010",
+"old": "짐머맨|존|존 짐머맨",
+"new": "짐머만|존|존 짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman|Jon|Jon Zimmermann"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18126",
+"old": "존 짐머맨이랑 얘기해 보는 건 어때?",
+"new": "존 짐머만이랑 얘기해 보는 건 어때?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Maybe talk to Jon Zimmermann?"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "18210",
+"old": "짐머맨|존|존 짐머맨",
+"new": "짐머만|존|존 짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman|Jon|Jon Zimmermann"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "1056",
+"old": "짐머맨",
+"new": "짐머만",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Zimmerman"
+},
+{
+"file": "dialog/wmcarvn.msg",
+"id": "103",
+"old": "좋아, 허락받았구나. 문제없을 줄 알았어. 대런 하이타워가 사무실에 틀어박힌 뒤로 그 사람이 요즘 정신이 없거든. 이상한 사람이지. 우린 대략 닷새마다 떠나. 1일, 5일, 10일, 15일, 20일, 25일. 지금은 정크타운이랑 LA 본야드만 가.",
+"new": "좋아, 허락받았구나. 문제없을 줄 알았어. 대런 하이타워가 사무실에 틀어박힌 뒤로 그 사람이 요즘 정신이 없거든. 이상한 사람이지. 우린 대략 닷새마다 떠나. 1일, 5일, 10일, 15일, 20일, 25일. 지금은 정크타운이랑 L.A. 본야드만 가.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Good, you got the okay. I knew it wouldn't be a problem. She's so swamped lately"
+},
+{
+"file": "game/scrname.msg",
+"id": "580",
+"old": "LA 본야드",
+"new": "L.A. 본야드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "L.A. Boneyard"
+},
+{
+"file": "game/scrname.msg",
+"id": "581",
+"old": "LA 본야드",
+"new": "L.A. 본야드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "L.A. Boneyard"
+},
+{
+"file": "game/scrname.msg",
+"id": "582",
+"old": "LA 본야드",
+"new": "L.A. 본야드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "L.A. Boneyard"
+},
+{
+"file": "game/scrname.msg",
+"id": "583",
+"old": "LA 본야드",
+"new": "L.A. 본야드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "L.A. Boneyard"
+}
+]

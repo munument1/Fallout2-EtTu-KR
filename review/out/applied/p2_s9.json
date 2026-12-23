@@ -1,0 +1,299 @@
+[
+{
+"file": "dialog/butch.msg",
+"id": "1010",
+"old": "거래소|파 고 트레이더|파고|파고 상인|파고 거래소|허브|파고 상인들|상인단",
+"new": "거래소|파 고 트레이더스|파고|파고 상인|파고 거래소|허브|파고 상인들|상인단",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Trader|Far Go Trader|Far Go|Fargo|Far-Go-Trader|Far-Go Trader|Hub|Fargo Traders|"
+},
+{
+"file": "dialog/decker.msg",
+"id": "1010",
+"old": "트레이더|파 고 트레이더|파 고|파고|트레이더스",
+"new": "트레이더|파 고 트레이더스|파 고|파고|트레이더스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Trader|Far Go Trader|Far Go|Fargo|Far-Go-Trader|Far-Go Trader|Fargo Traders|Far-"
+},
+{
+"file": "dialog/genfgt.msg",
+"id": "100",
+"old": "파 고 트레이더의 상인이 보입니다.",
+"new": "파 고 트레이더스의 상인이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a Far Go Trader merchant."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2901",
+"old": "나도 모르지만, 워터쉐드 쪽에 있을지도 몰라.",
+"new": "나도 모르지만, 분수계 쪽에 있을지도 몰라.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I dunno, but the Watershed might have one."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2918",
+"old": "워터쉐드에 있는 놈들? 널 가루로 만들어 버릴걸.",
+"new": "분수계에 있는 놈들? 널 가루로 만들어 버릴걸.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The ones at the Watershed? They'll beat you to a pulp."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "2919",
+"old": "워터쉐드에서 뮤턴트 한 놈이 매끈이를 으깨버리는 걸 본 적이 있어.",
+"new": "분수계에서 뮤턴트 한 놈이 매끈이를 으깨버리는 걸 본 적이 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I've seen one of them Mutants at the Watershed smash a smooth skin once."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3501",
+"old": "나도 모르지만, 워터쉐드 쪽에 있을지도 몰라.",
+"new": "나도 모르지만, 분수계 쪽에 있을지도 몰라.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I dunno, but the Watershed might have one."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3518",
+"old": "배수지에 있는 놈들 말이야? 널 가루로 만들어버릴걸.",
+"new": "분수계에 있는 놈들 말이야? 널 가루로 만들어버릴걸.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The ones at the Watershed? They'll beat you to a pulp."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "3519",
+"old": "배수지에서 뮤턴트 한 놈이 매끈이 하나를 박살 내는 걸 본 적이 있어.",
+"new": "분수계에서 뮤턴트 한 놈이 매끈이 하나를 박살 내는 걸 본 적이 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I've seen one of them Mutants at the Watershed smash a smooth skin once."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4101",
+"old": "잘 모르겠지만, 배수지 쪽에 하나 있을지도 몰라.",
+"new": "잘 모르겠지만, 분수계 쪽에 하나 있을지도 몰라.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I dunno, but the Watershed might have one."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "4110",
+"old": "알고 있었어? 배수지 바로 아래에 오래된 볼트가 있다는 거.",
+"new": "알고 있었어? 분수계 바로 아래에 오래된 볼트가 있다는 거.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Did you know? There is an old Vault directly under the Watershed."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22717",
+"old": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더, 그리고 물 상인입니다.",
+"new": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더스, 그리고 물 상인입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The three biggest caravan companies in the Hub are the Crimson Caravan, Far Go T"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22735",
+"old": "큰 캐러밴 회사 중 한 곳에서 쉽게 일자리를 구할 수 있을 겁니다. 길 바로 아래에 파 고 트레이더, 크림슨 캐러밴, 아니면 물 상인이 있습니다.",
+"new": "큰 캐러밴 회사 중 한 곳에서 쉽게 일자리를 구할 수 있을 겁니다. 길 바로 아래에 파 고 트레이더스, 크림슨 캐러밴, 아니면 물 상인이 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I guess you'll easily find work at one of the bigger caravan companies. There's "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22736",
+"old": "캐러밴이 계속 사라지고 있지만 아무도 정확히 무슨 일이 일어나는지 모릅니다. 하지만 파 고 트레이더가 가장 운이 없는 것 같군요.",
+"new": "캐러밴이 계속 사라지고 있지만 아무도 정확히 무슨 일이 일어나는지 모릅니다. 하지만 파 고 트레이더스가 가장 운이 없는 것 같군요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Caravans keep disappearing and nobody knows what exactly happens to them. Seems "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "22738",
+"old": "부치는 파 고 트레이더의 주인인데, 좋은 사람입니다. 다운타운 구역의 사무실에서 그를 찾을 수 있을 겁니다.",
+"new": "부치는 파 고 트레이더스의 주인인데, 좋은 사람입니다. 다운타운 구역의 사무실에서 그를 찾을 수 있을 겁니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Butch owns the Far Go Traders, a good man. You'll find him in his office in the "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23917",
+"old": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더, 그리고 물 상인입니다.",
+"new": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더스, 그리고 물 상인입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The three biggest caravan companies in the Hub are the Crimson Caravan, Far Go T"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23937",
+"old": "캐러밴이 계속 사라지는데 정확히 무슨 일이 벌어지는지 아무도 모릅니다. 하지만 파 고 트레이더가 가장 운이 없는 것 같군요.",
+"new": "캐러밴이 계속 사라지는데 정확히 무슨 일이 벌어지는지 아무도 모릅니다. 하지만 파 고 트레이더스가 가장 운이 없는 것 같군요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Caravans keep disappearing and nobody knows what exactly happens to them. Seems "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "23939",
+"old": "부치는 파 고 트레이더의 소유주입니다. 좋은 사람이죠.",
+"new": "부치는 파 고 트레이더스의 소유주입니다. 좋은 사람이죠.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Butch owns the Far Go Traders, a good man."
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "24403",
+"old": "파 고 트레이더|파고",
+"new": "파 고 트레이더스|파고",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Far Go Traders|Fargo|Fargo Trader|Fargo Traders|FAR-GO-TRADERS|Far Go|Far-Go"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "24517",
+"old": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더, 그리고 물 상인입니다.",
+"new": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더스, 그리고 물 상인입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The three biggest caravan companies in the Hub are the Crimson Caravan, Far Go T"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "24535",
+"old": "큰 캐러밴 회사 중 한 곳에서 일자리를 쉽게 구할 수 있을 겁니다. 바로 모퉁이 근처에 파 고 트레이더, 크림슨 캐러밴, 물 상인이 있습니다.",
+"new": "큰 캐러밴 회사 중 한 곳에서 일자리를 쉽게 구할 수 있을 겁니다. 바로 모퉁이 근처에 파 고 트레이더스, 크림슨 캐러밴, 물 상인이 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I guess you'll easily find work at one of the bigger caravan companies. There's "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "24536",
+"old": "캐러밴이 계속 사라지고 있지만 정확히 무슨 일이 벌어지는지는 아무도 모릅니다. 파 고 트레이더가 가장 운이 없는 것 같더군요.",
+"new": "캐러밴이 계속 사라지고 있지만 정확히 무슨 일이 벌어지는지는 아무도 모릅니다. 파 고 트레이더스가 가장 운이 없는 것 같더군요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Caravans keep disappearing and nobody knows what exactly happens to them. Seems "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25003",
+"old": "파 고 트레이더|파고|파 고|파-고",
+"new": "파 고 트레이더스|파고|파 고|파-고",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Far Go Traders|Fargo|Fargo Trader|Fargo Traders|FAR-GO-TRADERS|Far Go|Far-Go"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25117",
+"old": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더, 그리고 물 상인입니다.",
+"new": "허브에서 가장 큰 세 캐러밴 회사는 크림슨 캐러밴, 파 고 트레이더스, 그리고 물 상인입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The three biggest caravan companies in the Hub are the Crimson Caravan, Far Go T"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25135",
+"old": "큰 캐러밴 회사 중 한 곳에서 일자리를 쉽게 구할 수 있을 겁니다. 바로 모퉁이 근처에 파 고 트레이더, 크림슨 캐러밴, 물 상인이 있습니다.",
+"new": "큰 캐러밴 회사 중 한 곳에서 일자리를 쉽게 구할 수 있을 겁니다. 바로 모퉁이 근처에 파 고 트레이더스, 크림슨 캐러밴, 물 상인이 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I guess you'll easily find work at one of the bigger caravan companies. There's "
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "25136",
+"old": "캐러밴이 계속 사라지고 있지만 정확히 무슨 일이 벌어지는지는 아무도 모릅니다. 파 고 트레이더가 가장 운이 없는 것 같더군요.",
+"new": "캐러밴이 계속 사라지고 있지만 정확히 무슨 일이 벌어지는지는 아무도 모릅니다. 파 고 트레이더스가 가장 운이 없는 것 같더군요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Caravans keep disappearing and nobody knows what exactly happens to them. Seems "
+},
+{
+"file": "dialog/sally.msg",
+"id": "1003",
+"old": "워터쉐드",
+"new": "분수계",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Watershed"
+},
+{
+"file": "dialog/set.msg",
+"id": "121",
+"old": "글쎄. 가능성이 좀 보이는군... 흐흐... 널 위한 놀잇감이 있다, 나의 번쩍이는 평범이여. 워터셰드에 있는 돌연변이들을 손봐줘. 그래, 그래, 할 수 있겠지... 어때?",
+"new": "글쎄. 가능성이 좀 보이는군... 흐흐... 널 위한 놀잇감이 있다, 나의 번쩍이는 평범이여. 분수계에 있는 돌연변이들을 손봐줘. 그래, 그래, 할 수 있겠지... 어때?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well. I see some potential here... heh... I have playmates for you, my sparkling"
+},
+{
+"file": "dialog/set.msg",
+"id": "143",
+"old": "워터셰드에 있는 돌연변이들을 영원히 재워줘야겠어. 그래야 내 그림자가 커지니까. 네가 놈들을 썰어버리면 보상이 쏟아질 거다. 정보도 포함해서 말이지.",
+"new": "분수계에 있는 돌연변이들을 영원히 재워줘야겠어. 그래야 내 그림자가 커지니까. 네가 놈들을 썰어버리면 보상이 쏟아질 거다. 정보도 포함해서 말이지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The mutants at the Watershed need dirt-naps. Makes my shadow grow. You slice 'em"
+},
+{
+"file": "dialog/set.msg",
+"id": "146",
+"old": "일자리를 원하나, 떠돌이? 네 실력을 보여봐. 워터셰드에 있는 돌연변이들을 처치해. 놈들에게 매운맛을 보여주면 네 자리는 확실해진다.",
+"new": "일자리를 원하나, 떠돌이? 네 실력을 보여봐. 분수계에 있는 돌연변이들을 처치해. 놈들에게 매운맛을 보여주면 네 자리는 확실해진다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You want employ, walker? Show me you can scuffle. Take down the mutants at the W"
+},
+{
+"file": "dialog/set.msg",
+"id": "161",
+"old": "워터셰드로 가서 돌연변이들을 영원히 재워버려라. 완수하면 계속 걸어 다닐 것이고, 못 하면 안식에 들게 될 거다.",
+"new": "분수계로 가서 돌연변이들을 영원히 재워버려라. 완수하면 계속 걸어 다닐 것이고, 못 하면 안식에 들게 될 거다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Stride to the Watershed, dirt-nap the mutants there. Do it, you continue a walke"
+},
+{
+"file": "dialog/set.msg",
+"id": "188",
+"old": "워터셰드 뮤턴트들이 숨을 거뒀다는 소식은 아직 내 귀에 안 들어와. 내 계획에 아주 중요한 일인데. 문제가 묻혔다고 말해 봐.",
+"new": "분수계 뮤턴트들이 숨을 거뒀다는 소식은 아직 내 귀에 안 들어와. 내 계획에 아주 중요한 일인데. 문제가 묻혔다고 말해 봐.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No word runs to my ear about the Watershed mutants ceasing to breathe. Major to "
+},
+{
+"file": "dialog/set.msg",
+"id": "205",
+"old": "워터셰드 놈들을 쓰러뜨렸군. 속이 시원해. 그 대가로 정보를 주지. 그러고 나면 서로 갈 길을 가는 거야.",
+"new": "분수계 놈들을 쓰러뜨렸군. 속이 시원해. 그 대가로 정보를 주지. 그러고 나면 서로 갈 길을 가는 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You topped those at the Watershed. I find that filling. For that, I'll give word"
+}
+]

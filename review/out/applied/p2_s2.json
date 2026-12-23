@@ -1,0 +1,1505 @@
+[
+{
+"file": "dialog/cabbot.msg",
+"id": "100",
+"old": "브라더후드 오브 스틸의 신참, 카봇이 보입니다.",
+"new": "브라더후드 오브 스틸의 신병, 카봇이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see: Cabbot, an Initiate of the Brotherhood of Steel."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "200",
+"old": "(이)가 보안 시스템에 감전되어 피해를 입었습니다:",
+"new": "이(가) 보안 시스템에 감전되어 피해를 입었습니다:",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "gets shocked by the security system for"
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "201",
+"old": "(이)가 문을 성공적으로 열었습니다.",
+"new": "이(가) 문을 성공적으로 열었습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "successfully unlocks the door."
+},
+{
+"file": "dialog/glo4weap.msg",
+"id": "202",
+"old": "(이)가 문의 잠금을 해제하는 데 실패했습니다.",
+"new": "이(가) 문의 잠금을 해제하는 데 실패했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "failed to pick the lock on the door."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "130",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "136",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "137",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "138",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 빨간색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "139",
+"old": "이 문은 특별한 빨간색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 빨간색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special red passkey. Additionally, you not"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "142",
+"old": "잠기지는 않았지만, 바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "잠기지는 않았지만, 바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "146",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "150",
+"old": "바로 앞에 필드가 움직이고 있는 잠겨진 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 잠겨진 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "152",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "153",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "154",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "155",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "158",
+"old": "잠기지는 않았지만, 이 문앞에는 파란색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "162",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "166",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "168",
+"old": "이 파란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "169",
+"old": "이 파란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "170",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 파란색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "171",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "174",
+"old": "잠기지는 않았지만, 이 문앞에는 파란색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "178",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "182",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "184",
+"old": "이 파란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "185",
+"old": "이 파란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 파란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this blue door seems to need a special passkey."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "186",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 파란색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 파란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "187",
+"old": "이 문은 특별한 파란색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 파란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special blue passkey. Additionally, you no"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "189",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "191",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/globldor.msg",
+"id": "193",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "197",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "199",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this blue door. You wonder if there is"
+},
+{
+"file": "dialog/globldor.msg",
+"id": "201",
+"old": "바로 앞에 파란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 파란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving blue field in front of it."
+},
+{
+"file": "dialog/globldor.msg",
+"id": "203",
+"old": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 파란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this blue door. You wonder if there is"
+},
+{
+"file": "dialog/glocabn.msg",
+"id": "100",
+"old": "캐비넷이 보입니다.",
+"new": "캐비닛이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a cabinet."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "106",
+"old": "인증허가. 전자필드를 해제합니다.",
+"new": "인증허가. 전기장를 해제합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Authorization granted. Now disarming electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "114",
+"old": "당신은 전자필드의 파워를 강화시켰습니다.",
+"new": "당신은 전기장의 파워를 강화시켰습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You intensified the power of the electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "115",
+"old": "당신은 전자필드를 해제하는데 실패했습니다.",
+"new": "당신은 전기장를 해제하는데 실패했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You fail to disarm the electric field."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "126",
+"old": "잠기지 않았지만, 바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "잠기지 않았지만, 바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "130",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "134",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "136",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "137",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "138",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 노란색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "139",
+"old": "이 문은 특별한 노란색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 노란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special yellow passkey. Additionally, you "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "142",
+"old": "잠기지는 않았지만, 바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "잠기지는 않았지만, 바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "146",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "150",
+"old": "바로 앞에 필드가 움직이고 있는 잠겨진 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 잠겨진 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "152",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "153",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "154",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "155",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "158",
+"old": "잠기지는 않았지만, 이 문앞에는 빨간색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "162",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "166",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "168",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "169",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "170",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 빨간색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "171",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "174",
+"old": "잠기지는 않았지만, 이 문앞에는 빨간색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "178",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "182",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "184",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "185",
+"old": "이 빨간색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 빨간색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this red door seems to need a special passkey."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "186",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 빨간색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 빨간색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "187",
+"old": "이 문은 특별한 빨간색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 빨간색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special red passkey. Additionally, you not"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "189",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "191",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "193",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "197",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "199",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "201",
+"old": "바로 앞에 빨간색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 빨간색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving red field in front of it."
+},
+{
+"file": "dialog/glorddor.msg",
+"id": "203",
+"old": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 빨간색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this red door. You wonder if there is "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "106",
+"old": "인증허가. 전자필드를 해제합니다.",
+"new": "인증허가. 전기장를 해제합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Authorization granted. Now disarming electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "113",
+"old": "당신은 문에 설치된 전자필드를 해제하는데 성공했습니다.",
+"new": "당신은 문에 설치된 전기장를 해제하는데 성공했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You disarm the electric field on the door."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "114",
+"old": "당신은 전자필드의 파워를 강화시켰습니다.",
+"new": "당신은 전기장의 파워를 강화시켰습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You intensified the power of the electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "115",
+"old": "당신은 전자필드를 해제하는데 실패했습니다.",
+"new": "당신은 전기장를 해제하는데 실패했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You fail to disarm the electric field."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "126",
+"old": "잠기지 않았지만, 바로 앞에 초록색 필드가 움직이는 문이 보입니다.",
+"new": "잠기지 않았지만, 바로 앞에 초록색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving green field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "130",
+"old": "바로 앞에 초록색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 초록색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving green field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "134",
+"old": "바로 앞에 초록색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 초록색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving green field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "136",
+"old": "이 초록색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 초록색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this green door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "137",
+"old": "이 초록색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 초록색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this green door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "138",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 초록색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 초록색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "139",
+"old": "이 문은 특별한 초록색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 초록색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special green passkey. Additionally, you n"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "142",
+"old": "잠기지는 않았지만, 바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "잠기지는 않았지만, 바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "146",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "150",
+"old": "바로 앞에 필드가 움직이고 있는 잠겨진 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 잠겨진 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "152",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "153",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "154",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "155",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "158",
+"old": "잠기지는 않았지만, 이 문앞에는 노란색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "162",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "166",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "168",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "169",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "170",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 노란색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "171",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "174",
+"old": "잠기지는 않았지만, 이 문앞에는 노란색 필드가 빛나고 있습니다.",
+"new": "잠기지는 않았지만, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an unlocked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "178",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "182",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a locked door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "184",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "185",
+"old": "이 노란색 문은 특별한 열쇠가 필요한 것 같습니다.",
+"new": "이 노란색 문은 전용 패스키가 필요한 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this yellow door seems to need a special passkey."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "186",
+"old": "이 문은 특별한 열쇠가 필요한 것 같습니다. 게다가, 이 문앞에는 노란색 필드가 빛나고 있습니다.",
+"new": "이 문은 전용 패스키가 필요한 것 같습니다. 게다가, 이 문 앞에는 노란색 역장이 빛나고 있습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special passkey. Additionally, you notice "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "187",
+"old": "이 문은 특별한 노란색 열쇠가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"new": "이 문은 전용 노란색 패스키가 필요한 것 같습니다. 게다가, 이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The lock on this door seems to need a special yellow passkey. Additionally, you "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "189",
+"old": "바로 앞에 초록색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 초록색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving green field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "191",
+"old": "이 초록색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 초록색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this green door. You wonder if there i"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "193",
+"old": "바로 앞에 필드가 움직이고 있는 문이 보입니다.",
+"new": "바로 앞에 역장이 움직이고 있는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "195",
+"old": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this door. You wonder if there is a pa"
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "197",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "199",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "201",
+"old": "바로 앞에 노란색 필드가 움직이는 문이 보입니다.",
+"new": "바로 앞에 노란색 역장이 움직이는 문이 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a door with a moving yellow field in front of it."
+},
+{
+"file": "dialog/gloyldor.msg",
+"id": "203",
+"old": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 왠지 이 문을 통과할 수 있는 열쇠가 어딘가 있을 것 같습니다.",
+"new": "이 노란색 문에는 고전압의 보안 시스템이 작동하는 것 같습니다. 이걸 우회할 패스키가 어딘가에 있지 않을까요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see a high voltage security system on this yellow door. You wonder if there "
+},
+{
+"file": "dialog/higheld.msg",
+"id": "120",
+"old": "원로들에게 알리겠네. 맥슨이 어떻게 할지 지시를 기다리겠네. 가서 자네가 발견한 것을 그에게 알리게. 도와줘서 고맙네, 신참.",
+"new": "원로들에게 알리겠네. 맥슨이 어떻게 할지 지시를 기다리겠네. 가서 자네가 발견한 것을 그에게 알리게. 도와줘서 고맙네, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I will inform the Elders. We will wait for Maxson's word on what to do. Go infor"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "157",
+"old": "그렇게 하죠. 내가 선별한 팔라딘 세 명을 군사 기지에서 만나 내부 진입을 돕도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신참.",
+"new": "그렇게 하죠. 내가 선별한 팔라딘 세 명을 군사 기지에서 만나 내부 진입을 돕도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have three Paladins of my choosing to meet you at the Milita"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "162",
+"old": "그렇게 하죠. 내가 선별한 팔라딘 두 명을 본야드 대성당에서 만나도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신참.",
+"new": "그렇게 하죠. 내가 선별한 팔라딘 두 명을 본야드 대성당에서 만나도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have two Paladins of my choosing to meet you at the Boneyard"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "163",
+"old": "그렇게 하죠. 내가 선별한 팔라딘 세 명을 군사 기지에서 만나 내부 진입을 돕도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신참.",
+"new": "그렇게 하죠. 내가 선별한 팔라딘 세 명을 군사 기지에서 만나 내부 진입을 돕도록 하겠네. 원로 여러분, 시간 내주어 고맙소. 행운을 비네, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have three Paladins of my choosing to meet you at the Milita"
+},
+{
+"file": "dialog/invgrd.msg",
+"id": "105",
+"old": "내가 너라면 여기 머물지 않겠다, 신참. 곧 더 많은 피가 흐를 테니까.",
+"new": "내가 너라면 여기 머물지 않겠다, 신병. 곧 더 많은 피가 흐를 테니까.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I wouldn't stick around here if I were you Initiate, there's likely to be more b"
+},
+{
+"file": "dialog/invgrd.msg",
+"id": "106",
+"old": "주변을 계속 경계하라, 신참.",
+"new": "주변을 계속 경계하라, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Keep an eye out for us Initiate."
+},
+{
+"file": "dialog/invgrd.msg",
+"id": "112",
+"old": "내 시간을 낭비시키지 마라, 신참.",
+"new": "내 시간을 낭비시키지 마라, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Stop wasting my time, Initiate."
+},
+{
+"file": "dialog/jennifer.msg",
+"id": "103",
+"old": "브라더후드의 일부 단원들은 낯선 사람이... 내 말은, 신참이 무기를 들고 다가오면 불쾌해할 수도 있어.",
+"new": "브라더후드의 일부 단원들은 낯선 사람이... 내 말은, 신병이 무기를 들고 다가오면 불쾌해할 수도 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Some members of the Brotherhood might be offended if a stranger... I mean, a new"
+},
+{
+"file": "dialog/jennifer.msg",
+"id": "104",
+"old": "좋은 하루야, 신참. 무슨 일이지?",
+"new": "좋은 하루야, 신병. 무슨 일이지?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Good day, Initiate. How may I help you?"
+},
+{
+"file": "dialog/jennifer.msg",
+"id": "224",
+"old": "신참, 공부하러 돌아가.",
+"new": "신병, 공부하러 돌아가.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiate, get back to your studies."
+},
+{
+"file": "dialog/jennifer.msg",
+"id": "225",
+"old": "이야기할 시간 없어, 신참.",
+"new": "이야기할 시간 없어, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No time to talk, Initiate."
+},
+{
+"file": "dialog/jerem.msg",
+"id": "124",
+"old": "나는 로키. 남쪽에서 온 신참이지.",
+"new": "나는 로키. 남쪽에서 온 신병이지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I am Loki. An Initiate from the south."
+},
+{
+"file": "dialog/kyle.msg",
+"id": "149",
+"old": "안녕, 신참. 그거 가지고 왔어?",
+"new": "안녕, 신병. 그거 가지고 왔어?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hey, Initiate, got anything for me?"
+},
+{
+"file": "dialog/laryknig.msg",
+"id": "101",
+"old": "안녕하시오, 신참. 나는 래리라고 하는데, 도와줄 일이 있소?",
+"new": "안녕하시오, 신병. 나는 래리라고 하는데, 도와줄 일이 있소?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello Initiate. I'm Larry, how may I help you?"
+},
+{
+"file": "dialog/lasher.msg",
+"id": "114",
+"old": "여긴 왜 온 거지, 신참? 내가 방해받기 싫어한다는 것쯤은 알고 있을 텐데?",
+"new": "여긴 왜 온 거지, 신병? 내가 방해받기 싫어한다는 것쯤은 알고 있을 텐데?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Why have you come, Initiate? You know that I do not like to be disturbed."
+},
+{
+"file": "dialog/mathia.msg",
+"id": "101",
+"old": "안녕, 신참. 고대 기사단에서 살아 돌아온 게 바로 너로군.",
+"new": "안녕, 신병. 고대 기사단에서 살아 돌아온 게 바로 너로군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello, Initiate. So, you are the one who made it out of the Ancient Order alive."
+},
+{
+"file": "dialog/mathia.msg",
+"id": "115",
+"old": "또 만났군, 신참. 도와줄 일이라도?",
+"new": "또 만났군, 신병. 도와줄 일이라도?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hello again Initiate. How can I help you?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "155",
+"old": "나중에 보지, 신참. 자네는 외부인치곤... 그리 나쁘지 않은 것 같군.",
+"new": "나중에 보지, 신병. 자네는 외부인치곤... 그리 나쁘지 않은 것 같군.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "See you around, Initiate. You're not so bad... for an Outsider."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "156",
+"old": "잘 가게, 신참.",
+"new": "잘 가게, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Goodbye, Initiate."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "193",
+"old": "아... 또 보는군, 신참. 일은 잘 되어 가는가?",
+"new": "아... 또 보는군, 신병. 일은 잘 되어 가는가?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Ahh... Hello again, Initiate. Are things going well?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "245",
+"old": "뭐 그게 현재 자네 신분이지. 신참들은 훈련을 받고 기사나 서기가 되네.",
+"new": "뭐 그게 현재 자네 신분이지. 신병들은 훈련을 받고 기사나 서기가 되네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well that's what you are. Initiates train and learn to become Knights or Scribes"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "357",
+"old": "잘 가게, 신참.",
+"new": "잘 가게, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Goodbye, Initiate."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "358",
+"old": "잘 가게, 신참.",
+"new": "잘 가게, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Goodbye, Initiate."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "359",
+"old": "아... 또 보는군, 신참. 일은 잘 되어 가는가?",
+"new": "아... 또 보는군, 신병. 일은 잘 되어 가는가?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Ahh... Hello again, Initiate. Are things going well?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "360",
+"old": "아... 또 보는군, 신참. 일은 잘 되어 가는가?",
+"new": "아... 또 보는군, 신병. 일은 잘 되어 가는가?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Ahh... Hello again, Initiate. Are things going well?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1108",
+"old": "뭐 그게 현재 자네 신분이지. 신참들은 훈련을 받고 기사나 서기가 되네.",
+"new": "뭐 그게 현재 자네 신분이지. 신병들은 훈련을 받고 기사나 서기가 되네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well that's what you are. Initiates train and learn to become Knights or Scribes"
+},
+{
+"file": "dialog/paladinc.msg",
+"id": "105",
+"old": "신참, 정신과 신체를 항상 최상의 상태로 유지해야 하네.",
+"new": "신병, 정신과 신체를 항상 최상의 상태로 유지해야 하네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You've got to keep your mind and body in top condition at all times, Initiate."
+},
+{
+"file": "dialog/palguard.msg",
+"id": "116",
+"old": "이봐 신참, 근무 중에는 괴롭히지 말게나",
+"new": "이봐 신병, 근무 중에는 괴롭히지 말게나",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiate, you should know better than to bother us while we're on watch."
+},
+{
+"file": "dialog/pcargrd.msg",
+"id": "107",
+"old": "반갑소 신참.",
+"new": "반갑소 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Greetings Initiate."
+},
+{
+"file": "dialog/pcargrd.msg",
+"id": "116",
+"old": "이봐 신참, 근무 중에는 괴롭히지 말게나",
+"new": "이봐 신병, 근무 중에는 괴롭히지 말게나",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiate, you should know better than to bother us while we're on watch."
+},
+{
+"file": "dialog/pcargrd.msg",
+"id": "117",
+"old": "이봐 신참, 뭔가 쓸모 있는 일을 해야 하지 않겠나?",
+"new": "이봐 신병, 뭔가 쓸모 있는 일을 해야 하지 않겠나?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Initiate, shouldn't you be doing something useful?"
+},
+{
+"file": "dialog/skumdoor.msg",
+"id": "200",
+"old": "(이)가 문 잠금을 해제했습니다.",
+"new": "이(가) 문 잠금을 해제했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "manages to unlock the door."
+},
+{
+"file": "dialog/skumdoor.msg",
+"id": "201",
+"old": "(이)가 문을 만져보지만 잠금을 해제하지 못했습니다.",
+"new": "이(가) 문을 만져보지만 잠금을 해제하지 못했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "fiddles with the door, but fails to unlock it."
+},
+{
+"file": "dialog/skumdoor.msg",
+"id": "202",
+"old": "(이)가 무언가 부러지는 소리를 들었습니다. 자물쇠가 걸린 것 같습니다.",
+"new": "이(가) 무언가 부러지는 소리를 들었습니다. 자물쇠가 걸린 것 같습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "hears something snap. Looks like the lock is jammed."
+},
+{
+"file": "dialog/sprtrp0.msg",
+"id": "103",
+"old": "(이)가 솟아오른 발판을 발견했습니다.",
+"new": "이(가) 솟아오른 발판을 발견했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "sees a raised plate."
+},
+{
+"file": "dialog/sprtrp0.msg",
+"id": "105",
+"old": "(이)가 함정을 작동시켰지만, 벽에서 발사된 발사체를 간발의 차로 피했습니다.",
+"new": "이(가) 함정을 작동시켰지만, 벽에서 발사된 발사체를 간발의 차로 피했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "triggers the trap and narrowly avoids the projectile shot from the wall."
+},
+{
+"file": "dialog/talus.msg",
+"id": "195",
+"old": "아니, 그렇지 않네. 그리고 자네는 그만 떠나는 게 좋겠군, '신참'.",
+"new": "아니, 그렇지 않네. 그리고 자네는 그만 떠나는 게 좋겠군, '신병'.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "No, I'm not and I think you should leave, 'Initiate'."
+},
+{
+"file": "dialog/talus.msg",
+"id": "409",
+"old": "점을 얻었습니다. 허브에서 브라더후드 오브 스틸 신참을 구출했습니다.",
+"new": "점을 얻었습니다. 허브에서 브라더후드 오브 스틸 신병을 구출했습니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "experience for rescuing the Brotherhood of Steel Initiate from The Hub."
+},
+{
+"file": "dialog/vree.msg",
+"id": "179",
+"old": "선행은 보답받아야지. 신참을 도운 대가로 이걸 받아.",
+"new": "선행은 보답받아야지. 신병을 도운 대가로 이걸 받아.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Good deeds should be rewarded. For helping the Initiate, please take these."
+},
+{
+"file": "game/combat.msg",
+"id": "509",
+"old": "아이쿠! %s (이)가 %s(을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s(을)를 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s were hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "559",
+"old": "이런! %s(이)가 %s 대신 맞았습니다!",
+"new": "이런! %s이(가) %s 대신 맞았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s were hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "564",
+"old": "%s(이)가 치명적인 실수를 했습니다",
+"new": "%s이(가) 치명적인 실수를 했습니다",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed"
+},
+{
+"file": "game/combat.msg",
+"id": "565",
+"old": "%s(이)가 빗나갔습니다",
+"new": "%s이(가) 빗나갔습니다",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s missed"
+},
+{
+"file": "game/combat.msg",
+"id": "583",
+"old": "%s(이)가 치명적인 실수를 하여 1포인트의 피해를 입었습니다",
+"new": "%s이(가) 치명적인 실수를 하여 1포인트의 피해를 입었습니다",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took 1 hit point"
+},
+{
+"file": "game/combat.msg",
+"id": "584",
+"old": "%s(이)가 치명적인 실수를 하여 %d포인트의 피해를 입었습니다",
+"new": "%s이(가) 치명적인 실수를 하여 %d포인트의 피해를 입었습니다",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "%s critically missed and took %d hit points"
+},
+{
+"file": "game/combat.msg",
+"id": "608",
+"old": "아이쿠! %s (이)가 당신을 대신해 공격받았습니다!",
+"new": "아이쿠! %s 이(가) 당신을 대신해 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of you!"
+},
+{
+"file": "game/combat.msg",
+"id": "609",
+"old": "아이쿠! %s (이)가 %s (을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s (을)를 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of %s!"
+},
+{
+"file": "game/combat.msg",
+"id": "708",
+"old": "아이쿠! %s (이)가 당신을 대신해 공격받았습니다!",
+"new": "아이쿠! %s 이(가) 당신을 대신해 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of you!"
+},
+{
+"file": "game/combat.msg",
+"id": "709",
+"old": "아이쿠! %s (이)가 %s (을)를 대신 공격받았습니다!",
+"new": "아이쿠! %s 이(가) %s (을)를 대신 공격받았습니다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oops! %s was hit instead of %s!"
+}
+]

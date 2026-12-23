@@ -1,0 +1,155 @@
+[
+{
+"file": "dialog/harry.msg",
+"id": "1001",
+"old": "루|부관|루테넌트|루 테넌트|중위",
+"new": "루|중위|루테넌트|루 테넌트|중위",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Lou|Lieutenant|Lutenant|Loo|Lou Tenant|Lt"
+},
+{
+"file": "dialog/ian.msg",
+"id": "1061",
+"old": "부관|루|루테넌트",
+"new": "중위|루|루테넌트",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Lieutenant|Lou|Lt"
+},
+{
+"file": "dialog/katja.msg",
+"id": "1061",
+"old": "부관",
+"new": "중위",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Lieutenant"
+},
+{
+"file": "dialog/lt.msg",
+"id": "185",
+"old": "[부관이 한숨을 쉽니다.] 아직도 파악 못 했나? 자넨 최상급 일반인이야. 곧 우리 중 하나가 될 걸세.",
+"new": "[중위가 한숨을 쉽니다.] 아직도 파악 못 했나? 자넨 최상급 일반인이야. 곧 우리 중 하나가 될 걸세.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "[The Lieutenant sighs.] Haven't you figured it out yet? You're a prime normal. S"
+},
+{
+"file": "dialog/mlops.msg",
+"id": "205",
+"old": "부관이 마스터에게 전하는 메시지를 가져왔다. 지금 당장 마스터를 봬야겠다.",
+"new": "중위가 마스터에게 전하는 메시지를 가져왔다. 지금 당장 마스터를 봬야겠다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I have a message for the Master from his Lieutenant. I must see the Master now."
+},
+{
+"file": "dialog/mlops.msg",
+"id": "211",
+"old": "아니, 거짓말이 아니다. 부관님은 이 메시지를 통상적인 방법에 맡길 수 없으셨다. 지금 당장 마스터를 뵈어야 한다! 지체할 시간이 없다!",
+"new": "아니, 거짓말이 아니다. 중위님은 이 메시지를 통상적인 방법에 맡길 수 없으셨다. 지금 당장 마스터를 뵈어야 한다! 지체할 시간이 없다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm not. The Lieutenant could not trust this message to the usual method. I have"
+},
+{
+"file": "dialog/morpcomp.msg",
+"id": "107",
+"old": "전자 기록 몇 개에 접속합니다. 가장 흥미로운 것은 부관이 보낸 요청서입니다. \"...담금질할 인간 실험체가 더 필요하다. 즉시 군사 기지로 보내도록.\"",
+"new": "전자 기록 몇 개에 접속합니다. 가장 흥미로운 것은 중위가 보낸 요청서입니다. \"...담금질할 인간 실험체가 더 필요하다. 즉시 군사 기지로 보내도록.\"",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You access some electronic notes. The most interesting is a request from the Lie"
+},
+{
+"file": "dialog/obj_dude.msg",
+"id": "19001",
+"old": "부관|루|Lt",
+"new": "중위|루|Lt",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Lieutenant|Lou|Lt"
+},
+{
+"file": "dialog/setdesk.msg",
+"id": "101",
+"old": "세트에게 보내는 부관(Lieutenant)의 메모를 발견했습니다. 순수 혈통의 인간들을 감시하라는 내용입니다.",
+"new": "세트에게 보내는 중위의 메모를 발견했습니다. 순수 혈통의 인간들을 감시하라는 내용입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You find a note from someone called the Lieutenant to Set. It orders him to watc"
+},
+{
+"file": "dialog/tycho.msg",
+"id": "1061",
+"old": "부관",
+"new": "중위",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Lieutenant"
+},
+{
+"file": "dialog/wmgroup.msg",
+"id": "101",
+"old": "만약 일이 필요하시다면 마르타에게 가보시오.",
+"new": "만약 일이 필요하시다면 마사에게 가보시오.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Talk to Martha if you want a job."
+},
+{
+"file": "game/editor.msg",
+"id": "1008",
+"old": "라드어웨이 중독",
+"new": "라드-어웨이 중독",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "RadAway addiction"
+},
+{
+"file": "game/editor.msg",
+"id": "1108",
+"old": "당신은 라드어웨이에 중독됐습니다. 생명에 지장은 없지만, 라드어웨이를 정기적으로 복용해야 합니다.",
+"new": "당신은 라드-어웨이에 중독됐습니다. 생명에 지장은 없지만, 라드-어웨이를 정기적으로 복용해야 합니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Your body has become addicted to Radaway. While not life threatening, you must t"
+},
+{
+"file": "game/perk.msg",
+"id": "158",
+"old": "라드어웨이 중독",
+"new": "라드-어웨이 중독",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Radaway Addiction"
+},
+{
+"file": "game/pro_crit.msg",
+"id": "11900",
+"old": "마르타",
+"new": "마사",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Martha"
+},
+{
+"file": "game/pro_item.msg",
+"id": "4800",
+"old": "라드어웨이",
+"new": "라드-어웨이",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "RadAway"
+},
+{
+"file": "game/quests.msg",
+"id": "904",
+"old": "부관을 죽이십시오.",
+"new": "중위를 죽이십시오.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Kill the Lieutenant."
+}
+]

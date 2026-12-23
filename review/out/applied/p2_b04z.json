@@ -1,0 +1,524 @@
+[
+{
+"file": "dialog/demetre.msg",
+"id": "237",
+"old": "젠장! 이런 멋진 기회를 놓치다니! 캐러밴을 습격하려고 기다리는 놈들이 널리고 널렸다고! 화끈한 총격전만큼 최고인 건 없지! 자, 이거라도 받아. 다음 캐러밴이 준비될 때까지 가지고 놀 만한 거야. [그가 세열 수류탄을 건네준다.]",
+"new": "젠장! 이런 멋진 기회를 놓치다니! 캐러밴을 습격하려고 기다리는 놈들이 널리고 널렸다고! 화끈한 총격전만큼 최고인 건 없지! 자, 이거라도 받아. 다음 캐러밴이 준비될 때까지 가지고 놀 만한 거야. [그가 세열 수류탄을 건네줍니다.]",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Damn! You're missing out on some good action! I'm sure there are lots of people,"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "143",
+"old": "무엇을 도와주겠나?",
+"new": "무엇을 도와주면 되겠나?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "What can I help you with?"
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "103",
+"old": "사물함에 설치 된 함정을 발견했지만, 실수로 폭발시켰습니다.",
+"new": "사물함에 설치된 함정을 발견했지만, 실수로 작동시켰습니다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You spot a trap on the locker, and accidentally set it off!"
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "102",
+"old": "사물함에 설치 된 함정을 발견했지만, 해제에 실패했습니다.",
+"new": "사물함에 설치된 함정을 발견했지만, 해제에 실패했습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You spot a trap on the locker, but fail to disarm it."
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "106",
+"old": "실수로 함정을 폭발시켰습니다.",
+"new": "실수로 함정을 작동시켰습니다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You accidentally set off the trap!"
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "200",
+"old": "이(가) 보관함을 연다.",
+"new": "이(가) 사물함의 잠금을 해제했습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "unlocks the locker."
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "111",
+"old": "이 사물함에 폭발 장치가 설치된 것을 알아냈습니다.",
+"new": "이 사물함에 조잡한 폭발 장치가 설치된 것을 알아냈습니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "You notice that there is a crude explosive device on the locker."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "175",
+"old": "아야!",
+"new": "아야! 이 쥐새끼가...",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "Ow! You little..."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "178",
+"old": "이야, 치료 잘하는데!",
+"new": "이걸로 아주 제대로 고쳐졌을 거다!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "That should fix you up real good!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "140",
+"old": "이 자식, 완전 계집애 처럼 비명 지르잖아? 하 하 하!",
+"new": "이 자식, 완전 계집애처럼 비명 지르잖아? 하하하!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You screamed like a woman! Ha ha ha!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "141",
+"old": "남자들의 세계에서 빠지라구, 이 년아! 하 하 하!",
+"new": "남자들의 세계에서 빠지라고, 이 년아! 하하하!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Bitch shouldn't play in a man's world! Ha ha ha!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "153",
+"old": "꼭 거세당한 돼지처럼 소리지르는 군! 하하하!",
+"new": "꼭 거세당한 돼지처럼 소리 지르는군! 하하하!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You screamed like a castrated pig! Ha ha ha!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "167",
+"old": "이런 얼간이가 있나! 완전 애새끼 처럼 울어대는군! 하하하!",
+"new": "이런 얼간이가 있나! 애새끼들도 너보단 덜 울겠다! 하하하!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What a dork! I've heard less screaming from children! Ha ha ha!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "168",
+"old": "내가 이 년을 울렸다구! 하하하!",
+"new": "내가 이 년을 비명 지르게 했다고! 하하하!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I made the bitch scream! Ha ha ha!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "106",
+"old": "이봐, 난 조직을 도우려하고 있었다고.",
+"new": "이봐, 난 대의를 위해 도우려 했을 뿐이라고!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Hey, I was just trying to help the cause!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "109",
+"old": "예의범절을 모르는 놈이군.",
+"new": "환자 대하는 태도가 형편없군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Your bedside manner sucks."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "111",
+"old": "어디한번 계속 지껄여 보시지. 너도 의사가 필요하게 해주마.",
+"new": "어디 한번 계속 지껄여 보시지. 너도 의사가 필요하게 해 주마.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You keep it up, and you'll need a doctor."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "114",
+"old": "이봐, 머릿수로 치면 내쪽이 딸렸다구!",
+"new": "이봐, 놈들 머릿수가 더 많았다고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I was outnumbered!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "115",
+"old": "넌또 뭐야. 의사? 무슨 장의사라도 되나?",
+"new": "넌 또 뭐야, 멍청이 전문 의사냐?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What are you, a doctor of assholes?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "116",
+"old": "널 데리고 사격연습이라도 해야겠는 걸.",
+"new": "널 데리고 사격 연습이라도 해야겠는걸.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Maybe I'll use YOU for target practice."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "120",
+"old": "만약 그랬다간, 네 목부터 날라가는 거야.",
+"new": "만약 그랬다간, 네가 먼저 쓰러질 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "If they do, you'll go down first."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "123",
+"old": "안그러는 게 좋을 거야.",
+"new": "안 그러는 게 좋을 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You'd better not try it."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "124",
+"old": "내가 졸면 네가 끝장이다, 새끼야!",
+"new": "내가 잠들면 넌 끝장이야, 이 새끼야!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I snooze, you lose, asshole!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "125",
+"old": "멍청이들 때문에 '대의'가 안 서는구만! 왜 날 귀찮게 하는 거야? 난 아주 바쁜 의사라고, 이 자식아! 나한테 치료받을 거야 말 거야?",
+"new": "멍청이들은 대의에 도움이 안 돼! 왜 날 귀찮게 하는 거야? 난 아주 바쁜 의사라고, 이 자식아! 나한테 치료받을 거야 말 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The Cause is not helped by morons! Why are you bothering me? I'm a very busy doc"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "131",
+"old": "만나기만 하면 \"고쳐달라\" \"치료해 달라\" 뿐이냐? 이 멍청아?",
+"new": "좋아! 맨날 \"치료해 달라\", \"고쳐 달라\"뿐이지! 멍청이 같으니!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Fine! It's always patch you up! Fix you up! Asshole!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "142",
+"old": "엿이나 먹으시지! 고쳐줄래 아니면 혼쭐나볼래?",
+"new": "엿이나 먹어! 치료받을 거야, 아니면 그냥 멍청이 짓이나 할 거야?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Go to hell! You wanna get fixed or you just wanna be an asshole?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "143",
+"old": "이 패배자 자식! 그냥 글로우로 기어 들어가서 구정물이나 핥지 그래? 멍청한 술고래 약쟁이 새끼!",
+"new": "이 패배자 자식! 그냥 글로우로 기어 들어가서 구정물이나 핥지 그래? 멍청한 술고래 새끼!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You loser! Why don't you just crawl out into the Glow and lick puddles? Stupid d"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "145",
+"old": "좋아 - 닥치고 있으라구!",
+"new": "좋아. 치료나 하고 입 닥쳐!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Fine. Do it and shut up!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "151",
+"old": "이건 좀 아플거다!",
+"new": "이건 많이 아플 거다!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This will hurt a lot!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "156",
+"old": "난 의사지 치어리더가 아니야! 치료를 받을 거야 안받을 거야!",
+"new": "난 의사지 치어리더가 아니야! 치료를 받을 거야 안 받을 거야?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm a doctor, not a cheerleader! You need healing or not?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "157",
+"old": "치료를 받을 거야 안받을 거야? 그거나 정해!",
+"new": "무서워서 덜덜 떨리는군, 새끼야! 자, 치료를 받을 거야 안 받을 거야?",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "I'm shaking, asshole! Now, you wanna get well or not?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "158",
+"old": "해 줘. 그리고 욕 좀 그만하시지?",
+"new": "해 줘. 허튼수작만 부리지 말고!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Do it. Just don't screw with me!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "159",
+"old": "해 줘. 젠장 이 근처에는 제대로 된 의사가 필요하다구.",
+"new": "당연히 받아야지. 이 근처에 진짜 의사가 한 명쯤은 있을 거 아니야.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Damn straight I do. There's gotta be a real doctor around this place."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "160",
+"old": "빨리 진단이나 해줘.",
+"new": "일단 어디가 망가졌는지부터 봐 줘.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Just take a look and see what's busted first."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "162",
+"old": "치료해줘!",
+"new": "치료해 줘, 의사 양반!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Patch it, doc!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "163",
+"old": "만약 나이트킨이 널 믿지 못한다면, 나도 널 믿지 못해. 난 여기서 나가겠어.",
+"new": "나이트킨이 널 믿지 않는다면, 나도 못 믿겠어. 난 나가겠어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "If the Nightkin don't trust you, neither do I. I'm outta here."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "166",
+"old": "이제 괜찮겠지...",
+"new": "이거면 될 거다...",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "This should do it..."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "179",
+"old": "그럼 꺼져, 멍청아! 아마 조만간 네놈 시체를 보고 웃을 것 같군 그래.",
+"new": "그럼 꺼져, 멍청아! 조만간 네놈 시체를 보고 웃고 있을 테니.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Then leave, asshole! I'll be laughing at your corpse real soon."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "180",
+"old": "이 쥐새끼 같은 놈! 감히 누굴 귀찮게 하는 거야? 닥터 우라고! 이 멍청한 새끼!",
+"new": "이 쥐새끼 같은 놈! 네가 뭔데 감히 우 박사를 귀찮게 하는 거야? 이 멍청한 새끼!",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "You little asshole! Who do you think you are to bother Doctor Wu? Stupid shithea"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "183",
+"old": "'고친다'의 정의에 따라 다르겠지. 날 치료해 줘, 의사 양반.",
+"new": "'고친다'는 게 무슨 뜻이냐에 따라 다르겠지. 날 치료해 줘, 의사 양반.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Depends on the definition of 'fix'. You can treat me, doc."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "108",
+"old": "이봐, 그냥 치료를 원할뿐이야. 알겠나?",
+"new": "그냥 치료나 해 줘, 알겠어, 의사 양반?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Just fix me up, okay, doc?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "110",
+"old": "이봐 의사! 지금 한잔 마시고 싶은데! 소독용 알콜이라도 어디 없나?",
+"new": "이봐 의사, 지금 술이 너무 당기는데! 소독용 알코올이라도 없어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Doc, I need a drink, bad! Got any rubbing alcohol?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "129",
+"old": "그래서 진찰은 어떻게 됐지?",
+"new": "그래서 진단 결과가 어때, 의사 양반?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What's your diagnosis, doc?"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "132",
+"old": "놈들이 너한테 험담하는 걸 들었는데...",
+"new": "사람들이 너에 대해 아주 나쁜 소리를 한다던데...",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I hear they say very bad things about you..."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "134",
+"old": "넌 의사로서 맹세를 했겠지. 그럼 네 일을 하라구.",
+"new": "넌 의사로서 선서를 했잖아. 그럼 네 일을 하라고.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You swore an oath, doctor. Do your job."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "135",
+"old": "잊어버려. 난 널 믿을 수 없어.",
+"new": "됐어. 널 믿을 수 없군.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Forget it. I can't trust you."
+},
+{
+"file": "dialog/docwu.msg",
+"id": "136",
+"old": "도와줄래, 아니면 죽을래?!",
+"new": "치료하든가 죽든가 해, 의사!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Heal me or die, doctor!"
+},
+{
+"file": "dialog/docwu.msg",
+"id": "149",
+"old": "네가 멍청한 만큼 돌은 거라 들었다!",
+"new": "넌 멍청한 데다 미치기까지 했다고 들었다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I hear you as crazy as you are stupid!"
+},
+{
+"file": "dialog/dolgan.msg",
+"id": "116",
+"old": "검술을 좀 배우고 싶은데 알려줄 수 있나?",
+"new": "칼 쓰는 법을 좀 더 가르쳐 줄 수 있나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can you teach me some more blade skills?"
+},
+{
+"file": "dialog/dolgan.msg",
+"id": "115",
+"old": "레귤레이터 놈들을 혼내 준 건 아주 잘했어. 도와줄 일이라도 있어?",
+"new": "레귤레이터 놈들을 썰어 버린 건 아주 잘했어. 뭘 도와줄까?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Great job on hacking up those Regulators. What can I do for you?"
+},
+{
+"file": "dialog/dolgan.msg",
+"id": "117",
+"old": "건 러너에 들어가려면 어떻게 해야하지?",
+"new": "건 러너가 있는 곳까지 가려면 어떻게 해야 하지?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "How can I get through to the Gun Runners?"
+},
+{
+"file": "dialog/dolgan.msg",
+"id": "118",
+"old": "아무것도 아냐, 고맙군.",
+"new": "아무것도 아니야, 고마워.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Nothing, thanks."
+},
+{
+"file": "dialog/door.msg",
+"id": "205",
+"old": "(이)가 문설주에서 함정을 발견했습니다.",
+"new": "이(가) 문설주에서 함정을 발견했습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "notices a trap in the door jamb."
+},
+{
+"file": "dialog/door.msg",
+"id": "207",
+"old": "(이)가 문이 열려 있어서 이 문에는 함정을 설치할 수 없습니다.",
+"new": "이(가) 문이 열려 있어서 이 문에는 함정을 설치할 수 없습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "is unable to place a trap on this door, because the\n door is open."
+},
+{
+"file": "dialog/door.msg",
+"id": "210",
+"old": "(이)가 능숙하게 문틀에 함정을 설치했습니다.",
+"new": "이(가) 능숙하게 문틀에 함정을 설치했습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "skillfully sets a trap in the door frame."
+},
+{
+"file": "dialog/door.msg",
+"id": "211",
+"old": "(이)가 문틀에 함정을 제대로 설치하는 데 실패했습니다.",
+"new": "이(가) 문틀에 함정을 제대로 설치하는 데 실패했습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "fails to properly set the trap in the door frame."
+},
+{
+"file": "dialog/door.msg",
+"id": "104",
+"old": "이 문은 잠겨있습니다.",
+"new": "이 문은 잠겨 있습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The door is locked."
+},
+{
+"file": "dialog/door.msg",
+"id": "108",
+"old": "문이 삐걱거립니다.",
+"new": "문이 요란하게 삐걱거립니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The door creaks loudly."
+}
+]

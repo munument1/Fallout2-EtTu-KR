@@ -1,0 +1,533 @@
+[
+{
+"file": "dialog/alan.msg",
+"id": "109",
+"old": "당신들 중에 있는 첩자를 찾고 있는데, 영 운이 없네. 질문 좀 해도 될까?",
+"new": "당신들 중에 있는 스파이를 찾고 있는데, 영 운이 없네. 질문 좀 해도 될까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I'm trying to find a spy within your ranks, but I'm not having much luck. Can I "
+},
+{
+"file": "dialog/broeld.msg",
+"id": "100",
+"old": "브라더후드의 엘더가 보입니다.",
+"new": "브라더후드의 장로가 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an Elder of the Brotherhood."
+},
+{
+"file": "dialog/butch.msg",
+"id": "1024",
+"old": "엘더",
+"new": "장로",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Elder"
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "1003",
+"old": "엘더",
+"new": "장로",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Elder"
+},
+{
+"file": "dialog/cabbot.msg",
+"id": "1004",
+"old": "엘더스",
+"new": "장로스",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Elders"
+},
+{
+"file": "dialog/gencop.msg",
+"id": "152",
+"old": "그 빌어먹을 도둑 서클이 이 근처 어딘가에 있다는 건 알고 있네.",
+"new": "그 빌어먹을 도둑 길드이 이 근처 어딘가에 있다는 건 알고 있네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I know that damn Thieves' Circle is around here somewhere."
+},
+{
+"file": "dialog/gizmo.msg",
+"id": "199",
+"old": "너 진짜 멍청하거나... 아니면 진짜 멍청한 첩자군. 뭐 상관없다, 이제 이조가 널 시체로 만들어 줄 테니까.",
+"new": "너 진짜 멍청하거나... 아니면 진짜 멍청한 스파이군. 뭐 상관없다, 이제 이조가 널 시체로 만들어 줄 테니까.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You're either real stupid... or a real stupid spy. Doesn't matter, because now I"
+},
+{
+"file": "dialog/harold.msg",
+"id": "259",
+"old": "오, 그 친구. 도둑 서클을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"new": "오, 그 친구. 도둑 길드을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oh, him. He leads the Thieves' Circle. Thinks he's Robin Hood. [cough] He's alri"
+},
+{
+"file": "dialog/harold.msg",
+"id": "1103",
+"old": "오, 그 친구. 도둑 서클을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"new": "오, 그 친구. 도둑 길드을 이끌고 있지. 지가 로빈 후드라도 되는 줄 알아. [쿨럭] 뭐, 괜찮은 놈이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Oh, him. He leads the Thieves' Circle. Thinks he's Robin Hood. [cough] He's alri"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "100",
+"old": "브라더후드의 엘더가 보입니다.",
+"new": "브라더후드의 장로가 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see an Elder of the Brotherhood."
+},
+{
+"file": "dialog/higheld.msg",
+"id": "120",
+"old": "내가 원로들에게 알리겠네. 어떻게 할지는 맥슨의 말을 기다려 보지. 가서 자네가 발견한 것을 그에게 알리게. 도와줘서 고맙네, 신병.",
+"new": "내가 장로들에게 알리겠네. 어떻게 할지는 맥슨의 말을 기다려 보지. 가서 자네가 발견한 것을 그에게 알리게. 도와줘서 고맙네, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I will inform the Elders. We will wait for Maxson's word on what to do. Go infor"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "134",
+"old": "회의를 시작하겠습니다. 모든 원로가 참석했으며, 주장을 들어 보기로 했습니다. 발언자는 형제 ",
+"new": "회의를 시작하겠습니다. 모든 장로가 참석했으며, 주장을 들어 보기로 했습니다. 발언자는 형제 ",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The meeting will come to order. All Elders are present and have agreed to hear o"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "157",
+"old": "그렇게 합시다. 내가 고른 팔라딘 세 명을 군사 기지로 보내 내부 진입을 돕게 하겠습니다. 원로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"new": "그렇게 합시다. 내가 고른 팔라딘 세 명을 군사 기지로 보내 내부 진입을 돕게 하겠습니다. 장로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have three Paladins of my choosing to meet you at the Milita"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "162",
+"old": "그렇게 합시다. 내가 고른 팔라딘 두 명을 본야드 대성당에서 만나게 하겠습니다. 원로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"new": "그렇게 합시다. 내가 고른 팔라딘 두 명을 본야드 대성당에서 만나게 하겠습니다. 장로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have two Paladins of my choosing to meet you at the Boneyard"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "163",
+"old": "그렇게 합시다. 내가 고른 팔라딘 세 명을 군사 기지로 보내 내부 진입을 돕게 하겠습니다. 원로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"new": "그렇게 합시다. 내가 고른 팔라딘 세 명을 군사 기지로 보내 내부 진입을 돕게 하겠습니다. 장로 여러분, 시간 내주셔서 고맙습니다. 행운을 빕니다, 신병.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "So be it. You shall have three Paladins of my choosing to meet you at the Milita"
+},
+{
+"file": "dialog/higheld.msg",
+"id": "164",
+"old": "우리가 분명 실수를 했군요. 원로 여러분, 시간을 낭비하게 해서 죄송합니다. 누가 이 정신 나간 괴물 좀 치워 주시겠습니까?",
+"new": "우리가 분명 실수를 했군요. 장로 여러분, 시간을 낭비하게 해서 죄송합니다. 누가 이 정신 나간 괴물 좀 치워 주시겠습니까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Obviously we made a mistake. Elders, I am sorry for wasting your time. Would som"
+},
+{
+"file": "dialog/jake.msg",
+"id": "121",
+"old": "방금 이 근처에 첩자가 있다고 했잖아. 경비원 중 하나가 첩자일 수도 있을 것 같아. 정찰병일 수도 있겠지. 대성당의 아이들에게 접근할 수 있는 건 그 두 그룹뿐이니까.",
+"new": "방금 이 근처에 스파이가 있다고 했잖아. 경비원 중 하나가 스파이일 수도 있을 것 같아. 정찰병일 수도 있겠지. 대성당의 아이들에게 접근할 수 있는 건 그 두 그룹뿐이니까.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I just said we have a spy around here. I think it may be one of the guards that "
+},
+{
+"file": "dialog/kane.msg",
+"id": "245",
+"old": "그럴지도 모르지. 너도 그 '도둑 서클'의 일원인가?",
+"new": "그럴지도 모르지. 너도 그 '도둑 길드'의 일원인가?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "That might be. Are you a member of their \"Thieves' Circle\"?"
+},
+{
+"file": "dialog/loxley.msg",
+"id": "100",
+"old": "도둑 서클의 두목 록슬리가 보입니다.",
+"new": "도둑 길드의 두목 록슬리가 보입니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You see: Loxley, leader of the Thieves' Circle."
+},
+{
+"file": "dialog/loxley.msg",
+"id": "166",
+"old": "여기가 그 유명한 도둑 서클이야! 너도 알고 있을 거라 생각하지만, 우린 네가 여기 방어물이나 장애물을 뚫고 오는 걸 보고 있었지. 뭐 별 상관은 없겠지만. 넌 꽤 장래성이 있어. 우리 서클은 너 같은 사람을 기다리고 있었지.",
+"new": "여기가 그 유명한 도둑 길드이야! 너도 알고 있을 거라 생각하지만, 우린 네가 여기 방어물이나 장애물을 뚫고 오는 걸 보고 있었지. 뭐 별 상관은 없겠지만. 넌 꽤 장래성이 있어. 우리 서클은 너 같은 사람을 기다리고 있었지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "This is the famous Thieves' Circle! I thought you would've known this, seeing as"
+},
+{
+"file": "dialog/loxley.msg",
+"id": "189",
+"old": "하하! 잘 해냈어! 축하해. 넌 이제 세계적으로 유명한 도둑 서클의 일원이야. 재스민을 이리 불러서 축배라도 들까?",
+"new": "하하! 잘 해냈어! 축하해. 넌 이제 세계적으로 유명한 도둑 길드의 일원이야. 재스민을 이리 불러서 축배라도 들까?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Ha! Ha! Well, done! Congratulations. You're now a member of the world famous Thi"
+},
+{
+"file": "dialog/lt.msg",
+"id": "1111",
+"old": "흠, 꽤 인상적이군. 내 첩자들은 네가 수완이 좋다고 보고했지만, 네 재능을 과소평가한 모양이야. 경비들, 저놈을 잡아라!",
+"new": "흠, 꽤 인상적이군. 내 스파이들은 네가 수완이 좋다고 보고했지만, 네 재능을 과소평가한 모양이야. 경비들, 저놈을 잡아라!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well, I'm quite impressed. My spies told me you were resourceful, but they seeme"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "109",
+"old": "난 못 하네. 난 그냥 이 끝도 없는 망할 회의들의 사회를 볼 뿐이야. 엘더가 네 명 있고, 그리고 나, 알겠나? 난 싸움을 말리고 찬반 동수일 때 결정표를 던질 뿐이지. 자, 만약 적군이 들이닥쳐 우리 엉덩이를 걷어차고 있는데 네 명 모두 코나 파자고 투표한다면, 내가 할 수 있는 건 쥐뿔도 없단 말일세.",
+"new": "난 못 하네. 난 그냥 이 끝도 없는 망할 회의들의 사회를 볼 뿐이야. 장로가 네 명 있고, 그리고 나, 알겠나? 난 싸움을 말리고 찬반 동수일 때 결정표를 던질 뿐이지. 자, 만약 적군이 들이닥쳐 우리 엉덩이를 걷어차고 있는데 네 명 모두 코나 파자고 투표한다면, 내가 할 수 있는 건 쥐뿔도 없단 말일세.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I can't. I just moderate these endless damn meetings. There's four Elders, and m"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "112",
+"old": "관례 때문이지. 우리 방식을 바꾸긴 어려워. 만일 엘더들에게 진짜 정보가 주어진다면, 그들도 머리 싸매는 건 관두고 움직이게 되겠지.",
+"new": "관례 때문이지. 우리 방식을 바꾸긴 어려워. 만일 장로들에게 진짜 정보가 주어진다면, 그들도 머리 싸매는 건 관두고 움직이게 되겠지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Tradition. It's hard to change our ways. Now, maybe if the Elders had some real "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "116",
+"old": "무언가 조치를 취해야 하기 때문이네. 군대가 집결 중이고, 허브의 캐러밴들이 사라지고 있네. 우리 정찰대 놈들은 일을 제대로 처리하지 못하고 있고 말이야. 그래서 엘더들이 드디어 일을 하나 벌였지. 적임자인 외부인이라면 무언가 도움이 될지도 모른다고 생각한 거야. 그 외부인이 바로 자네고... 그러길 바라네.",
+"new": "무언가 조치를 취해야 하기 때문이네. 군대가 집결 중이고, 허브의 캐러밴들이 사라지고 있네. 우리 정찰대 놈들은 일을 제대로 처리하지 못하고 있고 말이야. 그래서 장로들이 드디어 일을 하나 벌였지. 적임자인 외부인이라면 무언가 도움이 될지도 모른다고 생각한 거야. 그 외부인이 바로 자네고... 그러길 바라네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Because we need to do something. An army's gatherin', Hub caravans are disappear"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "122",
+"old": "캐러밴 실종 소식을 들었을 때, 동쪽과 북쪽으로 정찰대를 몇 명 보냈네. 북쪽으로 간 이들은 돌아오지 못했지. 동쪽에서는 한 명이 돌아왔네. 그는 근육질에 눈이 이글거리는 수많은 기괴한 존재들에 대해 이야기하더군. 엘더들은 아무것도 안 하고 있지만, 난 나름대로 대비를 하고 있네.",
+"new": "캐러밴 실종 소식을 들었을 때, 동쪽과 북쪽으로 정찰대를 몇 명 보냈네. 북쪽으로 간 이들은 돌아오지 못했지. 동쪽에서는 한 명이 돌아왔네. 그는 근육질에 눈이 이글거리는 수많은 기괴한 존재들에 대해 이야기하더군. 장로들은 아무것도 안 하고 있지만, 난 나름대로 대비를 하고 있네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "When we heard about the missing caravans, we sent out a few scouts east and the "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "131",
+"old": "됐어. 원로들에게 외부인을 들이는 건 골칫거리가 될 수 있다고 경고했지. [옆을 향해 소리치며] 경비병! 여기 예의라는 걸 배우도록 조용히 명상할 시간이 필요한 입문자가 있다.",
+"new": "됐어. 장로들에게 외부인을 들이는 건 골칫거리가 될 수 있다고 경고했지. [옆을 향해 소리치며] 경비병! 여기 예의라는 걸 배우도록 조용히 명상할 시간이 필요한 입문자가 있다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "That's it. I warned the Elders that bringin' in an Outsider could be trouble. [s"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "141",
+"old": "내 직감으로는 동쪽에 소규모 병력이 있고 북쪽에는 훨씬 더 큰 병력이 있어. 북쪽으로 보낸 정찰대원 중 아무도 돌아오지 않아서 원로들은 손을 놓고 먼지만 쌓여가는 중이지. 난 지켜보는 것 말고는 할 수 있는 게 없어.",
+"new": "내 직감으로는 동쪽에 소규모 병력이 있고 북쪽에는 훨씬 더 큰 병력이 있어. 북쪽으로 보낸 정찰대원 중 아무도 돌아오지 않아서 장로들은 손을 놓고 먼지만 쌓여가는 중이지. 난 지켜보는 것 말고는 할 수 있는 게 없어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "I got a gut feeling there's a small force in the east and a much bigger one in t"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "146",
+"old": "허브에서 온 상인들 말로는 북쪽으로 가던 캐러밴 무리가 여럿 사라졌다고 하더군. 산속에 군대가 있는 것 같은데, 원로들은... 그래, 확실해지기 전까지는 움직이고 싶어 하지 않아.",
+"new": "허브에서 온 상인들 말로는 북쪽으로 가던 캐러밴 무리가 여럿 사라졌다고 하더군. 산속에 군대가 있는 것 같은데, 장로들은... 그래, 확실해지기 전까지는 움직이고 싶어 하지 않아.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well the merchants from the Hub told us a bunch of caravans disappeared on their"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "209",
+"old": "그놈들을 봤다고? 드디어 원로들이 움직이게 할 명분이 생기겠군. 내가 추진해 보지, 고맙다!",
+"new": "그놈들을 봤다고? 드디어 장로들이 움직이게 할 명분이 생기겠군. 내가 추진해 보지, 고맙다!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You've seen 'em? This might actually get the Elders to do something. I'm gonna g"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "213",
+"old": "드디어! 이거면 드디어 엘더들에게 한 방 먹일 수 있겠군. 우린 요새를 강화하고 그 빌어먹을 뮤턴트들에게 깜짝 선물을 줄 예정이네.",
+"new": "드디어! 이거면 드디어 장로들에게 한 방 먹일 수 있겠군. 우린 요새를 강화하고 그 빌어먹을 뮤턴트들에게 깜짝 선물을 줄 예정이네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Finally! Well this'll get the Elders off their butts. We'll fortify the fortress"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "221",
+"old": "흠. 나쁘지 않군. 내 생각엔 내가 엘더들을 납득시킬 수 있도록 시도해 보는 게 좋을 것 같군. 보증은 없지만, 해보겠네.",
+"new": "흠. 나쁘지 않군. 내 생각엔 내가 장로들을 납득시킬 수 있도록 시도해 보는 게 좋을 것 같군. 보증은 없지만, 해보겠네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hmmm. Not a bad plan. Tell you what, let me go try and beat it into the Elders. "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "243",
+"old": "허허허. 잘 생기고 멋진, 바람직한 사내지. 하이 엘더는 엘더들 사이의 회의를 중재하는 자리라네. 알다시피 2년 전에 설득당해서 맡게 됐지. 그때 알았더라면...",
+"new": "허허허. 잘 생기고 멋진, 바람직한 사내지. 하이 엘더는 장로들 사이의 회의를 중재하는 자리라네. 알다시피 2년 전에 설득당해서 맡게 됐지. 그때 알았더라면...",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hehehe. A fine, handsome, upstanding man. The High Elder position is to mediate "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "247",
+"old": "기사는 무기를 만드네. 기사의 실력이 충분하면 팔라딘으로 진급이 가능하지. 그 다음은 엘더, 다음은 하이 엘더 순으로 말이네. 현재는 롬버스가 기사의 수장이네.",
+"new": "기사는 무기를 만드네. 기사의 실력이 충분하면 팔라딘으로 진급이 가능하지. 그 다음은 장로, 다음은 하이 엘더 순으로 말이네. 현재는 롬버스가 기사의 수장이네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Knights make the weapons. And when he's good enough, a Knight can advance to"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "248",
+"old": "팔라딘은 보안 활동이나 외부 활동 전체를 담당하네. 허브와 거래를 했던 때가 생각이 나는군. 엘더들의 정찰 임무 중이었는데, 그 때가 참 좋은 시절이었지.",
+"new": "팔라딘은 보안 활동이나 외부 활동 전체를 담당하네. 허브와 거래를 했던 때가 생각이 나는군. 장로들의 정찰 임무 중이었는데, 그 때가 참 좋은 시절이었지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Paladins are in charge of all security and outside activities. I remember tradin"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "252",
+"old": "그놈들은 믿을 수가 없네. 몇 해 전에, 그들이 많은 무기 비축분을 대가로 우리에게 물을 공급해 주겠다고 제안했었지. 우리는 거절했지만, 그들이 무슨 짓을 했는지 아나? 도둑들을 보내 무기를 훔치려 했었네! 우리가 그들을 잡긴 했지만, 엘더들은 허브로 내려가 상인들에게 본때를 보여주자는 안건을 부결시켰지.",
+"new": "그놈들은 믿을 수가 없네. 몇 해 전에, 그들이 많은 무기 비축분을 대가로 우리에게 물을 공급해 주겠다고 제안했었지. 우리는 거절했지만, 그들이 무슨 짓을 했는지 아나? 도둑들을 보내 무기를 훔치려 했었네! 우리가 그들을 잡긴 했지만, 장로들은 허브로 내려가 상인들에게 본때를 보여주자는 안건을 부결시켰지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You can't trust them. A few years ago, they offered us water for a huge stockpil"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "257",
+"old": "글쎄 나는 군대가 북쪽에서부터 산 동쪽까지 밀집해 있다고 보네. 다만 그걸 증명할 길이 없을 뿐이지. 엘더들은 귀 담아 들을 생각이 전혀 없네.",
+"new": "글쎄 나는 군대가 북쪽에서부터 산 동쪽까지 밀집해 있다고 보네. 다만 그걸 증명할 길이 없을 뿐이지. 장로들은 귀 담아 들을 생각이 전혀 없네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well I believe there's an army massing to the north and in the mountains to the "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "261",
+"old": "그건 본야드 아래에 있는 정착지네. 나는 거기... 어... 꽤 오래 전에 가본 적이 있어. 엘더들의 정찰 임무를 수행 중이었지.",
+"new": "그건 본야드 아래에 있는 정착지네. 나는 거기... 어... 꽤 오래 전에 가본 적이 있어. 장로들의 정찰 임무를 수행 중이었지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "That's a settlement down in the Boneyard. I went there... oh... a long time ago."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "267",
+"old": "엘더들을 어떻게 설득한 거지?",
+"new": "장로들을 어떻게 설득한 거지?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "How did you convince the Elders?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "269",
+"old": "여기서 뭐 하고 있나? 이건 엘더들 것이네.",
+"new": "여기서 뭐 하고 있나? 이건 장로들 것이네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "What are you doing in here? This is for Elders."
+},
+{
+"file": "dialog/maxson.msg",
+"id": "341",
+"old": "글쎄, 뭔가 조치가 필요하다는 건 분명해. 돌연변이들이 우리를 공격하기 전에 우리가 먼저 공격하는 게 최선이겠지. 이번에는 원로들을 우리 편으로 끌어들여야 할 거야.",
+"new": "글쎄, 뭔가 조치가 필요하다는 건 분명해. 돌연변이들이 우리를 공격하기 전에 우리가 먼저 공격하는 게 최선이겠지. 이번에는 장로들을 우리 편으로 끌어들여야 할 거야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well, it's obvious something needs to be done. It would be best if we attack the"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "346",
+"old": "엘더들은 누군가?",
+"new": "장로들은 누군가?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Who are the Elders?"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1006",
+"old": "원로",
+"new": "장로",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Elder"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1007",
+"old": "원로들",
+"new": "장로들",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Elders"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1106",
+"old": "허허허. 잘 생기고 멋진, 바람직한 사내지. 하이 엘더는 엘더들 사이의 회의를 중재하는 자리라네. 알다시피 2년 전에 설득당해서 맡게 됐지. 그때 알았더라면...",
+"new": "허허허. 잘 생기고 멋진, 바람직한 사내지. 하이 엘더는 장로들 사이의 회의를 중재하는 자리라네. 알다시피 2년 전에 설득당해서 맡게 됐지. 그때 알았더라면...",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Hehehe. A fine, handsome, upstanding man. The High Elder position is to mediate "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1110",
+"old": "기사는 무기를 만드네. 기사의 실력이 충분하면 팔라딘으로 진급이 가능하지. 그 다음은 엘더, 다음은 하이 엘더 순으로 말이네. 현재는 롬버스가 기사의 수장이네.",
+"new": "기사는 무기를 만드네. 기사의 실력이 충분하면 팔라딘으로 진급이 가능하지. 그 다음은 장로, 다음은 하이 엘더 순으로 말이네. 현재는 롬버스가 기사의 수장이네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "The Knights make the weapons. And when he's good enough, a Knight can advance to"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1111",
+"old": "팔라딘은 보안 활동이나 외부 활동 전체를 담당하네. 허브와 거래를 했던 때가 생각이 나는군. 엘더들의 정찰 임무 중이었는데, 그 때가 참 좋은 시절이었지.",
+"new": "팔라딘은 보안 활동이나 외부 활동 전체를 담당하네. 허브와 거래를 했던 때가 생각이 나는군. 장로들의 정찰 임무 중이었는데, 그 때가 참 좋은 시절이었지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Paladins are in charge of all security and outside activities. I remember tradin"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1115",
+"old": "물장수들에 대해 듣고 싶단 말이지. 껄껄. 그놈들은 믿을 수가 없네. 몇 해 전에, 그들이 많은 무기 비축분을 대가로 우리에게 물을 공급해 주겠다고 제안했었지. 우리는 거절했지만, 그들이 무슨 짓을 했는지 아나? 도둑들을 보내 무기를 훔치려 했었네! 우리가 그들을 잡긴 했지만, 엘더들은 허브로 내려가 상인들에게 본때를 보여주자는 안건을 부결시켰지.",
+"new": "물장수들에 대해 듣고 싶단 말이지. 껄껄. 그놈들은 믿을 수가 없네. 몇 해 전에, 그들이 많은 무기 비축분을 대가로 우리에게 물을 공급해 주겠다고 제안했었지. 우리는 거절했지만, 그들이 무슨 짓을 했는지 아나? 도둑들을 보내 무기를 훔치려 했었네! 우리가 그들을 잡긴 했지만, 장로들은 허브로 내려가 상인들에게 본때를 보여주자는 안건을 부결시켰지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You want to hear about the Water Merchants. Hehehe, well you can't trust them. A"
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1120",
+"old": "글쎄 나는 군대가 북쪽에서부터 산 동쪽까지 밀집해 있다고 보네. 다만 그걸 증명할 길이 없을 뿐이지. 엘더들은 귀 담아 들을 생각이 전혀 없네.",
+"new": "글쎄 나는 군대가 북쪽에서부터 산 동쪽까지 밀집해 있다고 보네. 다만 그걸 증명할 길이 없을 뿐이지. 장로들은 귀 담아 들을 생각이 전혀 없네.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well I believe there's an army massing to the north and in the mountains to the "
+},
+{
+"file": "dialog/maxson.msg",
+"id": "1124",
+"old": "그건 본야드 아래에 있는 정착지네. 나는 거기... 어... 꽤 오래 전에 가본 적이 있어. 엘더들의 정찰 임무를 수행 중이었지.",
+"new": "그건 본야드 아래에 있는 정착지네. 나는 거기... 어... 꽤 오래 전에 가본 적이 있어. 장로들의 정찰 임무를 수행 중이었지.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "That's a settlement down in the Boneyard. I went there... oh... a long time ago."
+},
+{
+"file": "dialog/michael.msg",
+"id": "159",
+"old": "그녀는 낮 동안은 원로실에 있지. 4층에 있는 곳이니 한번 가봐.",
+"new": "그녀는 낮 동안은 장로실에 있지. 4층에 있는 곳이니 한번 가봐.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Yes, during the day she is normally in the Elders' Rooms. That's located on the "
+},
+{
+"file": "dialog/missbro.msg",
+"id": "124",
+"old": "그래, 다시 한번 고마워. 기운 찾을 때까지 친구네 집에서 지낼 거야. 그런데 이 근처는 조심하는 게 좋아. 날 가둔 사람들이 '도둑 서클' 얘기를 하더라고. 그쪽 구역이랑 가까운가 봐. 그래서 장소를 옮길 얘기를 했던 것 같아. 잘 가.",
+"new": "그래, 다시 한번 고마워. 기운 찾을 때까지 친구네 집에서 지낼 거야. 그런데 이 근처는 조심하는 게 좋아. 날 가둔 사람들이 '도둑 길드' 얘기를 하더라고. 그쪽 구역이랑 가까운가 봐. 그래서 장소를 옮길 얘기를 했던 것 같아. 잘 가.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well, thanks again. I am going to stay with some friend of mine until I regain m"
+},
+{
+"file": "dialog/viola.msg",
+"id": "254",
+"old": "여기서 몇 주간 명상과 단식을 한 뒤에 원로 중 한 분을 찾아가세요. 아니면 봉사 활동에 자원하셔도 됩니다.",
+"new": "여기서 몇 주간 명상과 단식을 한 뒤에 장로 중 한 분을 찾아가세요. 아니면 봉사 활동에 자원하셔도 됩니다.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "You should spend several weeks of meditation and fasting here, and then approach"
+},
+{
+"file": "dialog/viola.msg",
+"id": "258",
+"old": "어떤 원로가 가장 말하기 쉬운 원로지?",
+"new": "어떤 장로가 가장 말하기 쉬운 장로지?",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "What elder is the best to approach?"
+},
+{
+"file": "dialog/vree.msg",
+"id": "171",
+"old": "케드릭은 배신자야. 그는 엘더들을 죽일 계획을 세우고 있어.",
+"new": "케드릭은 배신자야. 그는 장로들을 죽일 계획을 세우고 있어.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Kedrick is a traitor. He is planning on killing the Elders."
+},
+{
+"file": "dialog/vree.msg",
+"id": "200",
+"old": "그는 고위 원로의 뜻을 실현하는 인물이지. 필요하다면 무력을 사용해서라도.",
+"new": "그는 하이 엘더의 뜻을 실현하는 인물이지. 필요하다면 무력을 사용해서라도.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "He enforces the High Elder's wishes. With force, if necessary."
+},
+{
+"file": "dialog/vree.msg",
+"id": "980",
+"old": "다른 서기들과 이야기해 보세요. 다른 엘더들을 위한 보고서를 마무리하는 중이라서요.",
+"new": "다른 서기들과 이야기해 보세요. 다른 장로들을 위한 보고서를 마무리하는 중이라서요.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Please talk to one of the other Scribes. I'm trying to finish up reports for the"
+},
+{
+"file": "game/combatai.msg",
+"id": "7121",
+"old": "엘더가 주는 선물이다, 얘야.",
+"new": "장로가 주는 선물이다, 얘야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "A gift from the Elders, child."
+},
+{
+"file": "game/quests.msg",
+"id": "1103",
+"old": "추종자 속의 아이들 첩자를 찾으십시오.",
+"new": "추종자 속의 아이들 스파이를 찾으십시오.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Find Children spy in the Followers."
+}
+]

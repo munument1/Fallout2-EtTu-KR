@@ -1,0 +1,641 @@
+[
+{
+"file": "dialog/demetre.msg",
+"id": "110",
+"old": "바로 우리가 찾고 있던 사람이지! 너 혹시 스릴넘치고 흥미진진한 싸움을 좋아하지? 그렇지? 총알이 사방에서 빗발치고 공포에 질린 눈앞의 적을 날려버리고 말이야! 아아... 그런 게 바로 인생아니겠어? 너는 바로 내가 찾던 사람인 것 같군 그래! 돈을 충분히 주겠어. 암! 주고말고! 만약 관심이 있으면, 물론 관심이 있겠지만! 일을 해보지 않겠어?!",
+"new": "바로 우리가 찾고 있던 사람이지! 너 혹시 스릴 넘치고 흥미진진한 싸움을 좋아하지? 그렇지? 총알이 사방에서 빗발치고 공포에 질린 눈앞의 적을 날려버리고 말이야! 아아... 그런 게 바로 인생 아니겠어? 너는 바로 내가 찾던 사람인 것 같군그래! 돈은 충분히 주겠어. 암! 주고말고! 마침 자리가 몇 개 났으니, 관심이 있으면, 물론 관심이 있겠지만! 일을 해보지 않겠어?!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "That's just what we're lookin' for! You like the thrill and excitement of battle"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "123",
+"old": "당연히 그렇지! 옆방에 있는 케리와 얘기해 보게. 다음 캐러밴이 언제 출발하는지 알려줄 거야.",
+"new": "당연히 그렇지! 옆방에 있는 케리와 얘기해 봐. 다음 캐러밴이 언제 출발하는지 알려줄 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Damn straight it is! Just go talk to Keri in the next room, she'll let you know "
+},
+{
+"file": "dialog/demetre.msg",
+"id": "125",
+"old": "뭐? 혹시 큰 소리로 말하는 게 무서운 거야?",
+"new": "뭐? 혹시 큰 소리가 무서운 거야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What, are you afraid of loud noises or somethin'?"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "131",
+"old": "꽤나 영악한 녀석이군, 안 그래? 뭐, 상관없어! 캐러밴만 잘 지켜준다면 난 만족하니까. 일하고 싶으면 옆방에 있는 케리한테 가보게.",
+"new": "꽤나 영악한 녀석이군, 안 그래? 뭐, 상관없어! 캐러밴만 잘 지켜준다면 난 만족하니까. 일하고 싶으면 옆방에 있는 케리한테 가 봐.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're a smart little ass, aren't you? Well, it doesn't matter to me! Just as lo"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "132",
+"old": "하! 웃기는 소리군! 뭐, 어둠을 헤쳐나갈 용기가 생기면 다시 오게나.",
+"new": "하! 웃기는 소리군! 뭐, 어둠을 헤쳐나갈 용기가 생기면 다시 오라고.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Ha! That's a funny one! Well, if you think you can brave the darkness, come see "
+},
+{
+"file": "dialog/demetre.msg",
+"id": "141",
+"old": "좋아! 마음에 들어! 채용이야! 옆방 케리한테 가 보게, 캐러밴을 배정해 줄 걸세.",
+"new": "좋아! 마음에 들어! 채용이야! 옆방 케리한테 가 봐, 캐러밴을 배정해 줄 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yeah! I like you! You're hired! Go talk to Keri in the next room; she'll assign "
+},
+{
+"file": "dialog/demetre.msg",
+"id": "153",
+"old": "우린 놈들이 가는 길보다 더 위험한 곳으로 가고 우리 화물은 더 좋지!",
+"new": "젠장, 우린 놈들보다 더 위험한 곳으로 가고 화물도 더 좋다고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hell, we go to more dangerous places than they do and our cargo is better!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "156",
+"old": "넌 쓰레기 자식이야!",
+"new": "헛소리만 늘어놓는군!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You're full of crap!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "159",
+"old": "저기, 베스가 데스클로에 대해 떠들고 다니더군. 내가 자네라면 그걸 확인해 보겠어! 다른 쪽에서도 북서쪽 밤거리에 뭔가 기어 다닌다는 소문을 들었거든.",
+"new": "저기, 베스가 데스클로에 대해 떠들고 다니더군. 내가 너라면 그걸 확인해 보겠어! 다른 쪽에서도 밤마다 북서쪽에서 뭔가 기어 다닌다는 소문을 들었거든.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You know, Beth's been yappin' about some Deathclaw. I would check that out if I "
+},
+{
+"file": "dialog/demetre.msg",
+"id": "160",
+"old": "미안하지만, 우린 일을 완수하는 대가로 거금을 받고 있어! 오직 최고만을 고용할 걸세! 캐러밴에는 믿음직한 사람들이 필요하거든!",
+"new": "미안하지만, 우린 일을 완수하는 대가로 거금을 받고 있어! 오직 최고만을 고용할 거야! 캐러밴에는 믿음직한 사람들이 필요하거든!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, but we're paid good money to be sure the job gets done! We'll only hire t"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "163",
+"old": "다시 일을 해도 될까?",
+"new": "제발, 일을 또 줄 수 없을까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Please, can I have another job?"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "170",
+"old": "드미트리가 당신을 무시합니다.",
+"new": "데메트르가 당신을 무시합니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Demetre ignores you."
+},
+{
+"file": "dialog/demetre.msg",
+"id": "171",
+"old": "난 약쟁이는 고용하지 않아! 정말 일을 하고 싶은거면 약부터 끊어!",
+"new": "난 약쟁이는 고용하지 않아! 정말 일을 하고 싶은 거면 약부터 끊어!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Hell, I don't hire drug addicts! If you want a job, you better sober up!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "172",
+"old": "나는 약쟁이가 아니야... 아니 그러니깐 내말은... 악!",
+"new": "나는 약쟁이가 아니야... 아니 그러니까 내 말은... 악!",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm no drug add... I mean... Arg!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "174",
+"old": "너 약했니? 널 고용하지 않은 게 다행이군!",
+"new": "약을 하는 건가? 젠장, 널 다시 고용하지 않길 잘했군!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Doing drugs are we? Hell, it's a good thing we aren't hiring your ass again!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "176",
+"old": "미안하지만 다른 캐러밴에서 자네를 받아 줄지 알아보게. 난 더는 위험을 질 수 없어.",
+"new": "미안하지만 다른 캐러밴에서 널 받아 줄지 알아봐. 난 더는 위험을 질 수 없어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, you'll have to see if one of the other caravans will take a risk with you"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "196",
+"old": "그냥 지나가는 길에 인사좀 하려고 들린 거야.",
+"new": "그냥 지나가는 길에 인사나 좀 하려고 들른 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "No. Just stopped by to say hi."
+},
+{
+"file": "dialog/demetre.msg",
+"id": "199",
+"old": "운 좋은 줄 알게. 자네가 도망친 바람에 그 캐러밴을 통째로 잃을 뻔했어! 이제 자네를 고용할 일은 없을 걸세. 미안하게 됐군.",
+"new": "운 좋은 줄 알아. 네가 도망친 바람에 그 캐러밴을 통째로 잃을 뻔했어! 이제 널 고용할 일은 없을 거야. 미안하게 됐군.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You're lucky, we almost lost that caravan you bugged out on! I'm afraid we can't"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "205",
+"old": "네놈을 당장 죽여버리고 싶군!",
+"new": "네놈 머리통을 꼬챙이에 꽂아 주고 싶군!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I want your head on a stick!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "214",
+"old": "그래, 내 자랑이자 기쁨이지! 아름답지 않나? 다른 일이 필요하면 그녀와 얘기하게. 언젠가, 곧 내가 은퇴하면 그녀가 내 자리를 이어받을 걸세.",
+"new": "그래, 내 자랑이자 기쁨이지! 아름답지 않아? 다른 일이 필요하면 그 애와 얘기해. 언젠가, 바라건대 곧, 내가 은퇴하면 그 애가 내 자리를 이어받을 거야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Yes, she's my pride and joy! Isn't she beautiful? Just talk to her when you want"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "217",
+"old": "감히 다른 사람의 가족을 모욕해? 당장 죽을 준비 해!",
+"new": "감히 남의 가족을 모욕해? 네놈 심장을 뜯어내 주마!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You dare insult someone's family? I should rip your heart out!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "219",
+"old": "모욕대신 네게 다른 걸 해주지!",
+"new": "모욕보다 더한 걸 해주지!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'll do more than insult you!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "220",
+"old": "사과하긴 이미 늦었어! (그의 얼굴이 새빨개지더니, 침착하고 절제된 목소리로 말한다.) 내 경고가 빈말이 아니라는 걸 증명하기 전에 당장 나가게.",
+"new": "사과하긴 이미 늦었어! (그의 얼굴이 새빨개지더니, 침착하고 절제된 목소리로 말합니다.) 내 경고가 빈말이 아니라는 걸 증명하기 전에 당장 나가.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Too late for apologies! (His face gets very red... then he speaks in a calm, con"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "229",
+"old": "뭘 기다리고 있는 거지? 캐러밴은 곧 임무를 수행할 텐데!",
+"new": "뭘 기다리고 있는 거야? 캐러밴을 몰아야지!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, what are you waiting for? There are caravans to run!"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "237",
+"old": "젠장! 이런 멋진 기회를 놓치다니! 캐러밴을 습격하려고 기다리는 놈들이 널리고 널렸다고! 화끈한 총격전만큼 최고인 건 없지! 자, 이거라도 받게. 다음 캐러밴이 준비될 때까지 가지고 놀 만한 거야. [그가 세열 수류탄을 건네준다.]",
+"new": "젠장! 이런 멋진 기회를 놓치다니! 캐러밴을 습격하려고 기다리는 놈들이 널리고 널렸다고! 화끈한 총격전만큼 최고인 건 없지! 자, 이거라도 받아. 다음 캐러밴이 준비될 때까지 가지고 놀 만한 거야. [그가 세열 수류탄을 건네준다.]",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Damn! You're missing out on some good action! I'm sure there are lots of people,"
+},
+{
+"file": "dialog/demetre.msg",
+"id": "182",
+"old": "시간낭비 하지 마.",
+"new": "시간 낭비 하지 마.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You're wastin' your time."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "103",
+"old": "우리 크립트는 이 멍청이들을 묻어버릴 거야.",
+"new": "우리 크립트가 저 풀즈 놈들을 묻어버릴 거야.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "We Crypts will bury those Fools."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "105",
+"old": "네 도움이 있으면 저 멍청이들을 죽일 수 있겠어.",
+"new": "네 도움이 있으면 저 풀즈 놈들을 죽일 수 있겠어.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "With your help, we can kill them Fools."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "109",
+"old": "우린 너 같은 부류는 좋아하지 않는다구, 멍청아.",
+"new": "여긴 너 같은 놈들이 올 곳이 아니야, 풀즈 놈아.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "We don't want your kind around here, Fool."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "110",
+"old": "저리꺼져. 던져버리기 전에.",
+"new": "꺼져. 던져버리기 전에.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Get out, before we throw you out."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "111",
+"old": "어디 문제를 일으켜봐라, 토굴 전원이 널 상대해줄테니.",
+"new": "어디 문제를 일으켜 봐라. 크립트 전원이 널 상대해 줄 테니.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "If you start any trouble, the whole Crypt will come down on you."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "106",
+"old": "이 마을은 이제 우리거야.",
+"new": "이 마을은 이제 전부 우리 거야.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This town is all ours now."
+},
+{
+"file": "dialog/democryp.msg",
+"id": "104",
+"old": "네가 우리편이 되었다니 정말 기뻐.",
+"new": "네가 우리 편이 되어서 정말 기뻐.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm glad you're on on our side."
+},
+{
+"file": "dialog/demodog.msg",
+"id": "106",
+"old": "당신은 개를 굴복시켜 필의 집을 되찾게 만듬으로써 경험치 335를 얻었습니다.",
+"new": "당신은 개를 물리치고 필을 집으로 돌려보내 경험치 335를 얻었습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You earn 335 experience points for defeating the dog and letting Phil back into "
+},
+{
+"file": "dialog/demodoor.msg",
+"id": "101",
+"old": "당신이 이 자물쇠를 여는데 문제가 발생했습니다.",
+"new": "이 자물쇠를 여는 데 애를 먹고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are having trouble with this lock."
+},
+{
+"file": "dialog/demodoor.msg",
+"id": "102",
+"old": "냉장고가 보입니다. 이것은 잠겨 있습니다.",
+"new": "냉장고가 보입니다. 닫힌 채 잠겨 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a refrigerator. It is closed and locked."
+},
+{
+"file": "dialog/demodoor.msg",
+"id": "103",
+"old": "냉장고가 보입니다. 이것은 열려 있습니다.",
+"new": "냉장고가 보입니다. 열려 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a refrigerator. It is open."
+},
+{
+"file": "dialog/demodoor.msg",
+"id": "104",
+"old": "냉장고가 보입니다. 이것은 닫혀 있습니다.",
+"new": "냉장고가 보입니다. 닫혀 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see a refrigerator. It is closed."
+},
+{
+"file": "dialog/demogen.msg",
+"id": "100",
+"old": "발전기가 사보타주되었습니다. 더 이상 작동하지 않습니다.",
+"new": "누군가 발전기를 망가뜨렸습니다. 더 이상 작동하지 않습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The power generator has been sabotaged. It no longer functions."
+},
+{
+"file": "dialog/demogen.msg",
+"id": "119",
+"old": "고장 났기 때문에 발전기를 시작할 수 없습니다.",
+"new": "발전기가 고장 나서 가동할 수 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are unable to start the generator, because it is broken."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "104",
+"old": "[렉스가 속삭입니다.] 조심하는 게 좋아. 락은 항상 진실만을 말하진 않거든.",
+"new": "[렉스가 속삭입니다.] 조심하는 게 좋네. 락은 항상 진실만을 말하진 않거든.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "[Lex whispers.] Best be careful. Rock doesn't always tell the truth."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "105",
+"old": "왜 그렇게 말씀하시죠?",
+"new": "왜 그렇게 말하는 거지?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why do you say that?"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "106",
+"old": "왜 당신을 믿어야 하죠?",
+"new": "내가 왜 당신을 믿어야 하지?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why should I trust you?"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "107",
+"old": "락은 갱단인 크립트의 멤버야. 그는 당신 같은 낯선 사람들을 곤경에 빠뜨리려 하지. 그의 말을 들었다간 죽어서 묻히게 될지도 몰라.",
+"new": "락은 갱단인 크립트의 일원이네. 그는 자네 같은 낯선 사람들을 곤경에 빠뜨리려 하지. 그의 말을 들었다간 죽어서 묻히게 될지도 모르네.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Rock is a member of the Crypts, a gang. He tries to get strangers, like yourself"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "108",
+"old": "당신은 누구십니까?",
+"new": "당신은 누구지?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Who are you?"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "109",
+"old": "정보 고마워요. 좋은 하루 되시길.",
+"new": "정보 고마워. 좋은 하루 보내.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thanks for the info. Have a good day."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "110",
+"old": "난 렉스야. 스크랩힙은 내 집이고, 내가 이 사람들을 대변한다고 할 수 있지.",
+"new": "난 렉스네. 스크랩힙은 내 집이고, 내가 이곳 사람들을 대변한다고 할 수 있지.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm Lex. Scrapheap is my home, and I guess I speak for her people."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "121",
+"old": "왜 안 되겠나? 난 내 동족들의 안녕을 진심으로 바라고 있고, 자네가 다치는 것도 보고 싶지 않네.",
+"new": "왜 안 되겠나? 난 우리 사람들의 안녕을 진심으로 바라고 있고, 자네가 다치는 것도 보고 싶지 않네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Why should you not? I have the best interests of my people at heart, and I would"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "125",
+"old": "크립트와 풀즈를 없애줘서 고맙네. 하지만 발전기가 없다면 우리 사람들은 비참하게 살게 될 거야. 혹시 그걸 고칠 수 있겠나?",
+"new": "크립트와 풀즈를 없애줘서 고맙네. 하지만 발전기가 없다면 우리 사람들은 비참하게 살게 될 걸세. 혹시 그걸 고칠 수 있겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "We thank you for getting rid of the Crypts and the Fools. Without the power gene"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "137",
+"old": "그 말 취소하지 않으면 죽여버리겠어.",
+"new": "그 말을 한 대가로 죽여주겠어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I'm going to kill you for saying that."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "140",
+"old": "그럴 줄 알았다, 이 벌레 같은 놈.",
+"new": "그럴 줄 알았네, 이 벌레 같은 놈.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I thought you would, you worm."
+},
+{
+"file": "dialog/demolex.msg",
+"id": "143",
+"old": "무엇을 도와줄까?",
+"new": "무엇을 도와주겠나?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What can I help you with?"
+},
+{
+"file": "dialog/demolex.msg",
+"id": "149",
+"old": "스크랩힙은 우리 마을이야. 우리의 고향이었지. 그리고 바라건대, 다시 그렇게 될 걸세.",
+"new": "스크랩힙은 우리 마을이네. 우리의 고향이었지. 그리고 바라건대, 다시 그렇게 될 걸세.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Scrapheap is our town. It was our home. And it will be again, hopefully."
+},
+{
+"file": "dialog/demophil.msg",
+"id": "102",
+"old": "저건 내 개가 아니야!",
+"new": "저건 내 개가 아니오!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "It ain't my dog!"
+},
+{
+"file": "dialog/demophil.msg",
+"id": "103",
+"old": "그래! 저 동물을 쏴버려!",
+"new": "그렇지! 저 짐승을 쏴버리시오!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Damn right, shoot that beast!"
+},
+{
+"file": "dialog/demophil.msg",
+"id": "112",
+"old": "어쩌면 저놈이 죽을 때까지 말로 설득해 보든가.",
+"new": "어쩌면 저놈이 죽을 때까지 말로 설득할 수 있을지도 모르겠소.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Mebbe you can talk it to death."
+},
+{
+"file": "dialog/demophil.msg",
+"id": "126",
+"old": "난 그 개가 싫어.",
+"new": "난 저 개가 싫소.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I hate that dog."
+},
+{
+"file": "dialog/depfry.msg",
+"id": "101",
+"old": "안녕하신가. 부보안관 토니 프라이일세.",
+"new": "안녕하세요, 친구. 부보안관 토니 프라이입니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hello, friend. Deputy Tony Fry at your service."
+},
+{
+"file": "dialog/depfry.msg",
+"id": "103",
+"old": "당장 내 앞에서 비키지 않는다면 당장 땅에 묻어주도록하지.",
+"new": "비켜, 안 그러면 땅속에 묻히게 될 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Get out of my way or they'll have to plant you six feet under."
+},
+{
+"file": "dialog/depfry.msg",
+"id": "104",
+"old": "내가 안그랬어.",
+"new": "내가 안 그랬어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I didn't do it."
+},
+{
+"file": "dialog/depfry.msg",
+"id": "108",
+"old": "오, 새로 오신 분이군요! 허브에 오신 걸 환영합니다! 상단 일행인 줄 알았는데, 같이 들어오셨나요?",
+"new": "오, 새로 오신 분이군요! 허브에 오신 걸 환영합니다! 캐러밴 일행인 줄 알았는데, 같이 들어오셨나요?",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Oh, a newcomer! Welcome to the Hub! I thought you were part of the caravans. Did"
+},
+{
+"file": "dialog/depfry.msg",
+"id": "111",
+"old": "놀랍지 않네요. 실종 사건이 잇따르고 있긴 해도, 우리 도시의 새로운 주민 대부분은 상단을 따라 들어오니까요. 살기 좋은 도시지만 누구와 어울릴지는 조심하세요. 데커나 그의 부하들 같은 놈들과 엮이면 큰 곤경에 처할 수 있습니다.",
+"new": "놀랍지 않네요. 캐러밴 실종 사건이 잇따르고 있긴 해도, 우리 도시의 새로운 주민 대부분은 캐러밴을 따라 들어오니까요. 살기 좋은 도시지만 누구와 어울릴지는 조심하세요. 데커나 그의 부하들 같은 놈들과 엮이면 큰 곤경에 처할 수 있습니다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'm not surprised. Most of the new members of our city come in with the caravans"
+},
+{
+"file": "dialog/depfry.msg",
+"id": "115",
+"old": "그거 놀랍군요. 밖은 꽤 험한데 말이죠, 특히 상단들이 실종되는 요즘 같은 때엔요. 하지만 이제 안전합니다. 몰타의 매 근처에는 가지 마세요. 데커와 그 일당은 골칫덩이들이거든요.",
+"new": "그거 놀랍군요. 밖은 꽤 험한데 말이죠, 특히 캐러밴들이 실종되는 요즘 같은 때엔요. 하지만 이제 안전합니다. 몰타의 매 근처에는 가지 마세요. 데커와 그 일당은 골칫덩이들이거든요.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "That's surprising. It's been pretty rough out there, especially with the missing"
+},
+{
+"file": "dialog/depfry.msg",
+"id": "119",
+"old": "그런 것 같군. 다른 궁금한 거라도 있어?",
+"new": "그런 것 같군요. 다른 궁금한 거라도 있으신가요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Guess so. So did you have any other questions?"
+},
+{
+"file": "dialog/diana.msg",
+"id": "102",
+"old": "탄디라는 이름의 여성을 찾고 있어. 그녀를 본적이 있어?",
+"new": "탄디라는 이름의 여성을 찾고 있어. 그녀를 본 적이 있어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I'm looking for a woman named Tandi. Have you seen her?"
+},
+{
+"file": "dialog/diana.msg",
+"id": "119",
+"old": "미안하지만 지금은 바뻐. 다른 곳으로 가줄래?",
+"new": "미안하지만 지금은 바빠. 다른 곳으로 가줄래?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I am busy now. Please go elsewhere."
+},
+{
+"file": "dialog/diana.msg",
+"id": "104",
+"old": "데이트 할 생각 있어?",
+"new": "데이트할 생각 있어?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "How about a date?"
+},
+{
+"file": "dialog/dirtnap.msg",
+"id": "102",
+"old": "물의 흐름이 멈춥니다. 당신의 목숨도요.",
+"new": "흐름이 멈췄다. 네 목숨도 마찬가지다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The flow ends. So does your life."
+},
+{
+"file": "dialog/dirtnap.msg",
+"id": "103",
+"old": "워터 펌프를 고쳐줘서 고맙소.",
+"new": "워터 펌프를 고쳐줘서 고맙다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thank you for fixing the water pump."
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "100",
+"old": "이 사물함은 잠겨있습니다.",
+"new": "이 사물함은 잠겨 있습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "The locker is locked."
+},
+{
+"file": "dialog/doclockr.msg",
+"id": "101",
+"old": "사물함에 설치 된 함정을 발견했고, 해제하였습니다.",
+"new": "사물함에 설치된 함정을 발견하고 해제했습니다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You spot a trap on the locker, and disarm it."
+}
+]

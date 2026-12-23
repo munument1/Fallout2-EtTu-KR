@@ -1,0 +1,569 @@
+[
+{
+"file": "dialog/abel.msg",
+"id": "102",
+"old": "넌 여기있으면 안 된다.",
+"new": "넌 여기 있으면 안 된다.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "You are not supposed to be here."
+},
+{
+"file": "dialog/abel.msg",
+"id": "104",
+"old": "당연하지. 난 널 죽이러 왔거든!",
+"new": "당연히 아니지. 난 널 죽이러 왔거든!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Of course not. I'm here to kill you!"
+},
+{
+"file": "dialog/abel.msg",
+"id": "105",
+"old": "왜 그런 말을 합니까?",
+"new": "왜 그런 말을 하지?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Why do you say that?"
+},
+{
+"file": "dialog/abel.msg",
+"id": "106",
+"old": "그래? 네 엄마다!",
+"new": "그래? 네 엄마도!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Oh, yeah? Your momma!"
+},
+{
+"file": "dialog/adytownr.msg",
+"id": "119",
+"old": "새로운 애디툼에 온걸 환영해.",
+"new": "새로운 애디툼에 온 걸 환영해.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Welcome to the new Adytum."
+},
+{
+"file": "dialog/adytownr.msg",
+"id": "112",
+"old": "빨리 다음 캐러밴이 왔으면 좋겠는 걸.",
+"new": "빨리 다음 캐러밴이 왔으면 좋겠는걸.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "I hope the caravans pass by again soon."
+},
+{
+"file": "dialog/airgrd.msg",
+"id": "134",
+"old": "무슨 헛소리야, 그게 무슨 편견이야? 우리가 바로 '인류'라고. 우리도 너만큼 사람이야.",
+"new": "그런 어리석은 편견이 어디 있나? 우리가 바로 '인류'다. 우리도 너만큼이나 인간이다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "What kind of foolish bigotry is that? We are 'humanity'. We're just as human as "
+},
+{
+"file": "dialog/airgrd.msg",
+"id": "136",
+"old": "네가 인간이라니 그럴리가 없어.",
+"new": "네가 인간일 리가 없어.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "There is no possible way that you are human."
+},
+{
+"file": "dialog/alan.msg",
+"id": "109",
+"old": "당신들 중에 첩자가 있는지 찾고 있는데, 운이 별로 없네요. 질문 좀 해도 될까요?",
+"new": "당신들 중에 있는 첩자를 찾고 있는데, 영 운이 없네. 질문 좀 해도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm trying to find a spy within your ranks, but I'm not having much luck. Can I "
+},
+{
+"file": "dialog/alan.msg",
+"id": "112",
+"old": "네가 필요한 철학이란 건 아마 이 총이 아닐까 싶은데 말이야!!",
+"new": "네게 필요한 철학은 커다란 총 한 자루뿐이야!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "The only philosophy you need is a big gun!"
+},
+{
+"file": "dialog/alan.msg",
+"id": "117",
+"old": "너에게 평화를 주도록하지. 영원한 평화를 말이야...",
+"new": "너에게 평화를 좀 주도록 하지. 영원한 평화를 말이야...",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Lemme give you a little peace... eternal peace."
+},
+{
+"file": "dialog/alldogs.msg",
+"id": "114",
+"old": "경험치를 얻었습니다. 필의 개 문제를 해결한 공로로 말입니다.",
+"new": "경험치를 얻었습니다. 필의 개 문제를 해결해 준 보상입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "experience for helping Phil solve his canine conundrum."
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "112",
+"old": "산을 넘어가본적이 있는 건가?",
+"new": "여기 서쪽에 있는 산맥을 넘어 본 적이 있는 건가?",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "Have you been through the mountains west of here?"
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "138",
+"old": "그래 맞아. 난 지금 거짓말을 하고 있지.",
+"new": "그래, 맞아. 거짓말이었어.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You're right, I was lying."
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "204",
+"old": "당신이 믿기 어렵다는 건 알지만, 나는 돕고 싶소.",
+"new": "믿기 어렵다는 건 알지만, 돕고 싶어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I know it's hard for you to trust, but I would like to help."
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "224",
+"old": "느리긴 해도 조금씩 진전은 있소. 질문을 몇 개 더 해도 되겠소?",
+"new": "느리긴 해도 조금씩 진전은 있어. 질문을 몇 개 더 해도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Slow, but I am making some progress. Can I ask you a few more questions?"
+},
+{
+"file": "dialog/aradesh.msg",
+"id": "240",
+"old": "아... 사양하겠소. 다른 처리할 일들이 있어서 말이오.",
+"new": "아... 사양하지. 처리해야 할 다른 일들이 있어서 말이야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Ah... no thanks. I got other stuff I gotta take care of."
+},
+{
+"file": "dialog/baka.msg",
+"id": "102",
+"old": "크립트 놈들이 여기 있으면 안 되지, 안 그래 얘들아? [다른 풀스 일행이 고개를 저음] 당장 떠나는 게 좋을 거다.",
+"new": "크립트 놈들이 여기 있으면 안 되지, 안 그래 얘들아? [다른 풀즈 일행이 고개를 저음] 당장 떠나는 게 좋을 거다.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Crypts should not be here, should they boys? [The other Fools shake their heads."
+},
+{
+"file": "dialog/baka.msg",
+"id": "168",
+"old": "어, 아무것도 아닙니다.",
+"new": "어, 아무것도 아니야.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Uh, nothing."
+},
+{
+"file": "dialog/baka.msg",
+"id": "170",
+"old": "아직 준비가 안 된 것 같습니다.",
+"new": "아직 준비가 안 된 것 같아.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I don't think I'm ready."
+},
+{
+"file": "dialog/baka.msg",
+"id": "171",
+"old": "어, 예. 안녕히 계십시오.",
+"new": "어, 그래. 잘 있어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Uh, yeah. Good bye."
+},
+{
+"file": "dialog/baka.msg",
+"id": "139",
+"old": "크립트(Crypt) 놈들이 장악하고 있으니까! 지금은 놈들의 수가 더 많지만, 네가 우리와 합류한다면 놈들을 물리칠 수 있을 거다.",
+"new": "크립트 놈들이 장악하고 있으니까! 지금은 놈들의 수가 더 많지만, 네가 우리와 합류한다면 놈들을 물리칠 수 있을 거다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Because the Crypts do! They outnumber us for the moment, but if you were to join"
+},
+{
+"file": "dialog/baka.msg",
+"id": "142",
+"old": "너 정말 바보(Fool)로군. 그렇게 쉽게 가입시켜 줄 줄 알았나?",
+"new": "너 정말 바보로군. 그렇게 쉽게 가입시켜 줄 줄 알았나?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are a Fool. Did you think I would let you join that easy?"
+},
+{
+"file": "dialog/baka.msg",
+"id": "145",
+"old": "오, 좋아. 통과다. 넌 이제 풀(Fool)의 일원이다. 배신하면 죽는다. 어쩌구 저쩌구.",
+"new": "오, 좋아. 통과다. 넌 이제 '풀즈'의 일원이다. 배신하면 죽음뿐이다. 어쩌고저쩌고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, ok. You're in. You are now a Fool. Betray us and die. Yadda-yadda-yadda."
+},
+{
+"file": "dialog/baka.msg",
+"id": "147",
+"old": "그래, 풀(Fool)이 된 기분은 어때?",
+"new": "그래, '풀즈'가 된 기분은 어때?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, how does it feel to be a Fool?"
+},
+{
+"file": "dialog/baka.msg",
+"id": "151",
+"old": "그러는 게 좋을 거다. 풀(Fool)의 그 익살스러운 심연을 온전히 이해하는 놈들은 많지 않으니까.",
+"new": "그러는 게 좋을 거다. '풀즈'의 그 익살스러운 심연을 온전히 이해하는 놈들은 많지 않으니까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You'd better. Not many can delve the humorous depths of full Fooldom."
+},
+{
+"file": "dialog/baka.msg",
+"id": "153",
+"old": "음, 그래. 좋은 질문이야. 자, 크립트(Crypt)들을 공격할 계획을 세워야겠지. 저 발전기를 우리가 차지해야 해. 안 그러면 우린 끝장이다.",
+"new": "음, 그래. 좋은 질문이야. 자, 크립트 놈들을 공격할 계획을 세워야겠지. 저 발전기를 우리가 차지해야 해. 안 그러면 우린 끝장이다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hmm, yes. Good question. Well, I suppose we should plan our attack on the Crypts"
+},
+{
+"file": "dialog/baka.msg",
+"id": "155",
+"old": "음, 넌 풀(Fool)의 신참이고, 따라서 가장 소모품 같은 존재니까, 네가 적을 정찰하고 보고해줬으면 한다.",
+"new": "음, 넌 '풀즈'의 신참이고, 따라서 가장 소모품 같은 존재니까, 네가 적을 정찰하고 보고해줬으면 한다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, since you are the newest member of the Fools, and therefore the most expen"
+},
+{
+"file": "dialog/baka.msg",
+"id": "157",
+"old": "저, 공격할까?",
+"new": "자, 이제 공격할까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Well, should we attack?"
+},
+{
+"file": "dialog/baka.msg",
+"id": "161",
+"old": "훌륭해! 풀(Fool)들이여! 전투 개시다!",
+"new": "훌륭해! '풀즈'여! 전투 개시다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Excellent! Fools! We go to battle!"
+},
+{
+"file": "dialog/baka.msg",
+"id": "162",
+"old": "넌 이중 기밀 근신 중인 '풀(Fool)'이다. 근신 기간이 끝나기 전까지는 풀 아머를 받을 수 없어.",
+"new": "넌 이중 기밀 근신 중인 '풀즈'다. 근신 기간이 끝나기 전까지는 풀즈 아머를 받을 수 없어.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are a Fool on double-secret probation.  You don't get Fool armor until you p"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "110",
+"old": "이봐, 난 싸우고 싶지 않아! 그냥 이곳을 둘러보던 중 이었어.",
+"new": "이봐, 평화롭게 가자고! 그냥 이곳을 둘러보던 중이었어.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "Peace, brother! I'm just checking the place out."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "117",
+"old": "이봐, 이미 말했을 텐데! 병신짓은 딴데가서 하라고!",
+"new": "이봐, 이미 말했잖아! 그딴 짓은 딴 데 가서 하라고!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Man, I already talked to you! Take your shit somewhere else!"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "145",
+"old": "네놈의 고통을 보기 위해서지. 자, 어디한번 해볼까.",
+"new": "네놈이 괴로워하는 꼴을 보는 거지. 자, 어디 한번 해볼까.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "To see you suffer. Let's go, hombre, give me what I want."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "167",
+"old": "태도 따위가 아니야. 이건 죽음의 방식이지.",
+"new": "이건 태도 따위가 아니야. 죽음의 방식이지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It ain't 'tude. It's a way of death."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "177",
+"old": "이런 썅! 네가 뭘 잃어버렸는지도 모르잖아! 꺼져 임마!",
+"new": "이런 썅! 네가 뭘 놓치는지도 모르는군! 꺼져!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Bitch! You don't know what you're missing! Get out!"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "185",
+"old": "누가 그런 헛소리를 믿겠어? 어차피 이 멍청이들이 그걸 믿도록 세뇌해야 하니까.",
+"new": "누가 그런 헛소리를 믿겠어? 어차피 저 멍청이들도 세뇌를 해야 그걸 믿는다고.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Who believes in that bullshit? They have to program these morons to believe in t"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "191",
+"old": "누군가 놈들을 고통으로부터 해방시켜줘야할 거야. 나 처럼 말이야...",
+"new": "누군가 저들을 고통에서 해방해 줘야겠군. 나 같은 사람이 말이야...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Someone should put them out of their misery. Like me..."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "195",
+"old": "명령? 누가 그 따위 것을 필요로하지? 살인에 왜 명령이 필요한 거지?",
+"new": "명령이 왜 필요해? 그냥 죽이면 안 되나?",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Who needs the word? Why not just kill them?"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "210",
+"old": "이 곳은 확실히 질이 좀 안좋군.",
+"new": "이곳은 확실히 수준이 좀 떨어지는군.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "This place is strictly low-rent."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "211",
+"old": "진담으로 하는 말인데, 얼마지?",
+"new": "정말? 얼마나 주는데?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Really, how much?"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "216",
+"old": "이봐, 톤!",
+"new": "오, 톤!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Oh, Ton!"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "217",
+"old": "방금껀 잊어버려, 새꺄. 넌 내 타입 아니야.",
+"new": "방금 건 잊어버려, 변태 자식. 넌 내 타입 아니야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Forget it, creep. You ain't my type."
+},
+{
+"file": "dialog/barracus.msg",
+"id": "218",
+"old": "달리 신경쓰지 않는다고? 이럴수가! 그 죽어가는 부분을 듣고 싶군!",
+"new": "다른 건 중요하지 않다고? 웃기지 마! 난 그 죽어 간다는 얘기가 듣고 싶다고!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Nothing else matters? Hell no! I wanna hear about the dying part!"
+},
+{
+"file": "dialog/barracus.msg",
+"id": "138",
+"old": "딴데가서 놀아, 톤은 너 같은 놈을 싫어해.",
+"new": "딴 데 가서 놀아. 톤은 너 같은 놈을 싫어해.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Check it out somewhere else. Ton don't like your company."
+},
+{
+"file": "dialog/barter.msg",
+"id": "113",
+"old": "무기를 집어넣기 전엔 대화하지 않겠소, 이방인.",
+"new": "무기를 집어넣기 전엔 대화하지 않겠네, 이방인.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I'm not going to talk to you unless you holster that weapon, stranger."
+},
+{
+"file": "dialog/barter.msg",
+"id": "111",
+"old": "라드스콜피온들을 처리해 줘서 고맙소, 이방인.",
+"new": "라드스콜피온들을 처리해 줘서 고맙네, 이방인.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Thank you for destroying the radscorpions, stranger."
+},
+{
+"file": "dialog/billy.msg",
+"id": "119",
+"old": "야 잠깐, 너 그 양아치 놈들 중 하나 아닌가?",
+"new": "야, 너도 그 양아치 놈들 중 하나지?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Hey, you're one of those skags aren't you?"
+},
+{
+"file": "dialog/billy.msg",
+"id": "144",
+"old": "아 미안, 고의는 아니야. 그는 그저 널 도와주고 있을 뿐이야.",
+"new": "아 미안, 그런 뜻은 아니었어. 그는 그저 널 도와주려는 거야.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I'm sorry, I didn't mean that. He's just trying to help you."
+},
+{
+"file": "dialog/billy.msg",
+"id": "148",
+"old": "그래 맞아.",
+"new": "퍽이나 그러겠다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Yeah, right."
+},
+{
+"file": "dialog/billy.msg",
+"id": "149",
+"old": "염병하고 있네!",
+"new": "엿이나 먹어, 이 늙다리야!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Up yours, you old fart!"
+},
+{
+"file": "dialog/billy.msg",
+"id": "176",
+"old": "브라민은 확실히 똥을 처ㅆ...아 아니 배변을 많이 보지.",
+"new": "브라민은 진짜 똥을 싸... 아니, 변을 많이 봐.",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Brahmin sure do shi... uh, poop a lot."
+},
+{
+"file": "dialog/billy.msg",
+"id": "200",
+"old": "경험치를 빌리를 지지한 보상으로 획득했습니다.",
+"new": "경험치를 얻었습니다. 빌리를 응원해 준 보상입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "experience for supporting Billy."
+},
+{
+"file": "dialog/billy.msg",
+"id": "201",
+"old": "경험치를 빌리를 쫓아낸 보상으로 획득했습니다.",
+"new": "경험치를 얻었습니다. 빌리를 쫓아낸 보상입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "experience for making Billy run away."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "251",
+"old": "장사는 좀 어때요, 밥?",
+"new": "장사는 좀 어때, 밥?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "How's business, Bob?"
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "253",
+"old": "뭐 그런 셈이죠. 장사는 어때요, 밥?",
+"new": "뭐, 그런 셈이지. 장사는 어때, 밥?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Pretty much, yeah. How's business, Bob?"
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "254",
+"old": "아뇨, 그냥 어떻게 지내나 확인하러 왔어요.",
+"new": "아니, 그냥 어떻게 지내나 보러 왔어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Nah, just checking to see how you're doing."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "255",
+"old": "너 덕분에 아주 끔찍해. 어쩌면 여기서 죽게 놔둘지도 모르지.",
+"new": "네 덕분에 아주 끔찍해. 이러다 여기서 죽게 내버려둘지도 모르지.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Terrible, thanks to you. They might let me die in here for all I know."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "104",
+"old": "이젠 지쳤어, 더 이상 안 내도 돼.",
+"new": "더는 못 버티겠군. 이제 돈은 안 내도 돼.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I can't take the heat. I'm calling off the payments."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "120",
+"old": "어? 아, 그래...",
+"new": "그래? 뭐, 알았어...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You are? Well, okay..."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "231",
+"old": "이구아나 꼬치 하나 주게.",
+"new": "이구아나 꼬치 하나 줘.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Gimme an iguana on a stick."
+},
+{
+"file": "dialog/bitsbob.msg",
+"id": "174",
+"old": "특선 등심나갑니다! 다른 필요한 거라도?",
+"new": "특선 등심 하나 나갑니다! 다른 필요한 거라도?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "One prime cut select, coming up! Anything else?"
+},
+{
+"file": "dialog/billy.msg",
+"id": "150",
+"old": "염병하고 있네!",
+"new": "엿이나 먹어, 이 할망구야!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Up yours, you old hag!"
+}
+]

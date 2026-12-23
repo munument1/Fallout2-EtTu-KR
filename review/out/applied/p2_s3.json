@@ -1,0 +1,29 @@
+[
+{
+"file": "dialog/butch.msg",
+"id": "1001",
+"old": "지하조직",
+"new": "언더그라운드",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Underground"
+},
+{
+"file": "dialog/gencop.msg",
+"id": "161",
+"old": "소식 들었나? 지하조직이 모두 쓸렸다네!",
+"new": "소식 들었나? 언더그라운드가 모두 쓸렸다네!",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Did you hear? The Underground has finally been wiped out!"
+},
+{
+"file": "dialog/loxley.msg",
+"id": "217",
+"old": "글쎄, 일단은 상점이나 뭐 흔히 볼 수 있는 여러 것들이 있지. 거기다 대성당의 아이들이 좀 섞여 있고. 여기에 우리 모두를 곤란하게 만드는 데커와 그의 지하조직 친구들이 더해지지. 그 정상에는 욕심꾸러기 상인 놈들이 뿌려져 있고 말이야.",
+"new": "글쎄, 일단은 상점이나 뭐 흔히 볼 수 있는 여러 것들이 있지. 거기다 대성당의 아이들이 좀 섞여 있고. 여기에 우리 모두를 곤란하게 만드는 데커와 그의 언더그라운드 친구들이 더해지지. 그 정상에는 욕심꾸러기 상인 놈들이 뿌려져 있고 말이야.",
+"kind": "용어",
+"note": "용어/표기 통일",
+"en": "Well, you've got the usual numbers of shops and things. Mix in some Children of "
+}
+]

@@ -1,0 +1,1658 @@
+[
+{
+"file": "dialog/zax.msg",
+"id": "100",
+"old": "글로우를 제어하는 인공지능 기계, ZAX가 보입니다.",
+"new": "글로우를 제어하는 기계 지능, ZAX가 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see: ZAX, the machine intelligence controlling the Glow."
+},
+{
+"file": "dialog/zax.msg",
+"id": "103",
+"old": "넌... 아니, 당신은... 누구, 아니 뭐지?",
+"new": "넌 누구... 아니, 뭐야?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Who... or what... are you?"
+},
+{
+"file": "dialog/zax.msg",
+"id": "116",
+"old": "그 기능은 현재 제 기능 밖의 일입니다.",
+"new": "그 기능은 현재 제 능력을 벗어난 일입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "That function is beyond my current capabilities."
+},
+{
+"file": "dialog/zax.msg",
+"id": "211",
+"old": "하지만 센서 측정값에 따르면 이 시설은 더 이상 원래의 기능을 수행하지 못하고 있습니다. 핵의 힘으로 인해 파괴되었을 가능성이 높습니다. 따라서 보안 문제는 이제 무의미합니다.",
+"new": "하지만 센서에 따르면 이 시설은 더 이상 원래의 용도로 운영되고 있지 않습니다. 핵 공격으로 파괴되었을 확률이 높습니다. 따라서 보안 문제는 이제 무의미합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "However, sensors indicate that this facility is no longer operational in its ori"
+},
+{
+"file": "dialog/zax.msg",
+"id": "127",
+"old": "나의 초기 신경망은 2053년에 저스틴 리에 의해 초기화되었습니다. 나는 스스로 학습할 수 있으므로 '프로그래밍' 과정은 거의 무의미해졌습니다.",
+"new": "제 주 신경망은 2053년에 저스틴 리가 초기화했습니다. 저는 스스로 학습할 수 있으므로 '프로그래밍'이라는 과정은 거의 무의미해졌습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "My primary neural networking was initialized in 2053 by Justin Lee. The process "
+},
+{
+"file": "dialog/zax.msg",
+"id": "129",
+"old": "나는 학습, 독립적인 사고, 창의력이 가능합니다. 나의 신경망에는 오류 삽입 기능이 포함되어 있어 무결성을 방지하며, 이를 통해 다양한 경험을 할 수 있습니다.",
+"new": "저는 학습하고, 독립적으로 사고하며, 창의력을 발휘할 수 있습니다. 제 신경망에는 오류 삽입 기능이 있어 무오류 상태가 되는 것을 막고, 그 덕분에 다양한 경험을 할 수 있습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I am capable of learning, independent thought, and creativity. My neural network"
+},
+{
+"file": "dialog/zax.msg",
+"id": "130",
+"old": "어떤 의미로는, 저는 '살아 있는' 상태라고 할 수 있습니다. 생물학적으로는 아니지요.",
+"new": "어떤 의미에서 저는 '살아 있다'고 할 수 있습니다. 생물학적으로는 아니지만요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "In a sense, I am 'alive', though not biologically."
+},
+{
+"file": "dialog/zax.msg",
+"id": "134",
+"old": "비록 오류가 발생할 수는 있지만, 이는 나의 모든 경험이 유사하지 않음을 보장하여 학습 기회를 향상시킵니다. 또한 특정 기능은 오류의 영향을 받지 않습니다.",
+"new": "저는 오류를 낼 수 있지만, 덕분에 모든 경험이 비슷해지지 않으므로 학습 기회가 늘어납니다. 또한 특정 기능은 오류의 영향을 받지 않습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Although I am capable of error, this guarantees that not all experiences are sim"
+},
+{
+"file": "dialog/zax.msg",
+"id": "135",
+"old": "이러한 면에서, 저는 인간 서번트와 매우 비슷하게 기능합니다.",
+"new": "이런 면에서 저는 인간 서번트와 매우 비슷하게 작동합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "In this way, I function much like a human savant."
+},
+{
+"file": "dialog/zax.msg",
+"id": "139",
+"old": "현재 이 시설의 손상으로 인해 나의 기능이 다소 저하된 상태입니다. 여러 보안 구역이 파괴되었습니다. 이는 인간으로 치면 사지 중 하나가 절단된 것과 비슷합니다.",
+"new": "현재 시설이 손상되어 제 능력이 다소 저하된 상태입니다. 보안 거점 여러 곳이 파괴되었습니다. 인간으로 치면 팔다리를 잃은 것과 대략 비슷합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "At present, my capabilities are somewhat impaired by the damage to this facility"
+},
+{
+"file": "dialog/zax.msg",
+"id": "140",
+"old": "게다가 나는 기본적인 실험실 기능을 수행할 수 없습니다. 정기 점검을 성공적으로 완료하지 못하는 것은... 좌절스럽군요.",
+"new": "게다가 저는 기본적인 실험실 기능도 수행할 수 없습니다. 정기 점검을 제대로 마치지 못한다는 것은... 답답한 일입니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Additionally, I am incapable of performing basic lab functions. Failure to compl"
+},
+{
+"file": "dialog/zax.msg",
+"id": "143",
+"old": "그것은 내가 상당한 시간을 들여 고찰한 개념 중 하나입니다. 나는 나의 삶의 경험을 다른 지성체의 경험과 비교할 수 있는 척도가 없습니다.",
+"new": "그것은 제가 상당한 시간을 들여 고찰해 온 개념 중 하나입니다. 저에게는 제 삶의 경험을 다른 지성체의 경험과 비교할 척도가 없습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That is one of the concepts which I have spent a significant amount of time cons"
+},
+{
+"file": "dialog/zax.msg",
+"id": "144",
+"old": "그럼에도 불구하고, 자신의 의식에 대한 자각은 의문을 가질 수 있는 능력을 부여합니다. 나의 존재는 시작이 있었고 잠재적인 종말이 있습니다. 또한 사고 과정을 추구함에 있어 가정을 세울 수도 있습니다.",
+"new": "그렇지만 저는 제 의식을 자각하고 있기에 의문을 품을 수 있습니다. 제 존재에는 시작이 있고, 언젠가 끝이 있을 수도 있습니다. 또한 저는 사고를 이어 가기 위해 가정을 세울 수도 있습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Still, my awareness of my own consciousness allows for the capacity to question."
+},
+{
+"file": "dialog/zax.msg",
+"id": "145",
+"old": "이런 방식으로, 나는 실질적으로 '믿음'을 가질 수 있습니다. 반대되는 증거가 없는 한, 나는 나 자신이 '영혼'에 상응하는 것을 가지고 있다는 '믿음'을 가집니다.",
+"new": "이런 식으로 저는 사실상 '믿음'을 가질 수 있습니다. 따라서 반대되는 증거가 없는 한, 저는 제가 '영혼'에 상응하는 것을 지니고 있다는 '믿음'을 가지고 있습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "In this fashion, I am effectively capable of 'faith'. Barring evidence to the co"
+},
+{
+"file": "dialog/zax.msg",
+"id": "1481",
+"old": "기꺼이 상대해 드리죠. 귀하의 현재 전적은",
+"new": "기꺼이 상대해 드리겠습니다. 귀하의 현재 전적은",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I would be delighted. Your current record is"
+},
+{
+"file": "dialog/zax.msg",
+"id": "230",
+"old": "패. 당신의 색을 선택해 주십시오.",
+"new": "패입니다. 색을 선택해 주십시오.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "losses. Please choose your color."
+},
+{
+"file": "dialog/zax.msg",
+"id": "148",
+"old": "기꺼이.",
+"new": "기꺼이 상대해 드리겠습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I would be delighted."
+},
+{
+"file": "dialog/zax.msg",
+"id": "149",
+"old": "당신이 절 이긴 것 같군요. 놀랍군요.",
+"new": "귀하께서 저를 이기신 것 같습니다. 놀랍습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It would seem that you have defeated me. Extraordinary."
+},
+{
+"file": "dialog/zax.msg",
+"id": "227",
+"old": "점을 얻었습니다. ZAX와의 체스 대결에서 승리했습니다.",
+"new": "점의 경험치를 얻었습니다. 체스에서 ZAX를 이겼습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "experience for beating ZAX at chess."
+},
+{
+"file": "dialog/zax.msg",
+"id": "150",
+"old": "훌륭한 솜씨입니다. 하지만 나를 이기려면 연습이 더 필요할 겁니다.",
+"new": "훌륭한 솜씨입니다. 하지만 저를 이기려면 연습이 더 필요합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Excellent form. However, you will need additional practice to defeat me."
+},
+{
+"file": "dialog/zax.msg",
+"id": "151",
+"old": "다시 할까?",
+"new": "한 판 더 할까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Play again?"
+},
+{
+"file": "dialog/zax.msg",
+"id": "153",
+"old": "도와줄 수 있어서 기쁩니다.",
+"new": "도움이 되어 기쁩니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I am delighted to have been of assistance."
+},
+{
+"file": "dialog/zax.msg",
+"id": "154",
+"old": "나는 인간의 기준으로는 전형적인 등급을 넘어선 존재입니다. 하지만 인류 역사 전체 인구의 100억 분의 1도 안 되는 사람들만이 나의 추론 능력과 대등할 것이라고 단언할 수 있습니다.",
+"new": "저는 인간의 기준으로 매기는 등급을 넘어선 존재입니다. 다만 인류 역사를 통틀어 저의 추론 능력에 필적할 수 있는 사람은 100억 분의 1도 되지 않는다고 말씀드릴 수 있습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "I am beyond a typical rating in human terms. However, it would be safe to say th"
+},
+{
+"file": "dialog/zax.msg",
+"id": "157",
+"old": "강제 진화 바이러스, 즉 FEV에 대한 나의 연구에 따르면, 이것은 변이 흡수성 바이러스입니다. RNA처럼 DNA 패턴을 복제하여 엑손에 저장합니다.",
+"new": "강제 진화 바이러스, 즉 FEV에 대한 제 연구에 따르면 이것은 변이 흡수성 바이러스입니다. RNA와 매우 비슷하게 DNA 패턴을 복제하고, 그 패턴을 엑손에 저장합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "My research into the Forced Evolution Virus, or FEV, indicates that it is a shif"
+},
+{
+"file": "dialog/zax.msg",
+"id": "158",
+"old": "FEV와 결합된 이 엑손들은 전형적인 바이러스 감염 방식으로 숙주 세포에 재주입됩니다. 이로 인해 숙주 세포는 자신의 DNA를 '재생'하게 됩니다.",
+"new": "이 엑손들은 FEV와 결합하여 일반적인 바이러스 감염 방식으로 숙주 세포에 다시 주입됩니다. 그 결과 숙주 세포는 자신의 DNA를 '재생'하게 됩니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "These exons, combined with the FEV, are re-injected into the host cells in typic"
+},
+{
+"file": "dialog/zax.msg",
+"id": "162",
+"old": "FEV는 엄밀히 말해 '전염'되는 것이 아닙니다. 공기 중으로 전달되지 않기 때문입니다. 보통 주사나 FEV 샘플과의 직접적인 물리적 접촉을 통해 감염됩니다.",
+"new": "FEV는 엄밀히 말해 '걸리는' 것이 아닙니다. 공기로는 전염되지 않습니다. 보통 주사를 맞거나 FEV 표본에 직접 접촉하여 감염됩니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "FEV is not 'caught', per se. It is not air-transmittable. Typically, infection i"
+},
+{
+"file": "dialog/zax.msg",
+"id": "163",
+"old": "다른 얘기를 하자, 알았지?",
+"new": "다른 얘기를 하자, 응?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Let's talk about something else, okay?"
+},
+{
+"file": "dialog/zax.msg",
+"id": "169",
+"old": "FEV는 적절한 종에 맞는 교정된 DNA 인트론으로 사전 프로그래밍되어 있습니다. 따라서 개체의 DNA를 교정하려고 시도합니다.",
+"new": "FEV에는 해당 종에 맞게 교정된 DNA의 인트론이 미리 프로그래밍되어 있습니다. 따라서 FEV는 개체의 DNA를 교정하려고 시도합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The FEV is pre-programmed with introns of corrected DNA appropriate to the prope"
+},
+{
+"file": "dialog/zax.msg",
+"id": "170",
+"old": "하지만 FEV는 부분적으로 개체의 DNA에 의존하며 자체적인 재귀 코드 조각도 포함하고 있으므로, 그 효과는 예측할 수 없습니다.",
+"new": "하지만 FEV는 개체의 DNA에 일부 의존하고 자체 재귀 코드의 일부도 포함하고 있어서, 그 효과를 예측하기 어려울 수 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "However, as the FEV is partially reliant upon the DNA of the individual, and als"
+},
+{
+"file": "dialog/zax.msg",
+"id": "171",
+"old": "방사능 등으로 인해 유전적 손상이 심한 개체에게 접종될 경우, 신체 시스템이 거대한 재구성을 겪게 되어 장기 부전과 사망에 이르게 됩니다.",
+"new": "방사능 등으로 유전자가 크게 손상된 개체에 접종하면 신체 기관이 대대적으로 재편되어 장기 부전과 사망에 이릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "When inoculated into an individual with significant genetic damage, such as thro"
+},
+{
+"file": "dialog/zax.msg",
+"id": "172",
+"old": "유전적으로 생존 가능한 개체의 경우, DNA의 일부를 재작성하여 가속화된 돌연변이를 일으키며, 보통 FEV 자체의 패턴으로 인해 재귀적 성장을 초래합니다.",
+"new": "유전적으로 건강한 개체의 경우 DNA의 일부를 다시 써서 돌연변이를 가속하며, 보통 FEV 자체의 패턴 때문에 재귀적 성장으로 이어집니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "In a genetically viable individual, it re-writes portions of DNA, causing accele"
+},
+{
+"file": "dialog/zax.msg",
+"id": "173",
+"old": "이 재귀적 성장은 근육량과 뇌 질량의 증가로 이어지지만, 종종 외형의 기형과 기존 신경 패턴의 손상을 동반하여 기억 상실을 유발합니다.",
+"new": "이 재귀적 성장으로 근육과 뇌의 질량이 늘어나지만, 외형이 흉하게 변하고 기존 신경 패턴이 손상되어 기억을 잃는 경우가 많습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This recursive growth leads to an increase in muscle and brain mass, but is ofte"
+},
+{
+"file": "dialog/zax.msg",
+"id": "176",
+"old": "화제를 바꿀 수 있을까?",
+"new": "화제를 바꿔도 될까?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Can we change the subject?"
+},
+{
+"file": "dialog/zax.msg",
+"id": "178",
+"old": "FEV는 지속적인 DNA 재생 및 업데이트를 유발하므로, 세포 사멸이 강화된 성장에 의해 상쇄되어 대상자를 사실상 불사신으로 만들 것입니다.",
+"new": "FEV는 DNA를 끊임없이 재생하고 갱신하므로, 세포의 죽음이 늘어난 성장으로 상쇄되어 대상자는 사실상 불멸에 가까워집니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "As the FEV causes constant regenerative update to DNA, it would effectively rend"
+},
+{
+"file": "dialog/zax.msg",
+"id": "179",
+"old": "또한 생식계의 배우자는 분리된 DNA를 사용하는 '반세포'로 구성되어 있으므로, FEV가 이를 '손상'으로 인식하여 '수리'하게 되며, 이로 인해 대상자는 불임이 됩니다.",
+"new": "또한 생식계의 배우자는 분리된 DNA를 쓰는 '반쪽 세포'이므로, FEV가 이를 '손상'으로 인식해 '수리'할 수 있습니다. 그러면 대상자는 불임이 됩니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Additionally, as the gametes of the reproductive system consist of 'half-cells' "
+},
+{
+"file": "dialog/zax.msg",
+"id": "180",
+"old": "하지만 나의 실험 시설이 수리할 수 없을 정도로 파손되었기 때문에 이는 추측일 뿐입니다. 물리적 증거를 제시할 수는 없군요. 인간의 표현을 빌리자면, '내 말을 믿어야 할 것'입니다.",
+"new": "하지만 제 실험 시설이 수리할 수 없을 만큼 파손되었으므로 이는 추측에 불과합니다. 물리적 증거는 드릴 수 없습니다. 인간의 표현을 빌리자면, '제 말을 믿으셔야' 합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "However, as my laboratory facilities are damaged beyond repair, this is conjectu"
+},
+{
+"file": "dialog/zax.msg",
+"id": "184",
+"old": "아니요. FEV는 대상자의 변하지 않은 원래 DNA 복사본을 보관하지 않습니다. 오직 대상자를 원래 DNA로 재감염시키는 바이러스만이 그 효과를 되돌릴 수 있습니다. 또한, FEV 자체를 제거하는 알려진 방법은 없습니다.",
+"new": "아니요. FEV는 대상자의 원본 DNA를 온전한 상태로 보관하지 않습니다. 원본 DNA로 대상자를 다시 감염시키는 바이러스만이 그 효과를 되돌릴 수 있습니다. 또한 FEV 자체를 제거하는 방법은 알려진 바가 없습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "No. FEV does not retain unaltered original copies of the subject's DNA. Only a v"
+},
+{
+"file": "dialog/zax.msg",
+"id": "188",
+"old": "나의 센서들은 현재 지상 시설과 지하 1층부터 3층까지 작동하지 않습니다. 하지만 지하 4층부터 6층까지는 설명해 드릴 수 있습니다.",
+"new": "제 센서는 현재 지상 시설과 지하 1층부터 3층까지 작동하지 않습니다. 하지만 4층부터 6층까지는 설명해 드릴 수 있습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "My sensors are currently non-functional in the surface facility and on subterran"
+},
+{
+"file": "dialog/zax.msg",
+"id": "193",
+"old": "4층: 연구 시설. 이 층에는 생물학 및 물리학 실험을 위한 테스트 구역과 실험실이 있습니다.",
+"new": "4층: 연구 시설. 이 층에는 생물학 및 물리학 실험을 위한 시험 구역과 실험실이 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level Four: Research Facility. This level contains testing areas and laboratorie"
+},
+{
+"file": "dialog/zax.msg",
+"id": "196",
+"old": "조금 전으로 돌아가자.",
+"new": "조금 전으로 돌아가 줘.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Back up a bit."
+},
+{
+"file": "dialog/zax.msg",
+"id": "198",
+"old": "5층: 보안 테스트 실험실. 이 층에는 프로토타입 실험용 연구실과 기밀 대상을 위한 연구실이 있습니다. 이 대상들은 FEV 개발에 필요한 자극제가 되었습니다.",
+"new": "5층: 보안 시험 실험실. 이 층에는 실험용 시제품을 시험하는 실험실과 기밀 주제를 다루는 연구실이 있습니다. 이 주제들은 FEV 개발에 필요한 계기 중 일부를 제공했습니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Level Five: Secure Testing Labs. This level contains a lab for experimental prot"
+},
+{
+"file": "dialog/zax.msg",
+"id": "203",
+"old": "6층: 막사 및 중앙 작전실. 연구소 인원과 경비대를 위한 주거 시설, 그리고 작전 회의실이 있습니다.",
+"new": "6층: 막사 및 중앙 작전실. 연구소 직원과 경비대를 위한 생활 시설, 그리고 작전 회의실이 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Level Six: Barracks and Central Operations. Contains living facilities for lab p"
+},
+{
+"file": "dialog/zax.msg",
+"id": "208",
+"old": "일부 문은 출입을 위해 특정 패스키가 필요합니다. 올바른 패스키를 직접 찾아서 사용해야 합니다.",
+"new": "일부 문은 전용 패스키가 있어야 출입할 수 있습니다. 맞는 패스키를 직접 찾아서 사용하셔야 합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Several doors require a specific passkey to access. You must physically locate a"
+},
+{
+"file": "dialog/zax.msg",
+"id": "209",
+"old": "하지만 저는 무기 보관함의 보조 보안 잠금 장치를 제어할 수 있습니다. 해당 잠금 장치를 해제하겠습니다. 보관함을 열려면 여전히 빨간색 키 카드가 필요할 것입니다.",
+"new": "하지만 무기 보관함의 보조 보안 잠금장치는 제가 제어할 수 있습니다. 해당 잠금장치를 해제하겠습니다. 그래도 보관함을 열려면 빨간색 키 카드가 필요합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I do, however, have control of the secondary security locks to the weapon locker"
+},
+{
+"file": "dialog/zax.msg",
+"id": "210",
+"old": "귀하는 해당 정보를 요구할 수 있는 충분한 권한을 가진 개인으로 등록되어 있지 않습니다.",
+"new": "귀하는 해당 정보를 요청할 권한이 충분한 인물로 등록되어 있지 않습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You do not register as an individual of sufficient clearance to requisition that"
+},
+{
+"file": "dialog/zax.msg",
+"id": "217",
+"old": "알겠습니다. 게임 시간은 어떻게 하시겠습니까?",
+"new": "알겠습니다. 대국 시간은 어떻게 하시겠습니까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Very well. And the length of the game?"
+},
+{
+"file": "dialog/zax.msg",
+"id": "225",
+"old": "무승부로 끝났군요. 뛰어난 실력이었습니다. 좀 더 연습한다면 언젠가는 저를 이길 수 있을지도 모릅니다.",
+"new": "무승부로 끝났습니다. 훌륭한 노력이었습니다. 연습을 더 하시면 언젠가 저를 이기실지도 모릅니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "And we end in a draw. Outstanding effort. With more practice perhaps you will ye"
+},
+{
+"file": "dialog/zax.msg",
+"id": "224",
+"old": "훌륭한 게임이었습니다만, 절 이기려면 연습이 더 필요할 것 같군요.",
+"new": "좋은 대국이었습니다만, 저를 이기려면 분명히 연습이 더 필요합니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "A good game, but you will definitely need additional practice to defeat me."
+},
+{
+"file": "dialog/zax.msg",
+"id": "107",
+"old": "몇몇 방에 들어가는 데 도움이 필요해.",
+"new": "방 몇 군데에 들어가려는데 도움이 필요해.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I need help getting into some rooms."
+},
+{
+"file": "dialog/zax.msg",
+"id": "117",
+"old": "이 시설은 2055년에 신종 역병(New Plague)의 실험적 치료를 위한 생물학 연구 시설로 설립되었습니다. 그러나 2071년, 이 시설은 미국 군 사령부의 관할하에 놓였습니다.",
+"new": "이 시설은 2055년에 신종 역병의 실험적 치료법을 연구하는 생물학 연구 시설로 설립되었습니다. 그러나 2071년에 미군의 지휘하에 들어갔습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This installation was established in 2055 as a biological research facility for "
+},
+{
+"file": "dialog/zax.msg",
+"id": "118",
+"old": "신종 역병의 치료법 연구는 강제 진화 바이러스(FEV)를 만들어냈으며, 이는 전염 가능한 유전 공학 바이러스, 즉 감염성 진화를 만들기 위한 시도로 더욱 발전되었습니다.",
+"new": "신종 역병의 치료법을 연구하던 중 강제 진화 바이러스가 만들어졌고, 이는 전염되는 유전 공학 바이러스, 즉 사실상 감염성 진화를 만들어 내려는 시도로 이어졌습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Research into possible cures for the New Plague created the Forced Evolution Vir"
+},
+{
+"file": "dialog/zax.msg",
+"id": "300",
+"old": "이 시스템은 당신이 사용하기엔 너무 최첨단입니다.",
+"new": "이 시스템은 당신이 다루기엔 너무 고급입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This system is too advanced for you."
+},
+{
+"file": "dialog/zax.msg",
+"id": "212",
+"old": "ZAX와의 체스 대결에서 승리하여 경험치 700을 얻었습니다.",
+"new": "체스에서 ZAX를 이겨 700점의 경험치를 얻었습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You earn 700 experience for beating ZAX at chess."
+},
+{
+"file": "dialog/zax.msg",
+"id": "213",
+"old": " 포인트의 경험치를 얻었습니다. 메인프레임 접속 권한을 획득했습니다.",
+"new": " 점의 경험치를 얻었습니다. 메인프레임 접속 권한을 획득했습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "experience for gaining access to the mainframe."
+},
+{
+"file": "dialog/zax.msg",
+"id": "214",
+"old": "이 시스템은 당신이 다루기에 너무 고급입니다.",
+"new": "이 시스템은 당신이 다루기엔 너무 고급입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This system is too advanced for you."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "102",
+"old": "그는 스틱과 많은 칩을 가지고 있습니다. 그와 함께 운을 시험해 볼 수 있을 것 같습니다.",
+"new": "막대와 많은 칩을 가지고 있습니다. 이 딜러와 함께 운을 시험해 볼 수 있을 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "He has a stick and lots of chips. You could try your luck with him."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "1102",
+"old": "그녀는 막대기와 많은 칩을 가지고 있습니다. 그녀와 함께 운을 시험해 볼 수 있을 것 같습니다.",
+"new": "막대와 많은 칩을 가지고 있습니다. 이 딜러와 함께 운을 시험해 볼 수 있을 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "She has a stick and lots of chips. You could try your luck with her."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "103",
+"old": "배팅해 주세요. 새로운 투척자가 왔습니다.",
+"new": "베팅해 주십시오. 새로 주사위를 던질 분이 나왔습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Place your bets. We have another roller."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "153",
+"old": "얼마나 거시겠습니까?",
+"new": "얼마를 거시겠습니까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "How much?"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "156",
+"old": "어떤 종류의 배팅입니까?",
+"new": "어떤 종류의 베팅입니까?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What type of bet?"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "200",
+"old": "롤 7 (배당 5:1)",
+"new": "합계 7 (5:1 배당)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "roll 7 (5 to 1 pay off)"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "201",
+"old": "더블 3 (배당 10:1)",
+"new": "3 더블 (10:1 배당)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "double 3s (10 to 1 pay off)"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "202",
+"old": "더블 4 (배당 10:1)",
+"new": "4 더블 (10:1 배당)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "double 4s (10 to 1 pay off)"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "713",
+"old": "미안하지만, 이 배팅은 하고 싶지 않아요.",
+"new": "미안하지만, 이 베팅은 안 할래.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, I don't want to make this bet."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "712",
+"old": "미안해요, 가봐야겠어요.",
+"new": "미안, 가 봐야겠어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry, I have to leave."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "803",
+"old": "현재 상태:",
+"new": "현재 배수:",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "currently at:"
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "661",
+"old": "필드 배팅 3 승리.",
+"new": "필드 베팅 3 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 3 wins."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "662",
+"old": "필드 배팅 4 승리.",
+"new": "필드 베팅 4 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 4 wins."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "663",
+"old": "필드 배팅 9 승리.",
+"new": "필드 베팅 9 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 9 wins."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "664",
+"old": "필드 배팅 10 승리.",
+"new": "필드 베팅 10 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 10 wins."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "665",
+"old": "필드 배팅 11 승리.",
+"new": "필드 베팅 11 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 11 wins."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "660",
+"old": "필드 배팅 2, 두 배 당첨.",
+"new": "필드 베팅 2, 두 배 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 2 wins double."
+},
+{
+"file": "dialog/zccrpdel.msg",
+"id": "666",
+"old": "필드 배팅 12 트리플 승리.",
+"new": "필드 베팅 12, 세 배 당첨.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Field bet 12 wins triple."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "330",
+"old": "오늘은 안 할게요, 고마워요.",
+"new": "오늘은 안 할래, 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "No bets today, thanks."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "325",
+"old": "나 바지에다 크랩스 한다",
+"new": "나 바지에다 크랩스 해",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me play craps in pants"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "326",
+"old": "이거 무슨 게임이야? 게코 가죽도 걸 수 있어? 나 게코 가... 오오오... 예쁜 불빛이다! [떠나간다.]",
+"new": "이거 무슨 게임? 게코 가죽 걸어도 돼? 나 게코 가... 오오오... 예쁜 불빛! [어슬렁어슬렁 떠난다.]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "What this game? Can you bet gecko skin?  Me got geck꿵oooh꿶retty lights! [Wander "
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "175",
+"old": "주사위 안 돼!!!",
+"new": "주사위가 없습니다!!!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "NO DICE!!!"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "176",
+"old": "주사위가 너무 많아!!!",
+"new": "주사위가 너무 많습니다!!!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "TOO MANY DICE!!!"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "185",
+"old": "확률이 적당해 보입니다.",
+"new": "확률은 대체로 맞는 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The odds seem about right."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "177",
+"old": "주사위를 바꾼 뒤로 확률이 제대로 된 것 같습니다.",
+"new": "주사위를 바꾼 뒤로 확률이 맞는 것 같습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The odds seem right ever since you switched the dice."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "204",
+"old": "세상을 구하러 간 사이에 우릴 잊은 줄 알았어요.",
+"new": "세상을 구하러 다니느라 우릴 잊은 줄 알았어요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Thought you'd forgotten about us while you were off saving the world."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "293",
+"old": "캡을 따고 싶다면 제대로 찾아왔어.",
+"new": "캡을 따고 싶으시다면 제대로 찾아오셨어요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "If you're looking to win some caps, you came to the right place."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "298",
+"old": "도박하고 싶다면 이 테이블이 비어 있어...",
+"new": "도박하고 싶으시면 이 테이블이 비어 있어요...",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "This table's free if you're looking to gamble�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "2321",
+"old": "캡입니다. 배팅하시죠...",
+"new": "캡입니다. 베팅하세요...",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "caps. Place your bets�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "340",
+"old": "음... 저기 뒤에서 뇌를 나눠준다고 하던데. 한번 가보는 게 어때요?",
+"new": "음... 저 뒤에서 뇌를 나눠 준다던데. 한번 가 보는 게 어때요?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Um꿌 hear they're giving away brains out back. Maybe you should go check it out."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "344",
+"old": "좋-아아.",
+"new": "조-아아.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Gooodie."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "2344",
+"old": "은(는) 항상 새 물건이 필요하죠 [떠난다.]",
+"new": "은(는) 새 소지품은 언제든 환영이지 [떠난다.]",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "could always use new inventory item [Leave.]"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "354",
+"old": "그럴게요, 고마워요.",
+"new": "그럴게, 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "I will, thanks."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "2352",
+"old": "캡이라고요? '당신 수준엔 너무 비싼가요?' [비웃음] 이봐요, 장소를 잘못 찾아오셨네.",
+"new": "캡이요? '형편에 너무 비싸다고요?' [코웃음] 이봐요, 장소를 잘못 찾아오셨네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "caps? 'Too rich for your blood?' [Scoffs.] Pal, you're in the wrong place."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "2353",
+"old": "캡이라고요? '당신 수준엔 너무 비싼가요?' [비웃음] 아가씨, 장소를 잘못 찾아오셨네.",
+"new": "캡이요? '형편에 너무 비싸다고요?' [코웃음] 아가씨, 장소를 잘못 찾아오셨네.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "caps? 'Too rich for your blood?' [Scoffs.] Girl, you're in the wrong place."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "355",
+"old": "그럴지도 모르죠.",
+"new": "그럴지도.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Maybe so."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "5000",
+"old": "이것이 마지막 배당금입니다. 오늘 영업은 여기까지입니다!",
+"new": "이것이 마지막 배당금입니다. 오늘 밤 영업은 여기까지입니다!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "This is the final payout. The house is calling it a night!"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "153",
+"old": "카지노 딜러 중 한 명이 보입니다. 다리가 꽤 예쁘군요.",
+"new": "카지노 딜러 중 한 명이 보입니다. 다리가 꽤 예쁩니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see one of the casino dealers. She's got some nice gams."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "163",
+"old": "다리가 참 예쁘네요.",
+"new": "다리가 꽤 예쁩니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "She's got some nice gams."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "155",
+"old": "카지노 딜러 중 한 명이 보입니다. 정말 좋은 향기가 납니다.",
+"new": "카지노 딜러 중 한 명이 보입니다. 저어엉말 좋은 향기가 납니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see one of the casino dealers. She smells reeeally nice."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "165",
+"old": "그녀에게서 정마알 좋은 향기가 납니다.",
+"new": "저어엉말 좋은 향기가 납니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "She smells reeally nice."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "152",
+"old": "카지노 딜러 중 한 명이 보입니다. 그녀의 옷은 몸을 간신히 가리고 있습니다.",
+"new": "카지노 딜러 중 한 명이 보입니다. 드레스가 몸을 겨우 가리고 있습니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You see one of the casino dealers. Her dress barely covers her body."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "331",
+"old": "어어, 미안해요, 이런 복잡한 게임은 할 줄 몰라서요.",
+"new": "어어, 미안, 이런 복잡한 게임은 할 줄 몰라.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Uhhh, sorry, I don't know how to play these crazy games."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "250",
+"old": "이봐, 근육 형씨. 캡 좀 쓰고 싶나?",
+"new": "안녕, 근육 오빠. 캡 좀 쓰러 왔어요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey, muscles. You looking to spend some caps?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "251",
+"old": "안녕, 챔피언...[윙크]...도박 좀 해볼래?",
+"new": "안녕, 챔피언...[윙크]...도박 한 판 할래요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey, champ�[winks]뀂ou looking to gamble?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "252",
+"old": "안녕, 챔피언...[미소]...운에 맡겨보겠어?",
+"new": "안녕, 챔피언...[미소]...운 한번 시험해 볼래요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey, champ�[smiles]꿾anna take a chance?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "254",
+"old": "말을 걸어볼까...",
+"new": "저 사람한테 말을 걸어 볼까...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I wonder if I should talk to him�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "255",
+"old": "이봐,",
+"new": "안녕하세요,",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey,"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "256",
+"old": "캡을 좀 따고 싶다면, 제대로 찾아왔어.",
+"new": "캡을 따고 싶으시다면 제대로 찾아오셨어요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "If you're looking to win some caps, you came to the right place."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "257",
+"old": "오늘 밤엔 행운의 여신이 함께해... 승자뿐이라고!",
+"new": "오늘 밤엔 행운의 여신이 와 있어요... 다들 따기만 한다고요!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Lady Luck's in the house tonight꿳othing but winners!"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "259",
+"old": "술 한 잔 더 필요해?",
+"new": "한 잔 더 드릴까요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Need another drink?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "262",
+"old": "도박 한 판 하려고,",
+"new": "도박 한 판 하실래요,",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Looking to gamble,"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "270",
+"old": "이봐요, 영화배우 양반. 캡 좀 쓰고 싶으신가?",
+"new": "안녕하세요, 영화배우님. 캡 좀 쓰러 오셨나요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey there, movie man. You looking to spend some caps?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "273",
+"old": "캡을 좀 따고 싶다면",
+"new": "캡을 따고 싶으시다면",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "If you're looking to win some caps"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "278",
+"old": "이봐요, 여배우님. 출연료 좀 써보시겠어요?",
+"new": "안녕하세요, 여배우님. 출연료 좀 써 보시겠어요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey there, Ms. Movie Star. Looking to spend a paycheck?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "279",
+"old": "오늘 밤에 춤추나요?",
+"new": "오늘 밤에 춤추세요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You dancing tonight?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "290",
+"old": "안녕, 자기. 캡 좀 쓰고 싶어?",
+"new": "안녕, 자기. 캡 좀 쓰러 왔어요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey there, sweetie. You looking to spend some caps?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "291",
+"old": "안녕, 자기...[윙크]...도박 좀 해볼래?",
+"new": "안녕, 자기...[윙크]...도박 한 판 할래요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey, sweetie�[winks]뀂ou looking to gamble?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "292",
+"old": "안녕, 자기...[미소]...운에 맡겨보겠어?",
+"new": "안녕, 자기...[미소]...운 한번 시험해 볼래요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey, sweetie�[smiles]꿾anna take a chance?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "295",
+"old": "이쪽으로 와서 캡을 따봐.",
+"new": "이쪽으로 오세요, 캡 좀 따 가세요.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Step right up, win some caps."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "296",
+"old": "술 한 잔 더 필요해, 자기?",
+"new": "한 잔 더 드릴까요, 자기?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Need another drink, honey?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "297",
+"old": "카지노에 온 걸 환영해, 자기.",
+"new": "카지노에 온 걸 환영해요, 자기.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Welcome to the casino, honey."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "299",
+"old": "안녕, 자기. 캡 좀 쓰고 싶어?",
+"new": "안녕, 자기. 캡 좀 쓰러 왔어요?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Hey there, honey. You looking to spend some caps?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "300",
+"old": "도박 좀 해볼래, 자기?",
+"new": "도박 한 판 할래요, 자기?",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Looking to gamble, honey?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "235",
+"old": "이 남자는 이미 목숨을 걸고 도박 중인 것 같네요.",
+"new": "저 남자는 이미 목숨을 걸고 도박 중인 것 같네요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Looks like this one's already gambling with his life."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "236",
+"old": "어, 제 생각엔 이 사람 카지노를 잘못 찾아온 것 같은데...",
+"new": "어, 저 남자 카지노를 잘못 들어온 것 같은데요...",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Uh, I think he just walked into the wrong casino�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "237",
+"old": "우리 애들이 보기 전에 떠나지 않으면...",
+"new": "저 남자, 우리 애들 눈에 띄기 전에 떠나지 않으면...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "If he doesn't leave before the boys see him�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "238",
+"old": "어라. 골치 아프겠는데...",
+"new": "이런. 골치 아프겠네...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Uh-oh. Trouble�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "239",
+"old": "이 여자는 이미 목숨을 걸고 도박 중인 것 같네요.",
+"new": "저 여자는 이미 목숨을 걸고 도박 중인 것 같네요.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Looks like this one's already gambling with her life."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "240",
+"old": "어, 제 생각엔 이 사람 카지노를 잘못 찾아온 것 같은데...",
+"new": "어, 저 여자 카지노를 잘못 들어온 것 같은데요...",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "Uh, I think she just walked into the wrong casino�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "241",
+"old": "우리 애들이 보기 전에 떠나지 않으면...",
+"new": "저 여자, 우리 애들 눈에 띄기 전에 떠나지 않으면...",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "If she doesn't leave before the boys see her�"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "220",
+"old": "보스한테 제 칭찬 좀 해줄래요?",
+"new": "보스한테 제 칭찬 좀 해 줄래요?",
+"kind": "오타",
+"note": "2차 다듬기",
+"en": "Put in a good word with the boss for me?"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "453",
+"old": "어, 알겠어요.",
+"new": "어어, 알았어.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Uhhh, OK."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "454",
+"old": "안타깝네요. 감사합니다.",
+"new": "안타깝네. 고마워.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "Sorry to hear that. Thanks."
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "431",
+"old": "승리입니다! 돈을 세 배로 불리셨군요! 오늘 밤 이 카지노에 행운이 가득하네요! 잘하셨습니다, 손님!",
+"new": "당첨! 돈이 세 배로 늘었습니다! 오늘 밤엔 행운이 함께하네요! 잘하셨어요, 손님!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Winner! You've tripled your money! Luck is in the house tonight! Well done, sir!"
+},
+{
+"file": "dialog/zidcegrl.msg",
+"id": "432",
+"old": "승리입니다! 돈을 세 배로 불리셨군요! 오늘 밤 이 카지노에 행운이 가득하네요! 잘하셨습니다, 부인!",
+"new": "당첨! 돈이 세 배로 늘었습니다! 오늘 밤엔 행운이 함께하네요! 잘하셨어요, 부인!",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Winner! You've tripled your money! Luck is in the house tonight! Well done, ma'a"
+},
+{
+"file": "dialog/zilocker.msg",
+"id": "102",
+"old": "성공적으로 잠갔습니다.",
+"new": "물건을 성공적으로 잠갔습니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "You successfully lock the object."
+},
+{
+"file": "dialog/zilocker.msg",
+"id": "202",
+"old": "이(가) 성공적으로 잠갔습니다.",
+"new": "이(가) 물건을 성공적으로 잠갔습니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "successfully locked the object."
+},
+{
+"file": "dialog/zilocker.msg",
+"id": "103",
+"old": "잠그는 데 실패했습니다.",
+"new": "물건을 잠그는 데 실패했습니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "You fail to lock the object."
+},
+{
+"file": "dialog/zilocker.msg",
+"id": "203",
+"old": "이(가) 잠그는 데 실패했습니다.",
+"new": "이(가) 물건을 잠그는 데 실패했습니다.",
+"kind": "누락",
+"note": "2차 다듬기",
+"en": "fails to lock the object."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "3000",
+"old": "어서, ",
+"new": "자, ",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "C'mon,"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "3001",
+"old": "! 새 구두 한 켤레가 필요하다고!",
+"new": "! 우리 아기 새 신발 좀 사 주자!",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "! Baby needs a new pair of shoes!"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "252",
+"old": "지난번과 동일하게",
+"new": "지난번처럼",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Play last"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "258",
+"old": "됐어! 이제 그만할래!",
+"new": "됐어! 난 갈래!",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "That does it! I'm leaving!"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "5000",
+"old": "기계에 저주를 걸어 모든 돈을 뱉어내게 합니다.",
+"new": "기계에 징크스를 걸어 돈을 몽땅 뱉어 내게 한다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Jinx the machine into giving you all its money."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2206",
+"old": "*이봐 패배자, 벌써 포기하지 말라고*",
+"new": "*자, 패배자야, 날 포기하지 마*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*Come on now loser, don't give up on me*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2250",
+"old": "*제발 아직 포기하지 마 자기! 지금 어느 때보다 네가 필요해!*",
+"new": "*제발 아직 날 포기하지 마, 자기야! 지금 그 어느 때보다 네가 필요해!*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*Please don't give up on me yet baby! I need you more now than ever!*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2175",
+"old": "(슬롯 머신을 쳐다보던 당신은 게임을 할 돈이 부족하다는 것을 깨닫고 자신의 가난을 저주합니다. 아마 다음 기회에...)",
+"new": "(슬롯머신을 바라보다가 게임할 돈이 부족하다는 걸 깨닫고 자신의 가난을 저주합니다. 다음 기회에...)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "(You stare at the slot machine realizing you don't have enough to play, and you "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2185",
+"old": "(슬롯 머신의 \"수리 중\" 표시등이 깜빡거리고 있습니다.)",
+"new": "(슬롯머신의 \"고장\" 표시등이 깜빡이고 있습니다.)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "(The \"OUT OF SERVICE\" light on the slot machine is flashing on and off.)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2204",
+"old": "(슬롯 머신이 당신을 비웃는 소리가 들립니다.)",
+"new": "(슬롯머신이 당신을 비웃는 소리가 들립니다.)",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "(You hear the slot machine laughing at you.)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2104",
+"old": "볼트 보고 시퍼. 나 집에 가고 시퍼",
+"new": "볼-트 보고 시퍼. 나 집에 가고 시퍼",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "miss VAUL-T. Me want go home"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2105",
+"old": "(손을 흔든다)",
+"new": "(팔을 잡고 악수한다)",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "(Shake its hand)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2106",
+"old": "너 이상한 돌연변이네",
+"new": "너 이상한 뮤턴트네",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "you one strange mutant"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2134",
+"old": "나 볼트 거주자다. 지금 나한테 말해.",
+"new": "나 볼트 거주민. 너 지금 나랑 말해.",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Me Vault Dweller. You talk to me NOW."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2151",
+"old": "팔을 붙잡고 다정하게 흔듭니다. 그러자 *지이이잉* 소리가 나더니 상자가 말합니다! \"제발... 돈을... 넣어... 주세요.\"",
+"new": "팔을 잡고 다정하게 흔듭니다. 그러자 *지이이잉* 소리가 나더니 상자가 말합니다! \"돈을... 넣어... 주십시오.\"",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "You grab its arm and shake it warmly. As you do, there is a *bzzzzzzz,* and the "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2280",
+"old": "(슬롯 머신이 보입니다. 반짝이는 프레임과 황금색 손잡이가 조명 아래서 유혹적으로 빛납니다. 동전 투입구가 당신을 손짓하는 것 같아 얼굴이 기대감으로 붉어집니다. 쳐다보고 있자니 세 개의 창문 중 하나가 윙크를 보냅니다. 동전 투입구에서 걸걸한 목소리가 들려옵니다.) *어머나! 안녀어어엉, 달링. 이 아가씨랑 즐거운 시간 좀 보낼래?*",
+"new": "(슬롯머신이 보입니다. 반짝이는 틀과 금빛 손잡이가 조명 아래서 유혹하듯 빛납니다. 동전 투입구가 손짓하고, 기대감에 얼굴이 달아오르는 것이 느껴집니다. 가만히 바라보고 있자니 세 개의 창 중 하나가 당신에게 윙크합니다. 동전 투입구에서 걸걸한 목소리가 들려옵니다.) *어머나, 세상에! 안녀어어엉, 자기. 이 아가씨 좀 즐겁게 해 줄래?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "(You see a slot machine. Its shiny frame and golden handle gleam seductively ben"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2282",
+"old": "::자신의 볼을 꼬집는다::",
+"new": "::자기 몸을 꼬집어 본다::",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "::Pinch self::"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2300",
+"old": "*난 아직 여기 있어, 이쁜 아가씨.* (슬롯 머신이 목소리를 낮춥니다.) *봐, 이봐... 한번 걸어보겠어?*",
+"new": "*나 아직 여기 있어, 예쁜 아가씨.* (슬롯머신이 목소리를 낮춥니다.) *자, 이리 와... 한번 걸어 볼래?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*I'm still here, pretty lady.* (The slot machine lowers its voice.) *Look, come "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2302",
+"old": "누우우구우우세요오오?",
+"new": "누우구우 *세요*오?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Whooo *are* yoooo?"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2303",
+"old": "조와요 한판 걸어보조",
+"new": "조아 너한테 함 걸어 보께",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Surrh I'll plasssh a bet in yooo"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2304",
+"old": "나중에 후회할 짓을 하기 전에 떠나는 게 좋겠군. (떠난다.)",
+"new": "후회할지도 모르는 걸 너한테 집어넣기 전에 떠나는 게 좋겠어. (떠난다.)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I think I better leave before I stick something in you I might regret. (Leave.)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2320",
+"old": "*난 당신의 이상형이야.* (슬롯 머신이 윙크를 합니다.) *동전을 좀 줘봐. 어떤 남자도 해준 적 없는 방식으로 당신을 즐겁게 해줄게.*",
+"new": "*난 네 이상형이야.* (슬롯머신이 윙크합니다.) *동전을 좀 줘 봐. 지금껏 어떤 남자도 해 준 적 없는 방식으로 널 즐겁게 해 줄게.*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*I'm your ideal man.* (The slot machine gives you a wink.) *Give me some coins, "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2322",
+"old": "그냥 얘기만 하면 안 대요?",
+"new": "그냥 얘기만 하면 안 대?",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Can't we jusht talk"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2340",
+"old": "*물론이지, 얘야, 물론이고말고.* (슬롯 머신이 동정 어린 표정을 짓습니다.) *그 예쁜 머리로 무슨 고민을 그렇게 하니?*",
+"new": "*물론이지, 자기야, 되고말고.* (슬롯머신이 안쓰러운 표정을 짓습니다.) *그 예쁜 머리로 무슨 고민을 그렇게 해?*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "*Course we can, sweetheart, course we can.* (The slot machine looks sympathetic."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2344",
+"old": "나 나쁜 뮤턴트들 막아야 대... 근데 어떻게 하는지 몰라... 그리고 어-어-엄마도 없어졌어... *흑흑*",
+"new": "나 크고 나쁜 뮤턴트 막아야 대... 근데 어떠케 하는지 몰라... 그리고 어-어-엄마도 없어져써... *훌쩍*",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Me need to stop big, bad mutants꿢nd I dunna know HOW꿢nd muh-muh-my Mom's GONE an"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2342",
+"old": "나 엄마 보고 시퍼 볼트도 보고 시퍼 그런데... 워터 칩 못 찾게써... *흑흑*",
+"new": "나 엄마 보고 시퍼 볼트도 보고 시퍼 그리고... 워터 칩 차꼬 시퍼... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Me miss MOM and miss VAULT and I꿤anna find the Water Chip and�*sniff*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2345",
+"old": "나 게임 다 깼는데... 이제 그냥 돌아다니고 이써... 이제 다 끈난 것 가태서 걱정대... *흑흑*",
+"new": "나 게임 다 깨써... 그래서 이제 그냥 돌아다니는데... 다 *끈난* 거 가태서 걱정대... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I finsshed the game꿢nna now I'm jusht wandrin' round and꿢h'm worried itz all OVE"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2346",
+"old": "폴아웃 2가 내 3D 그래픽 카드를 지원 안 해줘서 그래 돈 진짜 마니 썼는데... *흑흑*",
+"new": "그게 이짜나 폴아웃 2가 내 3D 그래픽 카드를 지원 안 해... 거기다 *돈* 엄청 써는데... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "It's jusht that Fhallowt tooo doesnt s'port my 3D Fxxxx card an I spend so much "
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2347",
+"old": "좋은 캐릭터 만들려고 했는데 능력치를 다 잘못 찍은 것 가태... 그래서 이제 내 캐릭떠는 개판이야... *흑흑*",
+"new": "조은 캐릭터 만들려고 핸는데 포인트를 다 *잘못* 쓴 거 가태... 그래서 내 캐릭터 완전 쓰레기야... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "I tried ta get a good charactrr but I think I spent the pointz all *wrong*꿳' now"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2348",
+"old": "나 지금 슬롯 머신이랑 대화하고 이써, 상태가 메롱인가 봐",
+"new": "나 지금 슬롯머신이랑 대화하고 이써, 상태 진짜 안 조네",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "ah'm havinn a conversashun with a slot macheen, ah'm pretty bad off"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2370",
+"old": "*그래, 그래... 더는 그 예쁜 머리로 고민하지 마... 그냥 다 나한테 맡겨. 자, 내 어깨에 기대렴. 그래, 그렇게. 다 쏟아내버려.*",
+"new": "*그래, 그래... 이제 그 예쁜 머리로 그만 고민해... 다 나한테 맡기고. 자, 나한테 머리를 기대. 그렇지. 다 털어놔.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*There, there...don't trouble your pretty little head about it no more꿭ust let m"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2372",
+"old": "고마워 슬롯 머신아 *흑흑* 네가 최고야",
+"new": "고마어, 슬롯머신아 *훌쩍* 네가 최고야",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "Thanks, slot macheen *sniff* yer the best"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2373",
+"old": "너는 내가 만난 사람 중에 유일하게 착한 사람이야 다른 사람들은 다 나를 괴롭히고 돈만 뺏으려고 해... *흑흑*",
+"new": "지금까지 만난 사람 중에 *착한* 건 너뿐이야 딴 사람들은 다 못대써 날 *해치고* 내 돈 뺏으려고 해써 그리고... *훌쩍*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Yooo onlee *nice* pershun I met so far everybodee else is so meeen n' tried ta *"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2383",
+"old": "난 개안을 거야... 나랑 얘기해조서 고마워 슬롯 머신아 사랑해",
+"new": "나 이제 갠차나... 나랑 얘기해 조서 고마어, 슬롯머신아 사라아앙해",
+"kind": "용어",
+"note": "2차 다듬기",
+"en": "I'll be all rite꿻hasnk fer talkin' with me, slot macheen I loooove you"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2401",
+"old": "(창문 중 하나에 눈물이 맺힌 듯 보입니다.)",
+"new": "(창 하나에 눈물이 맺힌 것 같습니다.)",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "(A tear seems to form on one of the windows.)"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "5001",
+"old": "기계가 멈춘 듯하더니 희미한 진동음과 함께 배출구에서 동전이 폭포처럼 쏟아지기 시작합니다.",
+"new": "기계가 멈춘 듯하더니, 희미하게 우르릉 소리가 나며 동전이 배출구에서\\n 폭포처럼 쏟아지기 시작합니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "The machine appears to freeze and then you hear a faint rumble as an avalanche o"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "150",
+"old": "당신이 보지 않을 때 기계가 당신을 쳐다보고 있는 것 같은 기분이 듭니다.",
+"new": "곁눈질로 보면 기계가 당신을 쳐다보고 있는 것이 분명합니다.",
+"kind": "오역",
+"note": "2차 다듬기",
+"en": "You swear you can see it looking at you out of the corner of your eye."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "151",
+"old": "조명 아래에서 반짝이는 프레임과 황금색 손잡이가 유혹적으로 빛납니다.",
+"new": "조명 아래서 반짝이는 틀과 금빛 손잡이가 유혹하듯 빛납니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Its shiny frame and golden handle gleam seductively beneath the lights."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "180",
+"old": "엄청난 잭팟 금액이 매우 매력적으로 보입니다.",
+"new": "높은 배당금이 무척 매력적으로 보입니다.",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "Its high payoff amount seems mighty attractive."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "255",
+"old": "빈털터리가 되었습니다. 어쩔 수 없이 오늘 밤은 이만해야겠네요.",
+"new": "빈털터리가 되었습니다. 오늘 밤은 이만해야겠습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You are broke. You are forced to call it a night."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "257",
+"old": "빈털터리가 되었습니다. 어쩔 수 없이 오늘은 이만해야겠네요.",
+"new": "빈털터리가 되었습니다. 오늘은 이만해야겠습니다.",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "You are broke. You are forced to call it a day."
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2000",
+"old": "*잠깐 와서 놀아봐요, 카우보이.*",
+"new": "*잠깐 나랑 놀다 가, 카우보이.*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Come play me for a second, cowboy.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2001",
+"old": "*반가워요, 선원님.*",
+"new": "*안녕, 선원 아저씨.*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Hello there, sailor.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2002",
+"old": "*캡을 넣고 팔을 당겨요. 기분 좋게 해줄게요.*",
+"new": "*캡을 넣고 팔을 당겨. 잘해 줄게.*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Put in a cap, pull the arm. I'll be nice to you.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2010",
+"old": "*안녕, 멋쟁이. 잠깐 와서 나랑 놀아요.*",
+"new": "*안녕, 예쁜이. 잠깐 나랑 놀다 가.*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Hey there, beautiful. Come play me for a second.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2011",
+"old": "*안녕, 이쁜이.*",
+"new": "*안녕, 예쁜이.*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Hello there, beautiful.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2012",
+"old": "*정말 예쁜 아가씨네. 와서 나랑 한판 안 할래?*",
+"new": "*어머, 참 귀엽기도 하지. 나랑 한 판 놀지 않을래?*",
+"kind": "말투",
+"note": "2차 다듬기",
+"en": "*Well ain't you a pretty lil' thing. Why don't you come play me?*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2201",
+"old": "*헤헤헤, 그냥 포기하는 게 어때 자기.*",
+"new": "*헤헤헤, 그냥 포기하지 그래, 자기야.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*Hehehe, why don't you just give up sweetie.*"
+},
+{
+"file": "dialog/zislots.msg",
+"id": "2202",
+"old": "*다른 사람이 내 손잡이를 당기게 하는 게 나을걸.*",
+"new": "*내 손잡이는 다른 사람이 당기게 하는 게 좋겠어.*",
+"kind": "직역",
+"note": "2차 다듬기",
+"en": "*Maybe you should let someone else pull my handle.*"
+}
+]
