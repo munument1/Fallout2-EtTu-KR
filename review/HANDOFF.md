@@ -109,4 +109,5 @@ python tools/build_translation.py --output dist/x.zip  # 빌드 확인 (CI와 �
   - combat, combatai, editor, options, worldmap, custom, lsgame, scrnset, pipboy, scrname: 2차에서는 `validate.py` 형식 검사가 중심. 문장 전체를 다듬지는 않음.
 - 용어 결정: 단결(Unity), 신병(브라더후드 Initiate) / 입교자(대성당 Initiate), 서기 / 서기장, 수석 팔라딘, 마스터 나이트, 장로, 하이 엘더, 마디아, 도둑 길드, 언더그라운드, 일반인/최상급 일반인, 평범이(세트의 normie), 순수 혈통 인간, 가축 몰이 막대, 풀즈, L.A. 본야드, 존 짐머만, 케일럽, 중위, 분수계, 워터 펌프, 죽은 자들의 전당, 스캐그, 거룩한 불꽃, 단말기, 모비드 박사, 어던, 모피어스 신부, 배양액 탱크, 레이더(raiders), 캐러밴 몰이꾼, 물 상인, 와츠 일렉트로닉스, 홀로테이프, 가이거 계수기, 조명탄, 오토닥, 저격 라이플, 돌격 소총, 레이저 피스톨, 슈퍼 슬레지망치, 수축기 동력기, 신비한 이방인.
 - 저장소 주인에게 추가로 물어볼 것: 퍽 이름 111 냉정(Presence), 141 구걸하는사람(Scrounger), 149 잽싼 날치기(Quick Pockets)도 원문과 뜻이 다름. 퀘스트 810 고대 질서의 유적 / 고대 수도회 표기.
-- validate problems 0, 빌드 통과. **게임 안에서는 확인하지 않음.** 푸시, PR, 머지, 릴리스는 하지 않음.
+- validate problems 0, 빌드 통과. **게임 안에서는 확인하지 않음.** PR #16으로 master에 머지됨. 릴리스는 `v2.0.3911-native-beta.8`.
+- 릴리스 방법: README와 `docs/releases/<태그>.md`, `docs/releases/<태그>.nexus.txt`를 쓰고 태그를 푸시하면 `.github/workflows/release.yml`이 GitHub 릴리스와 Nexus(fallout2/mods/189) 업로드를 처리함. Nexus에는 저장소 시크릿 `NEXUSMODS_API_KEY`가 필요함.

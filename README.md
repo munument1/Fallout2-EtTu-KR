@@ -9,7 +9,7 @@
 | --- | --- |
 | 폴아웃 1, 폴아웃 2 | 두 게임의 정식 파일이 모두 필요합니다. |
 | EtTu 2.0.3911 | [원본 모드](https://github.com/rotators/Fo1in2/releases/tag/v2.0.3911)를 먼저 설치합니다. 폴더 이름은 `Fallout1in2` 입니다. |
-| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta7-data.zip` 을 받습니다. |
+| 번역 ZIP | [릴리즈](https://github.com/munument1/Fallout2-EtTu-KR/releases/latest)에서 `Fallout2-EtTu-KR-native-beta8-data.zip` 을 받습니다. |
 | 한국어 출력 엔진 | [Fallout2 Korean Text Engine](https://github.com/munument1/Fallout2-Korean-Text-Engine/releases/latest)의 `Fallout2-Korean-Native-Setup.exe` |
 
 ## 설치
@@ -43,12 +43,12 @@
 
 CE(Fission) 실행 파일은 이 안내의 범위가 아닙니다. [별도 저장소](https://github.com/munument1/Fallout2-Fission-CE-KR)를 참고하세요.
 
-## 이번 버전에서 바뀐 것 (native-beta.7)
+## 이번 버전에서 바뀐 것 (native-beta.8)
 
-- **영어 원문과 줄 단위로 대조해 검수**했습니다. 오역, 누락, 방향·숫자가 뒤바뀐 곳, 아이디가 밀려 엉뚱한 대사가 붙은 곳을 대사 파일 전체에서 고쳤습니다.
-- **홀로디스크 마커**(`**BEGIN-DISK**`, `**END-DISK**`)가 번역돼 있던 것을 영어로 되돌렸습니다.
-- **용어를 전체에서 통일**했습니다: 대성당의 아이들, 라드스콜피온, 단결, 몰타의 매, 파 고 트레이더스, 서기, 기사, 급수탑, 사마엘 등. 대화창 키워드에도 반영했습니다.
-- **띄어쓰기·오타·말줄임표·말투**를 번역 전체에서 일괄 정리했고, 주요 인물 NPC 대사는 한 번 더 읽고 다듬었습니다.
+- **대사 2차 검수를 끝냈습니다.** 남아 있던 NPC 대사와 플레이어 선택지를 영어 원문과 대조해 오역, 누락, 직역투, 말투 섞임을 고쳤습니다. 설명문까지 합쳐 약 17,150줄입니다.
+- **아이템, 퍽, 기술, 특성, 능력치, 퀘스트 설명**의 오역과 어색한 문장을 고쳤습니다.
+- **용어를 더 맞췄습니다**: 신병(브라더후드), 레이더, 서기장, 수석 팔라딘, 레이저 라이플, 돌격 소총, 조명탄, 가이거 계수기 등. 원문이 같은 줄은 번역도 같게 했습니다.
+- 배경 사물과 시스템 문구는 용어와 띄어쓰기 오류만 고쳤습니다.
 - 레코드 ID와 개수는 영어 원문과 같으며 기존 세이브는 영향을 받지 않습니다.
 
 게임 안에서 모든 대화를 직접 확인한 것은 아닙니다. 어색한 줄을 발견하면 NPC 이름과 줄 번호를 이슈로 남겨 주세요.
